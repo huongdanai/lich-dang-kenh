@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 18:25",
+ "capNhat": "09/12/2026 18:30",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -70,7 +70,7 @@
    "gio": "09:30",
    "nenTang": "Facebook",
    "video": "m4",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -115,7 +115,7 @@
    "gio": "13:00",
    "nenTang": "Facebook",
    "video": "m5",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -1418,8 +1418,8 @@
    "Trống": 1
   },
   "Bà già xì tin": {
-   "Đã hẹn": 21,
-   "Đã đăng": 1,
+   "Đã đăng": 3,
+   "Đã hẹn": 19,
    "Tạm hoãn": 2,
    "Chờ lên lịch": 1,
    "Trống": 2
