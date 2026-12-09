@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 17:50",
+ "capNhat": "09/12/2026 18:25",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -79,7 +79,7 @@
    "gio": "09:30",
    "nenTang": "Facebook",
    "video": "a5-cat",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -106,7 +106,7 @@
    "gio": "12:30",
    "nenTang": "Facebook",
    "video": "a6-cat",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -146,20 +146,20 @@
    "link": ""
   },
   {
-   "kenh": "Lyra Voss",
-   "ngay": "09/12",
-   "gio": "16:30",
-   "nenTang": "Facebook",
-   "video": "",
-   "trangThai": "Trống",
-   "link": ""
-  },
-  {
    "kenh": "Bà già xì tin",
    "ngay": "09/12",
    "gio": "16:37",
    "nenTang": "Instagram",
    "video": "m2",
+   "trangThai": "Đã đăng",
+   "link": ""
+  },
+  {
+   "kenh": "Lyra Voss",
+   "ngay": "09/12",
+   "gio": "17:53",
+   "nenTang": "Facebook",
+   "video": "v2-ban-dang",
    "trangThai": "Đã đăng",
    "link": ""
   },
@@ -1407,9 +1407,8 @@
   },
   "Lyra Voss": {
    "Tạm hoãn": 10,
-   "Đã hẹn": 2,
-   "Trống": 40,
-   "Đã đăng": 2,
+   "Đã đăng": 5,
+   "Trống": 39,
    "Chờ lên lịch": 10
   },
   "AI Như Thật": {
