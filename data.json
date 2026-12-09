@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 17:40",
+ "capNhat": "09/12/2026 17:50",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -1141,7 +1141,7 @@
    "gio": "19:30",
    "nenTang": "Facebook",
    "video": "Look rừng xanh corduroy",
-   "trangThai": "Chờ lên lịch",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -1419,10 +1419,10 @@
    "Trống": 1
   },
   "Bà già xì tin": {
-   "Đã hẹn": 20,
+   "Đã hẹn": 21,
    "Đã đăng": 1,
    "Tạm hoãn": 2,
-   "Chờ lên lịch": 2,
+   "Chờ lên lịch": 1,
    "Trống": 2
   }
  }
