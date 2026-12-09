@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 17:04",
+ "capNhat": "09/12/2026 17:40",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -848,12 +848,30 @@
    "link": ""
   },
   {
+   "kenh": "Bà già xì tin",
+   "ngay": "13/12",
+   "gio": "19:30",
+   "nenTang": "Facebook",
+   "video": "Look tweed xanh phấn",
+   "trangThai": "Đã hẹn",
+   "link": ""
+  },
+  {
    "kenh": "Lyra Voss",
    "ngay": "14/12",
    "gio": "-",
    "nenTang": "YouTube / TikTok",
    "video": "",
    "trangThai": "Tạm hoãn",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "14/12",
+   "gio": "08:30",
+   "nenTang": "Facebook",
+   "video": "Look da lộn caramel + jeans",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -974,12 +992,30 @@
    "link": ""
   },
   {
+   "kenh": "Bà già xì tin",
+   "ngay": "14/12",
+   "gio": "19:30",
+   "nenTang": "Facebook",
+   "video": "Look trench đỏ rượu + khăn tím",
+   "trangThai": "Đã hẹn",
+   "link": ""
+  },
+  {
    "kenh": "Lyra Voss",
    "ngay": "15/12",
    "gio": "-",
    "nenTang": "YouTube / TikTok",
    "video": "",
    "trangThai": "Tạm hoãn",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "15/12",
+   "gio": "08:30",
+   "nenTang": "Facebook",
+   "video": "Look vest nhung tím",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -1024,6 +1060,15 @@
    "gio": "12:00",
    "nenTang": "Facebook",
    "video": "18",
+   "trangThai": "Đã hẹn",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "15/12",
+   "gio": "12:30",
+   "nenTang": "Facebook",
+   "video": "Look cardigan vàng mù tạt",
    "trangThai": "Đã hẹn",
    "link": ""
   },
@@ -1093,10 +1138,10 @@
   {
    "kenh": "Bà già xì tin",
    "ngay": "15/12",
-   "gio": "—",
+   "gio": "19:30",
    "nenTang": "Facebook",
-   "video": "—",
-   "trangThai": "Trống",
+   "video": "Look rừng xanh corduroy",
+   "trangThai": "Chờ lên lịch",
    "link": ""
   },
   {
@@ -1374,11 +1419,11 @@
    "Trống": 1
   },
   "Bà già xì tin": {
-   "Đã hẹn": 15,
+   "Đã hẹn": 20,
    "Đã đăng": 1,
    "Tạm hoãn": 2,
-   "Chờ lên lịch": 1,
-   "Trống": 3
+   "Chờ lên lịch": 2,
+   "Trống": 2
   }
  }
 }
