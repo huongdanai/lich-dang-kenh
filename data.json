@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 18:35",
+ "capNhat": "09/12/2026 18:45",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -312,8 +312,8 @@
    "ngay": "10/12",
    "gio": "09:30",
    "nenTang": "Facebook",
-   "video": "v2-ban-dang",
-   "trangThai": "Chờ lên lịch",
+   "video": "a11",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -348,8 +348,8 @@
    "ngay": "10/12",
    "gio": "12:30",
    "nenTang": "Facebook",
-   "video": "a11",
-   "trangThai": "Chờ lên lịch",
+   "video": "a12-ban-dang",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -384,8 +384,8 @@
    "ngay": "10/12",
    "gio": "15:30",
    "nenTang": "Facebook",
-   "video": "a12-ban-dang",
-   "trangThai": "Chờ lên lịch",
+   "video": "a13-ban-dang",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -465,8 +465,8 @@
    "ngay": "11/12",
    "gio": "09:30",
    "nenTang": "Facebook",
-   "video": "bentley",
-   "trangThai": "Chờ lên lịch",
+   "video": "a7v2-ban-dang",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -501,8 +501,8 @@
    "ngay": "11/12",
    "gio": "12:30",
    "nenTang": "Facebook",
-   "video": "lamborghini",
-   "trangThai": "Chờ lên lịch",
+   "video": "bentley",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -537,8 +537,8 @@
    "ngay": "11/12",
    "gio": "15:30",
    "nenTang": "Facebook",
-   "video": "k2-hang-1",
-   "trangThai": "Chờ lên lịch",
+   "video": "lamborghini",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -609,8 +609,8 @@
    "ngay": "12/12",
    "gio": "09:30",
    "nenTang": "Facebook",
-   "video": "k2-hang-2",
-   "trangThai": "Chờ lên lịch",
+   "video": "k2-hang-1",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -645,8 +645,8 @@
    "ngay": "12/12",
    "gio": "12:30",
    "nenTang": "Facebook",
-   "video": "k2-hang-3",
-   "trangThai": "Chờ lên lịch",
+   "video": "k2-hang-2",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -681,8 +681,8 @@
    "ngay": "12/12",
    "gio": "15:30",
    "nenTang": "Facebook",
-   "video": "paris",
-   "trangThai": "Chờ lên lịch",
+   "video": "k2-hang-3",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -753,8 +753,8 @@
    "ngay": "13/12",
    "gio": "09:30",
    "nenTang": "Facebook",
-   "video": "k2-hang-7-cat",
-   "trangThai": "Chờ lên lịch",
+   "video": "paris",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -789,8 +789,8 @@
    "ngay": "13/12",
    "gio": "12:30",
    "nenTang": "Facebook",
-   "video": "",
-   "trangThai": "Trống",
+   "video": "k2-hang-7-cat4s",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -1408,8 +1408,8 @@
   "Lyra Voss": {
    "Tạm hoãn": 10,
    "Đã đăng": 6,
-   "Chờ lên lịch": 10,
-   "Trống": 38
+   "Đã hẹn": 11,
+   "Trống": 37
   },
   "AI Như Thật": {
    "Đã hẹn": 26,
