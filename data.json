@@ -1,5 +1,5 @@
 {
- "capNhat": "10/12/2026 09:16",
+ "capNhat": "10/12/2026 09:26",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -301,7 +301,7 @@
   {
    "kenh": "Bà già xì tin",
    "ngay": "10/12",
-   "gio": "09:25",
+   "gio": "09:13",
    "nenTang": "TikTok",
    "video": "A8",
    "trangThai": "Đã đăng",
@@ -359,6 +359,24 @@
    "nenTang": "Instagram",
    "video": "",
    "trangThai": "Trống",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "10/12",
+   "gio": "12:45",
+   "nenTang": "YouTube",
+   "video": "A5",
+   "trangThai": "Đã hẹn",
+   "link": "https://www.youtube.com/shorts/8FRQBLGIMwo"
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "10/12",
+   "gio": "12:45",
+   "nenTang": "TikTok",
+   "video": "A5",
+   "trangThai": "Đã hẹn",
    "link": ""
   },
   {
@@ -1428,7 +1446,7 @@
   },
   "Bà già xì tin": {
    "Đã đăng": 6,
-   "Đã hẹn": 18,
+   "Đã hẹn": 20,
    "Chờ lên lịch": 1,
    "Khác": 1,
    "Trống": 2
