@@ -1,5 +1,5 @@
 {
- "capNhat": "09/12/2026 18:50",
+ "capNhat": "10/12/2026 09:16",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -254,24 +254,6 @@
    "link": ""
   },
   {
-   "kenh": "Bà già xì tin",
-   "ngay": "09–17/12",
-   "gio": "—",
-   "nenTang": "YouTube",
-   "video": "m4, m5 và các video sau",
-   "trangThai": "Tạm hoãn",
-   "link": ""
-  },
-  {
-   "kenh": "Bà già xì tin",
-   "ngay": "09–17/12",
-   "gio": "—",
-   "nenTang": "TikTok",
-   "video": "tất cả",
-   "trangThai": "Tạm hoãn",
-   "link": ""
-  },
-  {
    "kenh": "Lyra Voss",
    "ngay": "10/12",
    "gio": "-",
@@ -286,7 +268,7 @@
    "gio": "08:30",
    "nenTang": "Facebook",
    "video": "A8",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -305,6 +287,24 @@
    "nenTang": "Facebook",
    "video": "Trống",
    "trangThai": "Trống",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "10/12",
+   "gio": "09:10",
+   "nenTang": "YouTube",
+   "video": "A8",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/CdVSZrCR8dI"
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "10/12",
+   "gio": "09:25",
+   "nenTang": "TikTok",
+   "video": "A8",
+   "trangThai": "Đã đăng",
    "link": ""
   },
   {
@@ -422,6 +422,15 @@
    "nenTang": "Instagram",
    "video": "A5, A4, A3, A2-cat, A6",
    "trangThai": "Chờ lên lịch",
+   "link": ""
+  },
+  {
+   "kenh": "Bà già xì tin",
+   "ngay": "10–17/12",
+   "gio": "—",
+   "nenTang": "YouTube / TikTok",
+   "video": "các video đã đăng Facebook, đăng sau Fac",
+   "trangThai": "Khác",
    "link": ""
   },
   {
@@ -1418,10 +1427,10 @@
    "Trống": 1
   },
   "Bà già xì tin": {
-   "Đã đăng": 3,
-   "Đã hẹn": 19,
-   "Tạm hoãn": 2,
+   "Đã đăng": 6,
+   "Đã hẹn": 18,
    "Chờ lên lịch": 1,
+   "Khác": 1,
    "Trống": 2
   }
  }
