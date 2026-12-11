@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lịch đăng các kênh</title>
+<style>
+*{box-sizing:border-box}body{font:14px/1.4 system-ui,sans-serif;margin:0;background:#f4f6f8;color:#1c1e21}
+header{padding:14px 20px;background:#fff;border-bottom:1px solid #dcdfe3}h1{margin:0;font-size:19px}.sub{color:#5f6670;font-size:12px;margin-top:3px}
+main{padding:14px 20px;max-width:1500px}h2{font-size:15px;margin:18px 0 6px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#444;margin:8px 0}.legend span{display:inline-flex;gap:5px;align-items:center}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}select,button{padding:5px 9px;border:1px solid #c5cad0;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
+button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+.s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
+.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn{background:#e6e8eb;color:#444}
+.wrap{overflow-x:auto;background:#fff;border:1px solid #dcdfe3;border-radius:8px}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:6px 9px;text-align:left;white-space:nowrap}th{background:#fafbfc;font-size:12px;position:sticky;top:0}
+td.v{white-space:normal;min-width:150px}tr.today td:first-child{border-left:4px solid #1d4ed8}tr.day td{background:#eef2f6;font-weight:600}
+.num{text-align:right}.na{color:#8a9099;font-style:italic;text-align:center}
+.mx td,.mx th{text-align:center}.mx td:first-child,.mx th:first-child{text-align:left}
+.ok{background:#d6f3dc}.warn{background:#ffe9b8}.bad{background:#fbd5d5;color:#8a1c1c;font-weight:600}
+a{color:#0b5fff}.note{font-size:12px;color:#5f6670;margin:6px 0}.empty{padding:20px;text-align:center;color:#666}
+details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 12px;margin-top:10px}summary{cursor:pointer;font-weight:600}
+</style></head><body>
+<header><h1>Lịch đăng các kênh K1 · K2 · K3 · K7</h1><div class="sub" id="up">Đang tải…</div></header>
+<main>
+<div class="legend" id="legend"></div>
+<h2>Đủ 3 video Facebook mỗi ngày? <small style="font-weight:400">(ô đỏ = còn thiếu)</small></h2>
+<div class="wrap"><table class="mx" id="mx"></table></div>
+<h2>Lịch bài</h2>
+<div class="bar">
+<span id="dayBtns"></span>
+<select id="k"><option value="">Tất cả kênh</option></select>
+<select id="p"><option value="">Tất cả nền tảng</option></select>
+<select id="t"><option value="">Tất cả trạng thái</option></select>
+<button id="emp">Hiện cả Trống/Tạm hoãn</button>
+<button id="reload">Tải lại</button>
+</div>
+<div class="wrap"><table id="tb"><thead><tr><th>Ngày</th><th>Giờ</th><th>Giờ YouTube/TikTok<br>(Facebook + 30 phút)</th><th>Kênh</th><th>Nền tảng</th><th>Video</th><th>Trạng thái</th><th>Bài</th><th class="num">Lượt xem</th><th class="num">Thích</th><th class="num">Bình luận</th></tr></thead><tbody id="b"></tbody></table></div>
+<p class="note" id="metNote"></p>
+<details><summary>Nền tảng đang tạm hoãn / chưa lên lịch</summary><div id="notes" class="note"></div></details>
+</main>
+<script>
+var D=null,day="all",showEmpty=false,TODAY=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"});
+var ST=[["Đã đăng","Bài đã lên, có thể có link"],["Đã hẹn","Đã hẹn giờ, chưa đến giờ đăng"],["Cần kiểm","Đã qua giờ hẹn nhưng sổ của kênh chưa xác nhận bài đã lên"],["Trống","Chưa có video cho khung giờ này"],["Tạm hoãn","Nền tảng đang tạm dừng"]];
+var $=function(i){return document.getElementById(i)};
+function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function cls(s){return "s s-"+s.replace(/ /g,"-")}
+function dmy(d){var p=d.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
+function wd(d){return["CN","T2","T3","T4","T5","T6","T7"][new Date(d+"T00:00:00").getDay()]}
+function addDay(d,n){var t=new Date(d+"T00:00:00");t.setDate(t.getDate()+n);return t.toLocaleDateString("en-CA")}
+function fmtUp(s){var m=s.match(/^(\d+)-(\d+)-(\d+)T(\d+:\d+)/);return m[3]+"/"+m[2]+"/"+m[1]+" "+m[4]}
+function opts(sel,vals){vals.forEach(function(v){var o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
+var CH={};
+function kname(r){return r.kenhId+" "+r.kenh}
+function matrix(){
+ var fb=D.rows.filter(function(r){return r.nenTang=="Facebook"});
+ var days=[];fb.forEach(function(r){if(days.indexOf(r.ngay)<0)days.push(r.ngay)});days.sort();
+ var ks=Object.keys(CH).sort();
+ var h="<tr><th>Ngày</th>"+ks.map(function(k){return"<th>"+esc(k+" "+CH[k])+"</th>"}).join("")+"</tr>";
+ days.forEach(function(d){h+="<tr><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
+  var n=fb.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"}).length;
+  var c=n>=3?(n>3?"warn":"ok"):"bad";
+  return"<td class='"+c+"'>"+n+"/3"+(n<3?" · thiếu "+(3-n):n>3?" · dư "+(n-3):"")+"</td>"}).join("")+"</tr>"});
+ $("mx").innerHTML=h}
+function render(){
+ var k=$("k").value,p=$("p").value,t=$("t").value,tm=addDay(TODAY,1);
+ var rs=D.rows.filter(function(r){
+  if(k&&r.kenhId!=k)return false;if(p&&r.nenTang.indexOf(p)<0)return false;if(t&&r.trangThai!=t)return false;
+  if(!showEmpty&&!t&&(r.trangThai=="Trống"||r.trangThai=="Tạm hoãn"))return false;
+  if(day=="today"&&r.ngay!=TODAY)return false;if(day=="tomorrow"&&r.ngay!=tm)return false;return true});
+ var h="",last="";
+ rs.forEach(function(r){
+  if(r.ngay!=last){last=r.ngay;h+="<tr class='day'><td colspan=11>"+wd(r.ngay)+" "+dmy(r.ngay)+(r.ngay==TODAY?" · hôm nay":"")+"</td></tr>"}
+  var met;
+  if(r.trangThai=="Đã đăng"){
+   if(r.views==null&&r.likes==null&&r.comments==null)met="<td class='na' colspan=3>chưa có số liệu</td>";
+   else met=["views","likes","comments"].map(function(f){return r[f]==null?"<td class='na'>chưa có</td>":"<td class='num'>"+r[f].toLocaleString("vi-VN")+"</td>"}).join("")}
+  else met="<td colspan=3></td>";
+  h+="<tr"+(r.ngay==TODAY?" class=today":"")+"><td>"+dmy(r.ngay)+"</td><td>"+esc(r.gio)+"</td><td>"+esc(r.gioYT)+"</td><td>"+esc(kname(r))+"</td><td>"+esc(r.nenTang)+"</td><td class=v>"+esc(r.video||"Chưa có video")+"</td><td><span class='"+cls(r.trangThai)+"'>"+esc(r.trangThai)+"</span></td><td>"+(r.link?"<a href='"+esc(r.link)+"' target=_blank rel=noopener>Xem bài</a>":(r.trangThai=="Đã đăng"?"<span class=na>chưa có link</span>":""))+"</td>"+met+"</tr>"});
+ $("b").innerHTML=h||"<tr><td colspan=11 class=empty>Không có bài nào theo bộ lọc này.</td></tr>"}
+function load(){
+ fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+  D=d;CH={};d.rows.forEach(function(r){CH[r.kenhId]=r.kenh});
+  $("up").textContent="Cập nhật lần cuối: "+fmtUp(d.capNhat)+" (giờ Việt Nam) · trang tự tải lại mỗi 5 phút";
+  var ks=$("k"),keep=ks.value;ks.length=1;Object.keys(CH).sort().forEach(function(x){var o=document.createElement("option");o.value=x;o.textContent=x+" "+CH[x];ks.appendChild(o)});ks.value=keep;
+  $("notes").innerHTML=(d.ghiChuKenh||[]).map(function(n){return esc(n.kenhId+" "+n.kenh+" · "+n.nenTang+": "+n.trangThai+(n.ghiChu&&n.ghiChu!=n.trangThai?" ("+n.ghiChu+")":""))}).join("<br>")||"Không có.";
+  matrix();render()}).catch(function(){$("up").textContent="Không tải được dữ liệu, thử Tải lại."})}
+$("legend").innerHTML=ST.map(function(s){return"<span><i class='"+cls(s[0])+"'>"+s[0]+"</i> "+esc(s[1])+"</span>"}).join("");
+$("dayBtns").innerHTML=[["all","Tất cả ngày"],["today","Hôm nay"],["tomorrow","Ngày mai"]].map(function(b){return"<button data-d='"+b[0]+"'"+(b[0]=="all"?" class=on":"")+">"+b[1]+"</button>"}).join(" ");
+$("dayBtns").onclick=function(e){var d=e.target.getAttribute("data-d");if(!d)return;day=d;[].forEach.call($("dayBtns").children,function(x){x.className=x.getAttribute("data-d")==d?"on":""});render()};
+opts($("p"),["Facebook","YouTube","TikTok","Instagram"]);opts($("t"),ST.map(function(s){return s[0]}));
+$("k").onchange=$("p").onchange=$("t").onchange=render;
+$("emp").onclick=function(){showEmpty=!showEmpty;this.className=showEmpty?"on":"";this.textContent=showEmpty?"Đang hiện cả Trống/Tạm hoãn":"Hiện cả Trống/Tạm hoãn";render()};
+$("reload").onclick=load;
+$("metNote").textContent="Lượt xem, thích, bình luận lấy từ trang công khai của bài: YouTube cho lượt xem, Instagram cho thích và bình luận. Facebook và TikTok không công khai các số này nên ghi 'chưa có số liệu'. Không có số nào được tự điền.";
+load();setInterval(load,300000);
+</script></body></html>
