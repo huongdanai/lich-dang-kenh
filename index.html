@@ -18,7 +18,7 @@ td.v{white-space:normal;min-width:150px}tr.today td:first-child{border-left:4px 
 .ok{background:#d6f3dc}.warn{background:#dfd3f7;color:#4c2a85}.bad{background:#fbd5d5;color:#8a1c1c;font-weight:600}
 a{color:#0b5fff}.note{font-size:12px;color:#5f6670;margin:6px 0}.empty{padding:20px;text-align:center;color:#666}
 details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 12px;margin-top:10px}summary{cursor:pointer;font-weight:600}
-@media(max-width:640px){main{padding:10px}.full{display:none}.mx th,.mx td{padding:6px 3px;font-size:12px}.mx td small{display:none}
+@media(max-width:640px){main{padding:10px}.full{display:none}.mx{table-layout:fixed}.mx th,.mx td{padding:6px 2px;font-size:12px;white-space:normal}.mx td:first-child{width:92px}.mx td small{display:none}
 .wrap{border:0;background:none}#tb thead{display:none}#tb,#tb tbody,#tb tr,#tb td{display:block;width:100%}#tb tr{background:#fff;border:1px solid #dcdfe3;border-radius:8px;margin:0 0 8px;padding:4px 8px}#tb tr.day{background:#eef2f6;border:0;padding:0}
 #tb td{border:0;padding:2px 0;white-space:normal;text-align:left!important}#tb td[data-l]:before{content:attr(data-l)": ";color:#6b7280;font-size:12px}#tb td[colspan]{text-align:left}}
 @media(min-width:641px){.short{display:none}}
@@ -64,7 +64,7 @@ function matrix(){
  days.forEach(function(d){h+="<tr><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
   var n=fb.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"}).length;
   var c=n>=3?(n>3?"warn":"ok"):"bad";
-  return"<td class='"+c+"'>"+n+"/3"+(n<3?" · thiếu "+(3-n):n>3?" · dư "+(n-3):"")+"</td>"}).join("")+"</tr>"});
+  return"<td class='"+c+"'>"+n+"/3"+(n<3?"<small> · thiếu "+(3-n)+"</small>":n>3?"<small> · dư "+(n-3)+"</small>":"")+"</td>"}).join("")+"</tr>"});
  $("mx").innerHTML=h;
  var u=[];ks.forEach(function(k){var miss=0,first="";days.forEach(function(d){if(d<TODAY)return;var n=fb.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"}).length;if(n<3){miss+=3-n;if(!first)first=d}});if(miss)u.push(k+" "+CH[k]+": thiếu "+miss+" video (từ "+dmy(first).slice(0,5)+")")});
  $("urgent").innerHTML=u.length?"<b>Cần video gấp:</b> "+esc(u.join(" · ")):"Đủ video Facebook cho các ngày sắp tới."}
@@ -82,7 +82,7 @@ function render(){
    if(r.views==null&&r.likes==null&&r.comments==null)met="<td class='na' colspan=3>chưa có số liệu</td>";
    else met=["views","likes","comments"].map(function(f){return r[f]==null?"<td class='na'>chưa có</td>":"<td class='num'>"+r[f].toLocaleString("vi-VN")+"</td>"}).join("")}
   else met="<td colspan=3></td>";
-  h+="<tr"+(r.ngay==TODAY?" class=today":"")+"><td data-l='Ngày'>"+dmy(r.ngay)+"</td><td>"+esc(r.gio)+"</td><td>"+esc(r.gioYT)+"</td><td>"+esc(kname(r))+"</td><td>"+esc(r.nenTang)+"</td><td class=v>"+esc(r.video||"Chưa có video")+"</td><td><span class='"+cls(r.trangThai)+"'>"+esc(r.trangThai)+"</span></td><td>"+(r.link?"<a href='"+esc(r.link)+"' target=_blank rel=noopener>Xem bài</a>":(r.trangThai=="Chưa có link"?"<span class=na>chưa có link</span>":""))+"</td>"+met+"</tr>"});
+  h+="<tr"+(r.ngay==TODAY?" class=today":"")+"><td data-l='Ngày'>"+dmy(r.ngay)+"</td><td data-l='Giờ'>"+esc(r.gio||"–")+"</td><td data-l='Giờ YT/TikTok'>"+esc(r.gioYT||"–")+"</td><td data-l='Kênh'>"+esc(kname(r))+"</td><td data-l='Nền tảng'>"+esc(r.nenTang)+"</td><td class=v data-l='Video'>"+esc(r.video||"Chưa có video")+"</td><td><span class='"+cls(r.trangThai)+"'>"+esc(r.trangThai)+"</span></td><td>"+(r.link?"<a href='"+esc(r.link)+"' target=_blank rel=noopener>Xem bài</a>":(r.trangThai=="Chưa có link"?"<span class=na>chưa có link</span>":""))+"</td>"+met+"</tr>"});
  $("b").innerHTML=h||"<tr><td colspan=11 class=empty>Không có bài nào theo bộ lọc này.</td></tr>"}
 function load(){
  fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
