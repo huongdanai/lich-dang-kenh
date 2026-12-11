@@ -1,5 +1,5 @@
 {
- "capNhat": "10/12/2026 09:26",
+ "capNhat": "11/12/2026 09:35",
  "rows": [
   {
    "kenh": "1 Ảnh Ra Video",
@@ -497,15 +497,6 @@
    "link": ""
   },
   {
-   "kenh": "Lyra Voss",
-   "ngay": "11/12",
-   "gio": "09:30",
-   "nenTang": "Instagram",
-   "video": "",
-   "trangThai": "Trống",
-   "link": ""
-  },
-  {
    "kenh": "AI Như Thật",
    "ngay": "11/12",
    "gio": "12:00",
@@ -594,6 +585,15 @@
    "video": "A9",
    "trangThai": "Đã hẹn",
    "link": ""
+  },
+  {
+   "kenh": "Lyra Voss",
+   "ngay": "11/12",
+   "gio": "~09:40",
+   "nenTang": "Instagram",
+   "video": "a5-cat",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DgyqatZti2G"
   },
   {
    "kenh": "Lyra Voss",
@@ -1434,9 +1434,9 @@
   },
   "Lyra Voss": {
    "Tạm hoãn": 10,
-   "Đã đăng": 6,
+   "Đã đăng": 7,
    "Đã hẹn": 11,
-   "Trống": 37
+   "Trống": 36
   },
   "AI Như Thật": {
    "Đã hẹn": 26,
