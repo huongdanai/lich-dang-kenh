@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-11T14:10:23+07:00",
+ "capNhat": "2026-12-11T14:30:21+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -737,9 +737,9 @@
    "kenh": "1 Ảnh Ra Video",
    "nenTang": "YouTube",
    "video": "Chia đôi A3-v2",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Đã đăng",
    "link": "https://youtube.com/shorts/MbXPE_o0iQI",
-   "views": null,
+   "views": 0,
    "likes": null,
    "comments": null
   },
