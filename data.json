@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-11T11:30:32+07:00",
+ "capNhat": "2026-12-11T11:55:21+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -619,6 +619,20 @@
   },
   {
    "ngay": "2026-12-11",
+   "gio": "11:55",
+   "gioYT": "",
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nenTang": "YouTube",
+   "video": "Chia đôi A5-v3",
+   "trangThai": "Đã đăng",
+   "link": "https://youtube.com/shorts/2lD6e--7NUM",
+   "views": 105,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-11",
    "gio": "12:00",
    "gioYT": "12:30",
    "kenhId": "K1",
@@ -689,6 +703,20 @@
   },
   {
    "ngay": "2026-12-11",
+   "gio": "14:30",
+   "gioYT": "",
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nenTang": "YouTube",
+   "video": "Chia đôi A3-v2",
+   "trangThai": "Đã hẹn",
+   "link": "https://youtube.com/shorts/MbXPE_o0iQI",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-11",
    "gio": "15:20",
    "gioYT": "15:50",
    "kenhId": "K1",
@@ -739,6 +767,20 @@
    "video": "",
    "trangThai": "Trống",
    "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-11",
+   "gio": "16:30",
+   "gioYT": "",
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nenTang": "YouTube",
+   "video": "Chia đôi A6",
+   "trangThai": "Đã hẹn",
+   "link": "https://youtube.com/shorts/u6nsRFG0uas",
    "views": null,
    "likes": null,
    "comments": null
@@ -1988,8 +2030,8 @@
    "kenhId": "K2",
    "kenh": "1 Ảnh Ra Video",
    "nenTang": "YouTube",
-   "trangThai": "Tạm hoãn",
-   "ghiChu": "Tạm hoãn"
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Chờ lên lịch"
   },
   {
    "kenhId": "K2",
