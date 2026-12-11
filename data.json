@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-11T15:30:27+07:00",
+ "capNhat": "2026-12-11T15:40:22+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -689,14 +689,14 @@
   },
   {
    "ngay": "2026-12-11",
-   "gio": "12:30",
+   "gio": "12:32",
    "gioYT": "",
    "kenhId": "K7",
    "kenh": "Lyra Voss",
    "nenTang": "Instagram",
-   "video": "",
-   "trangThai": "Trống",
-   "link": "",
+   "video": "Mẫu A11",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/Dgy-9QIMJes",
    "views": null,
    "likes": null,
    "comments": null
@@ -773,14 +773,28 @@
   },
   {
    "ngay": "2026-12-11",
-   "gio": "15:30",
+   "gio": "15:35",
    "gioYT": "",
    "kenhId": "K7",
    "kenh": "Lyra Voss",
    "nenTang": "Instagram",
-   "video": "",
-   "trangThai": "Trống",
-   "link": "",
+   "video": "Mẫu A12",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DgzT300hrkV",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-11",
+   "gio": "15:35",
+   "gioYT": "",
+   "kenhId": "K7",
+   "kenh": "Lyra Voss",
+   "nenTang": "Instagram",
+   "video": "Mẫu A12",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DgzT300hrkV",
    "views": null,
    "likes": null,
    "comments": null
