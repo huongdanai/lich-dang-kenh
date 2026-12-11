@@ -53,6 +53,7 @@ function kname(r){return r.kenhId+" "+r.kenh}
 function matrix(){
  var fb=D.rows.filter(function(r){return r.nenTang=="Facebook"});
  var days=[];fb.forEach(function(r){if(days.indexOf(r.ngay)<0)days.push(r.ngay)});days.sort();
+ days=days.filter(function(d){var c={};fb.forEach(function(r){if(r.ngay==d)c[r.kenhId]=1});return Object.keys(c).length>=3});
  var ks=Object.keys(CH).sort();
  var h="<tr><th>Ngày</th>"+ks.map(function(k){return"<th>"+esc(k+" "+CH[k])+"</th>"}).join("")+"</tr>";
  days.forEach(function(d){h+="<tr><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
