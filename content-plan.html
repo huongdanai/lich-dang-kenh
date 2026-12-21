@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content plan các kênh</title>
+<style>
+*{box-sizing:border-box}body{font:14px/1.45 system-ui,sans-serif;margin:0;background:#f4f6f8;color:#1c1e21}
+header{padding:14px 20px 0;background:#fff;border-bottom:1px solid #dcdfe3}h1{margin:0;font-size:19px}.sub{color:#5f6670;font-size:12px;margin:3px 0 10px}
+.nav{display:flex;gap:4px}.nav a{padding:8px 16px;border-radius:8px 8px 0 0;text-decoration:none;color:#444;font-weight:600;border:1px solid transparent;border-bottom:0}.nav a.on{background:#f4f6f8;border-color:#dcdfe3;color:#1d4ed8}
+.mock{background:#fff7d6;border-bottom:1px solid #e8d27a;color:#6b5200;padding:6px 20px;font-size:12px}
+main{padding:14px 20px;max-width:1500px}
+.ktabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.ktabs span{padding:6px 14px;border:1px solid #c5cad0;border-radius:18px;background:#fff;font-weight:600}.ktabs .on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.ktabs .off{color:#9aa1a9;font-weight:400;background:#f0f2f4}
+.sum{display:flex;gap:10px;flex-wrap:wrap}.card{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:10px 14px;min-width:120px;flex:1}.card b{font-size:22px;display:block}.card small{color:#5f6670}
+.prog{height:10px;border-radius:6px;background:#e6e8eb;display:flex;overflow:hidden;margin:12px 0}.prog i{display:block}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}select,button{padding:5px 9px;border:1px solid #c5cad0;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
+.info{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 12px;font-size:13px;margin-bottom:8px;color:#333}.info b{color:#14532d}
+.wrap{overflow-x:auto;background:#fff;border:1px solid #dcdfe3;border-radius:8px}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:7px 9px;text-align:left;vertical-align:top}th{background:#fafbfc;font-size:12px;color:#444;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover{background:#f7faff}tr.det td{background:#fafcff;padding:12px 18px}
+.s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
+.s-chua-lam{background:#e6e8eb;color:#444}.s-dang-lam{background:#ffe9b8;color:#7a4b00}.s-da-gen{background:#e9defa;color:#4c2a85}.s-da-duyet{background:#dbe8ff;color:#1e3a8a}.s-da-dang{background:#d6f3dc;color:#14532d}
+.b-chua-lam{background:#c5cad0}.b-dang-lam{background:#f0b429}.b-da-gen{background:#9b72e0}.b-da-duyet{background:#4f83f1}.b-da-dang{background:#3fb55d}
+.mdl{display:inline-block;padding:1px 8px;border-radius:6px;background:#e8f5ec;color:#14532d;font-size:12px;white-space:nowrap}.mdl.rc{background:#e6f0ff;color:#1e3a8a}
+.arrow{color:#9aa1a9}.mut{color:#9aa1a9}.g{display:grid;grid-template-columns:1fr 1fr;gap:14px}.g h4{margin:0 0 4px;font-size:12px;color:#5f6670;text-transform:uppercase}.g ul{margin:0;padding-left:18px}
+a{color:#1d4ed8}.note{font-size:12px;color:#5f6670;margin-top:8px}
+button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.sub2{color:#5f6670;font-size:12px}.grp td{background:#eef3fb;font-weight:600;border-top:2px solid #cfd9ea}.grp small{font-weight:400;color:#5f6670;margin-left:8px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-left:3px;vertical-align:middle}.tag{font-size:11px;padding:1px 7px;border-radius:6px;background:#eef0f3;color:#444;white-space:nowrap}.tag.bc{background:#fdecd8;color:#7a3b00}.mauno{font-weight:600}.ktabs span{cursor:pointer}td:nth-child(4){white-space:nowrap}.g p{margin:0 0 8px}.nav a{cursor:pointer}</style></head><body>
+<header><h1>Lịch nội dung các kênh</h1><div class="sub" id="up"></div>
+<div class="nav"><a href="index.html">Lịch đăng</a><a class="on" href="content-plan.html">Content plan</a></div></header>
+<main>
+<div class="ktabs" id="kt"></div>
+<div class="sum" id="sum"></div>
+<div class="sum" id="sum2" style="margin-top:10px"></div>
+<div class="prog" id="prog"></div>
+<div class="info" id="info"></div>
+<div id="empty" class="info" style="display:none"></div>
+<div id="ctl"><div class="bar"><select id="st"><option value="">Tất cả trạng thái</option></select><select id="md"><option value="">Tất cả model</option></select><select id="lb"><option value="">Mọi loại biến thể</option><option value="thay-nguoi">Thay người</option><option value="thay-boi-canh">Thay bối cảnh</option></select><button id="grp" class="on">Nhóm theo mẫu gốc: bật</button><button id="hid">Ẩn video chưa có kế hoạch</button><span class="mut">Bấm vào một dòng để xem cảnh, thoại, nhạc.</span></div>
+</div>
+<div class="wrap" id="tw"><table><thead><tr><th>Mẫu gốc</th><th>Biến thể</th><th>Nhân vật / bối cảnh mới</th><th>Model</th><th>Trạng thái</th><th>Ngày dự kiến</th><th>Bài đăng</th></tr></thead><tbody id="b"></tbody></table></div>
+<p class="note">Bấm một dòng để xem nhân vật, cảnh, thoại và nhạc đầy đủ. Dữ liệu do bot kênh ghi và tự cập nhật mỗi 5 phút.</p>
+</main>
+<script>
+var KS=[["K1","AI Như Thật"],["K2","1 Ảnh Ra Video"],["K3","Bà già xì tin"],["K7","Lyra Voss"]];
+var ST=[["chua-lam","Chưa làm"],["dang-lam","Đang làm"],["da-gen","Đã gen"],["da-duyet","Đã duyệt"],["da-dang","Đã đăng"]];
+var MD={"magic-recast-flash":"KageBunshin Flash (thay nhân vật)","seedance-2-5":"Seedance 2.5","seedance-2-5-flash":"Seedance 2.5 Flash","seedance-2-0":"Seedance 2.0","seedance-2-0-fast":"Seedance 2.0 Fast"};
+var LB={"thay-nguoi":"Thay người","thay-boi-canh":"Thay bối cảnh"};
+var $=function(i){return document.getElementById(i)},hide=false,grp=true,open={},P={},cur="K1",D=null,V=[],G={},gk=[];
+function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function dmy(d){if(!d)return"";var p=d.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
+function fmtUp(s){var m=(s||"").match(/^(\d+)-(\d+)-(\d+)T(\d+:\d+)/);return m?m[3]+"/"+m[2]+"/"+m[1]+" "+m[4]:""}
+function name(s){return(ST.filter(function(x){return x[0]==s})[0]||[0,s])[1]}
+function li(a){return"<ul>"+(a&&a.length?a.map(function(x){return"<li>"+esc(x)+"</li>"}).join(""):"<li class=mut>Chưa có</li>")+"</ul>"}
+function cut(s,n){return s.length>n?s.slice(0,n).replace(/\s+\S*$/,"")+"…":s}
+function tabs(){$("kt").innerHTML=KS.map(function(k){var has=!!P[k[0]];return"<span class='"+(k[0]==cur?"on":has?"":"off")+"' data-k='"+k[0]+"'>"+k[0]+" · "+esc(k[1])+(has?"":" · chưa có plan")+"</span>"}).join("")}
+function dots(a){return a.map(function(v){return"<i class='dot b-"+v.trangThai+"' title='Biến thể "+v.bienThe+": "+name(v.trangThai)+"'></i>"}).join("")}
+function pick(k){cur=k;D=P[k]||null;tabs();V=D?D.videos:[];G={};V.forEach(function(v){(G[v.mauGoc.stt]=G[v.mauGoc.stt]||[]).push(v)});
+ gk=Object.keys(G).map(Number).sort(function(a,b){return a-b});Object.keys(G).forEach(function(k){G[k].sort(function(a,b){return a.bienThe-b.bienThe})});
+ if(!D){$("up").textContent="";$("sum").innerHTML=$("sum2").innerHTML=$("info").innerHTML=$("prog").innerHTML="";$("ctl").style.display="none";$("tw").style.display="none";$("empty").style.display="block";$("empty").textContent="Kênh này chưa có content plan.";return}
+ $("empty").style.display="none";$("ctl").style.display="";$("tw").style.display="";
+ $("up").textContent="Cập nhật lần cuối: "+fmtUp(D.capNhat)+" (giờ Việt Nam) · trang tự tải lại mỗi 5 phút";
+ var cnt={};ST.forEach(function(s){cnt[s[0]]=V.filter(function(v){return v.trangThai==s[0]}).length});
+ $("sum").innerHTML="<div class=card><small>Tổng video (biến thể)</small><b>"+V.length+"</b></div>"+ST.map(function(s){return"<div class=card><small>"+s[1]+"</small><b>"+cnt[s[0]]+"</b></div>"}).join("");
+ var gs={xong:0,dang:0,chua:0};gk.forEach(function(k){var a=G[k];gs[a.every(function(v){return v.trangThai=="da-dang"})?"xong":a.every(function(v){return v.trangThai=="chua-lam"})?"chua":"dang"]++});
+ $("sum2").innerHTML="<div class=card><small>Mẫu gốc</small><b>"+gk.length+"</b><span class=sub2>"+V.length+" video, trung bình "+(V.length/gk.length).toFixed(1)+" biến thể/mẫu</span></div><div class=card><small>Mẫu gốc chưa bắt đầu</small><b>"+gs.chua+"</b></div><div class=card><small>Mẫu gốc đang làm</small><b>"+gs.dang+"</b></div><div class=card><small>Mẫu gốc xong (mọi biến thể đã đăng)</small><b>"+gs.xong+"</b></div><div class=card><small>Thay người / thay bối cảnh</small><b>"+V.filter(function(v){return v.loaiBienThe=="thay-nguoi"}).length+" / "+V.filter(function(v){return v.loaiBienThe=="thay-boi-canh"}).length+"</b></div>";
+ $("prog").innerHTML=ST.map(function(s){return"<i class='b-"+s[0]+"' style='width:"+(cnt[s[0]]*100/V.length)+"%' title='"+s[1]+"'></i>"}).join("");
+ $("info").innerHTML="Bản tiếng Việt, mỗi mẫu gốc nhiều biến thể (thay người hoặc thay bối cảnh), làm bằng gói video vô hạn 720p (miễn phí). Đã có kế hoạch chi tiết: "+V.filter(function(v){return v.model}).length+"/"+V.length+" video.";
+ render()}
+function row(v){var o=open[v.id],h="";
+ h+="<tr class=row data-id='"+esc(v.id)+"'><td>"+(grp?"":"<span class=mauno>"+v.mauGoc.stt+"</span> <a href='"+esc(v.mauGoc.link)+"' target=_blank rel=noopener onclick='event.stopPropagation()'>"+esc(cut(v.mauGoc.tieuDe,50))+"</a>")+"</td>"
+ +"<td>"+v.bienThe+"/"+G[v.mauGoc.stt].length+(v.loaiBienThe?" <span class='tag"+(v.loaiBienThe=="thay-boi-canh"?" bc":"")+"'>"+LB[v.loaiBienThe]+"</span>":"")+"</td>"
+ +"<td>"+(v.nhanVatMoi?esc(cut(v.nhanVatMoi,110))+(v.boiCanhMoi?"<br><span class=mut>Bối cảnh:</span> "+esc(cut(v.boiCanhMoi,90)):""):"<span class=mut>Chưa có</span>")+"</td>"
+ +"<td>"+(v.model?"<span class='mdl"+(v.model=="magic-recast-flash"?" rc":"")+"'>"+esc(MD[v.model]||v.model)+"</span> <span class=mut>"+esc(v.doPhanGiai)+"</span>":"<span class=mut>—</span>")+"</td>"
+ +"<td><span class='s s-"+v.trangThai+"'>"+name(v.trangThai)+"</span></td><td>"+(dmy(v.ngayDuKien)||"<span class=mut>Chưa xếp</span>")+"</td>"
+ +"<td>"+(v.linkBaiDang?"<a href='"+esc(v.linkBaiDang)+"' target=_blank rel=noopener onclick='event.stopPropagation()'>Xem bài</a>":"")+"</td></tr>";
+ if(o)h+="<tr class=det><td></td><td colspan=6><div class=g><div><h4>Nhân vật gốc (trong video mẫu)</h4><p>"+esc(v.nhanVatGoc||"Chưa có")+"</p><h4>Nhân vật mới</h4><p>"+esc(v.nhanVatMoi||"Chưa có")+"</p>"+(v.boiCanhMoi?"<h4>Bối cảnh mới</h4><p>"+esc(v.boiCanhMoi)+"</p>":"")+"<h4>Tóm tắt cảnh</h4>"+li(v.tomTatCanh)+"</div><div><h4>Thoại tiếng Việt</h4>"+li(v.thoaiVi)+"<h4 style='margin-top:10px'>Nhạc</h4><p>"+esc(v.nhac||"Chưa có")+"</p><h4>Video mẫu</h4><p><a href='"+esc(v.mauGoc.link)+"' target=_blank rel=noopener>"+esc(v.mauGoc.tieuDe)+"</a>"+(v.mauGoc.thoiLuongGiay?" · "+v.mauGoc.thoiLuongGiay+"s":"")+"</p></div></div></td></tr>";return h}
+function render(){if(!D)return;
+ var st=$("st").value,md=$("md").value,lb=$("lb").value,h="";
+ function ok(v){return(!st||v.trangThai==st)&&(!md||v.model==md)&&(!lb||v.loaiBienThe==lb)&&(!hide||v.model)}
+ if(grp){gk.forEach(function(k){var a=G[k].filter(ok);if(!a.length)return;var m=G[k][0].mauGoc,d=G[k].filter(function(v){return v.trangThai=="da-dang"}).length;
+  h+="<tr class=grp><td colspan=7>Mẫu "+m.stt+" · <a href='"+esc(m.link)+"' target=_blank rel=noopener>"+esc(cut(m.tieuDe,70))+"</a>"+(m.thoiLuongGiay?" <small>"+m.thoiLuongGiay+"s</small>":"")+" <small>"+G[k].length+" biến thể · đã đăng "+d+"/"+G[k].length+"</small> "+dots(G[k])+"</td></tr>";
+  a.forEach(function(v){h+=row(v)})})}
+ else V.filter(ok).sort(function(a,b){return a.stt-b.stt}).forEach(function(v){h+=row(v)});
+ $("b").innerHTML=h||"<tr><td colspan=7 class=mut>Không có video theo bộ lọc này.</td></tr>"}
+function load(){var left=KS.length;KS.forEach(function(k){
+ fetch("content-plan/"+k[0].toLowerCase()+".json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){P[k[0]]=d},function(){delete P[k[0]]}).then(function(){if(--left==0){if(!P[cur]){var f=KS.filter(function(x){return P[x[0]]})[0];if(f)cur=f[0]}pick(cur)}})})}
+ST.forEach(function(s){var o=document.createElement("option");o.value=s[0];o.textContent=s[1];$("st").appendChild(o)});
+Object.keys(MD).forEach(function(m){var o=document.createElement("option");o.value=m;o.textContent=MD[m];$("md").appendChild(o)});
+$("kt").onclick=function(e){var k=e.target.getAttribute("data-k");if(k){pick(k)}};
+$("b").onclick=function(e){var t=e.target;while(t&&t.tagName!="TR")t=t.parentNode;if(!t||!t.getAttribute("data-id"))return;var i=t.getAttribute("data-id");open[i]=!open[i];render()};
+$("st").onchange=$("md").onchange=$("lb").onchange=render;
+$("hid").onclick=function(){hide=!hide;this.className=hide?"on":"";this.textContent=hide?"Đang ẩn video chưa có kế hoạch":"Ẩn video chưa có kế hoạch";render()};
+$("grp").onclick=function(){grp=!grp;this.className=grp?"on":"";this.textContent="Nhóm theo mẫu gốc: "+(grp?"bật":"tắt");render()};
+load();setInterval(load,300000);
+</script></body></html>
