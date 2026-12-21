@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-21T17:10:00+07:00",
+ "capNhat": "2026-12-21T17:15:00+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -68,28 +68,25 @@
    "stt": 3,
    "mauGoc": {
     "stt": 5,
-    "link": "https://www.tiktok.com/@liveactionyujiro/video/7705468143770144022",
-    "tieuDe": "Sân golf ban đêm: vung gậy khoa trương",
-    "thoiLuongGiay": 11
+    "link": "https://www.tiktok.com/@dikke.appien/video/7705797944766778656",
+    "tieuDe": "Sân golf ban đêm: vung gậy rồi nhảy múa",
+    "thoiLuongGiay": 15
    },
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một mình trên thảm tập golf",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger màu kem, giày golf trắng",
-   "boiCanhMoi": "Sân golf trên đồi lúc hoàng hôn, nắng vàng thấp",
+   "nhanVatGoc": "Nam trung niên tóc vàng áo sọc đỏ, quần đen, tập đánh golf trên sân tập ban đêm",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo thun đen ôm, quần cargo đen, bốt",
+   "boiCanhMoi": "Giữ sân tập golf ban đêm của mẫu (bản chốt Sếp duyệt 21/12)",
    "tomTatCanh": [
-    "Cảnh 1 (0-1s): nhân vật đã vào tư thế, gậy trên vai",
-    "Cảnh 2 (1-5s): vung gậy thật mạnh và khoa trương, gậy bay lên cao",
-    "Cảnh 3 (5-8s): hạ gậy, tạo dáng gồng cơ, nhìn camera",
-    "Đã thử Magic 21/12: ra đúng ý chung, nhân vật đúng look; camera và bối cảnh bị làm lại. Lần chạy 2 đang chờ kết quả.",
-    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Sân golf trên đồi lúc hoàng hôn, nắng vàng thấp); trang phục mới (quần jogger màu kem, giày golf trắng); 1 chi tiết nhỏ (thảm tập màu đỏ)."
+    "Cảnh 1 (0-6s): bước tới thảm tập, vung gậy rồi tiếp đà",
+    "Cảnh 2 (6-15s): thả gậy, nhảy múa vui vẻ, tạo dáng gồng tay"
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 8,
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-27",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -279,38 +276,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K3-CP-05-2",
-   "stt": 10,
-   "mauGoc": {
-    "stt": 5,
-    "link": "https://www.tiktok.com/@liveactionyujiro/video/7705468143770144022",
-    "tieuDe": "Sân golf ban đêm: vung gậy khoa trương",
-    "thoiLuongGiay": 11
-   },
-   "bienThe": 2,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một mình trên thảm tập golf",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short đen thể thao, băng đô trắng",
-   "boiCanhMoi": "Sân tập golf ban ngày, nắng sớm thay cho ban đêm",
-   "tomTatCanh": [
-    "Cảnh 1 (0-3s): MỞ ĐẦU gồng cơ nhìn thẳng camera giữa sân tập nắng sớm",
-    "Cảnh 2 (3-7s): vung gậy thật mạnh, gậy bay lên cao. Kết bằng cú vung thay cho cảnh gồng cơ của bản 1; góc máy chếch ngang vai.",
-    "Bối cảnh mới: sân tập golf ngoài trời nắng sớm, cỏ xanh; giữ nguyên nhịp vung gậy",
-    "Chi tiết nhỏ đổi: bóng golf màu cam. Trang phục: quần short đen thể thao, băng đô trắng."
-   ],
-   "thoaiVi": [],
-   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 7,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "19:30",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K3-CP-07-2",
-   "stt": 11,
+   "stt": 10,
    "mauGoc": {
     "stt": 7,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7706695324840267031",
@@ -343,7 +310,7 @@
   },
   {
    "id": "K3-CP-06-2",
-   "stt": 12,
+   "stt": 11,
    "mauGoc": {
     "stt": 6,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7710239854390430998",
@@ -374,7 +341,7 @@
   },
   {
    "id": "K3-CP-12-2",
-   "stt": 13,
+   "stt": 12,
    "mauGoc": {
     "stt": 12,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7712251944617692438",
@@ -405,7 +372,7 @@
   },
   {
    "id": "K3-CP-15-2",
-   "stt": 14,
+   "stt": 13,
    "mauGoc": {
     "stt": 15,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7708178762122284310",
@@ -437,7 +404,7 @@
   },
   {
    "id": "K3-CP-08-1",
-   "stt": 15,
+   "stt": 14,
    "mauGoc": {
     "stt": 8,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7716324977108110614",
@@ -467,7 +434,7 @@
   },
   {
    "id": "K3-CP-10-1",
-   "stt": 16,
+   "stt": 15,
    "mauGoc": {
     "stt": 10,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7704721923967618326",
@@ -497,7 +464,7 @@
   },
   {
    "id": "K3-CP-18-1",
-   "stt": 17,
+   "stt": 16,
    "mauGoc": {
     "stt": 18,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7705208886789229846",
@@ -527,7 +494,7 @@
   },
   {
    "id": "K3-CP-19-1",
-   "stt": 18,
+   "stt": 17,
    "mauGoc": {
     "stt": 19,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7703232261902044449",
@@ -557,7 +524,7 @@
   },
   {
    "id": "K3-CP-09-1",
-   "stt": 19,
+   "stt": 18,
    "mauGoc": {
     "stt": 9,
     "link": "https://www.tiktok.com/@liveactionyujiro/video/7709560511867653398",
