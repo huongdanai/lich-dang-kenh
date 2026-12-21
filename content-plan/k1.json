@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-21T16:47:25+07:00",
+ "capNhat": "2026-12-21T17:00:26+07:00",
  "videos": [
   {
    "id": "K1-CP-20-1",
@@ -36,7 +36,7 @@
     "[14-17s] Khoa: Thật ra là cái ghế của tôi. Giờ là ban đêm... mà không.",
     "[17-20s] Khoa: Đùa thôi, giờ là ban ngày rồi.",
     "[20-24s] Khoa: Đây mới là nhà tôi. Mạng xã hội giờ chẳng có gì thật, cẩn thận kẻo bị lừa.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -82,7 +82,7 @@
     "[22-25s] Mai Anh: Thấy chưa, ban ngày đó.",
     "[25-28s] Mai Anh: Thật ra tôi đang ở nhà. Tôi còn không phải con gái nữa.",
     "[28-29s] Việt: Tôi là con trai.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -130,7 +130,7 @@
     "[17-19s] Ông Ba: Nhìn nét mặt này nè.",
     "[19-21s] Ông Ba: Vậy bạn có nhận ra là AI không?",
     "[21-24s] Ông Ba: Cho ông biết nhé, và chia sẻ cho ai cần biết.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -178,7 +178,7 @@
     "[24-26s] Phát: Mà giờ cũng không phải ban đêm.",
     "[26-28s] Phát: Thấy chưa, nắng rồi.",
     "[28-30s] Phát: Thật ra tôi đang ở nhà. Chia sẻ nhé.",
-    "Chữ trên hình: Không gì là thật lúc này:",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -222,7 +222,7 @@
     "[13-17s] Linh: Thật ra tôi đang ngồi ở nhà.",
     "[17-20s] Linh: Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[20-22s] Việt (chàng trai cuối): Chia sẻ để mọi người cảnh giác.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -265,7 +265,7 @@
     "[9-12s] Quân: Tôi lạc vào đám cưới rồi à?",
     "[12-15s] Ông chủ: Một tô phở tái nạm!",
     "[15-18s] Quân: Tất cả đều là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -311,7 +311,7 @@
     "[21-24s] Mai Anh: Giờ là ban ngày rồi nhé.",
     "[24-27s] Mai Anh: Thật ra tôi ở nhà. Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[27-30s] Tùng: Chia sẻ cho ai cần biết, đừng để bị lừa.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -359,7 +359,7 @@
     "[18-21s] Khoa: Bạn không còn bị bó buộc bởi những gì mình quay được.",
     "[21-24s] Khoa: Nếu bạn tưởng tượng được, hãy thử làm ra.",
     "[24-27s] Khoa: Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -401,7 +401,7 @@
     "[9-11s] Thảo: Còn đây là quần áo thật của tôi.",
     "[11-13s] Thảo: Thôi nào... tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[13-15s] Kiên: Đừng tin gì cả, chia sẻ nhé.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -447,7 +447,7 @@
     "[14-17s] Bác Sáu: Mà không, nó là cái ghế đẩu bác hay ngồi.",
     "[17-20s] Bác Sáu: Trời đâu có tối, nắng lên rồi.",
     "[20-24s] Bác Sáu: Đây mới là nhà bác. Nhớ nghe, mạng xã hội giờ khó tin lắm, đừng để bị lừa.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -493,7 +493,7 @@
     "[22-25s] Thảo: Trời còn nắng rực kia kìa.",
     "[25-28s] Thảo: Thật ra tôi đang ở nhà. Tôi cũng không phải con gái.",
     "[28-29s] Đạt: Tôi là con trai.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -541,7 +541,7 @@
     "[17-19s] Bà Tư: Nhìn nét mặt này nè.",
     "[19-21s] Bà Tư: Vậy bạn có nhận ra là AI không?",
     "[21-24s] Bà Tư: Nói cho bà nghe với nhé, rồi chia sẻ cho mọi người.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -589,7 +589,7 @@
     "[17-19s] Ngân: Thật ra tôi đang ở nhà.",
     "[19-21s] Ngân: Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[21-23s] Tùng: Chia sẻ cho ai muốn biết.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -637,7 +637,7 @@
     "[24-26s] Bác Sáu: Trời tối thui à? Không.",
     "[26-28s] Bác Sáu: Nắng lên rồi đó, bà con.",
     "[28-30s] Bác Sáu: Chia sẻ cho người cần biết nghe.",
-    "Chữ trên hình: Không gì là thật lúc này:",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -681,7 +681,7 @@
     "[13-17s] Khuê: Thật ra tôi đang ngồi ở nhà.",
     "[17-20s] Khuê: Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[20-22s] Kiên (chàng trai cuối): Chia sẻ để mọi người cảnh giác.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -727,7 +727,7 @@
     "[14-17s] Linh: Tôi có thật không? Nơi này có thật không? Đoán thử đi.",
     "[17-19s] Linh: Ba, hai, một.",
     "[19-22s] Linh: Đáp án: tất cả đều là AI. Bạn đoán đúng chưa?",
-    "Chữ trên hình: AI QUÁ THẬT! (cuối: ĐÁP ÁN: TẤT CẢ LÀ AI; kèm dòng 'Chia sẻ cho bạn bè thử xem')",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -773,7 +773,7 @@
     "[21-24s] Yến: Giờ là ban ngày rồi nhé.",
     "[24-27s] Yến: Thật ra tôi ở nhà. Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[27-30s] Đạt: Nhớ kiểm chứng trước khi tin, đừng để bị lừa.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -816,7 +816,7 @@
     "[9-12s] Quân: Tôi lạc vào đám cưới chuột rồi à?",
     "[12-15s] Quân: Không thể tin được!",
     "[15-18s] Quân: Tất cả đều là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -858,7 +858,7 @@
     "[9-11s] Linh: Còn đây là quần áo thật của tôi.",
     "[11-13s] Linh: Thôi nào... tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[13-15s] Việt: Nhớ kiểm chứng trước khi tin nhé.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -904,7 +904,7 @@
     "[14-17s] Hiếu: Ơ, hóa ra tôi ngồi ghế nhựa.",
     "[17-20s] Hiếu: Giờ sáng bảnh mắt rồi.",
     "[20-24s] Hiếu: Về phòng trọ thôi. Nhớ nha, đừng tin hết những gì trên mạng.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -949,7 +949,7 @@
     "[19-22s] Yến: Mà giờ cũng không phải đêm đâu.",
     "[22-25s] Yến: Nắng lên rồi, thấy chưa.",
     "[25-28s] Yến: Thật ra tôi đang ở nhà. Tôi cũng chẳng phải con gái.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -997,7 +997,7 @@
     "[17-19s] Chú Tám: Nhìn nét mặt này nè.",
     "[19-21s] Chú Tám: Vậy bạn có nhận ra là AI không?",
     "[21-24s] Chú Tám: Bình luận cho chú biết nhé, và chia sẻ cho anh em.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1045,7 +1045,7 @@
     "[17-19s] Minh: Thật ra tôi đang ở nhà.",
     "[19-21s] Minh: Điên nhất là: tôi không phải người thật.",
     "[21-23s] Minh: Chia sẻ cho ai muốn biết.",
-    "Chữ trên hình: ĐỪNG TIN NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1093,7 +1093,7 @@
     "[24-26s] Long: Giờ đâu phải ban đêm.",
     "[26-28s] Long: Nắng chiếu vào xưởng rồi nè.",
     "[28-30s] Long: Chia sẻ cho anh em nhé.",
-    "Chữ trên hình: Không gì là thật lúc này:",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1137,7 +1137,7 @@
     "[14-17s] Trang: Mà giờ cũng đâu phải ban đêm.",
     "[17-21s] Trang: Thấy chưa, trời còn nắng chang chang.",
     "[21-25s] Trang: Tôi không phải con gái, tôi là con trai. Chia sẻ để mọi người biết. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1185,7 +1185,7 @@
     "[18-21s] Quân: Bạn không còn bị bó buộc bởi bộ đồ mình đang mặc.",
     "[21-24s] Quân: Nếu bạn tưởng tượng được, hãy thử làm ra.",
     "[24-27s] Quân: Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1227,7 +1227,7 @@
     "[12-15s] Mai Anh: Mà đâu có phải ban đêm.",
     "[15-19s] Mai Anh: Cây cũng không xanh, lá vàng hết rồi.",
     "[19-22s] Đạt: Điên không? Tôi là con trai. Chia sẻ cho ai cần biết. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1268,7 +1268,7 @@
     "[7-12s] Khuê: Sắp tới mạng xã hội sẽ ngập những video như thế này.",
     "[12-15s] Minh: Bạn sẽ không phân biệt được thật giả nữa.",
     "[15-18s] Bảo: Gửi cho ai vẫn nghĩ AI trông giả.",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1315,7 +1315,7 @@
     "[14-17s] Quân: Mà thật ra chỉ là cái ghế nhựa xanh.",
     "[17-20s] Quân: Giờ là ban ngày, nắng chang chang.",
     "[20-24s] Quân: Đây là phòng ký túc xá của tôi. Đừng tin gì cả trước khi kiểm chứng.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1361,7 +1361,7 @@
     "[22-25s] Linh: Nắng chiều đẹp thế này mà.",
     "[25-28s] Linh: Thật ra tôi ở nhà. Tôi cũng không phải con gái.",
     "[28-29s] Tùng: Tôi là con trai.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1409,7 +1409,7 @@
     "[19-22s] Phát: Thật ra là ban đêm.",
     "[22-24s] Phát: Đây là nhà tôi.",
     "[24-27s] Phát: Toàn bộ là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: AI HAY THẬT?",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1451,7 +1451,7 @@
     "[15-18s] Thảo: Giờ cũng không phải ban đêm đâu.",
     "[18-24s] Thảo: Thật ra tôi đang ở nhà. Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[24-26s] Tùng: Đừng tin gì cả. Chia sẻ nhé.",
-    "Chữ trên hình: CHIA SẺ NGAY!",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1500,7 +1500,7 @@
     "[24-26s] Bảo: Trời tối à? Không.",
     "[26-28s] Bảo: Thấy chưa, nắng rồi.",
     "[28-30s] Bảo: Thật ra tôi ở nhà. Chia sẻ nhé.",
-    "Chữ trên hình: Không gì là thật lúc này:",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1547,7 +1547,7 @@
     "[15-18s] Minh: Mà thật ra, bây giờ là ban đêm.",
     "[18-22s] Minh: Thật ra tôi đang ở nhà.",
     "[22-25s] Minh: Toàn bộ là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: AI HAY THẬT?",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1594,7 +1594,7 @@
     "[19-22s] Khuê: Để tôi cho bạn thấy AI đang ở đâu.",
     "[22-27s] Khuê: Đây là siêu thực. Như một người thật đứng trong phòng, nói chuyện với bạn.",
     "[27-30s] Khuê: Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: CẢNH BÁO - HÃY CHIA SẺ (mảnh giấy rách dán chữ đỏ vào từ khóa)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1640,7 +1640,7 @@
     "[14-17s] Ngân: Cửa hàng này có thật không? Còn tôi thì sao?",
     "[17-19s] Ngân: Một, hai, ba, mở đáp án!",
     "[19-22s] Ngân: Tất cả là AI, kể cả món ăn. Đoán đúng không?",
-    "Chữ trên hình: ĐOÁN XEM AI LÀ GÌ? (cuối: ĐÁP ÁN: TẤT CẢ LÀ AI)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1681,7 +1681,7 @@
     "[7-12s] Dũng: Chẳng bao lâu nữa, feed nào cũng đầy video như vậy.",
     "[12-15s] Bà Tư: Bạn sẽ không phân biệt được thật giả nữa.",
     "[15-18s] Quân: Gửi cho người bạn nghĩ AI còn giả lắm.",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1728,7 +1728,7 @@
     "[14-17s] Long: Mà không, là cái ghế xếp bãi biển.",
     "[17-20s] Long: Giờ trời sáng rồi nhé.",
     "[20-24s] Long: Về nhà thôi. Nhớ kiểm chứng trước khi tin nhé.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1773,7 +1773,7 @@
     "[19-22s] Trang: Bạn nghĩ trời còn tối à? Không.",
     "[22-25s] Trang: Trời sáng rồi mà.",
     "[25-28s] Trang: Thật ra tôi ở trong nhà. Tôi cũng không phải con gái.",
-    "Chữ trên hình: không có tiêu đề cố định (như mẫu gốc)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1822,7 +1822,7 @@
     "[13-16s] Bảo: Thậm chí tôi còn không phải người.",
     "[16-21s] Bảo: Thôi đùa đó, đây mới là tôi... hay đây cũng là AI? Bạn đâu biết được.",
     "[21-24s] Bảo: Chia sẻ cho người thân để họ cảnh giác.",
-    "Chữ trên hình: ĐỪNG TIN GÌ NỮA!",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1870,7 +1870,7 @@
     "[19-22s] Trang: Không, thật ra là ban đêm.",
     "[22-24s] Trang: Đây mới là nhà tôi.",
     "[24-27s] Trang: Tất cả là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: AI HAY THẬT?",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1919,7 +1919,7 @@
     "[24-26s] Minh: Giờ cũng không phải đêm.",
     "[26-28s] Minh: Nắng lên rồi nè.",
     "[28-30s] Minh: Thật ra tôi đang ở nhà. Chia sẻ nhé.",
-    "Chữ trên hình: Không gì là thật lúc này:",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -1966,7 +1966,7 @@
     "[15-18s] Hiếu: Mà giờ đâu có nắng, trời tối rồi.",
     "[18-22s] Hiếu: Thật ra tôi đang ở trong phòng trọ.",
     "[22-25s] Hiếu: Tất cả là AI. Muốn biết cách làm, bình luận CÁCH.",
-    "Chữ trên hình: AI HAY THẬT?",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2006,7 +2006,7 @@
     "[8-12s] Dũng: Nhưng nó đã khác rất xa, và còn đang tiến nhanh.",
     "[12-17s] Dũng: Đây là siêu thực. Một người đứng trong phòng, nói chuyện với bạn.",
     "[17-20s] Dũng: Từ giờ hãy để ý. Bình luận CÁCH để biết cách làm.",
-    "Chữ trên hình: CẢNH BÁO - HÃY CHIA SẺ",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2052,7 +2052,7 @@
     "[14-17s] Minh: Quán này, tô phở này, người này, cái nào là thật?",
     "[17-19s] Minh: Chuẩn bị nhé: ba, hai, một.",
     "[19-22s] Minh: Tất cả đều là AI. Bạn đoán trúng không?",
-    "Chữ trên hình: AI QUÁ THẬT! (cuối: ĐÁP ÁN: TẤT CẢ LÀ AI; kèm dòng 'Chia sẻ cho bạn bè thử xem')",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2096,7 +2096,7 @@
     "[14-17s] Yến: Mà giờ cũng đâu phải ban đêm.",
     "[17-21s] Yến: Thấy chưa, trời còn nắng chang chang.",
     "[21-25s] Yến: Tôi không phải con gái, tôi là con trai. Chia sẻ để mọi người biết. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2142,7 +2142,7 @@
     "[14-17s] Hạnh: Cái quán này, dĩa cơm này, tôi nữa. Cái nào thật?",
     "[17-19s] Hạnh: Ba, hai, một.",
     "[19-22s] Hạnh: Đáp án: tất cả là AI hết. Bạn đoán sai chưa?",
-    "Chữ trên hình: ĐOÁN XEM AI LÀ GÌ? (cuối: ĐÁP ÁN: TẤT CẢ LÀ AI)",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2184,7 +2184,7 @@
     "[12-15s] Linh: Mà đâu có phải ban đêm.",
     "[15-19s] Linh: Cây cũng không xanh, toàn hoa phượng đỏ rực.",
     "[19-22s] Kiên: Điên không? Tôi là con trai. Chia sẻ cho ai cần biết. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: KHÔNG GÌ LÀ THẬT NỮA",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2233,7 +2233,7 @@
     "[13-16s] Quân: Thậm chí tôi còn không phải người.",
     "[16-21s] Quân: Thôi đùa đó, đây mới là tôi... hay đây cũng là AI? Bạn đâu biết được.",
     "[21-24s] Quân: Chia sẻ cho người thân để họ cảnh giác.",
-    "Chữ trên hình: ĐỪNG TIN GÌ NỮA!",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
@@ -2275,7 +2275,7 @@
     "[15-18s] Hạnh: Giờ cũng không phải ban đêm đâu.",
     "[18-24s] Hạnh: Thật ra tôi đang ở nhà. Điên nhất là: tôi là con trai. (câu tiết lộ dùng giọng nam)",
     "[24-26s] Việt: Đừng tin gì cả. Chia sẻ nhé.",
-    "Chữ trên hình: CHIA SẺ NGAY!",
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
     "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
    ],
