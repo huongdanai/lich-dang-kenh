@@ -1,0 +1,1051 @@
+{
+ "kenhId": "K7",
+ "tenKenh": "Lyra Voss",
+ "capNhat": "2026-12-21T16:14:00+07:00",
+ "videos": [
+  {
+   "id": "K7-CP-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhLdbDCtF75/",
+    "tieuDe": "Hậu trường chụp ảnh: ném cánh hoa",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính ngồi ghế, váy lụa đỏ dài qua gối có tay ngắn, cổ kín; nam chính áo sơ mi trắng, quần tây, ngồi sàn làm 'trợ lý'",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cú quay rộng cố định, nữ ngồi tạo dáng, nam ngồi sàn ôm chậu cánh hồng chờ",
+    "Cảnh 2 (5-9s): nam hất cả chậu cánh hồng lên người nữ, nữ chỉnh tóc",
+    "Cảnh 3 (10-13s): nam hất lần hai, nữ giơ tay cười",
+    "Cảnh 4 (13-15s): nam ngả người nằm vật ra sàn kiệt sức, nữ cười"
+   ],
+   "thoaiVi": [
+    "Nam: Em ngồi yên nhé, anh ném đây!",
+    "Nữ: Ném đẹp một chút thôi nha!",
+    "Nữ: Anh ơi, nhiều quá rồi!",
+    "Nam: Anh xin nghỉ việc luôn."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc cổ điển nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-24",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-01-2",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhLdbDCtF75/",
+    "tieuDe": "Hậu trường chụp ảnh: ném cánh hoa",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo dài đỏ kín đáo; nam chính áo dài/áo sơ mi đỏ đô, quần tây",
+   "boiCanhMoi": "Nhà cổ trang trí hoa mai và đèn lồng dịp Tết thay cho phòng cổ trần vẽ tranh",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cú quay cố định, nữ ngồi ghế gỗ giữa nhà cổ có cành mai, nam ngồi sàn ôm khay cánh hoa mai và bao lì xì",
+    "Cảnh 2 (5-9s): nam hất cánh hoa mai lên người nữ",
+    "Cảnh 3 (10-13s): nam hất lần hai, nữ cười giơ tay",
+    "Cảnh 4 (13-15s): nam ngả ra sau, nữ cười"
+   ],
+   "thoaiVi": [
+    "Nam: Năm mới, tài lộc đầy nhà nha!",
+    "Nữ: Nhẹ tay thôi, hết hoa của em rồi!",
+    "Nam: Hết thật rồi... mệt quá."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc xuân vui nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-01-3",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhLdbDCtF75/",
+    "tieuDe": "Hậu trường chụp ảnh: ném cánh hoa",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính áo vest xám ngồi ghế tạo dáng; nữ chính áo len kem cổ cao ngồi sàn ném cánh hoa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): nam ngồi ghế tạo dáng nghiêm túc, nữ ngồi sàn ôm chậu cánh hồng",
+    "Cảnh 2 (5-9s): nữ hất cánh hoa lên người nam, nam chỉnh cổ áo",
+    "Cảnh 3 (10-13s): nữ hất tiếp, nam cố giữ vẻ lạnh lùng",
+    "Cảnh 4 (13-15s): nữ cười ngã ra sàn, nam bật cười"
+   ],
+   "thoaiVi": [
+    "Nữ: Anh ngồi đẹp lắm, giữ nguyên nha!",
+    "Nam: Em ném nhẹ thôi, anh còn phải chụp ảnh.",
+    "Nữ: Hahaha, em không ném nổi nữa!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc cổ điển nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-02-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.instagram.com/reel/DguDFydpC4E/",
+    "tieuDe": "Lần đầu thấy tuyết: chạy rồi nằm xuống",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo khoác nâu xám chạy giang tay trên cánh đồng tuyết rồi nằm xuống, cận mặt cười",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính: áo khoác dạ nâu xám, khăn quàng, quần dài trắng kem",
+   "boiCanhMoi": "Bãi biển cát vắng, trời nhiều mây dịu, thay cho cánh đồng tuyết",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ chạy giang tay như máy bay trên bãi cát, quay từ phía sau",
+    "Cảnh 2 (3-6s): nữ nằm dang tay chân trên cát, góc từ trên nhìn xuống",
+    "Cảnh 3 (7-12s): cận mặt, nữ nằm trên cát, gió thổi tóc, nhắm mắt rồi mở mắt cười. Chữ chèn khi dựng: 'POV: lần đầu thấy biển'"
+   ],
+   "thoaiVi": [
+    "Nữ (thì thầm, cười): Lần đầu em thấy biển đó."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc lãng mạn nhẹ, không dùng bài hát gốc",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-03-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.instagram.com/reel/DgpBid6JZND/",
+    "tieuDe": "Nằm chờ tuyết, nhìn thẳng camera",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái nằm nghiêng trên tuyết, nhìn lên rồi nhìn camera, kéo cổ áo che miệng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính: áo khoác dạ nâu có cổ, găng tay đen",
+   "boiCanhMoi": "Đồi cỏ Đà Lạt buổi sáng sương, camera đặt sát mặt đất",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cận mặt nữ nằm nghiêng trên cỏ ướt sương, nhìn lên trời",
+    "Cảnh 2 (4-7s): nhìn thẳng camera, chống má lên tay",
+    "Cảnh 3 (8-11s): kéo cổ áo che miệng, mắt cười nhìn camera"
+   ],
+   "thoaiVi": [
+    "Nữ (thì thầm): Chờ gió mùa về thôi mà."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc piano nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-04-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/DhIT2AtIfms/",
+    "tieuDe": "Người khác và Tôi: vật lộn với đồ vật",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính đồ trắng (áo khoác, quần dài) leo thang duyên dáng; nam chính hoodie vàng trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ leo và tựa trên thang rút giữa sảnh bóng loáng, động tác nhẹ nhàng",
+    "Cảnh 2 (7-13s): chữ 'TÔI:' (chèn khi dựng), nam vật lộn với thang gấp ngoài sân, loạng choạng rồi cười. Hai cảnh gen riêng rồi ghép"
+   ],
+   "thoaiVi": [
+    "Nam (cười): Ủa, cái thang này tự gấp lại hả?"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc vui nhộn nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-04-2",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/DhIT2AtIfms/",
+    "tieuDe": "Người khác và Tôi: vật lộn với đồ vật",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác trắng, quần dài, kéo vali màu kem nhẹ nhàng; nam chính áo sơ mi trơn, quần kaki, đẩy vali kẹt bánh",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ kéo vali lướt nhẹ qua sảnh sân bay, tóc bay",
+    "Cảnh 2 (7-13s): chữ 'TÔI:' (chèn khi dựng), nam đẩy vali kẹt bánh, kéo mãi không đi, vali nghiêng ngả. Hai cảnh gen riêng rồi ghép"
+   ],
+   "thoaiVi": [
+    "Nam: Vali ơi, đi với anh đi mà!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc vui nhộn nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-05-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.instagram.com/reel/DhMzhlLNgBC/",
+    "tieuDe": "Thực ra tôi là phù thủy: vỗ tay, tuyết nổ",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo lông xám đứng giữa đồi tuyết, vỗ tay thì tuyết nổ tung sau lưng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo dài trắng kín đáo, tóc giữ nguyên layer",
+   "boiCanhMoi": "Sân đình làng có cây mai vàng, nắng sớm, thay cho đồi tuyết",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ đứng giữa sân đình, giang hai tay cười rồi vỗ tay",
+    "Cảnh 2 (3-7s): hoa mai vàng nổ tung bay lên sau lưng, nữ chỉ tay, làm hình trái tim theo nhịp",
+    "Cảnh 3 (7-12s): cánh hoa rơi lên người, nữ nhắm mắt rụt vai rồi xòe hai tay 'làm phép'. Chữ chèn khi dựng: 'Thực ra em là phù thủy'"
+   ],
+   "thoaiVi": [
+    "Nữ: Thực ra... em là phù thủy đó nha."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhịp nhẹ, ghép sau (Seedance không bám nhịp chính xác)",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-05-2",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.instagram.com/reel/DhMzhlLNgBC/",
+    "tieuDe": "Thực ra tôi là phù thủy: vỗ tay, tuyết nổ",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo lông xám đứng giữa đồi tuyết, vỗ tay thì tuyết nổ tung sau lưng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo khoác dạ be, khăn len, quần dài",
+   "boiCanhMoi": "Phố cổ Hà Nội mùa đông, hàng cây lá bàng đỏ, thay cho đồi tuyết",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ đứng giữa phố, giang tay rồi vỗ tay",
+    "Cảnh 2 (3-7s): lá bàng đỏ và lá vàng nổ tung bay cuộn lên sau lưng, nữ chỉ tay theo nhịp",
+    "Cảnh 3 (7-12s): lá rơi lên vai, nữ nhắm mắt rụt vai, xòe hai bàn tay 'làm phép'. Chữ chèn khi dựng: 'Thực ra em là phù thủy mùa đông'"
+   ],
+   "thoaiVi": [
+    "Nữ: Thực ra em là phù thủy mùa đông đó."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhịp nhẹ, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-06-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/Df9-vibIj6t/",
+    "tieuDe": "Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo blazer xanh đen trơn, váy dài qua gối, khăn chấm bi, túi đỏ rượu (không logo); nam chính áo sơ mi trơn ngồi ghế cabin",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): cận mặt nữ hét, tóc bay trong gió",
+    "Cảnh 2 (2-5s): cảnh rộng nữ treo một tay ngoài cánh máy bay; cắt vào trong cabin, nam lướt điện thoại, nhìn ra cửa sổ thấy nữ",
+    "Cảnh 3 (5-8s): nữ nhìn vào cửa sổ rồi tạo dáng, chân giơ cao thanh lịch; nam bình thản giơ điện thoại chụp",
+    "Cảnh 4 (8-10s): màn hình điện thoại đang chụp qua cửa sổ. Các cảnh gen riêng rồi ghép"
+   ],
+   "thoaiVi": [
+    "Nữ: Á á á!... Chụp đẹp giùm em nha!",
+    "Nam (bình thản): Em nghiêng người chút nữa, đẹp hơn."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc điện ảnh nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-06-2",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/Df9-vibIj6t/",
+    "tieuDe": "Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác dạ xanh trơn, khăn chấm bi, túi đỏ rượu (không logo); nam chính áo len trơn ngồi trong cabin",
+   "boiCanhMoi": "Cabin cáp treo trên biển mây ở Bà Nà, thay cho máy bay riêng (cảnh hư cấu rõ ràng)",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): cận mặt nữ hét, tóc bay trong gió",
+    "Cảnh 2 (2-5s): cảnh rộng nữ bám một tay ngoài cabin cáp treo giữa biển mây; cắt vào trong, nam lướt điện thoại, nhìn ra cửa sổ thấy nữ",
+    "Cảnh 3 (5-8s): nữ tạo dáng thanh lịch ngoài cửa sổ, nam giơ điện thoại chụp",
+    "Cảnh 4 (8-10s): màn hình điện thoại chụp qua cửa sổ. Các cảnh gen riêng rồi ghép"
+   ],
+   "thoaiVi": [
+    "Nữ: Lên hình đẹp là được rồi!",
+    "Nam: Ừ, đẹp lắm, đứng yên nha!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc điện ảnh nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-07-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.instagram.com/reel/DgYGIboIT8D/",
+    "tieuDe": "Hỗn loạn: quần áo tung lên trời",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len be ngồi làm việc trước máy tính; nam chính áo thun trơn vui đùa phía sau",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cú quay rộng cố định, nữ ngồi gõ máy tính quay lưng ra, nam mở tủ quần áo phía sau",
+    "Cảnh 2 (5-12s): nam tung từng đống quần áo lên trời theo nhịp, quần áo bay rồi rơi, nữ vẫn ngồi làm việc",
+    "Cảnh 3 (13-18s): đồ bay lên tới trần, sàn phủ kín, nữ thở dài",
+    "Cảnh 4 (18-20s): nữ xoay ghế nhìn mớ hỗn độn. Một cú quay liền, không cắt"
+   ],
+   "thoaiVi": [
+    "Nữ (không quay lại): Anh đang làm gì phía sau vậy?",
+    "Nam: Dọn tủ cho em thôi mà!",
+    "Nữ (nhìn đống đồ): Trời ơi, em vừa gấp xong mà..."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhịp mạnh, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-5",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-07-2",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.instagram.com/reel/DgYGIboIT8D/",
+    "tieuDe": "Hỗn loạn: quần áo tung lên trời",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính áo len nâu ngồi làm việc; nữ chính áo thun, quần dài tung gối, thú nhồi bông, áo",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): nam ngồi làm việc quay lưng ra, nữ cầm gối và thú nhồi bông phía sau",
+    "Cảnh 2 (5-12s): nữ tung gối, thú bông, áo lên trời theo nhịp, đồ bay rồi rơi",
+    "Cảnh 3 (13-18s): đồ ngập sàn, nam vẫn bình thản gõ máy",
+    "Cảnh 4 (18-20s): nam xoay ghế nhìn, nữ cười ngã. Một cú quay liền"
+   ],
+   "thoaiVi": [
+    "Nam (không quay lại): Em lại bày gì phía sau đó?",
+    "Nữ: Em đang... tập ném thôi!",
+    "Nam: Rồi ai dọn đây?"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhịp mạnh, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-5",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-07-3",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.instagram.com/reel/DgYGIboIT8D/",
+    "tieuDe": "Hỗn loạn: quần áo tung lên trời",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
+   "nhanVatMoi": "Nam chính (nhân vật nam cố định, chờ Sếp duyệt mặt). Nam chính áo len trơn ngồi làm việc một mình; đồ đạc tự bay như có phép",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cú quay rộng cố định, nam ngồi làm việc trước máy tính",
+    "Cảnh 2 (5-14s): quần áo, sách, gối tự bay lên quanh người nam theo nhịp, anh vẫn gõ máy",
+    "Cảnh 3 (15-20s): đồ bay lên tới trần rồi rơi, anh ngẩng lên thở dài. Một cú quay liền, chỉ một người"
+   ],
+   "thoaiVi": [
+    "Nam (thở dài): Đồ đạc nhà này có chân hay sao vậy..."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhịp mạnh, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-5",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-08-1",
+   "stt": 15,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.instagram.com/reel/DguqcsiMnqZ/",
+    "tieuDe": "Tóc thành cây thông Noel",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái mái bằng xịt tóc dựng thành chóp, quấn dây thông, đèn, châu, ngôi sao thành cây thông trên đầu",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo len đỏ cổ tròn, váy dài; tóc layer giữ nguyên rồi biến thành cây thông trên đầu",
+   "boiCanhMoi": "Phòng khách ấm có cây thông Noel nhỏ phía sau, tường be",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ cầm lon xịt tóc, xịt lên búi tóc, tóc dựng thành chóp nhọn",
+    "Cảnh 2 (4-7s): quấn dây lá thông xanh quanh búi tóc",
+    "Cảnh 3 (8-9s): thêm dây đèn nhấp nháy",
+    "Cảnh 4 (10-11s): gắn quả châu đỏ vàng và nơ",
+    "Cảnh 5 (12-13s): gắn ngôi sao lên đỉnh",
+    "Cảnh 6 (13-15s): cắt nhanh các cú cận cây thông trên đầu, nữ nháy mắt"
+   ],
+   "thoaiVi": [
+    "Nữ: Giáng Sinh năm nay, em làm cây thông luôn nè!"
+   ],
+   "nhac": "Nhạc Giáng Sinh không bản quyền (thư viện miễn phí), không dùng bài gốc",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-23",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-08-2",
+   "stt": 16,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.instagram.com/reel/DguqcsiMnqZ/",
+    "tieuDe": "Tóc thành cây thông Noel",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái mái bằng xịt tóc dựng thành chóp, quấn dây thông, đèn, châu, ngôi sao thành cây thông trên đầu",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo dài đỏ kín đáo; tóc biến thành cây mai với bao lì xì và đèn lồng nhỏ",
+   "boiCanhMoi": "Phòng khách Việt trang trí Tết, cây quất nhỏ phía sau",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ xịt tóc, tóc dựng thành chóp",
+    "Cảnh 2 (4-7s): quấn cành mai xanh quanh búi tóc",
+    "Cảnh 3 (8-9s): thêm dây đèn nhấp nháy",
+    "Cảnh 4 (10-11s): gắn hoa mai vàng, bao lì xì, đèn lồng nhỏ",
+    "Cảnh 5 (12-13s): gắn bông mai lớn trên đỉnh",
+    "Cảnh 6 (13-15s): cắt nhanh các cú cận, nữ cười chúc Tết"
+   ],
+   "thoaiVi": [
+    "Nữ: Tết này em làm cây mai di động nè! Chúc mọi người năm mới vui vẻ!"
+   ],
+   "nhac": "Nhạc xuân không bản quyền (thư viện miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-09-1",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/Dg7cmUFpaey/",
+    "tieuDe": "Cặp đôi chọc nhau vì chênh chiều cao",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len kem trơn, quần short nâu (không sọc); nam chính cao, áo len đen cổ tròn",
+   "boiCanhMoi": "Căn hộ Sài Gòn sáng, sofa be, rèm voan, sàn gỗ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nam giơ tay cao quá tầm, nữ nhảy lên chạm không tới, cười",
+    "Cảnh 2 (4-7s): nữ vung tay đòi, nam vỗ nhẹ đầu nữ rồi đặt tay lên đỉnh đầu như đo chiều cao",
+    "Cảnh 3 (8-11s): nữ dỗi, mặt bĩu môi nhìn lên",
+    "Cảnh 4 (12-14s): nam cúi xuống ôm ngắn, nữ tựa đầu. Cảnh ôm gen riêng rồi ghép, bỏ cảnh nâng"
+   ],
+   "thoaiVi": [
+    "Nữ: Đưa đây! Anh cao thế làm gì!",
+    "Nam: Với tới thì lấy đi.",
+    "Nữ: Hứ... anh ác ghê.",
+    "Nam: Thôi, lại đây anh ôm."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nhẹ ấm áp",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-24",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-09-2",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/Dg7cmUFpaey/",
+    "tieuDe": "Cặp đôi chọc nhau vì chênh chiều cao",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
+   "boiCanhMoi": "Tiệm sách có kệ gỗ cao, ánh sáng ấm",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): nam với cuốn sách trên kệ cao, nữ nhảy lên không với tới",
+    "Cảnh 2 (5-9s): nữ bĩu môi dỗi, nam cười hạ cuốn sách xuống",
+    "Cảnh 3 (10-14s): nam đưa sách cho nữ rồi xoa đầu, nữ cười ôm sách vào ngực"
+   ],
+   "thoaiVi": [
+    "Nữ: Cuốn đó em thấy trước mà!",
+    "Nam: Đây, của em đây.",
+    "Nữ: Cảm ơn anh... mà anh cao thật."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nhẹ ấm áp",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-10-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dgm73WUsa8w/",
+    "tieuDe": "Cặp đôi ngượng trên phố đêm",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo phao kem, legging đen, tất len xám; nam chính hoodie đen trơn (không chữ), quần jean ống rộng",
+   "boiCanhMoi": "Phố đi bộ Nguyễn Huệ ban đêm, đèn cam, biển hiệu mờ, camera đặt cố định",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cận mặt nữ kéo cổ áo che miệng cười, nam đứng sau; nam xoay nữ ra",
+    "Cảnh 2 (3-6s): hai người đứng cách nhau, nữ đá chân nhảy theo nhịp, nam khoanh tay đứng cứng đơ",
+    "Cảnh 3 (7-8s): nam ôm đầu ngại ngùng quay mặt đi",
+    "Cảnh 4 (9-10s): nam bước tới ôm nữ xoay một vòng. Điệu nhảy chỉ đá chân và xoay đơn giản"
+   ],
+   "thoaiVi": [
+    "Nữ: Anh nhảy với em đi mà!",
+    "Nam: Anh... thôi anh đứng xem.",
+    "Nam: Thôi được rồi, nhảy thì nhảy!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhảy vui, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-23",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-10-2",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dgm73WUsa8w/",
+    "tieuDe": "Cặp đôi ngượng trên phố đêm",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo phao kem, legging đen; nam chính hoodie đen trơn, quần jean",
+   "boiCanhMoi": "Bãi đỗ xe tầng hầm trung tâm thương mại, đèn huỳnh quang dịu, có cột bê tông",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): nữ nhảy theo nhịp giữa bãi xe, nam nấp sau cột ngó ra",
+    "Cảnh 2 (4-6s): nữ gọi, nam ngại ngùng khoanh tay thò ra rồi rụt lại",
+    "Cảnh 3 (7-8s): nam ôm đầu bước ra",
+    "Cảnh 4 (9-10s): nam ôm nữ xoay một vòng"
+   ],
+   "thoaiVi": [
+    "Nam (nấp sau cột): Có ai thấy anh không?",
+    "Nữ: Ra đây nhảy với em nào!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; beat nhảy vui, ghép sau",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-11-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/Df4bw98sBto/",
+    "tieuDe": "Lần đầu đi nhà hàng sang: loay hoay với vòi cảm ứng",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo blazer đen, sơ mi trắng, váy xếp ly đen dài qua gối, giày cao gót, túi tote đen trơn",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu đi nhà hàng sang' (chèn khi dựng), nữ đặt túi lên bàn đá",
+    "Cảnh 2 (3-9s): nữ xòe hai tay dưới các giọt treo, vẫy, thử nhiều vị trí",
+    "Cảnh 3 (10-12s): nữ cầm một giọt treo bóp, xoay thử",
+    "Cảnh 4 (13-15s): nữ đứng thẳng nhìn quanh, xách túi quay đi, vẫn chưa rửa được tay"
+   ],
+   "thoaiVi": [
+    "Nữ (thì thầm): Cái vòi này... bật kiểu gì vậy trời?",
+    "Nữ: Hay là mình không rửa tay nhỉ."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nền nhẹ, vui",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-11-2",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/Df4bw98sBto/",
+    "tieuDe": "Lần đầu đi nhà hàng sang: loay hoay với vòi cảm ứng",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
+   "nhanVatMoi": "Nam chính (nhân vật nam cố định, chờ Sếp duyệt mặt). Nam chính áo sơ mi trơn, quần tây, cầm thẻ phòng",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vào khách sạn 5 sao' (chèn khi dựng), nam bước vào thang máy",
+    "Cảnh 2 (3-9s): nam bấm nút tầng mãi không sáng, thử các vị trí khác nhau",
+    "Cảnh 3 (10-12s): nam cầm thẻ phòng thử áp vào tường, bảng, gương",
+    "Cảnh 4 (13-15s): nam gãi đầu nhìn quanh, vẫn đứng nguyên một tầng"
+   ],
+   "thoaiVi": [
+    "Nam (lẩm bẩm): Sao bấm mãi không lên tầng vậy ta?",
+    "Nam: À... phải quẹt thẻ hả?"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nền nhẹ, vui",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len kem cổ vuông thắt nơ, tóc búi cao; nam chính áo len xanh navy trơn (không in hình)",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cận mặt nữ mở to mắt, cầm bút kẻ mày; nam đứng sau nhìn chằm chằm",
+    "Cảnh 2 (4-7s): nữ đưa bút lên gần miệng, nam sờ mặt như bắt chước",
+    "Cảnh 3 (8-10s): nữ vẽ một nét ria mép dưới mũi, chu môi",
+    "Cảnh 4 (11-15s): nam đơ mặt nhìn thẳng camera, nữ buông tay vươn về phía camera"
+   ],
+   "thoaiVi": [
+    "Nữ: Anh thấy em hợp để ria mép không?",
+    "Nam (đơ mặt): ...Anh thấy em nên đi ngủ."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc vui nhộn nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-23",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-2",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính (áo len xanh navy trơn) cầm kẹp uốn mi thử lên mặt; nữ chính (áo len kem) đứng sau cười nghiêng",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cận mặt nam mở to mắt, cầm kẹp uốn mi; nữ đứng sau nhìn",
+    "Cảnh 2 (4-8s): nam đưa kẹp lên mắt, kẹp ngược, nhăn mặt",
+    "Cảnh 3 (9-12s): nữ cười nghiêng người",
+    "Cảnh 4 (13-15s): nam nhìn thẳng camera, nữ vươn tay về phía camera"
+   ],
+   "thoaiVi": [
+    "Nam: Cái này kẹp lông mi hay kẹp gì vậy em?",
+    "Nữ (cười): Anh kẹp ngược rồi kìa!"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc vui nhộn nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-3",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo thun kem, nam chính áo thun xám trơn; cả hai đứng trước bồn rửa mặt",
+   "boiCanhMoi": "Bồn rửa mặt buổi sáng, ánh sáng cửa sổ dịu",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): hai người đứng cạnh nhau trước gương, nữ cầm bàn chải",
+    "Cảnh 2 (5-9s): nữ lấy nhầm tuýp kem dưỡng tay, bóp kem trắng lên bàn chải",
+    "Cảnh 3 (10-15s): cả hai nhìn bàn chải rồi nhìn nhau, nam nhăn mặt, nữ che miệng cười. Không quay cảnh đưa vào miệng"
+   ],
+   "thoaiVi": [
+    "Nữ: Sao kem đánh răng hôm nay thơm mùi hoa hồng vậy?",
+    "Nam: Em... lấy nhầm kem dưỡng tay rồi."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc vui nhộn nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-13-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.instagram.com/reel/DdhcQruRk0D/",
+    "tieuDe": "Cặp đôi khiêu vũ đêm dưới trời sao",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác trắng ngắn, váy đen dài qua gối, bốt đen, găng đen; nam chính áo dạ nâu dài, vest xám",
+   "boiCanhMoi": "Đồi thông Đà Lạt sương mù ban đêm, đèn vàng từ nhà gỗ xa",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): hai người gặp nhau, nắm tay",
+    "Cảnh 2 (3-7s): khiêu vũ xoay vòng chậm, nam ôm eo",
+    "Cảnh 3 (7-10s): nữ xoay một vòng dưới tay nam, hai người tách ra rồi cầm tay lại",
+    "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào. Bỏ cảnh nâng bổng"
+   ],
+   "thoaiVi": [
+    "Nam: Cho anh một điệu nhé?",
+    "Nữ (cười): Nhưng em nhảy dở lắm đó."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc piano hoặc valse nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-24",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-13-2",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.instagram.com/reel/DdhcQruRk0D/",
+    "tieuDe": "Cặp đôi khiêu vũ đêm dưới trời sao",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len kem, váy dài, bốt; nam chính áo khoác dạ xám",
+   "boiCanhMoi": "Sa Pa đêm đầy sao trên ruộng bậc thang, có đèn lồng nhỏ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): hai người gặp nhau giữa ruộng bậc thang, nắm tay",
+    "Cảnh 2 (3-7s): khiêu vũ xoay chậm giữa các đèn lồng",
+    "Cảnh 3 (7-10s): nữ xoay dưới tay nam, tách ra rồi cầm tay lại",
+    "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào"
+   ],
+   "thoaiVi": [
+    "Nữ: Ở đây đẹp như trong phim vậy.",
+    "Nam: Còn em thì đẹp hơn."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc piano hoặc valse nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-13-3",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.instagram.com/reel/DdhcQruRk0D/",
+    "tieuDe": "Cặp đôi khiêu vũ đêm dưới trời sao",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len, khăn quàng, váy dài; nam chính áo khoác dạ nâu",
+   "boiCanhMoi": "Phố cổ Hà Nội mùa đông, đèn đường vàng, sương mỏng, trước cổng một ngôi chùa nhỏ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): hai người gặp nhau trước cổng chùa, nắm tay",
+    "Cảnh 2 (3-7s): khiêu vũ xoay chậm dưới đèn đường",
+    "Cảnh 3 (7-10s): nữ xoay dưới tay nam, tách ra rồi cầm tay lại",
+    "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào"
+   ],
+   "thoaiVi": [
+    "Nam: Hà Nội lạnh quá, nhảy cho ấm nhé.",
+    "Nữ (cười): Được, nhưng anh dẫn nha."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc piano hoặc valse nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-14-1",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.instagram.com/reel/DgJGv4vtsD6/",
+    "tieuDe": "Cô gái may mắn đi giữa phố, gag nhỏ quanh cô",
+    "thoiLuongGiay": 42
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo trench cầm ô đi qua phố Paris, các sự cố nhỏ xảy ra quanh cô mà cô không hay biết",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo mưa trong suốt kín hoặc áo khoác dài, cầm ô, tóc layer giữ nguyên",
+   "boiCanhMoi": "Sài Gòn chiều mưa giữa xe máy; năm sự cố nhỏ thay cho tám đoạn ở Paris",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): nữ đi dưới ô, người đi đường mải nhìn điện thoại suýt bước xuống hố nước",
+    "Cảnh 2 (5-10s): bên cạnh hàng bánh mì, ổ bánh mì rơi khỏi xe đẩy lăn qua chân cô, cô đi qua không hay",
+    "Cảnh 3 (10-15s): xe máy lướt qua làm nước văng lên, ô cô vừa nghiêng đúng lúc",
+    "Cảnh 4 (15-20s): xe đẩy trái cây mở cửa, cam lăn đầy vỉa hè, cô bước dọc theo",
+    "Cảnh 5 (20-25s): nữ đi qua, chiếc ô cũ của người khác rơi vào ổ gà phía sau, cô quay lại mỉm cười. Chữ cuối chèn khi dựng: 'Hôm nay may mắn thật'. Bỏ lời kêu gọi bình luận"
+   ],
+   "thoaiVi": [
+    "Nữ (độc thoại cuối): Hôm nay mình may mắn ghê."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc jazz nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-5",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-14-2",
+   "stt": 30,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.instagram.com/reel/DgJGv4vtsD6/",
+    "tieuDe": "Cô gái may mắn đi giữa phố, gag nhỏ quanh cô",
+    "thoiLuongGiay": 42
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo trench cầm ô đi qua phố Paris, các sự cố nhỏ xảy ra quanh cô mà cô không hay biết",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo khoác dài, đội nón lá thay ô",
+   "boiCanhMoi": "Phố cổ Hội An, đèn lồng, nền vàng nhẹ; bản rút gọn 3 sự cố",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): nữ đi dọc phố, người đi đường mải nhìn điện thoại suýt bước xuống cống nhỏ",
+    "Cảnh 2 (5-10s): bà cụ trên cửa sổ làm rơi tấm vải trắng treo lơ lửng sau lưng cô, cô đi qua không hay",
+    "Cảnh 3 (10-15s): xe đẩy mở cửa, cam lăn đầy phố, cô bước qua. Chữ cuối chèn khi dựng: 'Hôm nay may mắn thật'. Bỏ lời kêu gọi bình luận"
+   ],
+   "thoaiVi": [
+    "Nữ (độc thoại): Hôm nay mình may mắn ghê."
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc jazz nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-15-1",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.instagram.com/reel/DgzKwk1Kmia/",
+    "tieuDe": "Đồ trượt tuyết hồng: bụi tuyết nổ sau lưng",
+    "thoiLuongGiay": 6
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trượt tuyết hồng đứng trên ván, quay lưng rồi quay ra, tuyết nổ sau lưng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo phao dài màu kem, mũ len trắng, kính trượt tuyết kéo lên trán",
+   "boiCanhMoi": "Đồi phủ tuyết trong nắng (cảnh hư cấu)",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): nữ quay lưng, nhìn qua vai rồi quay mặt ra",
+    "Cảnh 2 (3s): nữ khoanh tay tạo dáng",
+    "Cảnh 3 (3-6s): tuyết bụi nổ bùng sau lưng, gần che hết khung. Bỏ phần quảng cáo"
+   ],
+   "thoaiVi": [
+    "Không lời"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nền nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-15-2",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.instagram.com/reel/DgzKwk1Kmia/",
+    "tieuDe": "Đồ trượt tuyết hồng: bụi tuyết nổ sau lưng",
+    "thoiLuongGiay": 6
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trượt tuyết hồng đứng trên ván, quay lưng rồi quay ra, tuyết nổ sau lưng",
+   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo bomber hồng, quần dài, kính râm, tóc layer bay trong gió",
+   "boiCanhMoi": "Đồi cát Mũi Né nắng chiều, cát bay mù phía sau như bụi tuyết",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): nữ quay lưng, nhìn qua vai rồi quay mặt ra",
+    "Cảnh 2 (3s): nữ khoanh tay tạo dáng",
+    "Cảnh 3 (3-6s): cát bay mù nổ bùng phía sau lưng, ánh nắng chiều"
+   ],
+   "thoaiVi": [
+    "Không lời"
+   ],
+   "nhac": "Nhạc nền không bản quyền (thư viện miễn phí hoặc nhạc tự tạo), không dùng bài gốc; nhạc nền nhẹ",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  }
+ ]
+}
