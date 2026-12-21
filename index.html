@@ -83,11 +83,12 @@ function matrix(){
   return"<td class='"+c+"'>"+n+"/3"+(n<3?"<small> · thiếu "+(3-n)+"</small>":n>3?"<small> · dư "+(n-3)+"</small>":"")+"</td>"}).join("")+"</tr>"});
  if(wd7.length)h+="<tr class=tot><td>Tổng tuần</td>"+ks.map(function(k){return need?"<td class='"+(tot[k]>=need?"ok":"bad")+"'>"+tot[k]+"/"+need+"</td>":"<td class=mute>–</td>"}).join("")+"</tr>";
  else h+="<tr><td colspan="+(ks.length+1)+" class=empty>Tuần này chưa có ngày nào trong dữ liệu.</td></tr>";
- $("wkNote").textContent="Tổng tuần = số video đã có / số video cần (3 mỗi ngày), phần dư không tính. Ô xám là ngày chưa tới hoặc chưa có dữ liệu."+(gray?" Tổng tuần chỉ tính các ngày đã có dữ liệu.":"");
+ $("wkNote").textContent="Tổng tuần = số video đã có / số video cần (3 mỗi ngày), phần dư không tính. Tính cả video đã đăng, đã hẹn và cần kiểm. Ô xám là ngày chưa tới hoặc chưa có dữ liệu."+(gray?" Tổng tuần chỉ tính các ngày đã có dữ liệu.":"")+(stale&&last?" Ngày "+dmy(last).slice(0,5)+" chỉ tính đến "+D.capNhat.slice(11,16)+" nên có thể chưa đủ.":"");
  $("mx").innerHTML=h;
- var u=[];ks.forEach(function(k){var miss=0,first="";days.forEach(function(d){if(d<TODAY)return;var n=fb.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"}).length;if(n<3){miss+=3-n;if(!first)first=d}});if(miss)u.push(k+" "+CH[k]+": thiếu "+miss+" video (từ "+dmy(first).slice(0,5)+")")});
+ var ud=days.filter(function(d){return d>=TODAY});if(ud.indexOf(TODAY)<0)ud.unshift(TODAY);
+ var u=[];ks.forEach(function(k){var miss=0,first="";ud.forEach(function(d){var n=fb.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"}).length;if(n<3){miss+=3-n;if(!first)first=d}});if(miss)u.push(k+" "+CH[k]+": thiếu "+miss+" video (từ "+dmy(first).slice(0,5)+")")});
  var ub=$("urgent");
- if(stale){ub.className="stale";ub.innerHTML="<b>Dữ liệu dừng ở "+dmy(D.capNhat.slice(0,10)).slice(0,5)+"</b>, các ngày sau chưa được cập nhật nên chưa biết đủ hay thiếu video."}
+ if(stale){ub.className="stale";ub.innerHTML="<b>Dữ liệu dừng ở "+dmy(D.capNhat.slice(0,10)).slice(0,5)+" (đã dừng "+Math.round((new Date(TODAY)-new Date(D.capNhat.slice(0,10)))/864e5)+" ngày)</b>, các ngày sau chưa được cập nhật nên chưa biết đủ hay thiếu video."}
  else if(u.length){ub.className="bad";ub.innerHTML="<b>Còn thiếu video Facebook:</b> "+esc(u.join(" · "))}
  else{ub.className="ok";ub.innerHTML="<b>Đủ video Facebook</b> cho các ngày sắp tới."}}
 function render(){
@@ -105,7 +106,7 @@ function render(){
    else met=["views","likes","comments"].map(function(f){return r[f]==null?"<td class='na'>chưa có</td>":"<td class='num'>"+r[f].toLocaleString("vi-VN")+"</td>"}).join("")}
   else met="<td colspan=3></td>";
   h+="<tr"+(r.ngay==TODAY?" class=today":"")+"><td data-l='Ngày'>"+dmy(r.ngay)+"</td><td data-l='Giờ'>"+esc(r.gio||"–")+"</td><td data-l='Giờ YT/TikTok'>"+esc(r.gioYT||"–")+"</td><td data-l='Kênh'>"+esc(kname(r))+"</td><td data-l='Nền tảng'>"+esc(r.nenTang)+"</td><td class=v data-l='Video'>"+esc(r.video||"Chưa có video")+"</td><td><span class='"+cls(r.trangThai)+"'>"+esc(r.trangThai)+"</span></td><td>"+(r.link?"<a href='"+esc(r.link)+"' target=_blank rel=noopener>Xem bài</a>":(r.trangThai=="Chưa có link"?"<span class=na>chưa có link</span>":""))+"</td>"+met+"</tr>"});
- $("b").innerHTML=h||"<tr><td colspan=11 class=empty>Không có bài nào theo bộ lọc này.</td></tr>"}
+ $("b").innerHTML=h||"<tr><td colspan=11 class=empty>"+(day=="week"&&D.capNhat.slice(0,10)<TODAY?"Chưa có bài nào của tuần này (dữ liệu dừng ở "+dmy(D.capNhat.slice(0,10)).slice(0,5)+").":"Không có bài nào theo bộ lọc này.")+"</td></tr>"}
 function load(){
  fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
   TODAY=today();D=d;CH={};d.rows.forEach(function(r){CH[r.kenhId]=r.kenh});
