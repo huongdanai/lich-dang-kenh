@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-21T20:52:38+07:00",
+ "capNhat": "2026-12-21T21:30:56+07:00",
  "videos": [
   {
    "id": "K1-CP-20-1",
@@ -645,8 +645,8 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-26",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-25",
    "gioDang": "12:00",
    "linkBaiDang": ""
   },
