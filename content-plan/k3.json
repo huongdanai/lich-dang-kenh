@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-21T17:15:00+07:00",
+ "capNhat": "2026-12-21T17:20:00+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -76,7 +76,7 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam trung niên tóc vàng áo sọc đỏ, quần đen, tập đánh golf trên sân tập ban đêm",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "Giữ sân tập golf ban đêm của mẫu (bản chốt Sếp duyệt 21/12)",
+   "boiCanhMoi": "Giữ sân tập golf ban đêm của mẫu, đã che mờ biển hiệu thương hiệu ở nền",
    "tomTatCanh": [
     "Cảnh 1 (0-6s): bước tới thảm tập, vung gậy rồi tiếp đà",
     "Cảnh 2 (6-15s): thả gậy, nhảy múa vui vẻ, tạo dáng gồng tay"
@@ -86,8 +86,8 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "2026-12-27",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-23",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
