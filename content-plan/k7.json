@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-21T16:19:00+07:00",
+ "capNhat": "2026-12-21T16:21:00+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -28,7 +28,7 @@
     "Nữ: Anh ơi, nhiều quá rồi!",
     "Nam: Anh xin nghỉ việc luôn."
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -62,7 +62,7 @@
     "Nữ: Ném nhẹ thôi, em còn phải dọn nữa!",
     "Nam: Hết giấy rồi... mệt quá."
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -96,7 +96,7 @@
     "Nam: Em ném nhẹ thôi, anh còn phải chụp ảnh.",
     "Nữ: Hahaha, em không ném nổi nữa!"
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -127,7 +127,7 @@
    "thoaiVi": [
     "Nữ (thì thầm, cười): Lần đầu em thấy biển đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #2 (có lời tiếng Anh 'This must be love'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #2 (có lời tiếng Anh 'This must be love'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -158,7 +158,7 @@
    "thoaiVi": [
     "Nữ (thì thầm): Chờ gió mùa về thôi mà."
    ],
-   "nhac": "Nhạc gốc của mẫu #3 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #3 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -188,7 +188,7 @@
    "thoaiVi": [
     "Nam (cười): Ủa, cái thang này tự gấp lại hả?"
    ],
-   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -218,7 +218,7 @@
    "thoaiVi": [
     "Nam: Vali ơi, đi với anh đi mà!"
    ],
-   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -249,7 +249,7 @@
    "thoaiVi": [
     "Nữ: Thực ra... em là phù thủy đó nha."
    ],
-   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -280,7 +280,7 @@
    "thoaiVi": [
     "Nữ: Thực ra em là phù thủy mùa đông đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -313,7 +313,7 @@
     "Nữ: Á á á!... Chụp đẹp giùm em nha!",
     "Nam (bình thản): Em nghiêng người chút nữa, đẹp hơn."
    ],
-   "nhac": "Nhạc gốc của mẫu #6 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #6 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -347,7 +347,7 @@
     "Nam: Dọn tủ cho em thôi mà!",
     "Nữ (nhìn đống đồ): Trời ơi, em vừa gấp xong mà..."
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài",
+   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
@@ -381,7 +381,7 @@
     "Nữ: Em đang... tập ném thôi!",
     "Nam: Rồi ai dọn đây?"
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài",
+   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
@@ -412,7 +412,7 @@
    "thoaiVi": [
     "Nam (thở dài): Đồ đạc nhà này có chân hay sao vậy..."
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài",
+   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
@@ -445,7 +445,7 @@
    "thoaiVi": [
     "Nữ: Giáng Sinh năm nay, em làm cây thông luôn nè!"
    ],
-   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -478,7 +478,7 @@
    "thoaiVi": [
     "Nữ: Chào 2027, em làm cây thông năm mới luôn nè!"
    ],
-   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -513,7 +513,7 @@
     "Nữ: Hứ... anh ác ghê.",
     "Nam: Thôi, lại đây anh ôm."
    ],
-   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -546,7 +546,7 @@
     "Nam: Đây, của em đây.",
     "Nữ: Cảm ơn anh... mà anh cao thật."
    ],
-   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -579,7 +579,7 @@
     "Nữ: Anh nhảy với em đi mà!",
     "Nam: Thôi được, nhảy thì nhảy!"
    ],
-   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -612,7 +612,7 @@
     "Nam (nấp sau cột): Có ai thấy anh không?",
     "Nữ: Ra đây nhảy với em nào!"
    ],
-   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -645,7 +645,7 @@
     "Nữ (thì thầm): Cái vòi này... bật kiểu gì vậy trời?",
     "Nữ: Hay là mình không rửa tay nhỉ."
    ],
-   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -678,7 +678,7 @@
     "Nam (lẩm bẩm): Sao bấm mãi không lên tầng vậy ta?",
     "Nam: À... phải quẹt thẻ hả?"
    ],
-   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -711,7 +711,7 @@
     "Nữ: Anh thấy em hợp để ria mép không?",
     "Nam (đơ mặt): ...Anh thấy em nên đi ngủ."
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -744,7 +744,7 @@
     "Nam: Cái này kẹp lông mi hay kẹp gì vậy em?",
     "Nữ (cười): Anh kẹp ngược rồi kìa!"
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -776,7 +776,7 @@
     "Nữ: Ủa, sao tuýp này mịn lạ vậy?",
     "Nam: Em... lấy nhầm kem dưỡng tay rồi."
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -809,7 +809,7 @@
     "Nam: Cho anh một điệu nhé?",
     "Nữ (cười): Nhưng em nhảy dở lắm đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -842,7 +842,7 @@
     "Nữ: Ở đây đẹp như trong phim vậy.",
     "Nam: Còn em thì đẹp hơn."
    ],
-   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -875,7 +875,7 @@
    "thoaiVi": [
     "Nữ (độc thoại cuối): Hôm nay mình may mắn ghê."
    ],
-   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
@@ -906,7 +906,7 @@
    "thoaiVi": [
     "Nữ (độc thoại): Hôm nay mình may mắn ghê."
    ],
-   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video",
+   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -937,7 +937,7 @@
    "thoaiVi": [
     "Không lời"
    ],
-   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -968,7 +968,7 @@
    "thoaiVi": [
     "Không lời"
    ],
-   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy",
+   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
