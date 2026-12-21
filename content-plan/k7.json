@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-21T16:48:00+07:00",
+ "capNhat": "2026-12-21T18:10:00+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -15,7 +15,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính váy lụa xanh ngọc dài qua gối, tay ngắn, cổ kín (khác màu mẫu gốc); nam chính áo sơ mi trắng nhăn xắn tay, dây đeo quần, nơ lệch, luộm thuộm có chủ ý, vai bạn trai làm 'trợ lý' buổi chụp (giữ tương phản hài với nữ sang trọng)",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính váy lụa xanh ngọc dài qua gối, tay ngắn, cổ kín (khác màu mẫu gốc); nam chính áo sơ mi trắng nhăn xắn tay, dây đeo quần, nơ lệch, luộm thuộm có chủ ý, vai bạn trai làm 'trợ lý' buổi chụp (giữ tương phản hài với nữ sang trọng)",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi tạo dáng, nam ngồi sàn ôm chậu cánh hồng; giây 1 nam hất cánh hồng lên người nữ (hook)",
@@ -24,9 +24,9 @@
     "Cảnh 4 (11-15s): nam ngả người nằm vật ra sàn kiệt sức, nữ cười"
    ],
    "thoaiVi": [
-    "Nam (giọng tinh nghịch, mắt cười): Em ngồi yên nhé, anh ném đây!",
-    "Nữ (vừa cười vừa kêu lên): Anh ơi, nhiều quá rồi!",
-    "Nam (thở dốc, giả vờ than vãn): Anh xin nghỉ việc luôn."
+    "Nam (giọng tinh nghịch, mắt cười): Ngồi yên nha, anh ném đây!",
+    "Nữ (vừa cười vừa kêu lên): Á, nhiều quá trời!",
+    "Nam (nằm vật ra, giả vờ than): Thôi anh xin nghỉ, không làm nữa đâu á!"
    ],
    "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -49,7 +49,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len đỏ cổ tròn kín đáo, chân váy dài; nam chính áo sơ mi trắng, áo vest nhẹ, vai bạn trai",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len đỏ cổ tròn kín đáo, chân váy dài; nam chính áo sơ mi trắng, áo vest nhẹ, vai bạn trai",
    "boiCanhMoi": "Phòng khách đêm giao thừa dương lịch: bóng bay vàng bạc, dây đèn, đồng hồ đếm ngược trên tường, thay cho phòng cổ trần vẽ tranh",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi ghế tạo dáng, nam ngồi sàn ôm khay giấy kim tuyết; giây 1 nam hất kim tuyết lên người nữ (hook)",
@@ -58,9 +58,9 @@
     "Cảnh 4 (11-15s): nam nằm vật ra sàn, nữ cười. Chữ chèn khi dựng: 'Sắp sang 2027'"
    ],
    "thoaiVi": [
-    "Nam (háo hức, cười toe): Sắp sang 2027 rồi, ném thôi!",
-    "Nữ (cười, vờ nhăn mặt): Ném nhẹ thôi, em còn phải dọn nữa!",
-    "Nam (thở dài, bật cười): Hết giấy rồi... mệt quá."
+    "Nam (háo hức, cười toe): Sắp sang 2027 rồi, ném cái coi!",
+    "Nữ (cười, vờ nhăn mặt): Nhẹ tay thôi, tí em còn dọn á!",
+    "Nam (thở dài, bật cười): Hết giấy rồi... mệt ghê."
    ],
    "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -83,7 +83,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính áo vest xám ngồi ghế tạo dáng; nữ chính áo len kem cổ cao kín ngồi sàn ném cánh hoa, vai bạn gái làm 'trợ lý'",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính áo vest xám ngồi ghế tạo dáng; nữ chính áo len kem cổ cao kín ngồi sàn ném cánh hoa, vai bạn gái làm 'trợ lý'",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nam ngồi ghế tạo dáng nghiêm túc, nữ ngồi sàn ôm chậu cánh hồng; giây 1 nữ hất cánh hồng lên người nam (hook)",
@@ -92,9 +92,9 @@
     "Cảnh 4 (11-15s): nữ cười ngã ra sàn"
    ],
    "thoaiVi": [
-    "Nữ (tự tin, hơi kiêu): Anh ngồi đẹp lắm, giữ nguyên nha!",
-    "Nam (nhăn nhó, vờ nghiêm túc): Em ném nhẹ thôi, anh còn phải chụp ảnh.",
-    "Nữ (cười ngặt nghẽo): Hahaha, em không ném nổi nữa!"
+    "Nữ (tự tin, hơi kiêu): Anh ngồi đẹp ghê, giữ nguyên nha!",
+    "Nam (nhăn nhó, vờ nghiêm túc): Ném nhẹ thôi nha, tí anh còn chụp á.",
+    "Nữ (cười ngặt nghẽo): Haha, em cười muốn xỉu luôn!"
    ],
    "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -125,7 +125,7 @@
     "Cảnh 3 (6-12s): cận mặt, nữ nằm trên cát, gió thổi tóc, nhắm mắt rồi mở mắt cười"
    ],
    "thoaiVi": [
-    "Nữ (thì thầm, cười): Lần đầu em thấy biển đó."
+    "Nữ (thì thầm, cười): Trời ơi, lần đầu em thấy biển luôn á!"
    ],
    "nhac": "Nhạc nền theo mẫu #2 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -162,7 +162,7 @@
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-22",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -179,14 +179,14 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo cardigan be, quần ống rộng nâu, tóc buông layer, leo thang duyên dáng; nam chính hoodie xám trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang gấp",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo cardigan be, quần ống rộng nâu, tóc buông layer, leo thang duyên dáng; nam chính hoodie xám trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang gấp",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ leo và tựa trên thang rút giữa sảnh bóng loáng, động tác nhẹ nhàng",
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:' (chèn khi dựng), nữ leo và tựa trên thang rút giữa sảnh bóng loáng, động tác nhẹ nhàng",
     "Cảnh 2 (6-13s): chữ 'TÔI:' (chèn khi dựng), nam vật lộn với thang gấp ngoài sân, loạng choạng rồi cười. Hai cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Nam (cười): Ủa, cái thang này tự gấp lại hả?"
+    "Nam (cười): Ủa, cái thang này tự xếp lại hả trời?"
    ],
    "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -209,14 +209,14 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác be, quần jean, kéo vali màu kem nhẹ nhàng, tóc buông; nam chính áo sơ mi xanh trơn, quần kaki, đẩy vali kẹt bánh",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác be, quần jean, kéo vali màu kem nhẹ nhàng, tóc buông; nam chính áo sơ mi xanh trơn, quần kaki, đẩy vali kẹt bánh",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ kéo vali lướt nhẹ qua sảnh sân bay, tóc bay",
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:' (chèn khi dựng), nữ kéo vali lướt nhẹ qua sảnh sân bay, tóc bay",
     "Cảnh 2 (6-13s): chữ 'TÔI:' (chèn khi dựng), nam đẩy vali kẹt bánh, kéo mãi không đi, vali nghiêng ngả. Hai cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Nam (nài nỉ, dở khóc dở cười): Vali ơi, đi với anh đi mà!"
+    "Nam (nài nỉ, dở khóc dở cười): Vali ơi, đi với anh đi mà, năn nỉ á!"
    ],
    "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -244,10 +244,10 @@
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nữ đứng giữa đồi dã quỳ, giang hai tay cười rồi vỗ tay",
     "Cảnh 2 (3-7s): hoa dã quỳ vàng nổ tung bay lên sau lưng, nữ chỉ tay, làm hình trái tim theo nhịp",
-    "Cảnh 3 (7-12s): cánh hoa rơi lên người, nữ nhắm mắt rụt vai rồi xòe hai tay 'làm phép'. Chữ chèn khi dựng: 'Thực ra em là phù thủy'"
+    "Cảnh 3 (7-12s): cánh hoa rơi lên người, nữ nhắm mắt rụt vai rồi xòe hai tay 'làm phép'. Chữ chèn khi dựng: 'Thật ra em là phù thủy'"
    ],
    "thoaiVi": [
-    "Nữ (bí ẩn, nháy mắt): Thực ra... em là phù thủy đó nha."
+    "Nữ (bí ẩn, nháy mắt): Nói nhỏ nha, thật ra em là phù thủy á."
    ],
    "nhac": "Nhạc nền theo mẫu #5 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -284,7 +284,7 @@
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-22",
    "gioDang": "09:30",
    "linkBaiDang": ""
@@ -301,7 +301,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác trench kem, quần ống rộng, khăn lụa trơn, túi nâu trơn (không logo), tóc buông layer bay trong gió; nam chính áo sơ mi trơn ngồi ghế cabin",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác trench kem, quần ống rộng, khăn lụa trơn, túi nâu trơn (không logo), tóc buông layer bay trong gió; nam chính áo sơ mi trơn ngồi ghế cabin",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cận mặt nữ hét, tóc bay trong gió",
@@ -310,8 +310,8 @@
     "Cảnh 4 (8-10s): màn hình điện thoại đang chụp qua cửa sổ. Các cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Nữ (hét rồi bật cười, lấy lại vẻ duyên dáng): Á á á!... Chụp đẹp giùm em nha!",
-    "Nam (bình thản): Em nghiêng người chút nữa, đẹp hơn."
+    "Nữ (hét rồi bật cười, lấy lại vẻ duyên dáng): Á á á... chụp đẹp cho em nha!",
+    "Nam (bình thản): Nghiêng qua xíu nữa, lên hình đẹp hơn á."
    ],
    "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -334,7 +334,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len be ngồi làm việc trước máy tính; nam chính áo thun trơn vui đùa phía sau",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len be ngồi làm việc trước máy tính; nam chính áo thun trơn vui đùa phía sau",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi gõ máy tính quay lưng ra; giây 1-2 nam đã tung đợt quần áo đầu tiên lên trời (hook)",
@@ -343,9 +343,9 @@
     "Cảnh 4 (18-20s): nữ xoay ghế nhìn mớ hỗn độn. Một cú quay liền, không cắt"
    ],
    "thoaiVi": [
-    "Nữ (giọng đều, thản nhiên): Anh đang làm gì phía sau vậy?",
-    "Nam (vui vẻ, vô tư): Dọn tủ cho em thôi mà!",
-    "Nữ (sững sờ, dở khóc dở cười): Trời ơi, em vừa gấp xong mà..."
+    "Nữ (giọng đều, thản nhiên): Anh làm gì sau lưng em đó?",
+    "Nam (vui vẻ, vô tư): Dọn tủ giùm em nè!",
+    "Nữ (sững sờ, dở khóc dở cười): Trời đất ơi, em mới gấp xong mà!"
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -368,7 +368,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính áo len nâu ngồi làm việc; nữ chính áo thun, quần dài tung gối, thú nhồi bông, áo",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính áo len nâu ngồi làm việc; nữ chính áo thun, quần dài tung gối, thú nhồi bông, áo",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nam ngồi làm việc quay lưng ra; giây 1-2 nữ đã tung gối và thú nhồi bông lên trời (hook)",
@@ -377,9 +377,9 @@
     "Cảnh 4 (18-20s): nam xoay ghế nhìn, nữ cười ngã. Một cú quay liền"
    ],
    "thoaiVi": [
-    "Nam (giọng đều, thản nhiên): Em lại bày gì phía sau đó?",
-    "Nữ (ngượng ngùng, cười gượng): Em đang... tập ném thôi!",
-    "Nam (thở dài, nhìn trời): Rồi ai dọn đây?"
+    "Nam (giọng đều, thản nhiên): Em lại bày gì sau lưng anh đó?",
+    "Nữ (ngượng ngùng, cười gượng): Dạ... em tập ném thôi mà!",
+    "Nam (thở dài, nhìn trời): Rồi ai dọn đây trời?"
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -410,7 +410,7 @@
     "Cảnh 3 (14-20s): đồ bay lên tới trần rồi rơi, anh ngẩng lên thở dài. Một cú quay liền, chỉ một người"
    ],
    "thoaiVi": [
-    "Nam (thở dài): Đồ đạc nhà này có chân hay sao vậy..."
+    "Nam (thở dài): Đồ nhà này mọc chân hay sao vậy trời..."
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -449,7 +449,7 @@
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-23",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -476,7 +476,7 @@
     "Cảnh 5 (12-15s): cắt nhanh các cú cận cây trên đầu, nữ cười nháy mắt"
    ],
    "thoaiVi": [
-    "Nữ (hào hứng, nháy mắt): Đón năm mới 2027, em làm cây năm mới luôn nè!"
+    "Nữ (hào hứng, nháy mắt): Đón 2027, em làm cây năm mới luôn nè!"
    ],
    "nhac": "Nhạc nền theo mẫu #8 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -499,7 +499,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len kem trơn, quần dài nâu, tóc buông layer; nam chính cao, áo len đen cổ tròn, cầm hộp bánh giơ cao",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len kem trơn, quần dài nâu, tóc buông layer; nam chính cao, áo len đen cổ tròn, cầm hộp bánh giơ cao",
    "boiCanhMoi": "Căn hộ Sài Gòn sáng, sofa be, rèm voan, sàn gỗ",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nam giơ hộp bánh lên cao quá tầm, nữ nhảy lên chạm không tới, cười",
@@ -508,10 +508,10 @@
     "Cảnh 4 (11-14s): nam hạ hộp bánh, cúi xuống ôm ngắn, nữ tựa đầu. Cảnh ôm gen riêng rồi ghép, bỏ cảnh nâng"
    ],
    "thoaiVi": [
-    "Nữ (đòi, phụng phịu cười): Đưa đây! Bánh của em mà!",
-    "Nam (trêu chọc, cười nhếch): Với tới thì lấy đi.",
-    "Nữ (dỗi, bĩu môi): Hứ... anh ác ghê.",
-    "Nam (dịu dàng, mỉm cười): Thôi, lại đây anh ôm."
+    "Nữ (đòi, phụng phịu cười): Đưa em coi! Bánh của em mà!",
+    "Nam (trêu chọc, cười nhếch): Với tới thì lấy đi nè.",
+    "Nữ (dỗi, bĩu môi): Hứ, anh ác quá à.",
+    "Nam (dịu dàng, mỉm cười): Rồi rồi, lại đây anh ôm cái."
    ],
    "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -534,7 +534,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
    "boiCanhMoi": "Tiệm sách có kệ gỗ cao, ánh sáng ấm",
    "tomTatCanh": [
     "Cảnh 1 (0-4s): nam với cuốn sách trên kệ cao, nữ nhảy lên không với tới",
@@ -543,8 +543,8 @@
    ],
    "thoaiVi": [
     "Nữ (hơi dỗi, nhảy lên với): Cuốn đó em thấy trước mà!",
-    "Nam (dịu dàng, mỉm cười): Đây, của em đây.",
-    "Nữ (ngượng, cười tươi): Cảm ơn anh... mà anh cao thật."
+    "Nam (dịu dàng, mỉm cười): Nè, của em nè.",
+    "Nữ (ngượng, cười tươi): Cảm ơn anh... mà sao anh cao dữ vậy trời."
    ],
    "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -567,7 +567,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác dạ xám dài, quần jean, khăn len, tóc buông layer; nam chính áo bomber xanh navy trơn (không chữ), quần jean ống rộng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác dạ xám dài, quần jean, khăn len, tóc buông layer; nam chính áo bomber xanh navy trơn (không chữ), quần jean ống rộng",
    "boiCanhMoi": "Phố đi bộ Nguyễn Huệ ban đêm, đèn cam, đài phun nước phía sau, camera đặt cố định",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nữ kéo cổ khăn che miệng cười, nam đứng sau; nam xoay nữ ra",
@@ -576,8 +576,8 @@
     "Cảnh 4 (8-10s): nam bước tới ôm nữ xoay một vòng. Điệu nhảy chỉ đá chân và xoay đơn giản"
    ],
    "thoaiVi": [
-    "Nữ (tinh nghịch, nài nỉ): Anh nhảy với em đi mà!",
-    "Nam (ngượng ngùng, bật cười): Thôi được, nhảy thì nhảy!"
+    "Nữ (tinh nghịch, nài nỉ): Nhảy với em đi mà!",
+    "Nam (ngượng ngùng, bật cười): Thôi... ừ, nhảy thì nhảy."
    ],
    "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -600,7 +600,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo phao ngắn xanh rêu, quần jean, tóc buông layer; nam chính hoodie xám trơn (không chữ), quần jean",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo phao ngắn xanh rêu, quần jean, tóc buông layer; nam chính hoodie xám trơn (không chữ), quần jean",
    "boiCanhMoi": "Bãi đỗ xe tầng hầm trung tâm thương mại, đèn huỳnh quang dịu, có cột bê tông",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nữ nhảy theo nhịp giữa bãi xe, nam nấp sau cột ngó ra",
@@ -609,8 +609,8 @@
     "Cảnh 4 (8-10s): nam ôm nữ xoay một vòng"
    ],
    "thoaiVi": [
-    "Nam (thì thào, ngượng ngùng): Có ai thấy anh không?",
-    "Nữ (vui vẻ, vẫy tay gọi): Ra đây nhảy với em nào!"
+    "Nam (thì thào, ngượng ngùng): Có ai thấy anh không á?",
+    "Nữ (vui vẻ, vẫy tay gọi): Ra đây nhảy với em nè!"
    ],
    "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -636,20 +636,20 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác dạ be, sơ mi trắng, váy dài xanh navy, giày cao gót thấp, túi tote nâu trơn, tóc buông layer",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu đi nhà hàng sang' (chèn khi dựng), nữ đặt túi lên bàn đá",
+    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vô nhà hàng sang' (chèn khi dựng), nữ đặt túi lên bàn đá",
     "Cảnh 2 (2-9s): nữ xòe hai tay dưới các giọt treo, vẫy, thử nhiều vị trí",
     "Cảnh 3 (9-12s): nữ cầm một giọt treo bóp, xoay thử",
     "Cảnh 4 (12-15s): nữ đứng thẳng nhìn quanh định đi tìm nhân viên, vòi bật ra nước đúng lúc, nữ giật mình rồi cười"
    ],
    "thoaiVi": [
-    "Nữ (thì thầm): Cái vòi này... bật kiểu gì vậy trời?",
-    "Nữ (thì thầm, bối rối): Hay là mình hỏi nhân viên nhỉ."
+    "Nữ (thì thầm): Cái vòi này bật sao vậy trời?",
+    "Nữ (thì thầm, bối rối): Hay đi hỏi nhân viên ha."
    ],
    "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-23",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -669,14 +669,14 @@
    "nhanVatMoi": "Nam chính (nhân vật nam cố định: tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Nam chính áo sơ mi trơn, quần tây, cầm thẻ phòng",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vào khách sạn 5 sao' (chèn khi dựng), nam bước vào thang máy",
+    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu ở khách sạn 5 sao' (chèn khi dựng), nam bước vào thang máy",
     "Cảnh 2 (2-9s): nam bấm nút tầng mãi không sáng, thử các vị trí khác nhau",
     "Cảnh 3 (9-12s): nam cầm thẻ phòng thử áp vào tường, bảng, gương",
     "Cảnh 4 (12-15s): nam gãi đầu nhìn quanh, vẫn đứng nguyên một tầng"
    ],
    "thoaiVi": [
-    "Nam (lẩm bẩm): Sao bấm mãi không lên tầng vậy ta?",
-    "Nam (vỡ lẽ, ngượng): À... phải quẹt thẻ hả?"
+    "Nam (lẩm bẩm): Ủa, sao bấm hoài không lên tầng vậy?",
+    "Nam (vỡ lẽ, ngượng): À, phải quẹt thẻ hả trời!"
    ],
    "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -699,7 +699,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len xanh lá nhạt cổ tròn, tóc buông layer giữ nguyên nhận diện; nam chính áo len nâu trơn (không in hình)",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len xanh lá nhạt cổ tròn, tóc buông layer giữ nguyên nhận diện; nam chính áo len nâu trơn (không in hình)",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nữ mở to mắt, cầm bút kẻ mày; nam đứng sau nhìn chằm chằm",
@@ -708,8 +708,8 @@
     "Cảnh 4 (10-15s): nam đơ mặt nhìn thẳng camera, nữ buông tay vươn về phía camera"
    ],
    "thoaiVi": [
-    "Nữ (nghiêm túc giả vờ, mắt tròn): Anh thấy em hợp để ria mép không?",
-    "Nam (đơ mặt): ...Anh thấy em nên đi ngủ."
+    "Nữ (nghiêm túc giả vờ, mắt tròn): Anh thấy em để ria mép hợp hông?",
+    "Nam (đơ mặt): ...Anh thấy em đi ngủ đi."
    ],
    "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -732,7 +732,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính (áo len nâu trơn) cầm kẹp uốn mi thử lên mặt; nữ chính (áo thun trắng, tóc buông layer) đứng sau cười nghiêng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính (áo len nâu trơn) cầm kẹp uốn mi thử lên mặt; nữ chính (áo thun trắng, tóc buông layer) đứng sau cười nghiêng",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nam mở to mắt, cầm kẹp uốn mi; nữ đứng sau nhìn",
@@ -741,8 +741,8 @@
     "Cảnh 4 (12-15s): nam nhìn thẳng camera, nữ vươn tay về phía camera"
    ],
    "thoaiVi": [
-    "Nam (ngơ ngác, thật thà): Cái này kẹp lông mi hay kẹp gì vậy em?",
-    "Nữ (cười): Anh kẹp ngược rồi kìa!"
+    "Nam (ngơ ngác, thật thà): Cái này kẹp mi hay kẹp gì vậy em?",
+    "Nữ (cười): Anh kẹp ngược rồi á!"
    ],
    "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -765,7 +765,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun kem, tóc buông layer; nam chính áo thun xám trơn; cả hai đứng trước bồn rửa mặt",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun kem, tóc buông layer; nam chính áo thun xám trơn; cả hai đứng trước bồn rửa mặt",
    "boiCanhMoi": "Bồn rửa mặt buổi sáng, ánh sáng cửa sổ dịu",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): giây 1 nữ bóp kem trắng lên bàn chải, nam đứng cạnh nhìn. Chữ hook chèn khi dựng: 'Đánh răng nhưng...'",
@@ -773,8 +773,8 @@
     "Cảnh 3 (9-15s): cả hai nhìn bàn chải rồi nhìn nhau, nam nhăn mặt, nữ che miệng cười. Không quay cảnh đưa vào miệng"
    ],
    "thoaiVi": [
-    "Nữ (tò mò, hơi cau mày): Ủa, sao tuýp này mịn lạ vậy?",
-    "Nam (ngượng, gãi đầu): Em... lấy nhầm kem dưỡng tay rồi."
+    "Nữ (tò mò, hơi cau mày): Ủa, kem đánh răng gì mà mịn dữ vậy?",
+    "Nam (ngượng, gãi đầu): Em lấy nhầm kem dưỡng tay rồi nè."
    ],
    "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -797,7 +797,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác dạ xám đậm, váy len be dài qua gối, bốt nâu, găng da nâu, tóc buông layer; nam chính áo khoác dạ đen dài, khăn quàng xám",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác dạ xám đậm, váy len be dài qua gối, bốt nâu, găng da nâu, tóc buông layer; nam chính áo khoác dạ đen dài, khăn quàng xám",
    "boiCanhMoi": "Đồi thông Đà Lạt sương mù ban đêm, đèn vàng từ nhà gỗ xa",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): giây 1 nam chìa tay mời nhảy giữa đồi thông sương mù, nữ cười nắm tay (hook)",
@@ -806,8 +806,8 @@
     "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào. Bỏ cảnh nâng bổng"
    ],
    "thoaiVi": [
-    "Nam (chìa tay mời, giọng ấm): Cho anh một điệu nhé?",
-    "Nữ (cười): Nhưng em nhảy dở lắm đó."
+    "Nam (chìa tay mời, giọng ấm): Nhảy với anh một bài nha?",
+    "Nữ (cười): Em nhảy dở lắm đó nha."
    ],
    "nhac": "Nhạc nền theo mẫu #13 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -830,7 +830,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len xanh rêu, váy dài, bốt, tóc buông layer; nam chính áo khoác bomber nâu, khăn quàng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len xanh rêu, váy dài, bốt, tóc buông layer; nam chính áo khoác bomber nâu, khăn quàng",
    "boiCanhMoi": "Sa Pa đêm đầy sao trên ruộng bậc thang, có đèn lồng nhỏ",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): giây 1 nam chìa tay mời nhảy giữa ruộng bậc thang đêm sao, nữ cười nắm tay (hook)",
@@ -839,8 +839,8 @@
     "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào"
    ],
    "thoaiVi": [
-    "Nam (chìa tay mời, giọng ấm): Ở đây đẹp lắm, nhảy với anh một điệu nhé?",
-    "Nữ (cười): Đẹp như trong phim vậy."
+    "Nam (chìa tay mời, giọng ấm): Ở đây đẹp quá, nhảy với anh một bài nha?",
+    "Nữ (cười): Đẹp như phim luôn á."
    ],
    "nhac": "Nhạc nền theo mẫu #13 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -873,7 +873,7 @@
     "Cảnh 5 (20-25s): nữ đi qua, chiếc ô cũ của người khác rơi vào ổ gà phía sau, cô quay lại mỉm cười. Chữ cuối chèn khi dựng: 'Hôm nay may mắn thật'. Bỏ lời kêu gọi bình luận"
    ],
    "thoaiVi": [
-    "Nữ (mỉm cười nhẹ nhõm): Hôm nay mình may mắn ghê."
+    "Nữ (mỉm cười nhẹ nhõm): Hôm nay may ghê ha."
    ],
    "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -904,7 +904,7 @@
     "Cảnh 3 (10-15s): xe đẩy mở cửa, cam lăn đầy phố, cô bước qua. Chữ cuối chèn khi dựng: 'Hôm nay may mắn thật'. Bỏ lời kêu gọi bình luận"
    ],
    "thoaiVi": [
-    "Nữ (mỉm cười nhẹ nhõm): Hôm nay mình may mắn ghê."
+    "Nữ (mỉm cười nhẹ nhõm): Hôm nay may ghê ha."
    ],
    "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -972,7 +972,7 @@
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-23",
    "gioDang": "09:30",
    "linkBaiDang": ""
@@ -989,7 +989,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun be oversize trơn (không in hình), quần mềm xám; nam chính áo thun nâu trơn, quần nỉ xám rộng; đạo cụ: gối bông và thau nhựa",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun be oversize trơn (không in hình), quần mềm xám; nam chính áo thun nâu trơn, quần nỉ xám rộng; đạo cụ: gối bông và thau nhựa",
    "boiCanhMoi": "Phòng khách căn hộ Sài Gòn có dây đèn và bóng bay năm mới, thay cho phòng trang trí Noel. Bản rút 15s, đạo cụ nhẹ",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cả hai bịt mắt đứng cạnh nhau, nữ cầm gối bông, nam cầm thau nhựa che trước bụng; giây 1-2 nữ kéo bịt mắt ra, nhìn thẳng camera nháy mắt (hook)",
@@ -998,9 +998,9 @@
     "Cảnh 4 (11-15s): nam loạng choạng ngã ngồi xuống sàn với thau trên đầu, nữ quay lưng cười rồi quay lại quỳ xuống bên anh"
    ],
    "thoaiVi": [
-    "Nữ (thì thầm, nháy mắt tinh nghịch): Em tháo bịt mắt rồi nha, anh đừng hay nhé.",
-    "Nam (vờ bình tĩnh, tai vểnh nghe): Anh nghe thấy hết đó!",
-    "Nữ (cười): Ai bảo anh bịt mắt thật!"
+    "Nữ (thì thầm, nháy mắt tinh nghịch): Em tháo bịt mắt rồi nha, đừng nói ai.",
+    "Nam (vờ bình tĩnh, tai vểnh nghe): Anh nghe hết á nha!",
+    "Nữ (cười): Ai biểu anh bịt thiệt chi!"
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -1023,7 +1023,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính (áo thun xám trơn) gian lận tháo bịt mắt; nữ chính (áo thun xanh mint trơn, quần jean) chặn bằng một nồi nhựa đồ chơi, cuối cùng úp nồi lên đầu nam. Một đạo cụ duy nhất: nồi nhựa (ném bằng gối bông)",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính (áo thun xám trơn) gian lận tháo bịt mắt; nữ chính (áo thun xanh mint trơn, quần jean) chặn bằng một nồi nhựa đồ chơi, cuối cùng úp nồi lên đầu nam. Một đạo cụ duy nhất: nồi nhựa (ném bằng gối bông)",
    "boiCanhMoi": "Bếp mở của căn hộ Sài Gòn, ánh sáng vàng ấm, bàn ăn gỗ",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cả hai bịt mắt; giây 1-2 nam kéo bịt mắt ra, nhìn thẳng camera (hook)",
@@ -1032,9 +1032,9 @@
     "Cảnh 4 (12-15s): nữ úp nồi nhựa lên đầu nam, nam ngã ngồi xuống sàn, nữ ôm bụng cười"
    ],
    "thoaiVi": [
-    "Nam (thì thầm): Anh tháo bịt mắt nha, em đừng bảo ai.",
-    "Nữ (vờ bình tĩnh, tai vểnh nghe): Em nghe thấy hết rồi nha!",
-    "Nam (cười thua cuộc): Thôi, anh chịu thua."
+    "Nam (thì thầm): Anh tháo bịt mắt nha, đừng nói ai.",
+    "Nữ (vờ bình tĩnh, tai vểnh nghe): Em nghe hết trơn rồi á!",
+    "Nam (cười thua cuộc): Thôi anh chịu thua."
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -1057,7 +1057,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam cao hơn nữ hơn một cái đầu, đỉnh đầu nữ ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun trắng trơn, quần jean; nam chính áo sơ mi xanh navy trơn xắn tay, quần kaki; đạo cụ: rổ nhựa lớn và bóng bay",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun trắng trơn, quần jean; nam chính áo sơ mi xanh navy trơn xắn tay, quần kaki; đạo cụ: rổ nhựa lớn và bóng bay",
    "boiCanhMoi": "Sân thượng nhà ống Sài Gòn lúc chiều tối, dây đèn vàng và chậu cây, thay cho phòng khách. Bản 18s đổi thứ tự trò so với mẫu gốc (úp rổ trước, ném bóng bay sau)",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cả hai bịt mắt đứng giữa sân thượng; giây 1-2 nữ kéo bịt mắt ra, rón rén đi ra sau lưng nam, nhìn camera (hook)",
@@ -1066,9 +1066,9 @@
     "Cảnh 4 (14-18s): nam ngã ngồi xuống sàn, nồi trên đầu, nữ quay lưng đi cười rồi quay lại quỳ xuống bên anh"
    ],
    "thoaiVi": [
-    "Nam (vờ bình tĩnh, tai vểnh nghe): Em đứng đâu vậy? Anh nghe tiếng em đó.",
-    "Nữ (thì thầm, tinh nghịch): Em đứng ngay sau lưng anh nè.",
-    "Nam (thua cuộc, cười): Anh xin hàng, em thắng."
+    "Nam (vờ bình tĩnh, tai vểnh nghe): Em đứng đâu vậy? Anh nghe tiếng em á.",
+    "Nữ (thì thầm, tinh nghịch): Em đứng sau lưng anh nè.",
+    "Nam (thua cuộc, cười): Thôi anh đầu hàng, em thắng."
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -1136,7 +1136,7 @@
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-22",
    "gioDang": "12:30",
    "linkBaiDang": ""

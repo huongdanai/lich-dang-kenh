@@ -1,0 +1,1936 @@
+{
+ "kenhId": "K2",
+ "tenKenh": "1 Ảnh Ra Video",
+ "capNhat": "2026-12-21T18:13:13+07:00",
+ "videos": [
+  {
+   "id": "K2-CP-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.facebook.com/reel/1453704351168137",
+    "tieuDe": "Đừng để chân váy xếp ly được phép nghỉ ngơi",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly đen ngắn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-2.5s): gile len be + sơ mi caro + bốt nâu thấp; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (2.5-5.0s): áo len cổ lọ nâu caramel + túi da nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (5.0-7.5s): cardigan xám khói + sơ mi xanh nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (7.5-10.0s): len tím nhạt cổ trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (10.0-12.5s): áo ren kem + gile lông trắng ngà; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (12.5-15.0s): áo khoác dạ be + khăn len; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly kem ngắn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-02-1",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.facebook.com/reel/1036773322059249",
+    "tieuDe": "Một món đồ có giá hay không là ở số lần bạn sử dụng nó",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly xám ngắn; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): gile nâu socola + sơ mi kem; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): len cam gạch + loafer nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): cardigan caramel + bốt nâu thấp; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): áo khoác dài camel + cổ lọ trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): blazer nâu + sơ mi be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly be ngắn, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-13-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.facebook.com/reel/1709108583931558",
+    "tieuDe": "Áo len vặn thừng nâu đến công chuyện liền",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len vặn thừng nâu; 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): chân váy trắng ngắn + túi cam; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): chân váy xám ngắn + mũ nồi + Mary Jane; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): chân váy nâu ngắn + bốt be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng xanh navy, 4 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-03-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.facebook.com/reel/1096075196724285",
+    "tieuDe": "Yêu màu hồng ghét sự giả dối",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan hồng cổ tròn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): jeans ống rộng xanh nhạt + sneaker trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): chân váy xòe kem ngắn + giày hồng nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): chân váy xếp ly xám ngắn + tất trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): quần trắng ống rộng + dây lưng nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): chân váy chấm bi đen ngắn + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): quần short denim + bốt nâu; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan lavender tím nhạt, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-04-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.facebook.com/reel/1127122263534179",
+    "tieuDe": "Gile len lông thỏ đen phối thế nào",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đen (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.0s): sơ mi trắng + quần nâu ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.0-6.0s): sơ mi xanh dương + chân váy đen ngắn + Mary Jane nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.0-9.0s): sơ mi hồng nhạt + jeans xanh; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.0-12.0s): sơ mi vàng nhạt + váy jean ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.0-15.0s): sơ mi kem + chân váy xám ngắn + bốt be; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (15.0-18.0s): sơ mi trắng + quần trắng + giày be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len be, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 18,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-07-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.facebook.com/reel/1163558062885352",
+    "tieuDe": "Trời se lạnh thì diện thế này là đủ siêu xinh",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Quần nâu ống rộng; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): len hồng + khăn họa tiết; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): cardigan xanh rêu + mũ beret; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): len kẻ trắng đỏ + túi mini; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): áo bomber be + khăn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): len vàng kẻ + khăn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 quần jeans ống rộng xanh, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-05-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.facebook.com/reel/1079301741835725",
+    "tieuDe": "Thời tiết này chỉ cần một chiếc cardigan đen là đủ",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan đen cổ tròn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.5s): váy chấm bi đen ngắn + bốt đen + túi hồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.5-7.0s): sơ mi caro + quần ống rộng đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.0-10.5s): chân váy xếp ly trắng buộc nơ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.5-14.0s): khăn xám + chân váy đen ngắn + tất xám; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.0-17.5s): sơ mi cổ trắng + chân váy xám ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (17.5-21.0s): váy chấm bi trắng ngắn + túi trắng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan trắng kem, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-01-2",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.facebook.com/reel/1453704351168137",
+    "tieuDe": "Đừng để chân váy xếp ly được phép nghỉ ngơi",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly đen ngắn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Phòng gỗ sáng có cửa sổ lớn, nắng ban mai, sàn gỗ, giá sách và một cái ghế mây",
+   "tomTatCanh": [
+    "Look 1 (0.0-2.5s): cardigan xám + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (2.5-5.0s): áo khoác be dáng dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (5.0-7.5s): len tím cổ trắng + tất dày; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (7.5-10.0s): len đỏ rượu + sơ mi denim + túi nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (10.0-12.5s): gile be + sơ mi caro + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (12.5-15.0s): áo ren be + gile lông; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly đen ngắn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-02-2",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.facebook.com/reel/1036773322059249",
+    "tieuDe": "Một món đồ có giá hay không là ở số lần bạn sử dụng nó",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly xám ngắn; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng gỗ sáng có cửa sổ lớn, nắng ban mai, sàn gỗ, giá sách và một cái ghế mây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): sơ mi trắng + cà vạt đỏ rượu + tất cao + giày da; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): gile len xám + cà vạt navy; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): cardigan navy + nơ cổ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): blazer navy + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): len cổ polo + thắt lưng mảnh; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly xám ngắn, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-06-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.facebook.com/reel/1114847751592033",
+    "tieuDe": "Có nàng nào cũng mê chân váy dài không",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy dài (mỗi look một váy); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): blazer be + váy dài đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): blazer xám + váy dài trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): sơ mi xanh + váy jean dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): cardigan nâu + váy hoa nhí be; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): gile len kem + váy nâu dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): len đỏ rượu + váy dài be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): 'Váy dài đi làm, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-03-2",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.facebook.com/reel/1096075196724285",
+    "tieuDe": "Yêu màu hồng ghét sự giả dối",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan hồng cổ tròn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Ban công nhà phố có nắng sớm, chậu cây xanh, giàn phơi đồ, lan can sắt sơn trắng hơi cũ",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): chân váy denim ngắn + sneaker + túi tote; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): quần jogger be + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): chân váy xếp ly kem ngắn + giày búp bê; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): jeans ống rộng đen + sneaker; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): quần culottes nâu + dép quai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): chân váy caro ngắn + tất trắng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan hồng cổ tròn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-04-2",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.facebook.com/reel/1127122263534179",
+    "tieuDe": "Gile len lông thỏ đen phối thế nào",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đen (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.0s): sơ mi trắng + chân váy đen ngắn + thẻ nhân viên (không chữ) + túi xách; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.0-6.0s): sơ mi xanh nhạt + quần tây xám + giày da; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.0-9.0s): sơ mi tím nhạt + chân váy bút chì ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.0-12.0s): sơ mi vàng nhạt + quần tây đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.0-15.0s): sơ mi trắng + váy jean ngắn + túi vai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (15.0-18.0s): sơ mi kem + quần trắng + giày bệt; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len đen, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 18,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-07-2",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.facebook.com/reel/1163558062885352",
+    "tieuDe": "Trời se lạnh thì diện thế này là đủ siêu xinh",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Quần nâu ống rộng; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): áo phao xanh rêu + len cổ lọ kem; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): len cổ lọ đỏ gạch + boots; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): áo khoác dạ xám + khăn len; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): len hồng + khăn họa tiết; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): cardigan xanh rêu + mũ beret; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 quần nâu ống rộng, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-05-2",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.facebook.com/reel/1079301741835725",
+    "tieuDe": "Thời tiết này chỉ cần một chiếc cardigan đen là đủ",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan đen cổ tròn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Góc quán cà phê nhỏ nền gỗ ấm: bàn ghế gỗ, cửa kính lớn, ánh sáng cửa sổ, vài ly cốc trên bàn",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.5s): váy chấm bi trắng ngắn + túi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.5-7.0s): váy chấm bi đen ngắn + bốt đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.0-10.5s): khăn xám + chân váy đen ngắn + tất xám; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.5-14.0s): sơ mi cổ trắng + chân váy xám; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.0-17.5s): sơ mi caro + quần ống rộng đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (17.5-21.0s): chân váy xếp ly trắng buộc nơ; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan đen cổ tròn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-01-3",
+   "stt": 15,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.facebook.com/reel/1453704351168137",
+    "tieuDe": "Đừng để chân váy xếp ly được phép nghỉ ngơi",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly đen ngắn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-2.5s): blazer đen + sơ mi trắng + mocassin; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (2.5-5.0s): blazer be + áo thun trắng + giày búp bê; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (5.0-7.5s): áo vest xám + sơ mi sọc xanh; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (7.5-10.0s): gile len đen + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (10.0-12.5s): cardigan navy + sơ mi hồng nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (12.5-15.0s): áo khoác trench be + khăn mỏng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly xám ngắn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-02-3",
+   "stt": 16,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.facebook.com/reel/1036773322059249",
+    "tieuDe": "Một món đồ có giá hay không là ở số lần bạn sử dụng nó",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly xám ngắn; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Góc quán cà phê nhỏ nền gỗ ấm: bàn ghế gỗ, cửa kính lớn, ánh sáng cửa sổ, vài ly cốc trên bàn",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): áo len kem + sơ mi trắng + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): cardigan xám + khăn nhỏ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): áo len cổ lọ be + túi nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): gile len nâu + sơ mi xanh nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): blazer be + áo thun trắng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy xếp ly navy ngắn, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-06-2",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.facebook.com/reel/1114847751592033",
+    "tieuDe": "Có nàng nào cũng mê chân váy dài không",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy dài (mỗi look một váy); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): áo khoác jean + váy trắng dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): len đỏ + váy xám dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): cardigan be + váy hoa nhí; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): gile nâu + váy jean dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): sơ mi xanh + váy đen dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): gile be + quần trắng ống rộng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): 'Váy dài mỗi ngày, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-09-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.facebook.com/reel/1094176913665554",
+    "tieuDe": "Vắt kiệt áo cardigan xanh dương như thế nào",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan xanh dương cổ tròn; 7 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): chân váy ren kem ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): chân váy caro đen ngắn + tất; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): short denim + mũ lưỡi trai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): chân váy nâu + khăn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): váy trắng xòe ngắn + giày xanh nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 7 (19.8-23.1s): quần nâu + bốt; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan xanh lá bạc hà, 7 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 23,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-04-3",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.facebook.com/reel/1127122263534179",
+    "tieuDe": "Gile len lông thỏ đen phối thế nào",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đen (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Góc quán cà phê nhỏ nền gỗ ấm: bàn ghế gỗ, cửa kính lớn, ánh sáng cửa sổ, vài ly cốc trên bàn",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.0s): sơ mi trắng + chân váy xếp ly be ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.0-6.0s): sơ mi sọc xanh + quần jeans ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.0-9.0s): sơ mi hồng nhạt + chân váy denim ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.0-12.0s): sơ mi kem + quần tây nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.0-15.0s): sơ mi xanh nhạt + chân váy caro ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (15.0-18.0s): sơ mi trắng + chân váy đen ngắn + tất cao; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len nâu, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 18,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-10-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.facebook.com/reel/1437394141716727",
+    "tieuDe": "Váy dài nâu hoa nhí phối thế nào",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài nâu hoa nhí; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): cardigan vàng nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): gile be + áo đen cổ lọ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): cardigan xanh rêu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): áo kem + khăn nâu + mũ beret; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): cardigan đỏ rượu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): len xanh lá; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài xanh navy hoa nhí, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-11-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.facebook.com/reel/2393694461434418",
+    "tieuDe": "Cả tuần mặc có một chiếc váy mà không ai hay",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài đen ôm; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.8s): áo khoác hồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.8-9.6s): áo trắng + dây chuyền; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (9.6-14.4s): cardigan ren đen trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (14.4-19.2s): áo ren đen rồi áo khoác jean; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (19.2-24.0s): blazer xám; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài đen suông, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-14-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.facebook.com/reel/1423599749591676",
+    "tieuDe": "Áo len vặn thừng trắng mặc thế nào",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len vặn thừng trắng; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.5s): chân váy caro ngắn + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.5-7.0s): quần kaki ống rộng + dây chuyền; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.0-10.5s): chân váy đen ngắn + khăn + tất; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.5-14.0s): quần short nâu + túi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.0-17.5s): khăn đỏ + chân váy nâu ngắn + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (17.5-21.0s): chân váy đen ngắn + mũ lưỡi trai + sneaker; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng kem, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-12-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.facebook.com/reel/1443187610861563",
+    "tieuDe": "Chân váy tennis đen phối thế nào cho đẹp",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy tennis đen; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): cardigan xám + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): cardigan đỏ rượu + bốt đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): áo khoác be + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): blazer đen + sơ mi xanh; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): áo khoác jean + tất da; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): cardigan be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy tennis trắng ngắn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-15-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.facebook.com/reel/1004782739356285",
+    "tieuDe": "Nhà có mỗi em gile len đỏ mà muốn mặc cả tuần",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đỏ (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): váy ngắn trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): chân váy đen ngắn + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): sơ mi xanh nhạt + chân váy trắng ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): quần nâu ống rộng + áo đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): váy ngắn đen + Mary Jane đỏ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): áo khoác dài đen + short; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len xanh navy, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-09-2",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.facebook.com/reel/1094176913665554",
+    "tieuDe": "Vắt kiệt áo cardigan xanh dương như thế nào",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan xanh dương cổ tròn; 7 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Ban công nhà phố có nắng sớm, chậu cây xanh, giàn phơi đồ, lan can sắt sơn trắng hơi cũ",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): váy trắng xòe ngắn + giày xanh; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): chân váy caro đen ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): chân váy ren kem; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): chân váy nâu + khăn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): short nâu + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 7 (19.8-23.1s): short đen + mũ lưỡi trai; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan xanh dương cổ tròn, 7 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 23,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-13-2",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.facebook.com/reel/1709108583931558",
+    "tieuDe": "Áo len vặn thừng nâu đến công chuyện liền",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len vặn thừng nâu; 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Phòng gỗ sáng có cửa sổ lớn, nắng ban mai, sàn gỗ, giá sách và một cái ghế mây",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): chân váy trắng + túi cam; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): chân váy xám + mũ nồi + Mary Jane; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): chân váy nâu ngắn + bốt be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng nâu, 4 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-10-2",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.facebook.com/reel/1437394141716727",
+    "tieuDe": "Váy dài nâu hoa nhí phối thế nào",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài nâu hoa nhí; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): áo kiểu trắng tay bồng + giày búp bê; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): cardigan kem + khuyên tai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): áo ren đen + túi nhỏ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): gile len be + kẹp tóc; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): áo satin xanh rêu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): blazer nâu + khăn lụa; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài nâu hoa nhí, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-11-2",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.facebook.com/reel/2393694461434418",
+    "tieuDe": "Cả tuần mặc có một chiếc váy mà không ai hay",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài đen ôm; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Hành lang chung cư có đèn vàng, tông tối ấm, tường sơn kem cũ, cửa gỗ nâu",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.8s): blazer xám; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.8-9.6s): áo khoác hồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (9.6-14.4s): áo trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (14.4-19.2s): cardigan ren đen trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (19.2-24.0s): áo khoác jean + áo ren đen; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài đen ôm, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-14-2",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.facebook.com/reel/1423599749591676",
+    "tieuDe": "Áo len vặn thừng trắng mặc thế nào",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len vặn thừng trắng; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.5s): mũ nồi + chân váy len ngắn + boots; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.5-7.0s): quần ống rộng + túi đeo chéo; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.0-10.5s): chân váy caro + tất cao + boots; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.5-14.0s): quần jean xanh + áo khoác dạ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.0-17.5s): chân váy đen ngắn + mũ nồi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (17.5-21.0s): quần nâu + túi đeo chéo + khăn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng trắng, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-12-2",
+   "stt": 30,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.facebook.com/reel/1443187610861563",
+    "tieuDe": "Chân váy tennis đen phối thế nào cho đẹp",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy tennis đen; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Ban công nhà phố có nắng sớm, chậu cây xanh, giàn phơi đồ, lan can sắt sơn trắng hơi cũ",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): áo polo trắng + sneaker + mũ lưỡi trai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): áo thun trắng + áo khoác gió xanh; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): hoodie xám + sneaker trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): áo polo navy + giày chạy; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): cardigan be + sneaker; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): áo khoác bomber + túi chéo; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy tennis đen, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-15-2",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.facebook.com/reel/1004782739356285",
+    "tieuDe": "Nhà có mỗi em gile len đỏ mà muốn mặc cả tuần",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đỏ (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Ban công nhà phố có nắng sớm, chậu cây xanh, giàn phơi đồ, lan can sắt sơn trắng hơi cũ",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): quần nâu ống rộng + áo đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): váy ngắn trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): áo khoác dài đen + short; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): chân váy đen + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): sơ mi xanh + chân váy trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): váy ngắn đen + Mary Jane đỏ; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len đỏ sơ mi trong, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-16-1",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.facebook.com/reel/1204958225432123",
+    "tieuDe": "Nếu có một chiếc cardigan vàng bạn sẽ mặc thế nào",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan vàng; 3 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Mở đầu (0-4s): nhân vật đứng chào, mỉm cười, quay nhẹ rồi vào look 1",
+    "Look 1 (4.0-8.0s): váy trắng ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (8.0-12.0s): short đen + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (12.0-16.0s): chân váy nâu ngắn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan hồng pastel, 3 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-18-1",
+   "stt": 33,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.facebook.com/reel/1643652040773436",
+    "tieuDe": "Nếu đang bỏ xó chiếc áo len đỏ vặn thừng thì học ngay các cách phối",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len đỏ vặn thừng; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Mở đầu (0-4s): nhân vật đứng chào, mỉm cười, quay nhẹ rồi vào look 1",
+    "Look 1 (4.0-7.3s): váy xòe kem ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (7.3-10.6s): chân váy caro nâu ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (10.6-13.9s): jeans xanh + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (13.9-17.2s): quần ống rộng đen + sneaker + túi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (17.2-20.5s): chân váy đen ngắn + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.5-23.8s): short xám + bốt nâu; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng xanh lá, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-21-1",
+   "stt": 34,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.facebook.com/reel/1852585025953159",
+    "tieuDe": "Khi bạn quá mê chân váy lụa đen",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy lụa đen dài; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.6s): áo thun trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.6-7.2s): áo đen cộc tay; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.2-10.8s): áo xám cài cúc; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.8-14.4s): sơ mi xanh bóng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.4-18.0s): gile trắng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy lụa champagne dài, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 18,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-22-1",
+   "stt": 35,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.facebook.com/reel/2049114802319188",
+    "tieuDe": "Có chân váy tủ kiểu đi đâu cũng mặc",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài đen chấm bi; 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): áo kem peplum; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): áo đen tay phồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): gile xám + áo trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): áo đỏ rượu; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài chấm bi trắng nền navy, 4 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-23-1",
+   "stt": 36,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.facebook.com/reel/1945621313087714",
+    "tieuDe": "Áo cardigan đỏ phối thế nào cho đẹp",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan đỏ; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): váy trắng xòe ngắn + túi tote; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): áo khoác dài đen + quần đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): jeans xanh đậm + sơ mi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): chân váy đen ngắn + Mary Jane; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan xanh navy, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-24-1",
+   "stt": 37,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.facebook.com/reel/1711534276985102",
+    "tieuDe": "Cardigan kem mặc thế nào cho đẹp",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan kem; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): jeans xanh + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): trench be + jeans; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): chân váy caro ngắn + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): váy đen ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): áo khoác nâu + chân váy nâu ngắn + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): bomber da + quần be; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan xanh pastel, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-15-3",
+   "stt": 38,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.facebook.com/reel/1004782739356285",
+    "tieuDe": "Nhà có mỗi em gile len đỏ mà muốn mặc cả tuần",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Gile len đỏ (sơ mi trong); 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): áo dài cách tân trắng viền đỏ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): khăn họa tiết đỏ + quần trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): chân váy lụa nâu ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): áo dài cách tân vàng nhạt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): váy ngắn kem; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): quần ống rộng đen + khuyên tai tròn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 gile len đỏ sơ mi trong, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-16-2",
+   "stt": 39,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.facebook.com/reel/1204958225432123",
+    "tieuDe": "Nếu có một chiếc cardigan vàng bạn sẽ mặc thế nào",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan vàng; 3 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Góc quán cà phê nhỏ nền gỗ ấm: bàn ghế gỗ, cửa kính lớn, ánh sáng cửa sổ, vài ly cốc trên bàn",
+   "tomTatCanh": [
+    "Mở đầu (0-4s): nhân vật đứng chào, mỉm cười, quay nhẹ rồi vào look 1",
+    "Look 1 (4.0-8.0s): short đen + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (8.0-12.0s): chân váy nâu ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (12.0-16.0s): váy trắng ngắn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan vàng, 3 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-17-1",
+   "stt": 40,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.facebook.com/reel/1164884949793398",
+    "tieuDe": "Yếm hồng cho chị em diện Tết siêu xinh",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Trang phục Tết hồng (mỗi look một bộ); 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): áo yếm đỏ + váy xòe ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): váy đỏ lưới họa tiết; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): áo kiểu peplum đỏ + chân váy xòe; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): áo yếm đỏ + quần trắng ống rộng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): 'Diện Tết 4 cách siêu xinh'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-18-2",
+   "stt": 41,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.facebook.com/reel/1643652040773436",
+    "tieuDe": "Nếu đang bỏ xó chiếc áo len đỏ vặn thừng thì học ngay các cách phối",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Áo len đỏ vặn thừng; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "tomTatCanh": [
+    "Mở đầu (0-4s): nhân vật đứng chào, mỉm cười, quay nhẹ rồi vào look 1",
+    "Look 1 (4.0-7.3s): jeans xanh + sơ mi trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (7.3-10.6s): quần ống rộng đen + sneaker đỏ + túi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (10.6-13.9s): chân váy đen ngắn + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (13.9-17.2s): short xám + bốt nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (17.2-20.5s): váy xòe kem ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.5-23.8s): chân váy caro nâu ngắn; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo len vặn thừng đỏ, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-21-2",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.facebook.com/reel/1852585025953159",
+    "tieuDe": "Khi bạn quá mê chân váy lụa đen",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy lụa đen dài; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.6s): sơ mi trắng + áo vest xám; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.6-7.2s): áo vest be + áo thun trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (7.2-10.8s): sơ mi xanh nhạt + blazer đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.8-14.4s): áo len cổ lọ kem + khuyên tai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (14.4-18.0s): blazer navy + sơ mi hồng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy lụa đen dài, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Mẫu có lời hát: KHÔNG giữ nhạc gốc, thay bằng nhạc nền không lời, không bản quyền, nhịp tương tự (Sếp chốt 21/12 18:14; chọn khi dựng)",
+   "thoiLuongGiay": 18,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-22-2",
+   "stt": 43,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.facebook.com/reel/2049114802319188",
+    "tieuDe": "Có chân váy tủ kiểu đi đâu cũng mặc",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Váy dài đen chấm bi; 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): gile xám + áo trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): áo đỏ rượu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): áo đen tay phồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): áo kem peplum; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 váy dài đen chấm bi, 4 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-17-2",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.facebook.com/reel/1164884949793398",
+    "tieuDe": "Yếm hồng cho chị em diện Tết siêu xinh",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Trang phục Tết hồng (mỗi look một bộ); 4 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng khách nhỏ có cửa kính trượt, nắng nhẹ, sofa vải, thảm trải sàn, vài gối tựa",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): áo dài cách tân hồng nhạt + quần lụa trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): áo dài cách tân xanh mint; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): áo dài cách tân vàng kem + quần nâu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): áo dài cách tân tím nhạt; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): 'Áo dài cách tân diện Tết, 4 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-23-2",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.facebook.com/reel/1945621313087714",
+    "tieuDe": "Áo cardigan đỏ phối thế nào cho đẹp",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan đỏ; 5 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.2s): chân váy đen ngắn + Mary Jane; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.2-6.4s): jeans xanh đậm + sơ mi; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.4-9.6s): váy trắng xòe + túi tote; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.6-12.8s): quần trắng ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (12.8-16.0s): áo khoác dài đen + quần đen; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan đỏ, 5 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-24-2",
+   "stt": 46,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.facebook.com/reel/1711534276985102",
+    "tieuDe": "Cardigan kem mặc thế nào cho đẹp",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan kem; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang chung cư có đèn vàng, tông tối ấm, tường sơn kem cũ, cửa gỗ nâu",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-4.0s): áo khoác dạ dài + quần ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (4.0-8.0s): áo khoác nâu + chân váy nâu ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (8.0-12.0s): trench be + jeans; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (12.0-16.0s): bomber + quần be; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (16.0-20.0s): váy đen ngắn + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (20.0-24.0s): chân váy caro ngắn + loafer; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 cardigan kem, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-25-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.facebook.com/reel/1852338929144019",
+    "tieuDe": "Phối đồ cùng chân váy dài caro nhún eo",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy dài caro/nhún eo xám; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): gile nâu + áo trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): cardigan hồng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): áo xanh mint; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): cardigan đỏ; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): áo kiểu trắng + dép quai; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): cardigan vàng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy dài nhún eo màu be, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-25-2",
+   "stt": 48,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.facebook.com/reel/1852338929144019",
+    "tieuDe": "Phối đồ cùng chân váy dài caro nhún eo",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy dài caro/nhún eo xám; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): mũ nồi + áo len kem + bốt thấp; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): cardigan hồng + tất dày; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): áo xanh mint + loafer; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): len vàng + bốt thấp; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): cardigan đỏ + tất; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): áo trắng + túi đeo chéo; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 chân váy dài caro nhún eo xám, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-19-1",
+   "stt": 49,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.facebook.com/reel/1751660296319340",
+    "tieuDe": "Những outfit đơn giản mà vẫn có gu",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Outfit đơn giản (mỗi look một bộ); 7 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt); bối cảnh: Phòng ngủ chung cư ở thật: giường trải chăn xám hơi nhăn, giá treo quần áo, bàn gỗ nhỏ có cốc và vài cuốn sách, một chậu cây, rèm cửa sổ mỏng bên phải, sàn gỗ cũ, hơi bừa tự nhiên",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): hoodie navy trơn + jogger xám + sneaker; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): áo thun trắng trơn + chân váy tennis ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): áo len xanh mint trơn + quần ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): cardigan cam + quần jogger be; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): áo polo trắng + quần short; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): hoodie be + legging đen + giày trắng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 7 (19.8-23.1s): áo gió xanh + quần cargo; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '7 outfit đơn giản mà có gu'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 23,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-19-2",
+   "stt": 50,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.facebook.com/reel/1751660296319340",
+    "tieuDe": "Những outfit đơn giản mà vẫn có gu",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Outfit đơn giản (mỗi look một bộ); 7 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Hành lang nhà ở có cửa sổ lớn, ánh sáng chiều xiên, vài đôi giày để cạnh cửa, kệ gỗ nhỏ có chìa khóa và chậu cây",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): áo len nâu trơn + chân váy ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.6s): len xanh mint + chân váy xếp ly ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.6-9.9s): hoodie navy trơn + váy xếp ly + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (9.9-13.2s): áo len đỏ + quần kaki; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.2-16.5s): cardigan cam + chân váy trắng ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.5-19.8s): áo len xanh trơn + short jean; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 7 (19.8-23.1s): len xanh lá + quần trắng; chính diện rồi quay nghiêng, kết video"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '7 outfit tông trung tính đơn giản'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI' (đặt dưới tiêu đề, trong vùng an toàn Reels)",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 23,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  }
+ ]
+}
