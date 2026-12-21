@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-21T16:58:44+07:00",
+ "capNhat": "2026-12-21T17:10:00+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -303,7 +303,7 @@
    "thoiLuongGiay": 7,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-03",
    "gioDang": "19:30",
    "linkBaiDang": ""
