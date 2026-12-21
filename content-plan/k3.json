@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-21T22:32:26+07:00",
+ "capNhat": "2026-12-21T23:13:00+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -320,21 +320,21 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một xà đơn gắn giữa hai thân cây",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short trắng",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short dài đến gối màu xanh navy, cạp cao",
    "boiCanhMoi": "Sân calisthenics ven biển buổi sáng thay cho rừng",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): MỞ ĐẦU cận cảnh thân người trên xà, mặt gồng, nhìn camera",
     "Cảnh 2 (3-6s): treo hai tay trên xà đơn ven biển, nhìn từ phía trước",
     "Cảnh 3 (6-10s): đu người, lộn ngược qua xà. Góc máy thấp hơn bản 1.",
     "Bối cảnh mới: sân tập xà đơn ven biển, nắng sớm; giữ nguyên động tác đu và lộn người",
-    "Chi tiết nhỏ đổi: xà đơn sơn xanh. Trang phục: quần short trắng."
+    "Chi tiết nhỏ đổi: xà đơn sơn xanh. Trang phục: quần short dài đến gối màu xanh navy."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 10,
+   "thoiLuongGiay": 8,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-05",
    "gioDang": "19:30",
    "linkBaiDang": ""
