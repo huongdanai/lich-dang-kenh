@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-21T15:35:32+07:00",
+ "capNhat": "2026-12-21T15:40:31+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -2083,6 +2083,20 @@
    "video": "",
    "trangThai": "Trống",
    "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-21",
+   "gio": "15:40",
+   "gioYT": "",
+   "kenhId": "K7",
+   "kenh": "Lyra Voss",
+   "nenTang": "Instagram",
+   "video": "Mẫu A13",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DhND6oXBDhN",
    "views": null,
    "likes": null,
    "comments": null
