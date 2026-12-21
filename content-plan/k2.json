@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-21T22:05:08+07:00",
+ "capNhat": "2026-12-21T22:06:21+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -499,9 +499,9 @@
    "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-24",
+   "gioDang": "16:30",
    "linkBaiDang": ""
   },
   {
