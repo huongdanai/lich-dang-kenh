@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-21T16:24:44+07:00",
+ "capNhat": "2026-12-21T16:45:00+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -15,13 +15,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, áo đen cổ mở, ngồi sát bàn gỗ ăn mì",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo len cổ lọ xám than ôm, quần jean đen",
+   "boiCanhMoi": "Quán ramen kiểu Nhật, quầy gỗ, đèn lồng đỏ",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt, hút sợi mì dài từ đũa, mặt gồng",
     "Cảnh 2 (3-7s): đặt đũa xuống, nhai, mặt nhăn vì cay, mắt trừng",
     "Cảnh 3 (7-9s): cúi xuống tô, chuẩn bị gắp tiếp",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: bát đen thay bát trắng, khách phía sau mặc áo khác màu."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quán ramen kiểu Nhật, quầy gỗ, đèn lồng đỏ); trang phục mới (áo len cổ lọ xám than ôm, quần jean đen); 1 chi tiết nhỏ (bát đen thay bát trắng)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -45,13 +45,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ dài, sơ mi đen bó cổ mở, quần cargo đen",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo bomber xanh rêu khoác ngoài áo thun trắng ôm, quần tây đen, giày da",
+   "boiCanhMoi": "Phố Paris ban ngày nắng nhẹ, tường đá sáng",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nhân vật đã đi giữa phố lát đá, tiến về camera, nhìn thẳng ống kính",
     "Cảnh 2 (2-7s): đi chậm về camera, người đi ngang qua lại giữa bàn ghế ngoài trời",
     "Cảnh 3 (7-11s): tiến sát camera, chỉnh cổ áo, nhìn thẳng ống kính tự tin",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: xe màu trắng thay vì xe đen."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Phố Paris ban ngày nắng nhẹ, tường đá sáng); trang phục mới (áo bomber xanh rêu khoác ngoài áo thun trắng ôm, quần tây đen, giày da); 1 chi tiết nhỏ (xe màu trắng thay xe đen)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -75,14 +75,14 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một mình trên thảm tập golf",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger màu kem, giày golf trắng",
+   "boiCanhMoi": "Sân golf trên đồi lúc hoàng hôn, nắng vàng thấp",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): nhân vật đã vào tư thế, gậy trên vai",
     "Cảnh 2 (1-5s): vung gậy thật mạnh và khoa trương, gậy bay lên cao",
     "Cảnh 3 (5-8s): hạ gậy, tạo dáng gồng cơ, nhìn camera",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: thảm tập màu đỏ và đèn sân ánh vàng.",
-    "Đã thử Magic 21/12: ra đúng ý chung, nhân vật đúng look; camera và bối cảnh bị làm lại. Lần chạy 2 đang chờ kết quả."
+    "Đã thử Magic 21/12: ra đúng ý chung, nhân vật đúng look; camera và bối cảnh bị làm lại. Lần chạy 2 đang chờ kết quả.",
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Sân golf trên đồi lúc hoàng hôn, nắng vàng thấp); trang phục mới (quần jogger màu kem, giày golf trắng); 1 chi tiết nhỏ (thảm tập màu đỏ)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -106,14 +106,14 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, đứng chính diện camera trong phòng gym sáng",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger xám than",
+   "boiCanhMoi": "Phòng tập công nghiệp tường bê tông xám, cửa sổ lớn",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): dựng thanh sắt dài đứng cạnh người, nhìn camera",
     "Cảnh 2 (3-7s): quấn thanh sắt quanh cánh tay, mặt gồng",
     "Cảnh 3 (7-12s): cúi người, hai tay bẻ cong thanh sắt, cơ gồng lên",
     "Cảnh 4 (12-14s): giơ thanh sắt đã uốn cong lên, nhìn thẳng camera",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: thanh sắt màu đồng thay vì màu xám."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Phòng tập công nghiệp tường bê tông xám, cửa sổ lớn); trang phục mới (quần jogger xám than); 1 chi tiết nhỏ (thanh sắt màu đồng thay màu xám)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -137,13 +137,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một xà đơn gắn giữa hai thân cây",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger xanh rêu",
+   "boiCanhMoi": "Rừng thông mùa thu có sương sớm",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): treo hai tay trên xà đơn, nhìn từ phía trước",
     "Cảnh 2 (3-7s): đu người, lộn ngược qua xà",
     "Cảnh 3 (7-10s): cận cảnh, giữ thân người trên xà, mặt gồng",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: xà đơn sơn đỏ."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Rừng thông mùa thu có sương sớm); trang phục mới (quần jogger xanh rêu); 1 chi tiết nhỏ (xà đơn sơn đỏ)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -167,12 +167,12 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ dài, cởi trần quấn khăn trắng quanh hông, quay lưng camera",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger đen kéo gấu",
+   "boiCanhMoi": "Sân thượng toà nhà nhìn ra thành phố lúc xế chiều",
    "tomTatCanh": [
     "Cảnh 1 (0-7s): ngồi tại máy, kéo cáp xuống sau gáy, lưng nở theo từng nhịp",
     "Cảnh 2 (7-12s): thả cáp, giang tay gồng lưng, kéo tiếp",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: máy cáp màu xanh dương."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Sân thượng toà nhà nhìn ra thành phố lúc xế chiều); trang phục mới (quần jogger đen kéo gấu); 1 chi tiết nhỏ (máy cáp màu xanh dương)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -196,14 +196,14 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen bó cổ mở, quần cargo đen, gym tối tường gạch",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo thun đỏ burgundy ôm, quần cargo xám",
+   "boiCanhMoi": "Nhà kho cải tạo thành phòng tập, tường bê tông, đèn vàng ấm",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): chống tay đảo người, hạ xuống ngồi xổm",
     "Cảnh 2 (3-6s): đu người ngang trên giàn xà rồi tiếp đất",
     "Cảnh 3 (6-9s): treo xà, hít xà lên xuống",
     "Cảnh 4 (9-11s): bước tới sát camera, tạo dáng gồng",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: tường bê tông thay tường gạch."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Nhà kho cải tạo thành phòng tập, tường bê tông, đèn vàng ấm); trang phục mới (áo thun đỏ burgundy ôm, quần cargo xám); 1 chi tiết nhỏ (giàn xà sơn vàng)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -227,13 +227,14 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, áo đen cổ mở, ngồi sát bàn gỗ ăn mì",
-   "nhanVatMoi": "Như bản 1, đổi sang áo sơ mi đen xắn tay",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo sơ mi đen xắn tay, quần jean xanh",
    "boiCanhMoi": "Quán bún bò Huế bình dân thay cho quán mì",
    "tomTatCanh": [
     "Cảnh 1 (0-4s): MỞ ĐẦU cận mặt nhăn vì cay, mắt trừng, mồ hôi, bên tô bún bò đỏ ớt",
     "Cảnh 2 (4-7s): hút sợi bún dài từ đũa, mặt gồng",
     "Cảnh 3 (7-9s): ngẩng lên nhìn camera, gật đầu rồi cúi xuống tô tiếp. Góc máy thấp sát mặt bàn.",
-    "Bối cảnh mới: quán bún bò Huế, bàn nhựa, tô bún đỏ ớt; giữ nhịp ăn, mặt gồng vì cay"
+    "Bối cảnh mới: quán bún bò Huế, bàn nhựa, tô bún đỏ ớt; giữ nhịp ăn, mặt gồng vì cay",
+    "Chi tiết nhỏ đổi: tô bún màu xanh ngọc. Trang phục: áo sơ mi đen xắn tay, quần jean xanh."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -257,14 +258,15 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ dài, sơ mi đen bó cổ mở, quần cargo đen",
-   "nhanVatMoi": "Như bản 1, thêm áo khoác da đen khoác ngoài",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo khoác da đen ngoài áo thun đen ôm, quần tây đen",
    "boiCanhMoi": "Phố đêm có đèn neon sau mưa thay cho phố Ý ban ngày",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): MỞ ĐẦU cận cảnh nhân vật nhìn thẳng ống kính giữa phố đêm neon, chỉnh cổ áo",
     "Cảnh 2 (3-7s): bước ra khỏi xe đen cạnh vỉa hè ướt mưa",
     "Cảnh 3 (7-12s): đi chậm về camera trên phố ướt, người đi ngang qua lại",
     "Cảnh 4 (12-14s): dừng lại, gật đầu nhìn camera. Góc máy thấp hơn bản 1.",
-    "Bối cảnh mới: phố đêm ướt mưa, ánh neon, xe đen đỗ bên đường; giữ nhịp bước xuống xe rồi tiến về camera"
+    "Bối cảnh mới: phố đêm ướt mưa, ánh neon, xe đen đỗ bên đường; giữ nhịp bước xuống xe rồi tiến về camera",
+    "Chi tiết nhỏ đổi: xe màu đỏ thẫm đỗ bên đường. Trang phục: áo khoác da đen ngoài áo thun đen ôm, quần tây đen."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -288,12 +290,13 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một mình trên thảm tập golf",
-   "nhanVatMoi": "Như bản 1, đổi sang áo ba lỗ xám",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short đen thể thao, băng đô trắng",
    "boiCanhMoi": "Sân tập golf ban ngày, nắng sớm thay cho ban đêm",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): MỞ ĐẦU gồng cơ nhìn thẳng camera giữa sân tập nắng sớm",
     "Cảnh 2 (3-7s): vung gậy thật mạnh, gậy bay lên cao. Kết bằng cú vung thay cho cảnh gồng cơ của bản 1; góc máy chếch ngang vai.",
-    "Bối cảnh mới: sân tập golf ngoài trời nắng sớm, cỏ xanh; giữ nguyên nhịp vung gậy"
+    "Bối cảnh mới: sân tập golf ngoài trời nắng sớm, cỏ xanh; giữ nguyên nhịp vung gậy",
+    "Chi tiết nhỏ đổi: bóng golf màu cam. Trang phục: quần short đen thể thao, băng đô trắng."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -317,7 +320,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, đứng chính diện camera trong phòng gym sáng",
-   "nhanVatMoi": "Như bản 1, đổi sang áo ba lỗ đen",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần cargo xanh rêu, găng tập đen",
    "boiCanhMoi": "Xưởng cơ khí cũ thay cho phòng gym",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): MỞ ĐẦU cận cảnh cúi người gồng bẻ thanh sắt, mặt gồng nhìn camera trong xưởng cơ khí",
@@ -325,7 +328,8 @@
     "Cảnh 3 (5-9s): quấn thanh sắt quanh cánh tay, mặt gồng",
     "Cảnh 4 (9-12s): cúi người, hai tay bẻ cong thanh sắt, cơ gồng lên",
     "Cảnh 5 (12-14s): giơ thanh sắt đã uốn cong lên, nhìn thẳng camera. Góc máy chếch nhẹ so với bản 1.",
-    "Bối cảnh mới: xưởng cơ khí cũ, tường gạch, ánh đèn vàng; giữ nguyên động tác quấn và bẻ thanh sắt"
+    "Bối cảnh mới: xưởng cơ khí cũ, tường gạch, ánh đèn vàng; giữ nguyên động tác quấn và bẻ thanh sắt",
+    "Chi tiết nhỏ đổi: thanh sắt màu rỉ đỏ. Trang phục: quần cargo xanh rêu, găng tập đen."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -349,13 +353,14 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, một xà đơn gắn giữa hai thân cây",
-   "nhanVatMoi": "Như bản 1, đổi sang áo ba lỗ xám",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short trắng",
    "boiCanhMoi": "Sân calisthenics ven biển buổi sáng thay cho rừng",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): MỞ ĐẦU cận cảnh thân người trên xà, mặt gồng, nhìn camera",
     "Cảnh 2 (3-6s): treo hai tay trên xà đơn ven biển, nhìn từ phía trước",
     "Cảnh 3 (6-10s): đu người, lộn ngược qua xà. Góc máy thấp hơn bản 1.",
-    "Bối cảnh mới: sân tập xà đơn ven biển, nắng sớm; giữ nguyên động tác đu và lộn người"
+    "Bối cảnh mới: sân tập xà đơn ven biển, nắng sớm; giữ nguyên động tác đu và lộn người",
+    "Chi tiết nhỏ đổi: xà đơn sơn xanh. Trang phục: quần short trắng."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -379,13 +384,14 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ dài, cởi trần quấn khăn trắng quanh hông, quay lưng camera",
-   "nhanVatMoi": "Như bản 1, đổi sang áo ba lỗ đen",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short xanh navy",
    "boiCanhMoi": "Phòng gym ngoài trời ven biển lúc hoàng hôn thay cho công viên",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): MỞ ĐẦU giang tay gồng lưng nhìn ra biển lúc hoàng hôn",
     "Cảnh 2 (3-10s): kéo cáp xuống sau gáy, lưng nở theo từng nhịp",
     "Cảnh 3 (10-12s): thả cáp, quay đầu nhìn camera. Góc máy chếch sau lưng, khác bản 1.",
-    "Bối cảnh mới: khu tập ngoài trời ven biển, ánh hoàng hôn; giữ nguyên nhịp kéo cáp"
+    "Bối cảnh mới: khu tập ngoài trời ven biển, ánh hoàng hôn; giữ nguyên nhịp kéo cáp",
+    "Chi tiết nhỏ đổi: khăn tập màu vàng vắt trên vai. Trang phục: quần short xanh navy."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -409,14 +415,15 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen bó cổ mở, quần cargo đen, gym tối tường gạch",
-   "nhanVatMoi": "Như bản 1, đổi sang áo ba lỗ đen",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo ba lỗ đen ôm, quần jogger xám",
    "boiCanhMoi": "Sân calisthenics ngoài trời ban đêm thay cho phòng gym",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): MỞ ĐẦU bước tới sát camera, tạo dáng gồng giữa sân tập đêm",
     "Cảnh 2 (2-5s): chống tay đảo người, hạ xuống ngồi xổm",
     "Cảnh 3 (5-8s): đu người ngang trên giàn xà rồi tiếp đất",
     "Cảnh 4 (8-11s): treo xà, hít xà lên xuống. Góc máy thấp hơn bản 1.",
-    "Bối cảnh mới: sân tập ngoài trời đêm, đèn pha; giữ nguyên chuỗi động tác"
+    "Bối cảnh mới: sân tập ngoài trời đêm, đèn pha; giữ nguyên chuỗi động tác",
+    "Chi tiết nhỏ đổi: dây giàn xà màu xanh lá. Trang phục: áo ba lỗ đen ôm, quần jogger xám."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -440,13 +447,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, áo đen có họa tiết trắng, quần đen ống rộng, chân trần, quảng trường mặt đá bóng",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), có áo, áo ba lỗ trắng ôm, quần linen màu be rộng, chân trần",
+   "boiCanhMoi": "Quảng trường lát đá trắng kiểu Địa Trung Hải, buổi sáng",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): đứng rồi đá chân lên, hạ người xuống",
     "Cảnh 2 (3-7s): chống hai tay xuống nền đá, đổi chân",
     "Cảnh 3 (7-15s): nâng một tay lên, giữ thăng bằng chống một tay, tay kia giơ thẳng lên trời",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: áo trơn màu xám than thay áo họa tiết."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quảng trường lát đá trắng kiểu Địa Trung Hải, buổi sáng); trang phục mới (áo ba lỗ trắng ôm, quần linen màu be rộng, chân trần); 1 chi tiết nhỏ (vòng tay đỏ ở cổ tay)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -470,13 +477,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần đeo dây chéo, quần cargo đen, cầm tách cà phê; cô gái mũ và áo khoác hồng đứng bên",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần tây đen, dây đeo chéo bằng da nâu. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
+   "boiCanhMoi": "Quán cà phê sân vườn nhiều cây xanh, buổi chiều",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): nhân vật cầm tách cà phê, cô áo hồng bên cạnh giơ tay",
     "Cảnh 2 (1-4s): cô vỗ vai nhân vật, nhân vật quay lại",
     "Cảnh 3 (4-7s): hai người đứng sát nhau, nhân vật nhìn xuống cười",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: tách cà phê thay bằng ly trà sữa."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quán cà phê sân vườn nhiều cây xanh, buổi chiều); trang phục mới (quần tây đen, dây đeo chéo bằng da nâu); 1 chi tiết nhỏ (ly trà sữa thay tách cà phê)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -500,13 +507,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, sàn gym trắng, chai nước cạnh bên",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần jogger xám, chân trần",
+   "boiCanhMoi": "Phòng tập kiểu boxing, sàn gỗ nhạt, tường gạch trắng",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): quỳ ôm bó gậy bóng chày trước ngực",
     "Cảnh 2 (3-8s): nằm nghiêng xuống sàn, ép bó gậy dưới thân người",
     "Cảnh 3 (8-14s): gồng ép gãy gậy, chai nước lăn đổ, người phụ nữ đứng xem phía sau",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: gậy gỗ nhạt màu thay gậy sẫm."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Phòng tập kiểu boxing, sàn gỗ nhạt, tường gạch trắng); trang phục mới (quần jogger xám, chân trần); 1 chi tiết nhỏ (gậy gỗ nhạt màu thay gậy sẫm)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -530,13 +537,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, đứng bên chị gái váy kem lướt điện thoại trên phố ven biển lúc hoàng hôn",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần linen trắng xắn gấu, chân trần. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
+   "boiCanhMoi": "Phố cổ Hội An chiều tối, đèn lồng",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): chị váy kem đang lướt điện thoại bên nhân vật",
     "Cảnh 2 (1-5s): chị ngẩng lên thấy nhân vật, giật mình",
     "Cảnh 3 (5-7s): chị vẫy tay, nhân vật quay xuống cười",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: áo chị gái màu xanh nhạt thay màu kem."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Phố cổ Hội An chiều tối, đèn lồng); trang phục mới (quần linen trắng xắn gấu, chân trần); 1 chi tiết nhỏ (áo chị gái màu xanh nhạt thay màu kem)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -560,13 +567,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ dài cởi trần, quần cargo đen, quay lưng camera",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun đen ôm, quần cargo đen, bốt",
-   "boiCanhMoi": "",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần short đen sọc trắng",
+   "boiCanhMoi": "Phòng tập tối có đèn LED xanh dương, tường kính",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): giơ hai tay lên, hạ xuống, quay lưng",
     "Cảnh 2 (3-10s): lần lượt các tư thế khoe cơ lưng, xoè lưng, giang tay",
     "Cảnh 3 (10-15s): gồng hai tay, quay nửa người, kết thúc với tư thế gồng tay",
-    "Đổi thêm 1 chi tiết so với mẫu để không làm lại 1:1: tường phòng gym màu xanh đậm."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Phòng tập tối có đèn LED xanh dương, tường kính); trang phục mới (quần short đen sọc trắng); 1 chi tiết nhỏ (găng tập màu trắng)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
