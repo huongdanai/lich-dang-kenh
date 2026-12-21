@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-21T16:21:00+07:00",
+ "capNhat": "2026-12-21T16:28:00+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -15,7 +15,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính váy lụa xanh ngọc dài qua gối, tay ngắn, cổ kín (khác màu mẫu gốc); nam chính áo sơ mi trắng, quần tây, vai bạn trai làm 'trợ lý' buổi chụp",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính váy lụa xanh ngọc dài qua gối, tay ngắn, cổ kín (khác màu mẫu gốc); nam chính áo sơ mi trắng nhăn xắn tay, dây đeo quần, nơ lệch, luộm thuộm có chủ ý, vai bạn trai làm 'trợ lý' buổi chụp (giữ tương phản hài với nữ sang trọng)",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi tạo dáng, nam ngồi sàn ôm chậu cánh hồng; giây 1 nam hất cánh hồng lên người nữ (hook)",
@@ -28,12 +28,12 @@
     "Nữ: Anh ơi, nhiều quá rồi!",
     "Nam: Anh xin nghỉ việc luôn."
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-26",
+   "ngayDuKien": "2026-12-25",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -49,26 +49,26 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len đỏ cổ tròn kín đáo, chân váy dài; nam chính áo sơ mi trắng, áo vest nhẹ, vai bạn trai",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len đỏ cổ tròn kín đáo, chân váy dài; nam chính áo sơ mi trắng, áo vest nhẹ, vai bạn trai",
    "boiCanhMoi": "Phòng khách đêm giao thừa dương lịch: bóng bay vàng bạc, dây đèn, đồng hồ đếm ngược trên tường, thay cho phòng cổ trần vẽ tranh",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi ghế tạo dáng, nam ngồi sàn ôm khay giấy kim tuyết; giây 1 nam hất kim tuyết lên người nữ (hook)",
     "Cảnh 2 (2-6s): nữ chỉnh tóc, kim tuyết rơi phủ sàn",
     "Cảnh 3 (6-11s): nam hất lần hai, nữ giơ tay cười",
-    "Cảnh 4 (11-15s): nam nằm vật ra sàn, nữ cười. Chữ chèn khi dựng: 'Chào 2027'"
+    "Cảnh 4 (11-15s): nam nằm vật ra sàn, nữ cười. Chữ chèn khi dựng: 'Sắp sang 2027'"
    ],
    "thoaiVi": [
-    "Nam: Chào năm mới 2027!",
+    "Nam: Sắp sang 2027 rồi, ném thôi!",
     "Nữ: Ném nhẹ thôi, em còn phải dọn nữa!",
     "Nam: Hết giấy rồi... mệt quá."
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "12:30",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -83,7 +83,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính áo vest xám ngồi ghế tạo dáng; nữ chính áo len kem cổ cao kín ngồi sàn ném cánh hoa, vai bạn gái làm 'trợ lý'",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Đảo vai: nam chính áo vest xám ngồi ghế tạo dáng; nữ chính áo len kem cổ cao kín ngồi sàn ném cánh hoa, vai bạn gái làm 'trợ lý'",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nam ngồi ghế tạo dáng nghiêm túc, nữ ngồi sàn ôm chậu cánh hồng; giây 1 nữ hất cánh hồng lên người nam (hook)",
@@ -96,12 +96,12 @@
     "Nam: Em ném nhẹ thôi, anh còn phải chụp ảnh.",
     "Nữ: Hahaha, em không ném nổi nữa!"
    ],
-   "nhac": "Nhạc gốc của mẫu #1 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-29",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -117,7 +117,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo khoác nâu xám chạy giang tay trên cánh đồng tuyết rồi nằm xuống, cận mặt cười",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo khoác gió mỏng màu be, quần dài, khăn quàng nhẹ, tóc buông layer bay trong gió",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác gió mỏng màu be, quần dài, khăn quàng nhẹ, tóc buông layer bay trong gió",
    "boiCanhMoi": "Bãi biển cát vắng, trời nhiều mây dịu, thay cho cánh đồng tuyết",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): ngay giây 0 nữ chạy giang tay như máy bay trên bãi cát, quay từ phía sau. Chữ hook chèn khi dựng: 'POV: lần đầu thấy biển'",
@@ -127,12 +127,12 @@
    "thoaiVi": [
     "Nữ (thì thầm, cười): Lần đầu em thấy biển đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #2 (có lời tiếng Anh 'This must be love'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #2 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-23",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -148,7 +148,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái nằm nghiêng trên tuyết, nhìn lên rồi nhìn camera, kéo cổ áo che miệng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính: áo khoác dạ nâu có cổ, găng tay đen",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính: áo khoác dạ nâu có cổ, găng tay đen",
    "boiCanhMoi": "Đồi cỏ Đà Lạt buổi sáng sương, camera đặt sát mặt đất",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nữ nằm nghiêng trên cỏ ướt sương, nhìn lên trời. Chữ hook chèn khi dựng: 'Đang chờ gió mùa về...'",
@@ -158,13 +158,13 @@
    "thoaiVi": [
     "Nữ (thì thầm): Chờ gió mùa về thôi mà."
    ],
-   "nhac": "Nhạc gốc của mẫu #3 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #3 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-23",
-   "gioDang": "09:30",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -179,7 +179,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo cardigan be, quần ống rộng nâu, tóc buông layer, leo thang duyên dáng; nam chính hoodie xám trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang gấp",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo cardigan be, quần ống rộng nâu, tóc buông layer, leo thang duyên dáng; nam chính hoodie xám trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang gấp",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ leo và tựa trên thang rút giữa sảnh bóng loáng, động tác nhẹ nhàng",
@@ -188,13 +188,13 @@
    "thoaiVi": [
     "Nam (cười): Ủa, cái thang này tự gấp lại hả?"
    ],
-   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-31",
-   "gioDang": "15:30",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -209,7 +209,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác be, quần jean, kéo vali màu kem nhẹ nhàng, tóc buông; nam chính áo sơ mi xanh trơn, quần kaki, đẩy vali kẹt bánh",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo khoác be, quần jean, kéo vali màu kem nhẹ nhàng, tóc buông; nam chính áo sơ mi xanh trơn, quần kaki, đẩy vali kẹt bánh",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-6s): chữ 'NGƯỜI KHÁC:' (chèn khi dựng), nữ kéo vali lướt nhẹ qua sảnh sân bay, tóc bay",
@@ -218,7 +218,7 @@
    "thoaiVi": [
     "Nam: Vali ơi, đi với anh đi mà!"
    ],
-   "nhac": "Nhạc gốc của mẫu #4 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -239,7 +239,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo lông xám đứng giữa đồi tuyết, vỗ tay thì tuyết nổ tung sau lưng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo len trắng, chân váy dài kín đáo, tóc buông layer",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo len trắng, chân váy dài kín đáo, tóc buông layer",
    "boiCanhMoi": "Đồi hoa dã quỳ vàng Đà Lạt nắng sớm, thay cho đồi tuyết",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nữ đứng giữa đồi dã quỳ, giang hai tay cười rồi vỗ tay",
@@ -249,12 +249,12 @@
    "thoaiVi": [
     "Nữ: Thực ra... em là phù thủy đó nha."
    ],
-   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #5 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-27",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -270,7 +270,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo lông xám đứng giữa đồi tuyết, vỗ tay thì tuyết nổ tung sau lưng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo khoác dạ be, khăn len, quần dài",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác dạ be, khăn len, quần dài",
    "boiCanhMoi": "Phố cổ Hà Nội mùa đông, hàng cây lá bàng đỏ, thay cho đồi tuyết",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nữ đứng giữa phố, giang tay rồi vỗ tay",
@@ -280,13 +280,13 @@
    "thoaiVi": [
     "Nữ: Thực ra em là phù thủy mùa đông đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #5 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #5 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-23",
-   "gioDang": "12:30",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -301,7 +301,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác trench kem, quần ống rộng, khăn lụa trơn, túi nâu trơn (không logo), tóc buông layer bay trong gió; nam chính áo sơ mi trơn ngồi ghế cabin",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo khoác trench kem, quần ống rộng, khăn lụa trơn, túi nâu trơn (không logo), tóc buông layer bay trong gió; nam chính áo sơ mi trơn ngồi ghế cabin",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cận mặt nữ hét, tóc bay trong gió",
@@ -313,13 +313,13 @@
     "Nữ: Á á á!... Chụp đẹp giùm em nha!",
     "Nam (bình thản): Em nghiêng người chút nữa, đẹp hơn."
    ],
-   "nhac": "Nhạc gốc của mẫu #6 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "12:30",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -334,7 +334,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len be ngồi làm việc trước máy tính; nam chính áo thun trơn vui đùa phía sau",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len be ngồi làm việc trước máy tính; nam chính áo thun trơn vui đùa phía sau",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): cú quay rộng cố định, nữ ngồi gõ máy tính quay lưng ra; giây 1-2 nam đã tung đợt quần áo đầu tiên lên trời (hook)",
@@ -347,12 +347,12 @@
     "Nam: Dọn tủ cho em thôi mà!",
     "Nữ (nhìn đống đồ): Trời ơi, em vừa gấp xong mà..."
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-27",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -368,7 +368,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính áo len nâu ngồi làm việc; nữ chính áo thun, quần dài tung gối, thú nhồi bông, áo",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Đảo vai: nam chính áo len nâu ngồi làm việc; nữ chính áo thun, quần dài tung gối, thú nhồi bông, áo",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nam ngồi làm việc quay lưng ra; giây 1-2 nữ đã tung gối và thú nhồi bông lên trời (hook)",
@@ -381,12 +381,12 @@
     "Nữ: Em đang... tập ném thôi!",
     "Nam: Rồi ai dọn đây?"
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -402,7 +402,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nam chính (nhân vật nam cố định, chờ Sếp duyệt mặt). Nam chính áo len trơn ngồi làm việc một mình; đồ đạc tự bay như có phép",
+   "nhanVatMoi": "Nam chính (nhân vật nam cố định, đang chọn mặt). Nam chính áo len trơn ngồi làm việc một mình; đồ đạc tự bay như có phép",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nam ngồi làm việc; giây 1-2 một chồng quần áo và gối tự bay lên quanh người (hook)",
@@ -412,13 +412,13 @@
    "thoaiVi": [
     "Nam (thở dài): Đồ đạc nhà này có chân hay sao vậy..."
    ],
-   "nhac": "Nhạc gốc của mẫu #7 (xu hướng 'Boom Clap'), tách từ video mẫu rồi cắt theo nhịp và độ dài, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "12:30",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -433,11 +433,11 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái mái bằng xịt tóc dựng thành chóp, quấn dây thông, đèn, châu, ngôi sao thành cây thông trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo len đỏ cổ tròn, chân váy dài; giữ khuôn mặt và tóc layer nhận diện rõ ở đầu và cuối video",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo len đỏ cổ tròn, chân váy dài; giữ khuôn mặt và tóc layer nhận diện rõ ở đầu và cuối video",
    "boiCanhMoi": "Phòng khách ấm có cây thông Noel nhỏ phía sau, tường be",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ nhìn camera, tóc buông layer đúng nhận diện, cầm lon xịt tóc (lon trơn, không chữ)",
-    "Cảnh 2 (3-5s): xịt lên búi tóc, tóc dựng thành chóp nhọn",
+    "Cảnh 2 (3-5s): xịt lên tóc buông, vuốt dựng thành chóp trên đỉnh đầu (ngoại lệ biến hình tóc, khung đầu và cuối thấy rõ mặt)",
     "Cảnh 3 (6-9s): quấn dây lá thông, thêm dây đèn nhấp nháy",
     "Cảnh 4 (10-12s): gắn quả châu đỏ vàng, nơ, ngôi sao trên đỉnh",
     "Cảnh 5 (13-15s): cắt nhanh các cú cận cây thông trên đầu, nữ cười nháy mắt. Làm 4 bước đạo cụ thay cho 6 bước của mẫu"
@@ -445,7 +445,7 @@
    "thoaiVi": [
     "Nữ: Giáng Sinh năm nay, em làm cây thông luôn nè!"
    ],
-   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #8 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -466,25 +466,25 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái mái bằng xịt tóc dựng thành chóp, quấn dây thông, đèn, châu, ngôi sao thành cây thông trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo len bạc kín đáo, chân váy dài; giữ khuôn mặt và tóc layer nhận diện rõ ở đầu và cuối video",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo len bạc kín đáo, chân váy dài; giữ khuôn mặt và tóc layer nhận diện rõ ở đầu và cuối video",
    "boiCanhMoi": "Phòng khách trang trí đón năm mới: bóng bay vàng bạc, đồng hồ đếm ngược, thay cho phòng Noel",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ nhìn camera, tóc buông layer đúng nhận diện, cầm lon xịt tóc (lon trơn, không chữ)",
-    "Cảnh 2 (3-5s): xịt lên búi tóc, tóc dựng thành chóp nhọn",
+    "Cảnh 2 (3-5s): xịt lên tóc buông, vuốt dựng thành chóp trên đỉnh đầu (ngoại lệ biến hình tóc, khung đầu và cuối thấy rõ mặt)",
     "Cảnh 3 (6-9s): quấn dải kim tuyết bạc vàng, thêm dây đèn nhấp nháy",
     "Cảnh 4 (10-12s): gắn pháo giấy, quả châu bạc, ngôi sao vàng trên đỉnh (số 2027 chèn khi dựng)",
     "Cảnh 5 (13-15s): cắt nhanh các cú cận cây trên đầu, nữ cười nháy mắt"
    ],
    "thoaiVi": [
-    "Nữ: Chào 2027, em làm cây thông năm mới luôn nè!"
+    "Nữ: Đón năm mới 2027, em làm cây thông năm mới luôn nè!"
    ],
-   "nhac": "Nhạc gốc của mẫu #8 ('Santa Claus Is Coming to Town'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #8 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "15:30",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -499,7 +499,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len kem trơn, quần short nâu, tóc buông layer (không sọc); nam chính cao, áo len đen cổ tròn, cầm hộp bánh giơ cao",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len kem trơn, quần dài nâu, tóc buông layer; nam chính cao, áo len đen cổ tròn, cầm hộp bánh giơ cao",
    "boiCanhMoi": "Căn hộ Sài Gòn sáng, sofa be, rèm voan, sàn gỗ",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nam giơ hộp bánh lên cao quá tầm, nữ nhảy lên chạm không tới, cười",
@@ -513,7 +513,7 @@
     "Nữ: Hứ... anh ác ghê.",
     "Nam: Thôi, lại đây anh ôm."
    ],
-   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -534,7 +534,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
    "boiCanhMoi": "Tiệm sách có kệ gỗ cao, ánh sáng ấm",
    "tomTatCanh": [
     "Cảnh 1 (0-4s): nam với cuốn sách trên kệ cao, nữ nhảy lên không với tới",
@@ -546,7 +546,7 @@
     "Nam: Đây, của em đây.",
     "Nữ: Cảm ơn anh... mà anh cao thật."
    ],
-   "nhac": "Nhạc gốc của mẫu #9 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -567,7 +567,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác dạ xám dài, quần jean, khăn len, tóc buông layer; nam chính áo bomber xanh navy trơn (không chữ), quần jean ống rộng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo khoác dạ xám dài, quần jean, khăn len, tóc buông layer; nam chính áo bomber xanh navy trơn (không chữ), quần jean ống rộng",
    "boiCanhMoi": "Phố đi bộ Nguyễn Huệ ban đêm, đèn cam, đài phun nước phía sau, camera đặt cố định",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nữ kéo cổ khăn che miệng cười, nam đứng sau; nam xoay nữ ra",
@@ -579,7 +579,7 @@
     "Nữ: Anh nhảy với em đi mà!",
     "Nam: Thôi được, nhảy thì nhảy!"
    ],
-   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -600,7 +600,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo phao ngắn xanh rêu, quần jean, tóc buông layer; nam chính hoodie xám trơn (không chữ), quần jean",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo phao ngắn xanh rêu, quần jean, tóc buông layer; nam chính hoodie xám trơn (không chữ), quần jean",
    "boiCanhMoi": "Bãi đỗ xe tầng hầm trung tâm thương mại, đèn huỳnh quang dịu, có cột bê tông",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): nữ nhảy theo nhịp giữa bãi xe, nam nấp sau cột ngó ra",
@@ -612,7 +612,7 @@
     "Nam (nấp sau cột): Có ai thấy anh không?",
     "Nữ: Ra đây nhảy với em nào!"
    ],
-   "nhac": "Nhạc gốc của mẫu #10 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -633,19 +633,19 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo blazer xám than, sơ mi trắng, váy dài be, giày cao gót thấp, túi tote nâu trơn, tóc buông layer",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác dạ be, sơ mi trắng, váy dài xanh navy, giày cao gót thấp, túi tote nâu trơn, tóc buông layer",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): chữ 'POV: Lần đầu đi nhà hàng sang' (chèn khi dựng), nữ đặt túi lên bàn đá",
     "Cảnh 2 (3-9s): nữ xòe hai tay dưới các giọt treo, vẫy, thử nhiều vị trí",
     "Cảnh 3 (10-12s): nữ cầm một giọt treo bóp, xoay thử",
-    "Cảnh 4 (13-15s): nữ đứng thẳng nhìn quanh, xách túi quay đi, vẫn chưa rửa được tay"
+    "Cảnh 4 (13-15s): nữ đứng thẳng nhìn quanh định đi tìm nhân viên, vòi bật ra nước đúng lúc, nữ giật mình rồi cười"
    ],
    "thoaiVi": [
     "Nữ (thì thầm): Cái vòi này... bật kiểu gì vậy trời?",
-    "Nữ: Hay là mình không rửa tay nhỉ."
+    "Nữ: Hay là mình hỏi nhân viên nhỉ."
    ],
-   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -666,7 +666,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
-   "nhanVatMoi": "Nam chính (nhân vật nam cố định, chờ Sếp duyệt mặt). Nam chính áo sơ mi trơn, quần tây, cầm thẻ phòng",
+   "nhanVatMoi": "Nam chính (nhân vật nam cố định, đang chọn mặt). Nam chính áo sơ mi trơn, quần tây, cầm thẻ phòng",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vào khách sạn 5 sao' (chèn khi dựng), nam bước vào thang máy",
@@ -678,7 +678,7 @@
     "Nam (lẩm bẩm): Sao bấm mãi không lên tầng vậy ta?",
     "Nam: À... phải quẹt thẻ hả?"
    ],
-   "nhac": "Nhạc gốc của mẫu #11 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -699,7 +699,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len xanh lá nhạt cổ tròn, tóc buông layer giữ nguyên nhận diện; nam chính áo len nâu trơn (không in hình)",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len xanh lá nhạt cổ tròn, tóc buông layer giữ nguyên nhận diện; nam chính áo len nâu trơn (không in hình)",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nữ mở to mắt, cầm bút kẻ mày; nam đứng sau nhìn chằm chằm",
@@ -711,7 +711,7 @@
     "Nữ: Anh thấy em hợp để ria mép không?",
     "Nam (đơ mặt): ...Anh thấy em nên đi ngủ."
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -732,7 +732,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Đảo vai: nam chính (áo len nâu trơn) cầm kẹp uốn mi thử lên mặt; nữ chính (áo thun trắng, tóc buông layer) đứng sau cười nghiêng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Đảo vai: nam chính (áo len nâu trơn) cầm kẹp uốn mi thử lên mặt; nữ chính (áo thun trắng, tóc buông layer) đứng sau cười nghiêng",
    "boiCanhMoi": "",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cận mặt nam mở to mắt, cầm kẹp uốn mi; nữ đứng sau nhìn",
@@ -744,7 +744,7 @@
     "Nam: Cái này kẹp lông mi hay kẹp gì vậy em?",
     "Nữ (cười): Anh kẹp ngược rồi kìa!"
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -765,24 +765,24 @@
    "bienThe": 3,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo thun kem, tóc buông layer; nam chính áo thun xám trơn; cả hai đứng trước bồn rửa mặt",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo thun kem, tóc buông layer; nam chính áo thun xám trơn; cả hai đứng trước bồn rửa mặt",
    "boiCanhMoi": "Bồn rửa mặt buổi sáng, ánh sáng cửa sổ dịu",
    "tomTatCanh": [
-    "Cảnh 1 (0-4s): hai người đứng cạnh nhau trước gương, nữ cầm bàn chải",
-    "Cảnh 2 (5-9s): nữ lấy nhầm tuýp kem dưỡng tay, bóp kem trắng lên bàn chải",
+    "Cảnh 1 (0-3s): giây 1 nữ bóp kem trắng lên bàn chải, nam đứng cạnh nhìn. Chữ hook chèn khi dựng: 'Đánh răng nhưng...'",
+    "Cảnh 2 (4-9s): nữ nhìn tuýp kem, thấy lạ, ngửi thử",
     "Cảnh 3 (10-15s): cả hai nhìn bàn chải rồi nhìn nhau, nam nhăn mặt, nữ che miệng cười. Không quay cảnh đưa vào miệng"
    ],
    "thoaiVi": [
     "Nữ: Ủa, sao tuýp này mịn lạ vậy?",
     "Nam: Em... lấy nhầm kem dưỡng tay rồi."
    ],
-   "nhac": "Nhạc gốc của mẫu #12 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-31",
-   "gioDang": "09:30",
+   "gioDang": "12:30",
    "linkBaiDang": ""
   },
   {
@@ -797,24 +797,24 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo khoác dạ xám đậm, váy len be dài qua gối, bốt nâu, găng da nâu, tóc buông layer; nam chính áo khoác dạ đen dài, khăn quàng xám",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo khoác dạ xám đậm, váy len be dài qua gối, bốt nâu, găng da nâu, tóc buông layer; nam chính áo khoác dạ đen dài, khăn quàng xám",
    "boiCanhMoi": "Đồi thông Đà Lạt sương mù ban đêm, đèn vàng từ nhà gỗ xa",
    "tomTatCanh": [
-    "Cảnh 1 (0-3s): hai người gặp nhau, nắm tay",
+    "Cảnh 1 (0-3s): giây 1 nam chìa tay mời nhảy giữa đồi thông sương mù, nữ cười nắm tay (hook)",
     "Cảnh 2 (3-7s): khiêu vũ xoay vòng chậm, nam ôm eo",
     "Cảnh 3 (7-10s): nữ xoay một vòng dưới tay nam, hai người tách ra rồi cầm tay lại",
     "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào. Bỏ cảnh nâng bổng"
    ],
    "thoaiVi": [
-    "Nam: Cho anh một điệu nhé?",
+    "Nam (giây 1): Cho anh một điệu nhé?",
     "Nữ (cười): Nhưng em nhảy dở lắm đó."
    ],
-   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #13 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-25",
+   "ngayDuKien": "2026-12-26",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -830,24 +830,24 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi khiêu vũ lãng mạn trên mặt hồ tuyết dưới cực quang",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (chờ Sếp duyệt mặt). Nữ chính áo len xanh rêu, váy dài, bốt, tóc buông layer; nam chính áo khoác bomber nâu, khăn quàng",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo len xanh rêu, váy dài, bốt, tóc buông layer; nam chính áo khoác bomber nâu, khăn quàng",
    "boiCanhMoi": "Sa Pa đêm đầy sao trên ruộng bậc thang, có đèn lồng nhỏ",
    "tomTatCanh": [
-    "Cảnh 1 (0-3s): hai người gặp nhau giữa ruộng bậc thang, nắm tay",
+    "Cảnh 1 (0-3s): giây 1 nam chìa tay mời nhảy giữa ruộng bậc thang đêm sao, nữ cười nắm tay (hook)",
     "Cảnh 2 (3-7s): khiêu vũ xoay chậm giữa các đèn lồng",
     "Cảnh 3 (7-10s): nữ xoay dưới tay nam, tách ra rồi cầm tay lại",
     "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào"
    ],
    "thoaiVi": [
-    "Nữ: Ở đây đẹp như trong phim vậy.",
-    "Nam: Còn em thì đẹp hơn."
+    "Nam (giây 1): Ở đây đẹp lắm, nhảy với anh một điệu nhé?",
+    "Nữ (cười): Đẹp như trong phim vậy."
    ],
-   "nhac": "Nhạc gốc của mẫu #13 (nhạc có lời tiếng Anh), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #13 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2027-01-03",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -863,7 +863,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo trench cầm ô đi qua phố Paris, các sự cố nhỏ xảy ra quanh cô mà cô không hay biết",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo mưa đục màu vàng nhạt kín đáo, cầm ô, tóc buông layer ló ra dưới mũ áo mưa",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác chống nước màu vàng nhạt dài kín đáo, không mũ, cầm ô, tóc buông layer hơi ướt mưa",
    "boiCanhMoi": "Sài Gòn chiều mưa giữa xe máy; năm sự cố nhỏ thay cho tám đoạn ở Paris",
    "tomTatCanh": [
     "Cảnh 1 (0-5s): nữ đi dưới ô, người đi đường mải nhìn điện thoại suýt bước xuống hố nước",
@@ -875,7 +875,7 @@
    "thoaiVi": [
     "Nữ (độc thoại cuối): Hôm nay mình may mắn ghê."
    ],
-   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-5",
    "doPhanGiai": "720p",
@@ -896,7 +896,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo trench cầm ô đi qua phố Paris, các sự cố nhỏ xảy ra quanh cô mà cô không hay biết",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo khoác dài be, cầm ô giấy Hội An (không đội nón), tóc buông layer",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác dài be, cầm ô giấy Hội An (không đội nón), tóc buông layer",
    "boiCanhMoi": "Phố cổ Hội An, đèn lồng, nền vàng nhẹ; bản rút gọn 3 sự cố, ô giấy thay cho ô đen",
    "tomTatCanh": [
     "Cảnh 1 (0-5s): nữ đi dọc phố, người đi đường mải nhìn điện thoại suýt bước xuống cống nhỏ",
@@ -906,7 +906,7 @@
    "thoaiVi": [
     "Nữ (độc thoại): Hôm nay mình may mắn ghê."
    ],
-   "nhac": "Nhạc gốc của mẫu #14 ('Englishman in New York'), tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra",
+   "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
@@ -927,7 +927,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái đồ trượt tuyết hồng đứng trên ván, quay lưng rồi quay ra, tuyết nổ sau lưng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo phao dài màu kem, kính trượt tuyết đeo trên cổ (không che mặt), không đội mũ, tóc buông layer bay trong gió",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo phao dài màu kem, kính trượt tuyết đeo trên cổ (không che mặt), không đội mũ, tóc buông layer bay trong gió",
    "boiCanhMoi": "Đồi phủ tuyết trong nắng (cảnh hư cấu)",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ quay lưng, nhìn qua vai rồi quay mặt ra",
@@ -937,12 +937,12 @@
    "thoaiVi": [
     "Không lời"
    ],
-   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #15 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-29",
+   "ngayDuKien": "2027-01-02",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -958,7 +958,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái đồ trượt tuyết hồng đứng trên ván, quay lưng rồi quay ra, tuyết nổ sau lưng",
-   "nhanVatMoi": "Nữ chính (nhân vật của Sếp): tóc nâu xám layer ngang vai, mái bay, da trắng hồng, má hồng. Nữ chính áo bomber hồng, quần dài, không đeo kính, tóc buông layer bay trong gió",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo bomber xanh olive, quần dài, không đeo kính, tóc buông layer bay trong gió",
    "boiCanhMoi": "Đồi cát Mũi Né nắng chiều, cát bay mù phía sau như bụi tuyết",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ quay lưng, nhìn qua vai rồi quay mặt ra",
@@ -968,13 +968,177 @@
    "thoaiVi": [
     "Không lời"
    ],
-   "nhac": "Nhạc gốc của mẫu #15 (tách từ video mẫu rồi cắt theo độ dài video, trộn với âm thanh do video gen tạo ra); nếu mẫu chỉ có tiếng ồn hoặc tiếng nói thì giữ như vậy; giữ cả âm thanh do video gen tạo ra",
+   "nhac": "Âm thanh gốc của mẫu #15 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-24",
    "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-17-1",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.instagram.com/reel/DfuryOKxMLF/",
+    "tieuDe": "Cặp đôi bịt mắt đấu nhau: gian lận rồi ném gối",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo thun be oversize trơn (không in hình), quần mềm xám; nam chính áo thun nâu trơn, quần nỉ xám rộng, không hình xăm",
+   "boiCanhMoi": "Phòng khách căn hộ Sài Gòn có dây đèn và bóng bay năm mới, thay cho phòng trang trí Noel. Bản rút 15s, đạo cụ nhẹ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): cả hai bịt mắt đứng cạnh nhau, nữ cầm gối bông, nam cầm thau nhựa che trước bụng; giây 1-2 nữ kéo bịt mắt ra, nhìn thẳng camera nháy mắt (hook)",
+    "Cảnh 2 (2-7s): nữ ném gối bông về phía nam, nam dùng thau chặn, nữ nhảy múa cười",
+    "Cảnh 3 (7-11s): nữ ném liên tục, nam cúi xuống úp thau lên đầu che mặt",
+    "Cảnh 4 (11-15s): nam loạng choạng ngã ngồi xuống sàn với thau trên đầu, nữ quay lưng cười rồi quay lại quỳ xuống bên anh"
+   ],
+   "thoaiVi": [
+    "Nữ (thì thầm, nháy mắt): Em tháo bịt mắt rồi nha, anh đừng biết.",
+    "Nam (bịt mắt): Anh nghe thấy hết đó!",
+    "Nữ (cười): Ai bảo anh bịt mắt thật!"
+   ],
+   "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-17-2",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.instagram.com/reel/DfuryOKxMLF/",
+    "tieuDe": "Cặp đôi bịt mắt đấu nhau: gian lận rồi ném gối",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Đảo vai: nam chính (áo thun nâu trơn) gian lận tháo bịt mắt; nữ chính (áo thun be oversize trơn) chặn bằng nắp nồi nhựa đồ chơi và cuối cùng úp nồi nhựa lên đầu nam",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): cả hai bịt mắt; giây 1-2 nam kéo bịt mắt ra, nhìn thẳng camera (hook)",
+    "Cảnh 2 (2-8s): nam ném gối bông, nữ dùng nắp nồi nhựa chặn rồi nhảy cười",
+    "Cảnh 3 (8-12s): nam ném tiếp, nữ cúi né",
+    "Cảnh 4 (12-15s): nữ úp nồi nhựa lên đầu nam, nam ngã ngồi xuống sàn, nữ ôm bụng cười"
+   ],
+   "thoaiVi": [
+    "Nam (thì thầm): Anh tháo bịt mắt nha, em đừng bảo ai.",
+    "Nữ (bịt mắt): Em nghe thấy hết rồi nha!",
+    "Nam: Thôi, anh chịu thua."
+   ],
+   "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-17-3",
+   "stt": 33,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.instagram.com/reel/DfuryOKxMLF/",
+    "tieuDe": "Cặp đôi bịt mắt đấu nhau: gian lận rồi ném gối",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (đang chọn mặt). Nữ chính áo thun be oversize trơn, quần mềm xám; nam chính áo thun nâu trơn, quần nỉ xám rộng",
+   "boiCanhMoi": "Căn hộ Sài Gòn, bản 18s đổi thứ tự trò so với mẫu gốc (úp nồi trước, ném gối sau)",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cả hai bịt mắt đứng cạnh nhau, nam đứng giữa phòng; giây 1-2 nữ kéo bịt mắt ra, rón rén đi ra sau lưng nam, nhìn camera (hook)",
+    "Cảnh 2 (3-8s): nữ úp nồi nhựa lên đầu nam, nam giật mình loạng choạng",
+    "Cảnh 3 (8-14s): nữ nhảy múa, ném gối bông, nam dùng thau nhựa chặn",
+    "Cảnh 4 (14-18s): nam ngã ngồi xuống sàn, thau trên đầu, nữ quay lưng đi cười rồi quay lại quỳ xuống bên anh"
+   ],
+   "thoaiVi": [
+    "Nam (bịt mắt): Em đứng đâu vậy? Anh nghe tiếng em đó.",
+    "Nữ (thì thầm, rón rén): Em đứng ngay sau lưng anh nè.",
+    "Nam (cuối, thau trên đầu): Anh xin hàng, em thắng."
+   ],
+   "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-5",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-18-1",
+   "stt": 34,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.instagram.com/reel/DhDsflzoRMy/",
+    "tieuDe": "Vẽ trái tim lên tuyết rồi nhấc lên",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trượt tuyết trắng quỳ vẽ trái tim lên tuyết, nhấc khối tuyết hình trái tim lên rồi nhìn camera",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác phao trắng kín đáo, quần trắng, găng, tóc buông layer bay nhẹ; không đeo kính",
+   "boiCanhMoi": "Đồi cát Bàu Trắng (Bình Thuận) lúc bình minh, thay cho đường trượt tuyết",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): nữ quỳ trên cát mịn, hai tay vẽ đường viền hình trái tim lên mặt cát. Chữ hook chèn khi dựng: 'Gửi bạn một trái tim hôm nay'",
+    "Cảnh 2 (5-7s): nữ dùng hai tay nâng một nắm cát vừa moi lên",
+    "Cảnh 3 (7-9s): nữ ngước nhìn camera, nghiêng người để lộ dấu trái tim còn lại trên cát"
+   ],
+   "thoaiVi": [
+    "Không lời"
+   ],
+   "nhac": "Nhạc nền theo mẫu #18 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-18-2",
+   "stt": 35,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.instagram.com/reel/DhDsflzoRMy/",
+    "tieuDe": "Vẽ trái tim lên tuyết rồi nhấc lên",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trượt tuyết trắng quỳ vẽ trái tim lên tuyết, nhấc khối tuyết hình trái tim lên rồi nhìn camera",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác be dài kín đáo, quần dài, tóc buông layer bay nhẹ",
+   "boiCanhMoi": "Bãi biển Vũng Tàu sáng sớm, cát ướt",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): nữ quỳ trên cát ướt, hai tay vẽ đường viền hình trái tim. Chữ hook chèn khi dựng: 'Gửi bạn một trái tim hôm nay'",
+    "Cảnh 2 (5-8s): một con sóng nhẹ tràn qua xóa trái tim, nữ nhìn camera cười",
+    "Cảnh 3 (8-9s): nữ nháy mắt, đưa tay làm hình trái tim nhỏ"
+   ],
+   "thoaiVi": [
+    "Nữ (cười): Sóng lấy mất trái tim rồi."
+   ],
+   "nhac": "Nhạc nền theo mẫu #18 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
+   "thoiLuongGiay": null,
+   "model": "seedance-2-0",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-23",
+   "gioDang": "12:30",
    "linkBaiDang": ""
   }
  ]
