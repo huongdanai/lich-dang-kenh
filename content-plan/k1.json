@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-21T20:11:27+07:00",
+ "capNhat": "2026-12-21T20:19:01+07:00",
  "videos": [
   {
    "id": "K1-CP-20-1",
@@ -55,7 +55,7 @@
    "mauGoc": {
     "stt": 18,
     "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
-    "tieuDe": "Công viên đêm: ly cà phê, xe thể thao, thật ra ở nhà",
+    "tieuDe": "Công viên đêm: ly cà phê, xe hơi, thật ra ở nhà",
     "thoiLuongGiay": 29
    },
    "bienThe": 1,
@@ -466,7 +466,7 @@
    "mauGoc": {
     "stt": 18,
     "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
-    "tieuDe": "Công viên đêm: ly cà phê, xe thể thao, thật ra ở nhà",
+    "tieuDe": "Công viên đêm: ly cà phê, xe hơi, thật ra ở nhà",
     "thoiLuongGiay": 29
    },
    "bienThe": 2,
@@ -487,7 +487,7 @@
    "thoaiVi": [
     "[0-3s] Thảo: Bạn tin hết mấy thứ trên mạng hả? Chưa chắc nha.",
     "[3-8s] Thảo: Ly trà đá trên tay tui nè? Ủa, que kem!",
-    "[8-14s] Thảo: Còn cái xe thể thao này, tui đang tựa vô nè. Đẹp hông?",
+    "[8-14s] Thảo: Còn cái xe hơi này, tui đang tựa vô nè. Đẹp hông?",
     "[14-19s] Thảo: Ủa, xe đạp cũ à? Giỡn thôi, tui có tựa xe đâu.",
     "[19-22s] Thảo: Tưởng trời tối hả? Hông phải đâu.",
     "[22-25s] Thảo: Nắng chang chang nè.",
@@ -912,8 +912,8 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-28",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-24",
    "gioDang": "12:00",
    "linkBaiDang": ""
   },
@@ -923,7 +923,7 @@
    "mauGoc": {
     "stt": 19,
     "link": "https://www.facebook.com/share/v/1ETd5645cd/",
-    "tieuDe": "Bản ngang 16:9 của công viên đêm, xe thể thao",
+    "tieuDe": "Bản ngang 16:9 của công viên đêm, xe hơi",
     "thoiLuongGiay": 29
    },
    "bienThe": 1,
@@ -944,7 +944,7 @@
    "thoaiVi": [
     "[0-3s] Yến: Đừng tin mấy thứ trên mạng nha, làm giả dễ ẹc à.",
     "[3-8s] Yến: Tui cầm ly nước mía nè. Ủa, cái ống hút!",
-    "[8-14s] Yến: Nhìn cái xe thể thao này nè, sang chưa?",
+    "[8-14s] Yến: Nhìn cái xe hơi này nè, sang chưa?",
     "[14-19s] Yến: Ủa, xe đạp cũ hả? Giỡn hoài.",
     "[19-22s] Yến: Mà giờ đâu có tối.",
     "[22-25s] Yến: Nắng lên rồi nè.",
@@ -1334,7 +1334,7 @@
    "mauGoc": {
     "stt": 18,
     "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
-    "tieuDe": "Công viên đêm: ly cà phê, xe thể thao, thật ra ở nhà",
+    "tieuDe": "Công viên đêm: ly cà phê, xe hơi, thật ra ở nhà",
     "thoiLuongGiay": 29
    },
    "bienThe": 3,
@@ -1747,7 +1747,7 @@
    "mauGoc": {
     "stt": 19,
     "link": "https://www.facebook.com/share/v/1ETd5645cd/",
-    "tieuDe": "Bản ngang 16:9 của công viên đêm, xe thể thao",
+    "tieuDe": "Bản ngang 16:9 của công viên đêm, xe hơi",
     "thoiLuongGiay": 29
    },
    "bienThe": 2,
