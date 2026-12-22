@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-22T15:42:53+07:00",
+ "capNhat": "2026-12-22T15:50:10+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -450,16 +450,16 @@
     "Cảnh 1 (0-1s): nhân vật cầm tách cà phê, cô áo hồng bên cạnh giơ tay",
     "Cảnh 2 (1-4s): cô vỗ vai nhân vật, nhân vật quay lại",
     "Cảnh 3 (4-7s): hai người đứng sát nhau, nhân vật nhìn xuống cười",
-    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quán cà phê sân vườn nhiều cây xanh, buổi chiều); dây đeo chéo bằng da nâu; ly trà sữa thay tách cà phê."
+    "Đổi so với mẫu: bối cảnh mới (Quán cà phê sân vườn nhiều cây xanh, buổi chiều); dây đeo chéo bằng da nâu; ly trà sữa thay tách cà phê."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
    "thoiLuongGiay": 5,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "11:15",
    "linkBaiDang": ""
   },
   {

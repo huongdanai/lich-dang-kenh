@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T15:41:03+07:00",
+ "capNhat": "2026-12-22T15:51:02+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -3578,6 +3578,40 @@
    "nenTang": "Instagram",
    "video": "Video CP-12-2",
    "ma": "K7-CP-12-2",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
+  },
+  {
+   "ngay": "2026-12-27",
+   "gio": "11:15",
+   "gioYT": "11:45",
+   "kenhId": "K3",
+   "kenh": "Đại Ca Mohawk",
+   "nenTang": "Facebook",
+   "video": "Video CP-10-1",
+   "ma": "K3-CP-10-1",
+   "trangThai": "Chưa hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
+  },
+  {
+   "ngay": "2026-12-27",
+   "gio": "11:45",
+   "gioYT": "",
+   "kenhId": "K3",
+   "kenh": "Đại Ca Mohawk",
+   "nenTang": "Instagram",
+   "video": "Video CP-10-1",
+   "ma": "K3-CP-10-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
