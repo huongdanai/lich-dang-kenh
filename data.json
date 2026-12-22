@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T17:05:08+07:00",
+ "capNhat": "2026-12-22T17:10:08+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -12,8 +12,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2228545814705588",
    "views": 12,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -28,8 +28,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1622776979089674",
    "views": 3,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -44,8 +44,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1693669292435206",
    "views": 5,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -59,10 +59,10 @@
    "video": "Chia đôi 01 (v6)",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/3411304472410470",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 226,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": false
   },
   {
@@ -253,10 +253,10 @@
    "video": "Chia đôi A6",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/29577086715254341",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 172,
+   "likes": 1,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": false
   },
   {
@@ -527,10 +527,10 @@
    "video": "Chia đôi A3-v2",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1157700309992517",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 233,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": false
   },
   {
@@ -639,10 +639,10 @@
    "video": "Chia đôi A5-v3",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1860548864973924",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 46,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": false
   },
   {
@@ -1011,8 +1011,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1137379818923944",
    "views": 182,
-   "likes": null,
-   "comments": null,
+   "likes": 1,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -1091,8 +1091,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2501239853739469",
    "views": 160,
-   "likes": null,
-   "comments": null,
+   "likes": 1,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -1139,8 +1139,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2281871915702727",
    "views": 4,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": false
   },
@@ -2084,10 +2084,10 @@
    "ma": "K1-CP-12-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1141114338691163",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 2405,
+   "likes": 5,
+   "comments": 1,
+   "soLuc": "2026-12-22T16:57:00+07:00",
    "moiDang": true
   },
   {
@@ -2135,10 +2135,10 @@
    "ma": "K2-CP-01-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/993541210260082",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 165,
+   "likes": 1,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": true
   },
   {
@@ -2187,8 +2187,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1858840468721122",
    "views": 261,
-   "likes": null,
-   "comments": null,
+   "likes": 2,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": true
   },
@@ -2237,10 +2237,10 @@
    "ma": "K2-CP-02-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/28977381581940842",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 148,
+   "likes": 1,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": true
   },
   {
@@ -2289,8 +2289,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2008734750097633",
    "views": 171,
-   "likes": null,
-   "comments": null,
+   "likes": 2,
+   "comments": 0,
    "soLuc": "2026-12-22T17:02:16+07:00",
    "moiDang": true
   },
@@ -2356,10 +2356,10 @@
    "ma": "K2-CP-13-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1093427393782899",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-22T16:58:00+07:00",
    "moiDang": true
   },
   {
@@ -2388,7 +2388,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-15-1",
    "ma": "K1-CP-15-1",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
    "likes": null,
@@ -2762,7 +2762,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-20-3",
    "ma": "K1-CP-20-3",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
    "likes": null,
@@ -3034,7 +3034,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-16-2",
    "ma": "K1-CP-16-2",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
    "likes": null,
@@ -3992,14 +3992,14 @@
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "bai7": 3,
-   "baiCoSo7": 2,
-   "views7": 432,
-   "tbViews": 216,
+   "baiCoSo7": 3,
+   "views7": 2837,
+   "tbViews": 946,
    "top": {
-    "video": "Video CP-20-1",
+    "video": "Video CP-12-1",
     "nenTang": "Facebook",
-    "link": "https://www.facebook.com/reel/1858840468721122",
-    "views": 261
+    "link": "https://www.facebook.com/reel/1141114338691163",
+    "views": 2405
    }
   },
   {
@@ -4010,10 +4010,15 @@
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "bai7": 3,
-   "baiCoSo7": 0,
-   "views7": null,
-   "tbViews": null,
-   "top": null
+   "baiCoSo7": 3,
+   "views7": 314,
+   "tbViews": 105,
+   "top": {
+    "video": "Video CP-01-1",
+    "nenTang": "Facebook",
+    "link": "https://www.facebook.com/reel/993541210260082",
+    "views": 165
+   }
   },
   {
    "kenhId": "K3",
@@ -4070,16 +4075,16 @@
    "K1": {
     "nguoiTheoDoi": 24,
     "bai7": 3,
-    "baiCoSo7": 2,
-    "views7": 432,
-    "tbViews": 216
+    "baiCoSo7": 3,
+    "views7": 2837,
+    "tbViews": 946
    },
    "K2": {
     "nguoiTheoDoi": 8,
     "bai7": 3,
-    "baiCoSo7": 0,
-    "views7": null,
-    "tbViews": null
+    "baiCoSo7": 3,
+    "views7": 314,
+    "tbViews": 105
    },
    "K3": {
     "nguoiTheoDoi": null,
@@ -4104,10 +4109,10 @@
    }
   }
  },
- "soLieuCapNhat": "2026-12-22T15:02:33+07:00",
+ "soLieuCapNhat": "2026-12-22T17:05:36+07:00",
  "nenTangLuc": {
   "Instagram": "2026-12-22T17:04:35+07:00",
-  "TikTok": "2026-12-22T15:01:59+07:00",
+  "TikTok": "2026-12-22T17:05:16+07:00",
   "YouTube": "2026-12-22T15:02:28+07:00",
   "Facebook": "2026-12-22T17:03:47+07:00"
  },
