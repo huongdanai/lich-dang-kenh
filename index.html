@@ -81,7 +81,7 @@ function matrix(){
   var nodata=stale&&d>last;if(nodata)gray++;
   h+="<tr"+(d==TODAY?" class=td":"")+"><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
   var rs=rd(d,k),n=rs.filter(isSet).length,cc=rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).length,ck=rs.filter(function(r){return r.trangThai=="Cần kiểm"}).length;
-  var pz=ps(d,k);if(pz)return"<td class=mute title='"+esc(pz.lyDo)+"'><span class=full>Tạm dừng</span><span class=short>–</span></td>";
+  var pz=ps(d,k);if(pz)return"<td class=mute title='"+esc(pz.lyDo)+"'><span class=full>Tạm dừng"+(function(){var q=rd(d,k).filter(function(r){return r.trangThai=="Đã hẹn"}).length;return q?" <small>· còn "+q+" bài đã hẹn</small>":""})()+"</span><span class=short>–</span></td>";
   if(nodata)return"<td class=mute><span class=full>chưa có dữ liệu</span><span class=short>–</span></td>";
   if(d>TODAY){if(!rs.length)return"<td class=mute><span class=full>chưa có lịch</span><span class=short>–</span></td>";
    return"<td class=fut>"+n+"/3<small> · "+(n<3?"chưa đủ":"đủ")+(cc?", "+cc+" chưa hẹn":"")+"</small></td>"}
@@ -98,10 +98,11 @@ function matrix(){
  ks.forEach(function(k){if(ps(TODAY,k))return;var rs=rd(TODAY,k),n=rs.filter(isSet).length,cc=rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n<3)tl.push(k+" "+CH[k]+": mới "+n+"/3"+(cc?", chưa hẹn lúc "+rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).map(function(r){return r.gio}).join(", "):", cần làm thêm video"));
   var miss=0,nh=0,first="";ld.forEach(function(d){if(ps(d,k))return;var r2=rd(d,k),n2=r2.filter(isSet).length,c2=r2.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n2<3){miss+=3-n2;nh+=c2;if(!first)first=d}});
   if(miss)lt.push(k+": thiếu "+miss+(nh?" ("+nh+" chưa hẹn)":"")+" từ "+dmy(first).slice(0,5))});
+ var pw=[];ks.forEach(function(k){if(!ps(TODAY,k))return;var q=fb.filter(function(r){return r.kenhId==k&&r.ngay>=TODAY&&r.trangThai=="Đã hẹn"}).length;if(q)pw.push(k+" đang tạm dừng nhưng còn "+q+" bài đã hẹn sẽ tự lên (cần Sếp quyết giữ hay xoá)")});
  var ub=$("urgent");
  if(stale){ub.className="stale";ub.innerHTML="<b>Dữ liệu dừng ở "+dmy(D.capNhat.slice(0,10)).slice(0,5)+" (đã dừng "+Math.round((new Date(TODAY)-new Date(D.capNhat.slice(0,10)))/864e5)+" ngày)</b>, các ngày sau chưa được cập nhật nên chưa biết đủ hay thiếu video."}
- else if(tl.length||lt.length){ub.className=tl.length?"bad":"stale";ub.innerHTML=(tl.length?"<b>Hôm nay còn thiếu video Facebook (làm ngay):</b> "+esc(tl.join(" · ")):"<b>Hôm nay đủ video Facebook.</b>")+(lt.length?"<br><b>Các ngày sau chưa đủ:</b> "+esc(lt.join(" · ")):"")}
- else{ub.className="ok";ub.innerHTML="<b>Đủ video Facebook</b> cho hôm nay và các ngày sắp tới."}}
+ else if(tl.length||lt.length){ub.className=tl.length?"bad":"stale";ub.innerHTML=(tl.length?"<b>Hôm nay còn thiếu video Facebook (làm ngay):</b> "+esc(tl.join(" · ")):"<b>Hôm nay đủ video Facebook.</b>")+(lt.length?"<br><b>Các ngày sau chưa đủ:</b> "+esc(lt.join(" · ")):"")+(pw.length?"<br><b>Lưu ý:</b> "+esc(pw.join(" · ")):"")}
+ else{ub.className="ok";ub.innerHTML="<b>Đủ video Facebook</b> cho hôm nay và các ngày sắp tới."+(pw.length?"<br><b>Lưu ý:</b> "+esc(pw.join(" · ")):"")}}
 function render(){
  var k=$("k").value,p=$("p").value,t=$("t").value,tm=addDay(TODAY,1);
  var rs=D.rows.filter(function(r){
