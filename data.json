@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T10:47:38+07:00",
+ "capNhat": "2026-12-22T10:51:25+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -3727,13 +3727,6 @@
   {
    "kenhId": "K1",
    "kenh": "AI Như Thật",
-   "nenTang": "Instagram",
-   "trangThai": "Chưa lên lịch",
-   "ghiChu": "Chờ lên lịch"
-  },
-  {
-   "kenhId": "K1",
-   "kenh": "AI Như Thật",
    "nenTang": "YouTube",
    "trangThai": "Tạm hoãn",
    "ghiChu": "Tạm hoãn"
@@ -3758,20 +3751,6 @@
    "nenTang": "TikTok",
    "trangThai": "Tạm hoãn",
    "ghiChu": "Tạm hoãn"
-  },
-  {
-   "kenhId": "K2",
-   "kenh": "1 Ảnh Ra Video",
-   "nenTang": "Instagram",
-   "trangThai": "Tạm hoãn",
-   "ghiChu": "Tạm hoãn"
-  },
-  {
-   "kenhId": "K3",
-   "kenh": "Đại Ca Mohawk",
-   "nenTang": "Instagram",
-   "trangThai": "Chưa lên lịch",
-   "ghiChu": "Chờ lên lịch"
   },
   {
    "kenhId": "K3",
