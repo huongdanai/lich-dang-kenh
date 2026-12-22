@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T13:11:02+07:00",
+ "capNhat": "2026-12-22T13:16:02+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -3327,6 +3327,21 @@
    "video": "Video CP-18-1",
    "ma": "K7-CP-18-1",
    "trangThai": "Đã hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-26",
+   "gio": "16:00",
+   "gioYT": "16:30",
+   "kenhId": "K3",
+   "kenh": "Đại Ca Mohawk",
+   "nenTang": "Facebook",
+   "video": "Video CP-06-2",
+   "ma": "K3-CP-06-2",
+   "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
    "likes": null,
