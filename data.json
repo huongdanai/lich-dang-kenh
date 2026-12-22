@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T16:45:08+07:00",
+ "capNhat": "2026-12-22T16:55:08+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -2286,13 +2286,13 @@
    "nenTang": "Facebook",
    "video": "Video CP-16-1",
    "ma": "K1-CP-16-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2008734750097633",
    "views": null,
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "moiDang": false
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -3889,7 +3889,7 @@
    "nguoiTheoDoiLuc": "2026-12-22T15:00:27+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
-   "bai7": 2,
+   "bai7": 3,
    "baiCoSo7": 1,
    "views7": 243,
    "tbViews": 243,
@@ -3967,7 +3967,7 @@
   "2026-12-22": {
    "K1": {
     "nguoiTheoDoi": 24,
-    "bai7": 2,
+    "bai7": 3,
     "baiCoSo7": 1,
     "views7": 243,
     "tbViews": 243
