@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-22T17:01:54+07:00",
+ "capNhat": "2026-12-22 17:22",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -221,9 +221,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-26",
-   "gioDang": "09:30",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -512,9 +512,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-24",
-   "gioDang": "15:30",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -641,9 +641,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-23",
-   "gioDang": "15:30",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -739,9 +739,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-27",
-   "gioDang": "09:30",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -899,9 +899,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-25",
-   "gioDang": "15:30",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
