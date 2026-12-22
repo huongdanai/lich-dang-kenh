@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-22T16:55:20+07:00",
+ "capNhat": "2026-12-22T17:03:32+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -624,7 +624,7 @@
     "Look 3 (6.6-9.9s): cardigan be + váy hoa nhí; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
     "Look 4 (9.9-13.2s): gile nâu + váy jean dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
     "Look 5 (13.2-16.5s): sơ mi xanh + váy đen dài; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
-    "Look 6 (16.5-19.8s): gile be + quần trắng ống rộng; chính diện rồi quay nghiêng, kết video"
+    "Look 6 (16.5-19.8s): gile be + váy kem dài; chính diện rồi quay nghiêng, kết video"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -676,7 +676,7 @@
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
