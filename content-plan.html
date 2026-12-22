@@ -54,7 +54,7 @@ function pick(k){cur=k;D=P[k]||null;tabs();V=D?D.videos:[];G={};V.forEach(functi
  gk=Object.keys(G).map(Number).sort(function(a,b){return a-b});Object.keys(G).forEach(function(k){G[k].sort(function(a,b){return a.bienThe-b.bienThe})});
  if(!D){$("up").textContent="";$("sum").innerHTML=$("sum2").innerHTML=$("info").innerHTML=$("prog").innerHTML="";$("ctl").style.display="none";$("tw").style.display="none";$("empty").style.display="block";$("empty").textContent="Kênh này chưa có content plan.";return}
  $("empty").style.display="none";$("ctl").style.display="";$("tw").style.display="";
- $("up").textContent="Cập nhật lần cuối: "+fmtUp(D.capNhat)+" (giờ Việt Nam) · trang tự tải lại mỗi 5 phút";
+ $("up").textContent="Cập nhật lần cuối: "+fmtUp(D.capNhat)+" (giờ Việt Nam) · kiểm thay đổi 30 phút một lần";
  var cnt={};ST.forEach(function(s){cnt[s[0]]=V.filter(function(v){return v.trangThai==s[0]}).length});
  $("sum").innerHTML="<div class=card><small>Tổng video (biến thể)</small><b>"+V.length+"</b></div>"+ST.map(function(s){return"<div class=card><small>"+s[1]+"</small><b>"+cnt[s[0]]+"</b></div>"}).join("");
  var gs={xong:0,dang:0,chua:0};gk.forEach(function(k){var a=G[k];gs[a.every(function(v){return v.trangThai=="da-dang"})?"xong":a.every(function(v){return v.trangThai=="chua-lam"})?"chua":"dang"]++});
@@ -87,5 +87,5 @@ $("b").onclick=function(e){var t=e.target;while(t&&t.tagName!="TR")t=t.parentNod
 $("st").onchange=$("md").onchange=$("lb").onchange=render;
 $("hid").onclick=function(){hide=!hide;this.className=hide?"on":"";this.textContent=hide?"Đang ẩn video chưa có kế hoạch":"Ẩn video chưa có kế hoạch";render()};
 $("grp").onclick=function(){grp=!grp;this.className=grp?"on":"";this.textContent="Nhóm theo mẫu gốc: "+(grp?"bật":"tắt");$("tbl").className=grp?"grpmode":"";render()};
-load();setInterval(load,300000);
+load();setInterval(load,1800000);
 </script></body></html>
