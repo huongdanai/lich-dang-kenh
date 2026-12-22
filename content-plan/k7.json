@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-22T10:30:00+07:00",
+ "capNhat": "2026-12-22T11:10:00+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -58,9 +58,8 @@
     "Cảnh 4 (11-15s): nam nằm vật ra sàn, nữ cười. Chữ chèn khi dựng: 'Sắp sang 2027'"
    ],
    "thoaiVi": [
-    "Nam (háo hức, cười toe): Sắp sang 2027 rồi, ném cái coi!",
-    "Nữ (cười, vờ nhăn mặt): Nhẹ tay thôi, tí em còn dọn á!",
-    "Nam (thở dài, bật cười): Hết giấy rồi... mệt ghê."
+    "Nam (đếm nhịp, hào hứng, đầu video): Ba, hai, một!",
+    "Nữ (thốt lên, cười, cuối video): Ôi!"
    ],
    "nhac": "Âm thanh gốc của mẫu #1 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -125,7 +124,7 @@
     "Cảnh 3 (6-12s): cận mặt, nữ nằm trên cát, gió thổi tóc, nhắm mắt rồi mở mắt cười"
    ],
    "thoaiVi": [
-    "Nữ (thì thầm, cười): Trời ơi, lần đầu em thấy biển luôn á!"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: ngỡ ngàng, háo hức, cười vui khi chạy rồi nằm xuống cát, nhắm mắt rồi mở mắt cười"
    ],
    "nhac": "Nhạc nền theo mẫu #2 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -186,7 +185,7 @@
     "Cảnh 2 (6-13s): chữ 'TÔI:' (chèn khi dựng), nam vật lộn với thang gấp ngoài sân, loạng choạng rồi cười. Hai cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Nam (cười): Ủa, cái thang này tự xếp lại hả trời?"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nam vật lộn với thang, ngơ ngác rồi bật cười"
    ],
    "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -247,7 +246,7 @@
     "Cảnh 3 (7-12s): cánh hoa rơi lên người, nữ nhắm mắt rụt vai rồi xòe hai tay 'làm phép'. Chữ chèn khi dựng: 'Thật ra em là phù thủy'"
    ],
    "thoaiVi": [
-    "Nữ (bí ẩn, nháy mắt): Nói nhỏ nha, thật ra em là phù thủy á."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: bí ẩn, nháy mắt, cười tinh nghịch khi vỗ tay làm hoa nổ (chữ chèn theo mẫu)"
    ],
    "nhac": "Nhạc nền theo mẫu #5 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -310,8 +309,8 @@
     "Cảnh 4 (8-10s): màn hình điện thoại đang chụp qua cửa sổ. Các cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Nữ (hét rồi bật cười, lấy lại vẻ duyên dáng): Á á á... chụp đẹp cho em nha!",
-    "Nam (bình thản): Nghiêng qua xíu nữa, lên hình đẹp hơn á."
+    "Chỉ tiếng la như mẫu, không có câu thoại. Nữ (hét to, vừa sợ vừa phấn khích, rồi lấy lại vẻ duyên dáng): Á á á!",
+    "Nam: không lời; biểu cảm: bình thản lướt điện thoại rồi giơ lên chụp"
    ],
    "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -343,9 +342,7 @@
     "Cảnh 4 (18-20s): nữ xoay ghế nhìn mớ hỗn độn. Một cú quay liền, không cắt"
    ],
    "thoaiVi": [
-    "Nữ (giọng đều, thản nhiên): Anh làm gì sau lưng em đó?",
-    "Nam (vui vẻ, vô tư): Dọn tủ giùm em nè!",
-    "Nữ (sững sờ, dở khóc dở cười): Trời đất ơi, em mới gấp xong mà!"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ thản nhiên làm việc, sững sờ rồi thở dài dở khóc dở cười; nam vui vẻ vô tư tung đồ"
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -377,9 +374,7 @@
     "Cảnh 4 (18-20s): nam xoay ghế nhìn, nữ cười ngã. Một cú quay liền"
    ],
    "thoaiVi": [
-    "Nam (giọng đều, thản nhiên): Em lại bày gì sau lưng anh đó?",
-    "Nữ (ngượng ngùng, cười gượng): Dạ... em tập ném thôi mà!",
-    "Nam (thở dài, nhìn trời): Rồi ai dọn đây trời?"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nam bình thản gõ máy rồi thở dài nhìn trời; nữ ngượng ngùng cười ngã"
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -410,7 +405,7 @@
     "Cảnh 3 (14-20s): đồ bay lên tới trần rồi rơi, anh ngẩng lên thở dài. Một cú quay liền, chỉ một người"
    ],
    "thoaiVi": [
-    "Nam (thở dài): Đồ nhà này mọc chân hay sao vậy trời..."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nam thản nhiên gõ máy, đồ bay quanh người, ngẩng lên thở dài bất lực"
    ],
    "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -476,7 +471,7 @@
     "Cảnh 5 (12-15s): cắt nhanh các cú cận cây trên đầu, nữ cười nháy mắt"
    ],
    "thoaiVi": [
-    "Nữ (hào hứng, nháy mắt): Đón 2027, em làm cây năm mới luôn nè!"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: tinh nghịch, nháy mắt, cười rạng rỡ khi cây trên đầu hoàn thành"
    ],
    "nhac": "Nhạc nền theo mẫu #8 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -542,9 +537,7 @@
     "Cảnh 3 (9-14s): nam đưa sách cho nữ rồi xoa đầu, nữ cười ôm sách vào ngực"
    ],
    "thoaiVi": [
-    "Nữ (hơi dỗi, nhảy lên với): Cuốn đó em thấy trước mà!",
-    "Nam (dịu dàng, mỉm cười): Nè, của em nè.",
-    "Nữ (ngượng, cười tươi): Cảm ơn anh... mà sao anh cao dữ vậy trời."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ nhảy lên với sách rồi bĩu môi dỗi, sau đó cười ngượng ôm sách; nam trêu rồi dịu dàng xoa đầu; chỉ có tiếng cười nhẹ như mẫu"
    ],
    "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -609,8 +602,7 @@
     "Cảnh 4 (8-10s): nam ôm nữ xoay một vòng"
    ],
    "thoaiVi": [
-    "Nam (thì thào, ngượng ngùng): Có ai thấy anh không á?",
-    "Nữ (vui vẻ, vẫy tay gọi): Ra đây nhảy với em nè!"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ vui vẻ nhảy và vẫy gọi; nam ngượng ngùng thò ra rụt lại, ôm đầu bước ra rồi bật cười"
    ],
    "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -675,8 +667,7 @@
     "Cảnh 4 (12-15s): nam gãi đầu nhìn quanh, vẫn đứng nguyên một tầng"
    ],
    "thoaiVi": [
-    "Nam (lẩm bẩm): Ủa, sao bấm hoài không lên tầng vậy?",
-    "Nam (vỡ lẽ, ngượng): À, phải quẹt thẻ hả trời!"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nam lúng túng bấm các vị trí, thử áp thẻ, gãi đầu bối rối nhìn quanh"
    ],
    "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -773,8 +764,7 @@
     "Cảnh 3 (9-15s): cả hai nhìn bàn chải rồi nhìn nhau, nam nhăn mặt, nữ che miệng cười. Không quay cảnh đưa vào miệng"
    ],
    "thoaiVi": [
-    "Nữ (tò mò, hơi cau mày): Ủa, kem đánh răng gì mà mịn dữ vậy?",
-    "Nam (ngượng, gãi đầu): Em lấy nhầm kem dưỡng tay rồi nè."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ tò mò cau mày rồi ngửi thử; nam nhăn mặt ngượng; nữ che miệng cười"
    ],
    "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
@@ -839,8 +829,7 @@
     "Cảnh 4 (10-13s): nữ đá nhẹ chân, nam cúi chào"
    ],
    "thoaiVi": [
-    "Nam (chìa tay mời, giọng ấm): Ở đây đẹp quá, nhảy với anh một bài nha?",
-    "Nữ (cười): Đẹp như phim luôn á."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nam chìa tay mời ấm áp, nữ cười e thẹn, hai người nhìn nhau khi xoay chậm, nam cúi chào"
    ],
    "nhac": "Nhạc nền theo mẫu #13 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -873,7 +862,7 @@
     "Cảnh 5 (20-25s): nữ đi qua, chiếc ô cũ của người khác rơi vào ổ gà phía sau, cô quay lại mỉm cười. Chữ cuối chèn khi dựng: 'Hôm nay may mắn thật'. Bỏ lời kêu gọi bình luận"
    ],
    "thoaiVi": [
-    "Nữ (mỉm cười nhẹ nhõm): Hôm nay may ghê ha."
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ thản nhiên đi dưới ô, không hay biết sự cố quanh mình, cuối cùng quay lại mỉm cười nhẹ nhõm"
    ],
    "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -1032,9 +1021,8 @@
     "Cảnh 4 (12-15s): nữ úp nồi nhựa lên đầu nam, nam ngã ngồi xuống sàn, nữ ôm bụng cười"
    ],
    "thoaiVi": [
-    "Nam (thì thầm): Anh tháo bịt mắt nha, đừng nói ai.",
-    "Nữ (vờ bình tĩnh, tai vểnh nghe): Em nghe hết trơn rồi á!",
-    "Nam (cười thua cuộc): Thôi anh chịu thua."
+    "Nam (thốt lên, dở khóc dở cười, lúc nồi úp lên đầu): Trời ơi!",
+    "Nữ: không lời; biểu cảm: nhảy cười, cuối ôm bụng cười ngặt nghẽo"
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
@@ -1066,9 +1054,8 @@
     "Cảnh 4 (14-18s): nam ngã ngồi xuống sàn, nồi trên đầu, nữ quay lưng đi cười rồi quay lại quỳ xuống bên anh"
    ],
    "thoaiVi": [
-    "Nam (vờ bình tĩnh, tai vểnh nghe): Em đứng đâu vậy? Anh nghe tiếng em á.",
-    "Nữ (thì thầm, tinh nghịch): Em đứng sau lưng anh nè.",
-    "Nam (thua cuộc, cười): Thôi anh đầu hàng, em thắng."
+    "Nam (giật mình thốt lên, lúc rổ úp lên đầu): Trời ơi!",
+    "Nữ: không lời; biểu cảm: rón rén tinh nghịch, nhảy múa, cuối quay lại quỳ xuống bên anh cười"
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
