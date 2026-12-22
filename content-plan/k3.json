@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-22T17:48:35+07:00",
+ "capNhat": "2026-12-22T17:59:04+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -550,6 +550,307 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "11:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-23-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7717858179765357846",
+    "tieuDe": "Gym: nâng tạ đòn bằng một tay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần túi hộp dài ống rộng màu đen, trong phòng gym có người đứng xem",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần túi hộp dài ống rộng màu xám khói",
+   "boiCanhMoi": "Sàn cử tạ trong nhà thi đấu, đèn rọi, khán đài tối",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): bước tới thanh tạ đòn lớn, cúi xuống nắm bằng một tay",
+    "Cảnh 2 (3-5s): nhấc tạ khỏi sàn bằng một tay, giật lên ngang vai",
+    "Cảnh 3 (5-8s): nghiêng người đẩy tạ lên cao, tay duỗi thẳng, mặt gồng",
+    "Cảnh 4 (8-10s): khung dừng đen trắng phóng chậm, hình đầu lâu như mẫu",
+    "Đổi so với mẫu: bối cảnh mới (Sàn cử tạ trong nhà thi đấu, đèn rọi, khán đài tối); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (bánh tạ đỏ thay bánh tạ đen)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-24-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7714062770345381142",
+    "tieuDe": "Nhấc khối sắt lục giác lên vai",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần túi hộp dài ống rộng màu đen, sân thi ngoài trời đông khán giả",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần túi hộp dài ống rộng màu nâu đất",
+   "boiCanhMoi": "Mỏ đá lộ thiên lúc xế chiều",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): khuỵu gối, hai tay nắm khối sắt, nhìn thẳng máy quay, mặt gồng",
+    "Cảnh 2 (4-11s): từ từ đứng lên, kéo khối sắt ngang đùi rồi ngang ngực",
+    "Cảnh 3 (11-15s): hất khối sắt lên vai, đám đông giơ tay reo hò",
+    "Đổi so với mẫu: bối cảnh mới (Mỏ đá lộ thiên lúc xế chiều); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (người cổ vũ là thợ đá đội mũ bảo hộ)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-28-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 28,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7702637248843402528",
+    "tieuDe": "Ngâm bể nước nóng ban đêm, gồng cơ",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần dài đen ướt nước, bể nước nóng ban đêm",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài màu xanh navy ướt nước",
+   "boiCanhMoi": "Suối khoáng nóng bờ đá giữa rừng, sáng sớm có sương",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): đứng trong nước rồi ngồi tựa bờ, dang tay, ngửa đầu thư giãn",
+    "Cảnh 2 (7-9s): đứng gồng hai bắp tay, nhìn thẳng máy quay",
+    "Cảnh 3 (9-12s): hai tay sau đầu, gồng bụng",
+    "Đổi so với mẫu: bối cảnh mới (Suối khoáng nóng bờ đá giữa rừng, sáng sớm có sương); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (khăn trắng vắt trên tảng đá)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-29-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7703222812269448481",
+    "tieuDe": "Gym tối: đội vương miện cuốn tạ tay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần dài đen, đội vương miện, phòng gym đèn xanh lá",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài màu đỏ đô, đội vương miện vàng",
+   "boiCanhMoi": "Đại sảnh lâu đài tường đá, đèn chùm nến vàng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1s): từ phía sau, lấy hai quả tạ trên giá",
+    "Cảnh 2 (1-4s): xoay người bước đi, máy quay theo bên hông",
+    "Cảnh 3 (4-10s): cuốn tạ luân phiên, nghiến răng gồng",
+    "Đổi so với mẫu: bối cảnh mới (Đại sảnh lâu đài tường đá, đèn chùm nến vàng); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (tạ viền vàng thay tạ đen trơn)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-25-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7703547138311015713",
+    "tieuDe": "Đứng trên tàu điện với vali",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay cổ mở, quần dài đen, đứng nắm tay treo trên tàu điện Nhật",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở màu xanh navy, quần dài màu xám",
+   "boiCanhMoi": "Toa tàu điện ở Việt Nam ban ngày",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): một tay nắm tay treo, một tay đặt trên vali, người bên cạnh ngủ gật",
+    "Cảnh 2 (8-9s): máy quay lại gần, quay sang cười",
+    "Đổi so với mẫu: bối cảnh mới (Toa tàu điện ở Việt Nam ban ngày); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (vali đỏ thay vali đen; dòng chữ của mẫu đổi thành TÀU ĐIỆN VIỆT NAM LÀ NHẤT)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 9,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-26-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7702848951162064160",
+    "tieuDe": "Đi thảm đỏ, ký tặng người hâm mộ",
+    "thoiLuongGiay": 6
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay cổ mở viền tay trắng, quần túi hộp dài đen, thảm đỏ ban ngày",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở màu trắng viền tay đen, quần túi hộp dài màu xám đậm",
+   "boiCanhMoi": "Thảm đỏ trước nhà hát ban đêm, đèn flash máy ảnh",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): bước trên thảm đỏ, vệ sĩ theo sau",
+    "Cảnh 2 (3-6s): đưa tay về phía người hâm mộ, cúi ký tặng",
+    "Đổi so với mẫu: bối cảnh mới (Thảm đỏ trước nhà hát ban đêm, đèn flash máy ảnh); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (dây nhung chắn lối thay hàng rào)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 6,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-11-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7709206797386550550",
+    "tieuDe": "Tặng hoa hồng cho bà khách ở trạm chờ",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay viền tay trắng, quần túi hộp dài đen, trạm xe buýt trời mưa",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ bẻ màu xanh rêu viền tay kem, quần túi hộp dài màu nâu đậm. Bà khách: người hư cấu",
+   "boiCanhMoi": "Sân ga xe lửa sáng sớm có sương",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): bước tới tặng bông hồng cho bà khách ngồi chờ",
+    "Cảnh 2 (4-10s): cúi xuống buộc dây giày",
+    "Cảnh 3 (10-13s): đứng dậy cười rồi bước đi",
+    "Cảnh 4 (13-15s): tàu chạy ngang, bà khách ôm ngực cười",
+    "Đổi so với mẫu: bối cảnh mới (Sân ga xe lửa sáng sớm có sương); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (tàu chạy ngang thay ô tô)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-21-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7714072751262158102",
+    "tieuDe": "Múa kiếm bật nhảy xoay người",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, khăn quấn trắng dài, dây chuyền vàng, công viên nắng có người quay phim",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, khăn quấn dài cùng kiểu màu chàm có họa tiết, dây chuyền vàng trơn",
+   "boiCanhMoi": "Lối đi lát đá trong rừng tre, nắng sớm",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1s): chạy đà",
+    "Cảnh 2 (1-4s): bật nhảy xoay người, kiếm lượn quanh thân",
+    "Cảnh 3 (4-7s): đáp xuống thế tấn, dựng kiếm rồi đứng thẳng",
+    "Đổi so với mẫu: bối cảnh mới (Lối đi lát đá trong rừng tre, nắng sớm); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (cán kiếm quấn vải đỏ)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 7,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-22-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7714468742238833942",
+    "tieuDe": "Leo giữa hai vách cao rồi lộn xuống",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay, quần dài đen, hai vách bê tông cao",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở màu xám tro, quần dài màu cát",
+   "boiCanhMoi": "Khe hẹp giữa hai dãy container ở bến cảng, nắng chiều",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): chạy vào khe",
+    "Cảnh 2 (2-10s): đạp hai vách leo lên cao",
+    "Cảnh 3 (10-13s): lộn ngược rơi xuống đệm",
+    "Cảnh 4 (13-15s): đứng dậy dang tay",
+    "Đổi so với mẫu: bối cảnh mới (Khe hẹp giữa hai dãy container ở bến cảng, nắng chiều); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (đệm hơi màu cam)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-27-1",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@liveactionyujiro/video/7703220812173675808",
+    "tieuDe": "Bước tới siêu xe rồi lái đi",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay viền tay trắng, quần túi hộp dài đen, siêu xe xanh trước khách sạn",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở màu trắng viền tay xanh navy, quần túi hộp dài màu be. Cô gái và người giữ xe: người hư cấu",
+   "boiCanhMoi": "Bến du thuyền lúc hoàng hôn",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): đứng cạnh cô gái, nhìn siêu xe",
+    "Cảnh 2 (3-7s): đi vòng qua đầu xe, mở cửa",
+    "Cảnh 3 (7-8s): lái xe mui trần đi cùng cô gái",
+    "Đổi so với mẫu: bối cảnh mới (Bến du thuyền lúc hoàng hôn); trang phục giữ kiểu dáng mẫu, chỉ đổi màu; 1 chi tiết nhỏ (xe màu bạc thay xe xanh)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 8,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   }
  ]
