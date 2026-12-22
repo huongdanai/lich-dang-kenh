@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T18:00:08+07:00",
+ "capNhat": "2026-12-22T18:05:08+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -14,7 +14,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -30,7 +30,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -46,7 +46,7 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -62,7 +62,7 @@
    "views": 226,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T16:58:00+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -108,9 +108,9 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/30125968370423336",
    "views": 37,
-   "likes": null,
-   "comments": null,
-   "soLuc": "2026-12-22T17:12:18+07:00",
+   "likes": 1,
+   "comments": 0,
+   "soLuc": "2026-12-22T18:02:59+07:00",
    "kenhCu": false
   },
   {
@@ -335,9 +335,9 @@
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1470476008611136",
    "views": 277,
-   "likes": null,
-   "comments": null,
-   "soLuc": "2026-12-22T17:12:18+07:00",
+   "likes": 3,
+   "comments": 0,
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -594,7 +594,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -723,7 +723,7 @@
    "views": 25,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T16:57:00+07:00",
+   "soLuc": "2026-12-22T18:02:33+07:00",
    "kenhCu": false
   },
   {
@@ -755,7 +755,7 @@
    "views": 10,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:26:00+07:00",
+   "soLuc": "2026-12-22T18:00:37+07:00",
    "kenhCu": false
   },
   {
@@ -836,7 +836,7 @@
    "views": 5673,
    "likes": 25,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -852,7 +852,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:26:00+07:00",
+   "soLuc": "2026-12-22T18:03:56+07:00",
    "kenhCu": false
   },
   {
@@ -981,7 +981,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -997,7 +997,7 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T16:57:00+07:00",
+   "soLuc": "2026-12-22T18:01:33+07:00",
    "kenhCu": false
   },
   {
@@ -1013,7 +1013,7 @@
    "views": 182,
    "likes": 1,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -1045,7 +1045,7 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -1093,7 +1093,7 @@
    "views": 160,
    "likes": 1,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -1125,7 +1125,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:17+07:00",
+   "soLuc": "2026-12-22T18:03:56+07:00",
    "kenhCu": false
   },
   {
@@ -1141,7 +1141,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:58:25+07:00",
+   "soLuc": "2026-12-22T18:03:27+07:00",
    "kenhCu": false
   },
   {
@@ -1173,7 +1173,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -1189,7 +1189,7 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -1493,7 +1493,7 @@
    "views": 12,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -1557,7 +1557,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -1573,7 +1573,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -1637,7 +1637,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -2155,7 +2155,7 @@
    "views": 281,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:57:59+07:00",
+   "soLuc": "2026-12-22T18:04:48+07:00",
    "kenhCu": false
   },
   {
@@ -2189,7 +2189,7 @@
    "views": 272,
    "likes": 2,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -2203,10 +2203,10 @@
    "ma": "K7-CP-18-2",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1493383602973552",
-   "views": 20,
+   "views": 21,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:17+07:00",
+   "soLuc": "2026-12-22T18:03:56+07:00",
    "kenhCu": false
   },
   {
@@ -2288,10 +2288,10 @@
    "ma": "K1-CP-16-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2008734750097633",
-   "views": 218,
+   "views": 223,
    "likes": 2,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:45+07:00",
+   "soLuc": "2026-12-22T18:04:22+07:00",
    "kenhCu": false
   },
   {
@@ -2308,7 +2308,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-22T17:59:17+07:00",
+   "soLuc": "2026-12-22T18:03:56+07:00",
    "kenhCu": false
   },
   {
@@ -3889,13 +3889,13 @@
    "nguoiTheoDoiLuc": "2026-12-22T17:02:16+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
-   "tongFb": 42702,
-   "soBaiFb": 37,
+   "tongFb": 42922,
+   "soBaiFb": 38,
    "tongBaiFb": 38,
    "bai7": 3,
    "baiCoSo7": 3,
-   "views7": 3599,
-   "tbViews": 1200,
+   "views7": 3604,
+   "tbViews": 1201,
    "top": {
     "video": "Video CP-12-1",
     "nenTang": "Facebook",
@@ -3910,8 +3910,8 @@
    "nguoiTheoDoiLuc": "2026-12-22T17:02:16+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
-   "tongFb": 3052,
-   "soBaiFb": 24,
+   "tongFb": 3275,
+   "soBaiFb": 25,
    "tongBaiFb": 25,
    "bai7": 3,
    "baiCoSo7": 3,
@@ -3973,12 +3973,12 @@
    "nguoiTheoDoiLuc": "2026-12-22T17:26:00+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
-   "tongFb": 1372,
+   "tongFb": 1373,
    "soBaiFb": 20,
    "tongBaiFb": 20,
    "bai7": 7,
    "baiCoSo7": 7,
-   "views7": 196,
+   "views7": 197,
    "tbViews": 28,
    "top": {
     "video": "Video ban-dang",
@@ -3994,8 +3994,8 @@
     "nguoiTheoDoi": 24,
     "bai7": 3,
     "baiCoSo7": 3,
-    "views7": 3599,
-    "tbViews": 1200
+    "views7": 3604,
+    "tbViews": 1201
    },
    "K2": {
     "nguoiTheoDoi": 8,
@@ -4022,7 +4022,7 @@
     "nguoiTheoDoi": 9,
     "bai7": 7,
     "baiCoSo7": 7,
-    "views7": 196,
+    "views7": 197,
     "tbViews": 28
    }
   }
