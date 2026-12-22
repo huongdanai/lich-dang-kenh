@@ -32,7 +32,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 <div class="legend" id="legend"></div>
 <div id="urgent" style="padding:10px 14px;border-radius:8px;margin-top:10px"></div>
 <div id="igSum" style="margin:8px 0;padding:8px 14px;border-radius:8px;background:#e6f4f7;color:#0b4a5a;font-size:13px"></div>
-<h2>Đủ 3 video Facebook mỗi ngày? <small style="font-weight:400">(ô đỏ = còn thiếu)</small></h2>
+<h2>Đủ 2 video Facebook mỗi ngày? <small style="font-weight:400">(ô đỏ = còn thiếu; mục tiêu 2 từ 23/12, đến hết 22/12 là 3)</small></h2>
 <div class="bar wk" id="wkBar"><button id="wkPrev">‹ Tuần trước</button><b id="wkLbl"></b><button id="wkNext">Tuần sau ›</button><button id="wkNow">Tuần này</button><button id="wkPosts">Xem lịch bài tuần này ↓</button></div>
 <div class="wrap"><table class="mx" id="mx"></table></div>
 <p class="note" id="wkNote"></p>
@@ -48,12 +48,12 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </div>
 <div class="wrap"><table id="tb"><thead><tr><th>Ngày</th><th>Giờ</th><th>Giờ YouTube/TikTok<br>(Facebook + 30 phút)</th><th>Kênh</th><th>Nền tảng</th><th>Video</th><th>Trạng thái</th><th>Bài</th><th class="num">Lượt xem</th><th class="num">Thích</th><th class="num">Bình luận</th><th>Số lấy lúc</th></tr></thead><tbody id="b"></tbody></table></div>
 <p class="note" id="metNote"></p>
-<p class="note" id="otherNote">Chỉ Facebook được tính đủ 3 video mỗi ngày. Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube, TikTok chỉ hiện những bài kênh đã ghi nhận; ngày chưa có dòng nào nghĩa là chưa có dữ liệu, không tính là thiếu.</p>
+<p class="note" id="otherNote">Chỉ Facebook có mục tiêu số video mỗi ngày (2 từ 23/12, đến hết 22/12 là 3). Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube, TikTok chỉ hiện những bài kênh đã ghi nhận; ngày chưa có dòng nào nghĩa là chưa có dữ liệu, không tính là thiếu.</p>
 <details><summary>Nền tảng đang tạm hoãn / chưa lên lịch</summary><div id="notes" class="note"></div></details>
 </main>
 <script>
 var D=null,day="from",showEmpty=false,wk=null,shownW=null,today=function(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})},TODAY=today();
-var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính đủ 3)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Instagram: bot đăng tay đúng giờ (KHÔNG phải hẹn trên Facebook)"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
+var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính vào mục tiêu ngày)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Instagram: bot đăng tay đúng giờ (KHÔNG phải hẹn trên Facebook)"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
 var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function cls(s){return "s s-"+s.replace(/ /g,"-")}
@@ -64,7 +64,7 @@ function mon(d){return addDay(d,-((new Date(d+"T00:00:00").getDay()+6)%7))}
 function addDay(d,n){var t=new Date(d+"T00:00:00");t.setDate(t.getDate()+n);return t.toLocaleDateString("en-CA")}
 function fmtUp(s){var m=s.match(/^(\d+)-(\d+)-(\d+)T(\d+:\d+)/);return m[3]+"/"+m[2]+"/"+m[1]+" "+m[4]}
 function opts(sel,vals){vals.forEach(function(v){var o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
-var CH={},NOQ={K4:1};function qk(){return Object.keys(CH).sort().filter(function(k){return!NOQ[k]})}
+var CH={},NOQ={K4:1};function quota(d){return d>="2026-12-23"?2:3}function qk(){return Object.keys(CH).sort().filter(function(k){return!NOQ[k]})}
 function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Chưa hẹn"}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
@@ -94,28 +94,28 @@ function matrix(){
  function ps(d,k){var r=(D.tamDung||[]).filter(function(x){return(x.kenh=="*"||x.kenh==k)&&d>=x.tu&&(!x.den||d<=x.den)});return r.length?r[0]:null}
  function rd(d,k){return fb.filter(function(r){return r.ngay==d&&r.kenhId==k})}
  wd7.forEach(function(d){
-  var nodata=stale&&d>last;if(nodata)gray++;
+  var g=quota(d),nodata=stale&&d>last;if(nodata)gray++;
   h+="<tr"+(d==TODAY?" class=td":"")+"><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
   var rs=rd(d,k),n=rs.filter(isSet).length,cc=rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).length,ck=rs.filter(function(r){return r.trangThai=="Cần kiểm"}).length;
   var pz=ps(d,k);if(pz)return"<td class=mute title='"+esc(pz.lyDo)+"'><span class=full>Tạm dừng"+(function(){var q=rd(d,k).filter(function(r){return r.trangThai=="Đã hẹn"}).length;return q?" <small>· còn "+q+" bài đã hẹn</small>":""})()+"</span><span class=short>–</span></td>";
   if(nodata)return"<td class=mute><span class=full>chưa có dữ liệu</span><span class=short>–</span></td>";
   if(d>TODAY){if(!rs.length)return"<td class=mute><span class=full>chưa có lịch</span><span class=short>–</span></td>";
-   return"<td class=fut>"+n+"/3<small> · "+(n<3?"chưa hẹn":"đã hẹn đủ")+"</small></td>"}
+   return"<td class=fut>"+n+"/"+g+"<small> · "+(n<g?"chưa hẹn":n>g?"dư "+(n-g):"đã hẹn đủ")+"</small></td>"}
   if(!rs.length&&d<TODAY)return"<td class=mute><span class=full>chưa ghi nhận</span><span class=short>–</span></td>";
-  need[k]+=3;tot[k]+=Math.min(n,3);
-  var c=n>=3?(n>3?"warn":"ok"):"bad";
-  return"<td class='"+c+"'>"+n+"/3"+(n<3?"<small> · thiếu "+(3-n)+(cc?" ("+cc+" chưa hẹn)":"")+"</small>":n>3?"<small> · dư "+(n-3)+"</small>":"")+(ck?"<small> · trong đó "+ck+" cần kiểm</small>":"")+"</td>"}).join("")+"</tr>"});
+  need[k]+=g;tot[k]+=Math.min(n,g);
+  var c=n>=g?(n>g?"warn":"ok"):"bad";
+  return"<td class='"+c+"'>"+n+"/"+g+(n<g?"<small> · thiếu "+(g-n)+(cc?" ("+cc+" chưa hẹn)":"")+"</small>":n>g?"<small> · dư "+(n-g)+"</small>":"")+(ck?"<small> · trong đó "+ck+" cần kiểm</small>":"")+"</td>"}).join("")+"</tr>"});
  if(wd7.length)h+="<tr class=tot><td>Tổng tuần (đến hôm nay)</td>"+ks.map(function(k){return need[k]?"<td class='"+(tot[k]>=need[k]?"ok":"bad")+"'>"+tot[k]+"/"+need[k]+"</td>":"<td class=mute>–</td>"}).join("")+"</tr>";
  else h+="<tr><td colspan="+(ks.length+1)+" class=empty>Tuần này chưa có ngày nào trong dữ liệu.</td></tr>";
- $("wkNote").textContent="Tổng tuần = số video đã có / số video cần (3 mỗi ngày) tính đến hôm nay, phần dư không tính. Tính cả video đã đăng, đã hẹn và cần kiểm; slot Chưa hẹn không tính. Ô xám là ngày chưa có dòng nào (chưa ghi nhận, không phải thiếu chắc chắn) nên không vào tổng. Ô viền xanh nhạt là ngày sắp tới, chỉ để xem trước."+(gray?" Ngày chưa có dữ liệu không tính vào tổng.":"")+(stale&&last?" Ngày "+dmy(last).slice(0,5)+" chỉ tính đến "+D.capNhat.slice(11,16)+" nên có thể chưa đủ.":"");
+ $("wkNote").textContent="Tổng tuần = số video đã có / số video cần (2 mỗi ngày từ 23/12, đến hết 22/12 là 3) tính đến hôm nay, phần dư không tính. Tính cả video đã đăng, đã hẹn và cần kiểm; slot Chưa hẹn không tính. Ô xám là ngày chưa có dòng nào (chưa ghi nhận, không phải thiếu chắc chắn) nên không vào tổng. Ô viền xanh nhạt là ngày sắp tới, chỉ để xem trước."+(gray?" Ngày chưa có dữ liệu không tính vào tổng.":"")+(stale&&last?" Ngày "+dmy(last).slice(0,5)+" chỉ tính đến "+D.capNhat.slice(11,16)+" nên có thể chưa đủ.":"");
  $("mx").innerHTML=h;
  (function(){var ig=D.rows.filter(function(r){return r.nenTang=="Instagram"&&r.ngay==TODAY}),ns=D.igNguon||{};
   $("igSum").innerHTML="<b>Instagram hôm nay:</b> "+qk().map(function(k){if(ns[k]===false)return esc(k)+": chưa có dữ liệu Instagram";var x=ig.filter(function(r){return r.kenhId==k}),c=function(t){return x.filter(function(r){return r.trangThai==t}).length};
    return esc(k)+": "+c("Đã đăng")+" đã đăng, "+c("Xếp hàng")+" xếp hàng"+(c("Cần kiểm")?", "+c("Cần kiểm")+" cần kiểm":"")+(c("Chờ bản sạch")?", "+c("Chờ bản sạch")+" chờ bản sạch":"")}).join(" · ")})();
  $("pauseNote").innerHTML=(D.tamDung||[]).map(function(x){return"<b>Tạm dừng "+(x.kenh=="*"?"tất cả kênh":x.kenh)+"</b> từ "+dmy(x.tu).slice(0,5)+(x.den?" đến "+dmy(x.den).slice(0,5):" (chưa có ngày mở lại)")+": "+esc(x.lyDo)}).join("<br>");
  var ld=days.filter(function(d){return d>TODAY}),tl=[],lt=[];
- ks.forEach(function(k){if(ps(TODAY,k))return;var rs=rd(TODAY,k),n=rs.filter(isSet).length,cc=rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n<3)tl.push(k+" "+CH[k]+": mới "+n+"/3"+(cc?", chưa hẹn lúc "+rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).map(function(r){return r.gio}).join(", "):", cần làm thêm video"));
-  var miss=0,nh=0,first="";ld.forEach(function(d){if(ps(d,k))return;var r2=rd(d,k),n2=r2.filter(isSet).length,c2=r2.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n2<3){miss+=3-n2;nh+=c2;if(!first)first=d}});
+ ks.forEach(function(k){if(ps(TODAY,k))return;var rs=rd(TODAY,k),n=rs.filter(isSet).length,cc=rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n<quota(TODAY))tl.push(k+" "+CH[k]+": mới "+n+"/"+quota(TODAY)+(cc?", chưa hẹn lúc "+rs.filter(function(r){return r.trangThai=="Chưa hẹn"}).map(function(r){return r.gio}).join(", "):", cần làm thêm video"));
+  var miss=0,nh=0,first="";ld.forEach(function(d){if(ps(d,k))return;var r2=rd(d,k),n2=r2.filter(isSet).length,c2=r2.filter(function(r){return r.trangThai=="Chưa hẹn"}).length;if(n2<quota(d)){miss+=quota(d)-n2;nh+=c2;if(!first)first=d}});
   if(miss)lt.push(k+": còn "+miss+" slot chưa hẹn, từ "+dmy(first).slice(0,5))});
  var pw=[];ks.forEach(function(k){if(!ps(TODAY,k))return;var q=fb.filter(function(r){return r.kenhId==k&&r.ngay>=TODAY&&r.trangThai=="Đã hẹn"}).length;if(q)pw.push(k+" đang tạm dừng nhưng còn "+q+" bài đã hẹn sẽ tự lên (cần Sếp quyết giữ hay xoá)")});
  var ub=$("urgent");
