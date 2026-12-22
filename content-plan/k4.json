@@ -1,0 +1,48 @@
+{
+ "kenhId": "K4",
+ "tenKenh": "AI Phải Ra Tiền",
+ "capNhat": "2026-12-22T15:36:00+07:00",
+ "videos": [
+  {
+   "id": "K4-CP-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.facebook.com/share/v/1FgWsbBxm8/",
+    "tieuDe": "Khung nữ hỏi, nam đáp: khẩu độ phần 2 (Everygen)",
+    "thoiLuongGiay": 45
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái tóc dài mái bằng ghi-lê hồng hỏi, anh chàng áo vest xám đáp (video mẫu)",
+   "nhanVatMoi": "Nữ: tóc nâu đen xoăn ngang cằm, nốt ruồi dưới mắt phải, áo hai dây xanh + cardigan be. Nam: tóc đen gọn, sơ mi trắng oversize + áo len mỏng xám",
+   "boiCanhMoi": "Quán cà phê đồi thông Đà Lạt giờ vàng, hai ghế mây (thay ghế bành và vách đá biển mây)",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3,8s): nữ nhìn ống kính, dang tay hỏi sao xin nền mờ rồi mà vẫn nét căng",
+    "Cảnh 2 (3,8-8,5s): nam giơ ngón trỏ, bảo phải chỉnh khẩu độ",
+    "Cảnh 3 (8,5-14,8s): b-roll F/1.4, nền mờ tịt, chỉ nét mặt",
+    "Cảnh 4 (14,8-20,8s): b-roll F/2.8, nét người, vẫn thấy quán",
+    "Cảnh 5 (20,8-25,1s): b-roll F/8, chụp nhóm nét hết",
+    "Cảnh 6 (25,1-29,8s): b-roll F/16, nét từ gần tới xa",
+    "Cảnh 7 (30,3-45,5s): nữ hỏi số nhỏ có phải nền mờ không, nam giải thích, câu kết"
+   ],
+   "thoaiVi": [
+    "Nữ: Ơ, tui xin nền mờ rồi mà, sao vẫn nét căng vậy trời?",
+    "Nam: Bà gõ 'nền mờ' thì máy đâu có hiểu! Phải chỉnh khẩu độ nè. Lưu lại nha!",
+    "Nam (lời dẫn): Ép một chấm bốn: mặt nét, quán phía sau mờ tịt. Chụp người yêu là đúng bài luôn.",
+    "Nam (lời dẫn): Ép hai chấm tám: người vẫn nét, bếp mờ nhẹ thôi, nhìn là biết đang ở đâu.",
+    "Nam (lời dẫn): Ép tám: cả nhóm nét hết, ai cũng rõ mặt. Ép mười sáu: nét từ mũi giày tới núi xa.",
+    "Nữ: Ủa, vậy số nhỏ là nền mờ hả ông?",
+    "Nam: Chuẩn luôn! Số nhỏ thì giấu bớt thế giới, số lớn thì khoe hết ra."
+   ],
+   "nhac": "Một bản nhạc liền cả video (em tự chọn), nhỏ hơn giọng",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-22",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  }
+ ]
+}
