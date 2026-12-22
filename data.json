@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T14:56:04+07:00",
+ "capNhat": "2026-12-22T15:01:02+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -13,7 +13,9 @@
    "link": "https://www.facebook.com/reel/2228545814705588",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-08",
@@ -27,7 +29,9 @@
    "link": "https://www.facebook.com/reel/1622776979089674",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-08",
@@ -41,7 +45,9 @@
    "link": "https://www.facebook.com/reel/1693669292435206",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-08",
@@ -55,7 +61,9 @@
    "link": "https://www.facebook.com/reel/3411304472410470",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -69,7 +77,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -83,7 +93,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -97,7 +109,9 @@
    "link": "https://www.facebook.com/reel/30125968370423336",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -111,7 +125,9 @@
    "link": "https://www.facebook.com/reel/1472219558425940",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -124,9 +140,11 @@
    "ma": "mau1-0-6s",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/Dgtg481OGfv",
-   "views": null,
+   "views": 108,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -140,7 +158,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -154,7 +174,9 @@
    "link": "https://www.facebook.com/reel/2458276248335088",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -168,7 +190,9 @@
    "link": "https://www.facebook.com/reel/1859449775257635",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -181,9 +205,11 @@
    "ma": "a3v2-plus3db",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/Dgt85vlMcdh",
-   "views": null,
+   "views": 77,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -197,7 +223,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -211,7 +239,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -225,7 +255,9 @@
    "link": "https://www.facebook.com/reel/29577086715254341",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -237,9 +269,11 @@
    "video": "Mẫu M2",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/bag.iaxitin/reel/DguRYlnufIx",
-   "views": null,
+   "views": 16,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -253,7 +287,9 @@
    "link": "https://www.facebook.com/reel/1679076440295207",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -266,9 +302,11 @@
    "ma": "a6-cat",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DgueTyuhuhD",
-   "views": null,
+   "views": 8,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-09",
@@ -282,7 +320,9 @@
    "link": "https://www.facebook.com/reel/2606386129866185",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -296,7 +336,9 @@
    "link": "https://www.facebook.com/reel/1470476008611136",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -310,7 +352,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -324,7 +368,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -337,8 +383,10 @@
    "trangThai": "Đã đăng",
    "link": "https://www.youtube.com/shorts/CdVSZrCR8dI",
    "views": 2127,
-   "likes": null,
-   "comments": null
+   "likes": 29,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:45+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -352,7 +400,9 @@
    "link": "https://www.tiktok.com/@bagiaxitin53/video/7717492706158644488",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -366,7 +416,9 @@
    "link": "https://www.facebook.com/reel/1577935387703344",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -379,9 +431,11 @@
    "ma": "a4-cat",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DgwFwxGPiWK",
-   "views": null,
+   "views": 19,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -395,7 +449,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -409,7 +465,9 @@
    "link": "https://www.facebook.com/reel/1792285406239442",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -423,7 +481,9 @@
    "link": "https://www.facebook.com/reel/1794535235176806",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -436,8 +496,10 @@
    "trangThai": "Đã đăng",
    "link": "https://www.youtube.com/shorts/8FRQBLGIMwo",
    "views": 14,
-   "likes": null,
-   "comments": null
+   "likes": 0,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:45+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -451,7 +513,9 @@
    "link": "https://www.tiktok.com/@bagiaxitin53/video/7717495093711719698",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -465,7 +529,9 @@
    "link": "https://www.facebook.com/reel/1157700309992517",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -479,7 +545,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -493,7 +561,9 @@
    "link": "https://www.facebook.com/reel/1529241245775131",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -507,7 +577,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-10",
@@ -521,7 +593,9 @@
    "link": "https://www.facebook.com/reel/2486524558784684",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -535,7 +609,9 @@
    "link": "https://www.facebook.com/reel/1178009351418209",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -549,7 +625,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -563,7 +641,9 @@
    "link": "https://www.facebook.com/reel/1860548864973924",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -577,7 +657,9 @@
    "link": "https://www.facebook.com/reel/1163095686689046",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -590,9 +672,11 @@
    "ma": "a5-cat",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DgyqatZti2G",
-   "views": null,
+   "views": 13,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -606,7 +690,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -619,8 +705,10 @@
    "trangThai": "Đã đăng",
    "link": "https://youtube.com/shorts/2lD6e--7NUM",
    "views": 1216,
-   "likes": null,
-   "comments": null
+   "likes": 5,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:45+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -634,7 +722,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -648,7 +738,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -662,7 +754,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -675,9 +769,11 @@
    "ma": "a11-ban-dang",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/Dgy-9QIMJes",
-   "views": null,
+   "views": 25,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -691,7 +787,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -705,7 +803,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -718,8 +818,10 @@
    "trangThai": "Đã đăng",
    "link": "https://youtube.com/shorts/MbXPE_o0iQI",
    "views": 4,
-   "likes": null,
-   "comments": null
+   "likes": 0,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:45+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -733,7 +835,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -747,7 +851,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -760,9 +866,11 @@
    "ma": "a12-ban-dang",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DgzT300hrkV",
-   "views": null,
+   "views": 4,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -774,9 +882,11 @@
    "video": "Mẫu A12",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/bag.iaxitin/reel/DgzVOM1uBOm",
-   "views": null,
-   "likes": 1,
-   "comments": 0
+   "views": 114,
+   "likes": null,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -790,7 +900,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -803,8 +915,10 @@
    "trangThai": "Đã đăng",
    "link": "https://youtube.com/shorts/u6nsRFG0uas",
    "views": 1,
-   "likes": null,
-   "comments": null
+   "likes": 0,
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:45+07:00",
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -818,7 +932,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -832,7 +948,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-11",
@@ -846,7 +964,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -860,7 +980,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -874,7 +996,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -888,7 +1012,9 @@
    "link": "https://www.facebook.com/reel/1137379818923944",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -902,7 +1028,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -916,7 +1044,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -930,7 +1060,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -944,7 +1076,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -958,7 +1092,9 @@
    "link": "https://www.facebook.com/reel/2501239853739469",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -972,7 +1108,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -986,7 +1124,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -1000,7 +1140,9 @@
    "link": "https://www.facebook.com/reel/2281871915702727",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-12",
@@ -1014,7 +1156,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1028,7 +1172,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1042,7 +1188,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1056,7 +1204,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1070,7 +1220,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1084,7 +1236,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1098,7 +1252,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1112,7 +1268,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1126,7 +1284,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1140,7 +1300,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1154,7 +1316,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1168,7 +1332,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-13",
@@ -1182,7 +1348,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1196,7 +1364,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1210,7 +1380,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1224,7 +1396,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1238,7 +1412,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1252,7 +1428,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1266,7 +1444,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1280,7 +1460,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1294,7 +1476,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1308,7 +1492,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1322,7 +1508,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1336,7 +1524,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-14",
@@ -1350,7 +1540,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1364,7 +1556,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1378,7 +1572,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1392,7 +1588,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1406,7 +1604,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1420,7 +1620,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1434,7 +1636,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1448,7 +1652,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1462,7 +1668,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1476,7 +1684,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1490,7 +1700,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1504,7 +1716,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-15",
@@ -1518,7 +1732,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1532,7 +1748,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1546,7 +1764,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1560,7 +1780,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1574,7 +1796,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1588,7 +1812,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1602,7 +1828,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1616,7 +1844,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1630,7 +1860,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1644,7 +1876,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-16",
@@ -1658,7 +1892,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1672,7 +1908,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1686,7 +1924,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1700,7 +1940,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1714,7 +1956,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1728,7 +1972,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1742,7 +1988,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1756,7 +2004,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1770,7 +2020,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1784,7 +2036,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-17",
@@ -1798,7 +2052,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-21",
@@ -1811,9 +2067,11 @@
    "ma": "a13-ban-dang",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DhND6oXBDhN",
-   "views": null,
+   "views": 129,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1828,7 +2086,9 @@
    "link": "https://www.facebook.com/reel/1141114338691163",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1843,7 +2103,9 @@
    "link": "https://www.facebook.com/reel/1107285415698752",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1856,9 +2118,11 @@
    "ma": "K7-CP-05-2",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DhPDWJRPSHk",
-   "views": null,
+   "views": 0,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1873,7 +2137,9 @@
    "link": "https://www.facebook.com/reel/993541210260082",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1888,7 +2154,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -1901,9 +2169,11 @@
    "ma": "K3-CP-20-1",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/bag.iaxitin/reel/DhPOfHvOZV6",
-   "views": null,
+   "views": 158,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1918,7 +2188,9 @@
    "link": "https://www.facebook.com/reel/1858840468721122",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1933,7 +2205,9 @@
    "link": "https://www.facebook.com/reel/1493383602973552",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1946,9 +2220,11 @@
    "ma": "K7-CP-18-2",
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DhPXo4qtoGT",
-   "views": null,
+   "views": 2,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": "2026-12-22T14:59:11+07:00",
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1963,7 +2239,9 @@
    "link": "https://www.facebook.com/reel/28977381581940842",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -1978,7 +2256,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -1989,11 +2269,13 @@
    "nenTang": "Instagram",
    "video": "Video CP-01-1",
    "ma": "K3-CP-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/bag.iaxitin/reel/DhPkc2AOb5x",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": true
   },
   {
    "ngay": "2026-12-22",
@@ -2008,7 +2290,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -2023,7 +2307,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -2038,7 +2324,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -2053,7 +2341,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-22",
@@ -2068,7 +2358,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2083,7 +2375,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2098,7 +2392,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2113,7 +2409,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2128,7 +2426,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2143,7 +2443,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2158,7 +2460,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2173,7 +2477,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2188,7 +2494,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2203,7 +2511,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2218,7 +2528,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2233,7 +2545,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2248,7 +2562,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2263,7 +2579,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2278,7 +2596,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2293,7 +2613,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2308,7 +2630,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-23",
@@ -2323,7 +2647,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2338,7 +2664,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2353,7 +2681,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2368,7 +2698,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2383,7 +2715,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2398,7 +2732,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2413,7 +2749,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2428,7 +2766,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2443,7 +2783,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2458,7 +2800,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2473,7 +2817,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2488,7 +2834,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2503,7 +2851,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2518,7 +2868,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2533,7 +2885,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2548,7 +2902,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2563,7 +2919,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-24",
@@ -2578,7 +2936,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2593,7 +2953,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2608,7 +2970,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2623,7 +2987,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2638,7 +3004,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2653,7 +3021,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2668,7 +3038,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2683,7 +3055,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2698,7 +3072,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2713,7 +3089,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2728,7 +3106,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2743,7 +3123,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2758,7 +3140,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2773,7 +3157,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2788,7 +3174,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2803,7 +3191,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2818,7 +3208,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-25",
@@ -2833,7 +3225,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2848,7 +3242,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2863,7 +3259,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2878,7 +3276,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2893,7 +3293,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2908,7 +3310,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2923,7 +3327,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2938,7 +3344,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2953,7 +3361,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2968,7 +3378,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2983,7 +3395,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -2998,7 +3412,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3013,7 +3429,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3028,7 +3446,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3043,7 +3463,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3058,7 +3480,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3073,7 +3497,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-26",
@@ -3088,7 +3514,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3103,7 +3531,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3118,7 +3548,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3133,7 +3565,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3148,7 +3582,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3163,7 +3599,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3178,7 +3616,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3193,7 +3633,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3208,7 +3650,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-27",
@@ -3223,7 +3667,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-28",
@@ -3238,7 +3684,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   },
   {
    "ngay": "2026-12-28",
@@ -3253,7 +3701,9 @@
    "link": "",
    "views": null,
    "likes": null,
-   "comments": null
+   "comments": null,
+   "soLuc": null,
+   "moiDang": false
   }
  ],
  "ghiChuKenh": [
@@ -3326,6 +3776,131 @@
   "K1": true,
   "K2": true,
   "K3": true,
-  "K7": true
- }
+  "K7": true,
+  "K4": false
+ },
+ "tongKenh": [
+  {
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "bai7": 2,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "top": null
+  },
+  {
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "bai7": 2,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "top": null
+  },
+  {
+   "kenhId": "K3",
+   "kenh": "Đại Ca Mohawk",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "bai7": 2,
+   "baiCoSo7": 1,
+   "views7": 158,
+   "tbViews": 158,
+   "top": {
+    "video": "Video CP-20-1",
+    "nenTang": "Instagram",
+    "link": "https://www.instagram.com/bag.iaxitin/reel/DhPOfHvOZV6",
+    "views": 158
+   }
+  },
+  {
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "top": null
+  },
+  {
+   "kenhId": "K7",
+   "kenh": "Lyra Voss",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "bai7": 5,
+   "baiCoSo7": 3,
+   "views7": 131,
+   "tbViews": 44,
+   "top": {
+    "video": "Video ban-dang",
+    "nenTang": "Instagram",
+    "link": "https://www.instagram.com/lyravoss9/reel/DhND6oXBDhN",
+    "views": 129
+   }
+  }
+ ],
+ "lichSuTong": {
+  "2026-12-22": {
+   "K1": {
+    "nguoiTheoDoi": null,
+    "bai7": 2,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K2": {
+    "nguoiTheoDoi": null,
+    "bai7": 2,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K3": {
+    "nguoiTheoDoi": null,
+    "bai7": 2,
+    "baiCoSo7": 1,
+    "views7": 158,
+    "tbViews": 158
+   },
+   "K4": {
+    "nguoiTheoDoi": null,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K7": {
+    "nguoiTheoDoi": null,
+    "bai7": 5,
+    "baiCoSo7": 3,
+    "views7": 131,
+    "tbViews": 44
+   }
+  }
+ },
+ "soLieuCapNhat": "2026-12-22T15:00:15+07:00",
+ "nenTangLuc": {
+  "Instagram": "2026-12-22T14:59:29+07:00",
+  "TikTok": "2026-12-22T14:59:40+07:00",
+  "YouTube": "2026-12-22T15:00:10+07:00",
+  "Facebook": "2026-12-22T14:59:06+07:00"
+ },
+ "soLieuLoi": {}
 }
