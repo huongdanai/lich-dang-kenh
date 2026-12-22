@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-22T05:14:01+07:00",
+ "capNhat": "2026-12-22T09:13:45+07:00",
  "videos": [
   {
    "id": "K1-CP-20-1",
@@ -36,9 +36,8 @@
     "[14-17s] Khoa: Thật ra là cái ghế của tôi. Giờ là ban đêm... mà không.",
     "[17-20s] Khoa: Đùa thôi, giờ là ban ngày rồi.",
     "[20-24s] Khoa: Đây mới là nhà tôi. Mạng xã hội giờ chẳng có gì thật, cẩn thận kẻo bị lừa.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -82,9 +81,8 @@
     "[22-25s] Mai Anh: Thấy hông, ban ngày luôn nè.",
     "[25-28s] Mai Anh: Tui đang ở nhà á. Mà tui đâu phải con gái.",
     "[28-29s] Việt: Tui là con trai. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 29,
@@ -130,18 +128,17 @@
     "[17-19s] Ông Ba: Nhìn nét mặt này nè.",
     "[19-21s] Ông Ba: Vậy bạn có nhận ra là AI không?",
     "[21-24s] Ông Ba: Cho ông biết nhé, và chia sẻ cho ai cần biết.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-22",
    "gioDang": "08:40",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1141114338691163"
   },
   {
    "id": "K1-CP-16-1",
@@ -178,9 +175,8 @@
     "[24-26s] Phát: Mà trời đâu có tối.",
     "[26-28s] Phát: Thấy chưa, nắng nè.",
     "[28-30s] Phát: Tui ở nhà nha. Chia sẻ nè.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -222,9 +218,8 @@
     "[13-17s] Linh: Thiệt ra tui đang ngồi ở nhà nè.",
     "[17-20s] Linh: Điên nhất là... tui là con trai á. (câu tiết lộ dùng giọng nam)",
     "[20-22s] Việt (chàng trai cuối): Chia sẻ để mọi người coi chừng nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -265,9 +260,8 @@
     "[9-12s] Quân: Trời, sao tui lạc vô đám cưới vậy?",
     "[12-15s] Ông chủ: Một tô phở tái nạm nghen!",
     "[15-18s] Quân: AI hết á. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 18,
@@ -311,9 +305,8 @@
     "[21-24s] Mai Anh: Ban ngày rồi nha.",
     "[24-27s] Mai Anh: Tui ở nhà nè. Điên nhất là: tui là con trai. (câu tiết lộ dùng giọng nam)",
     "[27-30s] Tùng: Chia sẻ cho ai cần biết, coi chừng bị gạt nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -359,9 +352,8 @@
     "[18-21s] Khoa: Hổng bị giới hạn bởi mấy thứ mình quay được luôn.",
     "[21-24s] Khoa: Nghĩ ra được là thử làm liền.",
     "[24-27s] Khoa: Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Nhạc nền điện ảnh nhẹ, nhỏ hơn tiếng nói, chọn khi dựng; thêm tiếng môi trường đi kèm video",
    "thoiLuongGiay": 27,
@@ -401,9 +393,8 @@
     "[9-11s] Thảo: Còn đây là đồ thiệt của tui.",
     "[11-13s] Thảo: Thôi nào... tui là con trai á. (câu tiết lộ dùng giọng nam)",
     "[13-15s] Kiên: Đừng tin gì hết, chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 15,
@@ -447,9 +438,8 @@
     "[14-17s] Bác Sáu: Á nhầm, là cái ghế đẩu bác hay ngồi.",
     "[17-20s] Bác Sáu: Ê, trời sáng hồi nào rồi nè.",
     "[20-24s] Bác Sáu: Về nhà nè bà con. Mạng giờ khó tin lắm nha, coi chừng bị gạt.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -493,9 +483,8 @@
     "[22-25s] Thảo: Nắng chang chang nè.",
     "[25-28s] Thảo: Tui ở nhà nha. Mà tui cũng hổng phải con gái đâu.",
     "[28-29s] Đạt: Tui là con trai. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 29,
@@ -541,9 +530,8 @@
     "[17-19s] Bà Tư: Coi mặt bà nè.",
     "[19-21s] Bà Tư: Nhận ra là AI hông?",
     "[21-24s] Bà Tư: Nói bà nghe với nha, rồi chia sẻ cho mọi người nè.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -589,17 +577,16 @@
     "[17-19s] Ngân: Tui ở nhà nha.",
     "[19-21s] Ngân: Điên nhất là: tui là con trai. (câu tiết lộ dùng giọng nam)",
     "[21-23s] Tùng: Chia sẻ cho ai muốn biết nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-26",
-   "gioDang": "08:40",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "12:00",
    "linkBaiDang": ""
   },
   {
@@ -637,9 +624,8 @@
     "[24-26s] Bác Sáu: Tối thui hả? Hông đâu.",
     "[26-28s] Bác Sáu: Nắng lên rồi bà con ơi.",
     "[28-30s] Bác Sáu: Chia sẻ cho người ta biết nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -681,9 +667,8 @@
     "[13-17s] Khuê: Mà thiệt ra tui đang ở nhà đó.",
     "[17-20s] Khuê: Trời ơi, nói thiệt: tui là con trai. (câu tiết lộ dùng giọng nam)",
     "[20-22s] Kiên (chàng trai cuối): Chia sẻ cho mọi người biết nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -727,17 +712,16 @@
     "[14-17s] Linh: Tui có thiệt hông? Chỗ này nữa? Đoán đi.",
     "[17-19s] Linh: Ba, hai, một.",
     "[19-22s] Linh: Đáp án: AI hết! Bạn đoán trúng hông?",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-27",
-   "gioDang": "08:40",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   },
   {
@@ -773,17 +757,16 @@
     "[21-24s] Yến: Trời sáng rồi nè.",
     "[24-27s] Yến: Tui ở nhà đó. Nói thiệt: tui là con trai. (câu tiết lộ dùng giọng nam)",
     "[27-30s] Đạt: Nhớ kiểm tra trước khi tin nha, đừng để bị gạt.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-27",
-   "gioDang": "12:00",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "08:40",
    "linkBaiDang": ""
   },
   {
@@ -816,17 +799,16 @@
     "[9-12s] Quân: Trời ơi, tui lạc vô đám cưới chuột rồi!",
     "[12-15s] Quân: Hổng thể tin nổi luôn!",
     "[15-18s] Quân: AI hết trơn á. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 18,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-27",
-   "gioDang": "15:20",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "12:00",
    "linkBaiDang": ""
   },
   {
@@ -858,17 +840,16 @@
     "[9-11s] Linh: Còn bộ đồ này của tui là thiệt.",
     "[11-13s] Linh: Giỡn thôi... tui là con trai á. (câu tiết lộ dùng giọng nam)",
     "[13-15s] Việt: Nhớ kiểm chứng trước khi tin nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "08:40",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   },
   {
@@ -904,9 +885,8 @@
     "[14-17s] Hiếu: Ơ, thiệt ra là cái ghế nhựa.",
     "[17-20s] Hiếu: Giờ sáng bảnh mắt rồi nha.",
     "[20-24s] Hiếu: Về phòng trọ thôi. Nhớ nha, đừng tin hết mấy thứ trên mạng.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -949,17 +929,16 @@
     "[19-22s] Yến: Mà giờ đâu có tối.",
     "[22-25s] Yến: Nắng lên rồi nè.",
     "[25-28s] Yến: Tui ở nhà đó. Mà tui cũng hổng phải con gái.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 28,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "15:20",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "08:40",
    "linkBaiDang": ""
   },
   {
@@ -997,9 +976,8 @@
     "[17-19s] Chú Tám: Coi mặt chú nè.",
     "[19-21s] Chú Tám: Có nhận ra AI hông?",
     "[21-24s] Chú Tám: Cho chú biết nha, rồi chia sẻ cho anh em nè.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -1045,16 +1023,15 @@
     "[17-19s] Minh: Về nhà nè.",
     "[19-21s] Minh: Điên nhất: tui không phải người thiệt.",
     "[21-23s] Minh: Ai cần biết thì chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-29",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "12:00",
    "linkBaiDang": ""
   },
@@ -1093,9 +1070,8 @@
     "[24-26s] Long: Có tối đâu mà.",
     "[26-28s] Long: Nắng chiếu vô xưởng nè.",
     "[28-30s] Long: Tui ở nhà. Chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -1137,9 +1113,8 @@
     "[14-17s] Trang: Mà giờ đâu có tối.",
     "[17-21s] Trang: Thấy chưa, nắng vàng ươm nè.",
     "[21-25s] Trang: Tui hổng phải con gái, tui là con trai á. Chia sẻ nha. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 25,
@@ -1147,7 +1122,7 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-30",
-   "gioDang": "08:40",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   },
   {
@@ -1185,17 +1160,16 @@
     "[18-21s] Quân: Hổng bị gò bó bởi bộ đồ mình đang mặc luôn.",
     "[21-24s] Quân: Nghĩ gì cũng thử làm được nha.",
     "[24-27s] Quân: Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Nhạc nền điện ảnh nhẹ, nhỏ hơn tiếng nói, chọn khi dựng; thêm tiếng môi trường đi kèm video",
    "thoiLuongGiay": 27,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
-   "gioDang": "12:00",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "08:40",
    "linkBaiDang": ""
   },
   {
@@ -1227,9 +1201,8 @@
     "[12-15s] Mai Anh: Mà đâu có tối nha.",
     "[15-19s] Mai Anh: Cây đâu có xanh, lá vàng hết rồi nè.",
     "[19-22s] Đạt: Điên hông? Tui là con trai. Chia sẻ cho ai cần biết nha. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -1268,9 +1241,8 @@
     "[7-12s] Khuê: Mai mốt mạng xã hội ngập video kiểu này luôn nha.",
     "[12-15s] Minh: Tới lúc đó bạn phân biệt hổng nổi đâu.",
     "[15-18s] Bảo: Gửi cho ai còn nghĩ AI nhìn giả lắm nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 18,
@@ -1278,7 +1250,7 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-31",
-   "gioDang": "08:40",
+   "gioDang": "12:00",
    "linkBaiDang": ""
   },
   {
@@ -1315,9 +1287,8 @@
     "[14-17s] Quân: Mà thiệt ra là cái ghế nhựa xanh.",
     "[17-20s] Quân: Trời sáng chang chang rồi nè.",
     "[20-24s] Quân: Phòng ký túc xá của tui nè. Đừng tin gì hết, kiểm chứng trước nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -1325,7 +1296,7 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-31",
-   "gioDang": "12:00",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   },
   {
@@ -1361,9 +1332,8 @@
     "[22-25s] Linh: Nắng chiều đẹp ghê nè.",
     "[25-28s] Linh: Tui ở nhà luôn á. Mà tui cũng hổng phải con gái.",
     "[28-29s] Tùng: Tui là con trai. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 29,
@@ -1409,9 +1379,8 @@
     "[19-22s] Phát: Thiệt ra là ban đêm á.",
     "[22-24s] Phát: Nhà tui nè.",
     "[24-27s] Phát: AI hết á. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 27,
@@ -1451,9 +1420,8 @@
     "[15-18s] Thảo: Mà giờ đâu có tối đâu.",
     "[18-24s] Thảo: Thiệt ra tui ở nhà nè. Điên nhất là: tui là con trai á. (câu tiết lộ dùng giọng nam)",
     "[24-26s] Tùng: Đừng tin gì hết. Chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 26,
@@ -1500,9 +1468,8 @@
     "[24-26s] Bảo: Tối hả? Hông.",
     "[26-28s] Bảo: Nắng rồi nè.",
     "[28-30s] Bảo: Tui ở nhà. Chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -1547,9 +1514,8 @@
     "[15-18s] Minh: Mà thiệt ra là ban đêm á.",
     "[18-22s] Minh: Tui ở nhà nè.",
     "[22-25s] Minh: AI hết á. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 25,
@@ -1594,9 +1560,8 @@
     "[19-22s] Khuê: Để tui chỉ bạn coi AI đang ở đâu.",
     "[22-27s] Khuê: Đây nè, siêu thực luôn. Như người thiệt đứng trong phòng nói chuyện với bạn vậy.",
     "[27-30s] Khuê: Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -1640,9 +1605,8 @@
     "[14-17s] Ngân: Tiệm này thiệt hông? Còn tui thì sao ta?",
     "[17-19s] Ngân: Một, hai, ba, mở nè!",
     "[19-22s] Ngân: AI hết á, cả đồ ăn luôn. Đoán trúng hông?",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -1681,9 +1645,8 @@
     "[7-12s] Dũng: Chẳng bao lâu nữa feed nào cũng đầy video kiểu này á.",
     "[12-15s] Bà Tư: Lúc đó là hổng ai phân biệt nổi đâu.",
     "[15-18s] Quân: Gửi cho người bạn nghĩ AI còn giả lắm nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 18,
@@ -1728,9 +1691,8 @@
     "[14-17s] Long: Mà hông, ghế xếp bãi biển.",
     "[17-20s] Long: Trời sáng rồi nha.",
     "[20-24s] Long: Về nhà thôi nè. Nhớ kiểm chứng trước khi tin nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -1773,9 +1735,8 @@
     "[19-22s] Trang: Tối hả? Hông phải đâu.",
     "[22-25s] Trang: Sáng rồi mà.",
     "[25-28s] Trang: Tui ở trong nhà á. Tui cũng hổng phải con gái.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 28,
@@ -1822,9 +1783,8 @@
     "[13-16s] Bảo: Thậm chí tui hổng phải người luôn!",
     "[16-21s] Bảo: Giỡn thôi, đây mới là tui... mà cũng có thể là AI á, ai biết đâu.",
     "[21-24s] Bảo: Chia sẻ cho người thân để họ coi chừng nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -1870,9 +1830,8 @@
     "[19-22s] Trang: Hông, ban đêm mà.",
     "[22-24s] Trang: Nhà tui nè luôn.",
     "[24-27s] Trang: Toàn bộ là AI hết. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 27,
@@ -1919,9 +1878,8 @@
     "[24-26s] Minh: Đêm đâu mà đêm.",
     "[26-28s] Minh: Nắng lên rồi nè.",
     "[28-30s] Minh: Tui ở nhà đó. Chia sẻ nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 30,
@@ -1966,9 +1924,8 @@
     "[15-18s] Hiếu: Mà trời tối thui rồi nè.",
     "[18-22s] Hiếu: Tui ở trong phòng trọ nè.",
     "[22-25s] Hiếu: Tất cả là AI. Muốn biết cách làm, bình luận CÁCH nha.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 25,
@@ -2006,9 +1963,8 @@
     "[8-12s] Dũng: Giờ nó khác xa rồi, mà còn tiến nhanh nữa.",
     "[12-17s] Dũng: Nè, siêu thực luôn: một người đứng trong phòng, nói chuyện với bạn.",
     "[17-20s] Dũng: Từ giờ để ý nha. Bình luận CÁCH để biết cách làm.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 20,
@@ -2052,9 +2008,8 @@
     "[14-17s] Minh: Quán này, tô phở này, tui nữa, cái nào thiệt?",
     "[17-19s] Minh: Chuẩn bị nha: ba, hai, một.",
     "[19-22s] Minh: AI hết trơn á. Bạn đoán trúng hông?",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -2096,9 +2051,8 @@
     "[14-17s] Yến: Trời sáng hồi nào dị?",
     "[17-21s] Yến: Nắng chang chang luôn.",
     "[21-25s] Yến: Tui không phải con gái đâu, tui là con trai. Chia sẻ nha. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 25,
@@ -2142,9 +2096,8 @@
     "[14-17s] Hạnh: Quán này, dĩa cơm này, tui nữa, cái nào thiệt?",
     "[17-19s] Hạnh: Ba, hai, một.",
     "[19-22s] Hạnh: Đáp án: AI hết trơn! Đoán sai hông?",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -2184,9 +2137,8 @@
     "[12-15s] Linh: Trời đâu có tối hén.",
     "[15-19s] Linh: Cây có xanh đâu, hoa phượng đỏ rực nè.",
     "[19-22s] Kiên: Giật mình hông? Tui là con trai á. Chia sẻ nha. (câu tiết lộ dùng giọng nam)",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
@@ -2233,9 +2185,8 @@
     "[13-16s] Quân: Thậm chí tui hổng phải người luôn nha!",
     "[16-21s] Quân: Thôi hổng giỡn nữa, đây mới là tui... hay cũng là AI ta?",
     "[21-24s] Quân: Gửi cho người thân để họ coi chừng nè.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 24,
@@ -2275,9 +2226,8 @@
     "[15-18s] Hạnh: Trời ơi, nắng rồi nè.",
     "[18-24s] Hạnh: Tui ở nhà đó. Nói thiệt: tui là con trai á. (câu tiết lộ dùng giọng nam)",
     "[24-26s] Việt: Đừng tin gì hết nha. Chia sẻ đi.",
-    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có nhãn AI và phụ đề",
-    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng",
-    "Nhãn nhỏ góc trên khung hình, hiện suốt video: 'Video làm bằng AI'"
+    "Chữ trên hình: không có tiêu đề cố định (Magic không giữ chữ của mẫu); chỉ có phụ đề",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 26,
