@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-22T13:51:19+07:00",
+ "capNhat": "2026-12-22T14:16:03+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -3521,6 +3521,21 @@
    "nenTang": "Facebook",
    "video": "Video CP-04-1",
    "ma": "K1-CP-04-1",
+   "trangThai": "Chưa hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null
+  },
+  {
+   "ngay": "2026-12-28",
+   "gio": "15:20",
+   "gioYT": "15:50",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "Facebook",
+   "video": "Video CP-08-1",
+   "ma": "K1-CP-08-1",
    "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
