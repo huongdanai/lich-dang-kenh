@@ -9,7 +9,7 @@ main{padding:14px 20px;max-width:1500px}h2{font-size:15px;margin:18px 0 6px}
 .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}select,button{padding:5px 9px;border:1px solid #c5cad0;border-radius:6px;background:#fff;font:inherit;cursor:pointer}
 button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
 .s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
-.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Xếp-hàng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Chưa-hẹn{background:#ffd8b0;color:#8a3200;font-weight:600}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn{background:#e6e8eb;color:#444}
+.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Xếp-hàng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Chưa-hẹn{background:#ffd8b0;color:#8a3200;font-weight:600}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn,.s-Không-lên{background:#e6e8eb;color:#444}
 .wrap{overflow-x:auto;background:#fff;border:1px solid #dcdfe3;border-radius:8px}
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:6px 9px;text-align:left;white-space:nowrap}th{background:#fafbfc;font-size:12px;position:sticky;top:0}
 td.v{white-space:normal;min-width:150px}tr.today td:first-child{border-left:4px solid #1d4ed8}tr.day td{background:#eef2f6;font-weight:600}
@@ -53,7 +53,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </main>
 <script>
 var D=null,day="from",showEmpty=false,wk=null,shownW=null,today=function(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})},TODAY=today();
-var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính vào mục tiêu ngày)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Instagram: bot đăng tay đúng giờ (KHÔNG phải hẹn trên Facebook)"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
+var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính vào mục tiêu ngày)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Instagram: bot đăng tay đúng giờ (KHÔNG phải hẹn trên Facebook)"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
 var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function cls(s){return "s s-"+s.replace(/ /g,"-")}
@@ -65,19 +65,19 @@ function addDay(d,n){var t=new Date(d+"T00:00:00");t.setDate(t.getDate()+n);retu
 function fmtUp(s){var m=s.match(/^(\d+)-(\d+)-(\d+)T(\d+:\d+)/);return m[3]+"/"+m[2]+"/"+m[1]+" "+m[4]}
 function opts(sel,vals){vals.forEach(function(v){var o=document.createElement("option");o.value=v;o.textContent=v;sel.appendChild(o)})}
 var CH={},NOQ={K4:1};function quota(d){return d>="2026-12-23"?2:3}function qk(){return Object.keys(CH).sort().filter(function(k){return!NOQ[k]})}
-function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Chưa hẹn"}
+function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Chưa hẹn"&&r.trangThai!="Không lên"}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
 function summary(){
- var NA="<td class=na>nền tảng không hiện</td>";
- var h="<thead><tr><th>Kênh</th><th class=num>Người theo dõi Page Facebook<br><small>(so với hôm trước)</small></th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Tổng lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình lượt xem<br><small>mỗi bài</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead><tbody>";
+ var NA="<td class=na>chưa đọc</td>";
+ var h="<thead><tr><th>Kênh</th><th class=num>Người theo dõi Page Facebook<br><small>(so với hôm trước)</small></th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Tổng lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình lượt xem<br><small>mỗi bài</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead><tbody>";
  (D.tongKenh||[]).forEach(function(t){
   var f=t.nguoiTheoDoi==null?NA:"<td class=num>"+fmt(t.nguoiTheoDoi)+(t.tangGiam==null?" <small>(chưa có hôm trước)</small>":" <small>("+(t.tangGiam>0?"+":"")+t.tangGiam+" so với "+dmy(t.soSanhVoiNgay).slice(0,5)+")</small>")+"</td>";
   var cover=t.bai7?" <small>("+t.baiCoSo7+"/"+t.bai7+" bài có số)</small>":"";
-  h+="<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+f+"<td class=num>"+t.bai7+"</td>"+(t.views7==null?NA:"<td class=num>"+fmt(t.views7)+cover+"</td>")+(t.tbViews==null?NA:"<td class=num>"+fmt(t.tbViews)+"</td>")+(t.top?"<td>"+esc(t.top.video)+" · "+esc(t.top.nenTang)+" · "+fmt(t.top.views)+" lượt xem · <a href='"+esc(t.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":NA)+"</tr>"});
+  h+="<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+f+(t.tongFb==null?NA:"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+"<td class=num>"+t.bai7+"</td>"+(t.views7==null?NA:"<td class=num>"+fmt(t.views7)+cover+"</td>")+(t.tbViews==null?NA:"<td class=num>"+fmt(t.tbViews)+"</td>")+(t.top?"<td>"+esc(t.top.video)+" · "+esc(t.top.nenTang)+" · "+fmt(t.top.views)+" lượt xem · <a href='"+esc(t.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":NA)+"</tr>"});
  $("sm").innerHTML=h+"</tbody>";
  var pl=D.nenTangLuc||{},ks=Object.keys(pl).sort().map(function(k){return k+" "+hm(pl[k])});
- $("smNote").textContent="Số công khai bài đăng lấy 3 giờ một lần (08:00–20:00), lần cuối: "+(ks.join(" · ")||"chưa có")+". Thích, bình luận và bài cũ do bot kênh đọc 1 lần mỗi ngày. Không lấy được thì ghi 'nền tảng không hiện', không ước lượng; 'mới đăng' là bài dưới 24 giờ."}
+ $("smNote").textContent="Số của từng bài đọc 3 giờ một lần (08:00–20:00): bài trong 3 ngày gần nhất đọc mọi lượt, bài cũ hơn đọc xoay vòng 10 bài mỗi lượt. Lần cuối: "+(ks.join(" · ")||"chưa có")+". Tổng lượt xem Facebook cộng mọi bài bot kênh thấy trên Trang. 'Chưa đọc' là chưa lấy được số, không phải 0."}
 function matrix(){
  var fb=D.rows.filter(function(r){return r.nenTang=="Facebook"&&!NOQ[r.kenhId]});
  var days=[];fb.forEach(function(r){if(days.indexOf(r.ngay)<0)days.push(r.ngay)});days.sort();
@@ -133,7 +133,7 @@ function render(){
   if(r.ngay!=last){last=r.ngay;h+="<tr class='day'><td colspan=12>"+wd(r.ngay)+" "+dmy(r.ngay)+(r.ngay==TODAY?" · hôm nay":"")+"</td></tr>"}
   var met;
   if(r.trangThai=="Đã đăng"||r.trangThai=="Chưa có link"){
-   met=["views","likes","comments"].map(function(f){return r[f]==null?"<td class='na'>"+(r.moiDang?"mới đăng":"nền tảng không hiện")+"</td>":"<td class='num'>"+r[f].toLocaleString("vi-VN")+"</td>"}).join("")+"<td data-l='Số lấy lúc'>"+(r.soLuc?hm(r.soLuc):"<span class=na>–</span>")+"</td>"}
+   met=[["views","Lượt xem"],["likes","Thích"],["comments","Bình luận"]].map(function(x){var v=r[x[0]];return"<td data-l='"+x[1]+"' class='"+(v==null?"na'>"+(r.kenhCu?"kênh cũ":"chưa đọc"):"num'>"+fmt(v))+"</td>"}).join("")+"<td data-l='Số lấy lúc'>"+(r.soLuc?hm(r.soLuc):"<span class=na>–</span>")+"</td>"}
   else met="<td colspan=4></td>";
   h+="<tr"+(r.ngay==TODAY?" class=today":"")+"><td data-l='Ngày'>"+dmy(r.ngay)+"</td><td data-l='Giờ'>"+esc(r.gio||"–")+"</td><td data-l='Giờ YT/TikTok'>"+esc(r.gioYT||"–")+"</td><td data-l='Kênh'>"+esc(kname(r))+"</td><td data-l='Nền tảng'>"+esc(r.nenTang)+"</td><td class=v data-l='Video'>"+esc(r.video||"Chưa có video")+"</td><td><span class='"+cls(r.trangThai)+"'>"+esc(r.trangThai)+"</span></td><td>"+(r.link?"<a href='"+esc(r.link)+"' target=_blank rel=noopener>Xem bài</a>":(r.trangThai=="Chưa có link"?"<span class=na>chưa có link</span>":""))+"</td>"+met+"</tr>"});
  $("b").innerHTML=h||"<tr><td colspan=12 class=empty>"+(day=="week"&&D.capNhat.slice(0,10)<TODAY?"Chưa có bài nào của tuần này (dữ liệu dừng ở "+dmy(D.capNhat.slice(0,10)).slice(0,5)+").":"Không có bài nào theo bộ lọc này.")+"</td></tr>"}
@@ -156,6 +156,6 @@ $("reload").onclick=load;
 function goWk(w){wk=w==mon(TODAY)?null:w;matrix();if(day=="week")render()}
 $("wkPrev").onclick=function(){goWk(addDay(shownW,-7))};$("wkNext").onclick=function(){goWk(addDay(shownW,7))};$("wkNow").onclick=function(){goWk(null)};
 $("wkPosts").onclick=function(){$("dayBtns").querySelector("[data-d=week]").click();$("dayBtns").scrollIntoView({behavior:"smooth"})};
-$("metNote").textContent="Lượt xem, thích, bình luận: lấy từ trang công khai (không đăng nhập) 3 giờ một lần, cột 'Số lấy lúc' là giờ lấy số gần nhất của bài. Thích và bình luận Facebook, Instagram, lượt xem bài cũ do bot kênh đọc khi đăng nhập 1 lần mỗi ngày. Ô 'nền tảng không hiện' nghĩa là nền tảng không cho xem số này, không phải 0 và không được ước lượng.";
+$("metNote").textContent="Lượt xem, thích, bình luận lấy từ trang công khai của từng bài và từ lượt bot kênh đọc khi đăng nhập mỗi ngày; số nào mới hơn thì dùng số đó, cột 'Số lấy lúc' là giờ lấy gần nhất. 'Chưa đọc' là chưa lấy được số (không phải 0, không ước lượng), 'kênh cũ' là kênh đã bỏ.";
 load();setInterval(load,300000);
 </script></body></html>
