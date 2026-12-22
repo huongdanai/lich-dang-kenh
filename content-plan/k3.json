@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-22T15:31:43+07:00",
+ "capNhat": "2026-12-22T15:42:53+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -444,17 +444,17 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần đeo dây chéo, quần cargo đen, cầm tách cà phê; cô gái mũ và áo khoác hồng đứng bên",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần tây đen, dây đeo chéo bằng da nâu. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần cargo đen, dây đeo chéo bằng da nâu. Nhân vật nữ đi cùng: người hư cấu, không giống người thật",
    "boiCanhMoi": "Quán cà phê sân vườn nhiều cây xanh, buổi chiều",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): nhân vật cầm tách cà phê, cô áo hồng bên cạnh giơ tay",
     "Cảnh 2 (1-4s): cô vỗ vai nhân vật, nhân vật quay lại",
     "Cảnh 3 (4-7s): hai người đứng sát nhau, nhân vật nhìn xuống cười",
-    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quán cà phê sân vườn nhiều cây xanh, buổi chiều); trang phục mới (quần tây đen, dây đeo chéo bằng da nâu); 1 chi tiết nhỏ (ly trà sữa thay tách cà phê)."
+    "Đổi so với mẫu (Sếp chốt 21/12): bối cảnh mới (Quán cà phê sân vườn nhiều cây xanh, buổi chiều); dây đeo chéo bằng da nâu; ly trà sữa thay tách cà phê."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 7,
+   "thoiLuongGiay": 5,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-gen",
