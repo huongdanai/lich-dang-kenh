@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-23T11:56:12+07:00",
+ "capNhat": "2026-12-23T12:34:29+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -754,12 +754,12 @@
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 15,
+   "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "11:15",
    "linkBaiDang": ""
   },
   {
@@ -784,12 +784,12 @@
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 7,
+   "thoiLuongGiay": 6,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "16:00",
    "linkBaiDang": ""
   },
   {
@@ -848,7 +848,7 @@
    "thoiLuongGiay": 8,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
