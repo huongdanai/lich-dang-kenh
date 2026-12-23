@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-23T11:08:18+07:00",
+ "capNhat": "2026-12-23T11:08:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -4725,6 +4725,7 @@
    "baiCoSo7": 3,
    "views7": 21721,
    "tbViews": 7240,
+   "trungVi": 7622,
    "top": {
     "video": "Video CP-16-1",
     "nenTang": "Facebook",
@@ -4746,6 +4747,7 @@
    "baiCoSo7": 3,
    "views7": 320,
    "tbViews": 107,
+   "trungVi": 151,
    "top": {
     "video": "Video CP-01-1",
     "nenTang": "Facebook",
@@ -4767,6 +4769,7 @@
    "baiCoSo7": 5,
    "views7": 815,
    "tbViews": 163,
+   "trungVi": 164,
    "top": {
     "video": "Video CP-20-1",
     "nenTang": "Facebook",
@@ -4788,6 +4791,7 @@
    "baiCoSo7": 1,
    "views7": 21,
    "tbViews": 21,
+   "trungVi": 21,
    "top": {
     "video": "Video CP-01-1",
     "nenTang": "Facebook",
@@ -4809,6 +4813,7 @@
    "baiCoSo7": 7,
    "views7": 224,
    "tbViews": 32,
+   "trungVi": 25,
    "top": {
     "video": "Video ban-dang",
     "nenTang": "Instagram",

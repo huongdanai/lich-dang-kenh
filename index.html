@@ -30,6 +30,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 <main>
 <h2 style="margin-top:6px">Tổng quan các kênh <small style="font-weight:400">(7 ngày gần nhất, mỗi kênh một dòng)</small></h2>
 <div class="wrap"><table id="sm"></table></div>
+<p class="note">Trung vị là số lượt xem ở giữa khi xếp các bài từ thấp đến cao, ít bị một video nổ kéo lệch như trung bình.</p>
 <p class="note" id="smNote"></p>
 <div class="legend" id="legend"></div>
 <div id="urgent" style="padding:10px 14px;border-radius:8px;margin-top:10px"></div>
@@ -76,11 +77,11 @@ function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r
  return l&&n>=TODAY&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc"}
 function summary(){
  var NA="<td class=na>chưa đọc</td>";
- var h="<thead><tr><th>Kênh</th><th class=num>Người theo dõi Page Facebook<br><small>(so với hôm trước)</small></th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Tổng lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình lượt xem<br><small>mỗi bài</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead><tbody>";
+ var h="<thead><tr><th>Kênh</th><th class=num>Người theo dõi Page Facebook<br><small>(so với hôm trước)</small></th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Tổng lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình lượt xem<br><small>mỗi bài</small></th><th class=num>Trung vị lượt xem<br><small>mỗi bài, 7 ngày</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead><tbody>";
  (D.tongKenh||[]).forEach(function(t){
   var f=t.nguoiTheoDoi==null?NA:"<td class=num>"+fmt(t.nguoiTheoDoi)+(t.tangGiam==null?" <small>(chưa có hôm trước)</small>":" <small>("+(t.tangGiam>0?"+":"")+t.tangGiam+" so với "+dmy(t.soSanhVoiNgay).slice(0,5)+")</small>")+"</td>";
   var cover=t.bai7?" <small>("+t.baiCoSo7+"/"+t.bai7+" bài có số)</small>":"";
-  h+="<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+f+(t.tongFb==null?NA:"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+"<td class=num>"+t.bai7+"</td>"+(t.views7==null?NA:"<td class=num>"+fmt(t.views7)+cover+"</td>")+(t.tbViews==null?NA:"<td class=num>"+fmt(t.tbViews)+"</td>")+(t.top?"<td>"+esc(t.top.video)+" · "+esc(t.top.nenTang)+" · "+fmt(t.top.views)+" lượt xem · <a href='"+esc(t.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":NA)+"</tr>"});
+  h+="<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+f+(t.tongFb==null?NA:"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+"<td class=num>"+t.bai7+"</td>"+(t.views7==null?NA:"<td class=num>"+fmt(t.views7)+cover+"</td>")+(t.tbViews==null?NA:"<td class=num>"+fmt(t.tbViews)+"</td>")+(t.trungVi==null?"<td class=na>-</td>":"<td class=num>"+fmt(t.trungVi)+"</td>")+(t.top?"<td>"+esc(t.top.video)+" · "+esc(t.top.nenTang)+" · "+fmt(t.top.views)+" lượt xem · <a href='"+esc(t.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":NA)+"</tr>"});
  $("sm").innerHTML=h+"</tbody>";
  var pl=D.nenTangLuc||{},ks=Object.keys(pl).sort().map(function(k){return k+" "+hm(pl[k])});
  $("smNote").textContent="Số của từng bài đọc mỗi sáng từ 07:00: bài trong 7 ngày gần nhất đọc hằng ngày, bài cũ hơn mỗi tuần ít nhất một lần. Lần cuối: "+(ks.join(" · ")||"chưa có")+". Tổng lượt xem Facebook cộng mọi bài đã đăng trên Trang. 'Chưa đọc' là chưa lấy được số, không phải 0."}
