@@ -48,12 +48,12 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </div>
 <div class="wrap"><table id="tb"><thead><tr><th>Ngày</th><th>Giờ</th><th>Giờ YouTube/TikTok<br>(Facebook + 30 phút)</th><th>Kênh</th><th>Nền tảng</th><th>Video</th><th>Trạng thái</th><th>Bài</th><th class="num">Lượt xem</th><th class="num">Thích</th><th class="num">Bình luận</th><th>Số lấy lúc</th></tr></thead><tbody id="b"></tbody></table></div>
 <p class="note" id="metNote"></p>
-<p class="note" id="otherNote">Chỉ Facebook có mục tiêu số video mỗi ngày (2 từ 23/12, đến hết 22/12 là 3). Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube, TikTok chỉ hiện những bài kênh đã ghi nhận; ngày chưa có dòng nào nghĩa là chưa có dữ liệu, không tính là thiếu.</p>
+<p class="note" id="otherNote">Chỉ Facebook có mục tiêu số video mỗi ngày (2 từ 23/12, đến hết 22/12 là 3). Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube từ 23/12 hiện theo hàng chờ của từng kênh, không báo thiếu; số liệu YouTube đang tạm chưa lấy. TikTok đang tạm hoãn.</p>
 <details><summary>Nền tảng đang tạm hoãn / chưa lên lịch</summary><div id="notes" class="note"></div></details>
 </main>
 <script>
 var D=null,day="from",showEmpty=false,wk=null,shownW=null,today=function(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})},TODAY=today();
-var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính vào mục tiêu ngày)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Instagram: bot đăng tay đúng giờ (KHÔNG phải hẹn trên Facebook)"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
+var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Đã hẹn","Đã hẹn giờ trên Facebook hoặc YouTube"],["Chưa hẹn","Đã duyệt nhưng CHƯA hẹn giờ (không tính vào mục tiêu ngày)"],["Cần kiểm","Quá giờ hẹn, chưa xác nhận đã lên"],["Xếp hàng","Trong hàng chờ: Instagram bot đăng tay đúng giờ, YouTube bot hẹn giờ trong ngày"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
 var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function cls(s){return "s s-"+s.replace(/ /g,"-")}
@@ -68,7 +68,7 @@ var CH={},NOQ={K4:1};function quota(d){return d>="2026-12-23"?2:3}function qk(){
 function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Chưa hẹn"&&r.trangThai!="Không lên"}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
-function unread(r){if(r.kenhCu)return"kênh cũ";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"07:00"?r.ngay:addDay(r.ngay,1);
+function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"07:00"?r.ngay:addDay(r.ngay,1);
  return l&&n>=TODAY&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc"}
 function summary(){
  var NA="<td class=na>chưa đọc</td>";
