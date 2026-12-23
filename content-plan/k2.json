@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-23T10:08:12+07:00",
+ "capNhat": "2026-12-23T11:06:57+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -222,9 +222,9 @@
    "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "16:30",
    "linkBaiDang": ""
   },
   {
@@ -789,7 +789,7 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
@@ -1873,6 +1873,82 @@
    ],
    "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
    "thoiLuongGiay": 23,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-03-3",
+   "stt": 51,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.facebook.com/reel/1096075196724285",
+    "tieuDe": "Yêu màu hồng ghét sự giả dối",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Cardigan hồng cổ tròn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Phòng khách sáng tường trắng: rèm voan trắng mỏng phủ cửa sổ lớn bên phải, ghế bành vải kem và bàn gỗ nhỏ bên trái, sàn gỗ sáng có thảm trắng, nắng ban mai xiên qua rèm tạo vệt sáng trên sàn; một căn phòng cố định, rèm, ghế, thảm không đổi chỗ qua mọi look (ảnh bối cảnh chuẩn bg-C, Sếp chọn 22/12)",
+   "tomTatCanh": [
+    "Look 1 (0.0-3.3s): áo thun đỏ + chân váy đen ngắn; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (3.3-6.7s): áo thun vàng + short be + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (6.7-10.0s): áo thun đen + quần nâu ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (10.0-13.3s): áo thun hồng + váy dài đỏ rượu; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (13.3-16.7s): áo thun kẻ + short đen; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (16.7-20.0s): áo thun xanh lá + quần be ống rộng; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 áo khoác jean ngắn, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-CP-01-4",
+   "stt": 52,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.facebook.com/reel/1453704351168137",
+    "tieuDe": "Đừng để chân váy xếp ly được phép nghỉ ngơi",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái đeo kính râm đứng trong một phòng, camera cố định, món cố định: Chân váy xếp ly đen ngắn; 6 look, mỗi look khoảng 3 giây, nhạc nền, không thoại",
+   "nhanVatMoi": "Nhân vật cố định K2 (khuôn mặt bám ảnh Sếp gửi 21/12): nữ trẻ, mặt thon cằm nhọn, mắt hạnh nhân nâu sẫm, lông mày đậm thẳng, tóc nâu đen rẽ giữa búi lỏng thấp có sợi mái rủ hai bên, khuyên tai vòng bạc lớn, kính râm đen đội trên đầu (không che mắt)",
+   "boiCanhMoi": "Phòng khách sáng tường trắng: rèm voan trắng mỏng phủ cửa sổ lớn bên phải, ghế bành vải kem và bàn gỗ nhỏ bên trái, sàn gỗ sáng có thảm trắng, nắng ban mai xiên qua rèm tạo vệt sáng trên sàn; một căn phòng cố định, rèm, ghế, thảm không đổi chỗ qua mọi look (ảnh bối cảnh chuẩn bg-C, Sếp chọn 22/12)",
+   "tomTatCanh": [
+    "Look 1 (0.0-2.5s): len đỏ rượu + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 2 (2.5-5.0s): len tím + sneaker; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 3 (5.0-7.5s): gile len be + áo thun + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 4 (7.5-10.0s): len hồng + giày bệt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 5 (10.0-12.5s): gile camel + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau",
+    "Look 6 (12.5-15.0s): áo khoác trench be ngắn + bốt; chính diện rồi quay nghiêng rồi chính diện, rồi CẮT CỨNG sang look sau"
+   ],
+   "thoaiVi": [
+    "Không thoại (mẫu không thoại)",
+    "Chữ vàng đầu khung (làm lại, không chép chữ mẫu): '1 quần short đen, 6 cách phối'",
+    "Nhãn 'Look N' chữ trắng viền đen bên phải thân, mỗi look một nhãn",
+    "Chữ và phụ đề trung tính, không gợi ý hở hang; nhân vật AI hư cấu; không cảnh nhạy cảm",
+    "Bỏ logo tròn hồng của kênh gốc và hộp thương hiệu ở nền phòng; không chữ hoặc logo lạ trên áo"
+   ],
+   "nhac": "Giữ nhạc nền không lời gốc của video mẫu (Sếp chốt 21/12 18:14, như K3 và K7); tách tiếng mẫu ra trước khi đưa vào Magic rồi ghép lại sau",
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "dang-lam",

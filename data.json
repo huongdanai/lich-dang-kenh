@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-23T11:00:23+07:00",
+ "capNhat": "2026-12-23T11:08:18+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -384,8 +384,8 @@
    "link": "https://www.youtube.com/shorts/CdVSZrCR8dI",
    "views": 2127,
    "likes": 29,
-   "comments": null,
-   "soLuc": "2026-12-22T15:02:04+07:00",
+   "comments": 1,
+   "soLuc": "2026-12-23T11:06:52+07:00",
    "kenhCu": false
   },
   {
@@ -497,8 +497,8 @@
    "link": "https://www.youtube.com/shorts/8FRQBLGIMwo",
    "views": 14,
    "likes": 0,
-   "comments": null,
-   "soLuc": "2026-12-22T15:02:04+07:00",
+   "comments": 0,
+   "soLuc": "2026-12-23T11:07:14+07:00",
    "kenhCu": false
   },
   {
@@ -706,8 +706,8 @@
    "link": "https://youtube.com/shorts/2lD6e--7NUM",
    "views": 1216,
    "likes": 5,
-   "comments": null,
-   "soLuc": "2026-12-22T15:02:04+07:00",
+   "comments": 0,
+   "soLuc": "2026-12-23T11:07:35+07:00",
    "kenhCu": false
   },
   {
@@ -819,8 +819,8 @@
    "link": "https://youtube.com/shorts/MbXPE_o0iQI",
    "views": 4,
    "likes": 0,
-   "comments": null,
-   "soLuc": "2026-12-22T15:02:04+07:00",
+   "comments": 0,
+   "soLuc": "2026-12-23T11:07:57+07:00",
    "kenhCu": false
   },
   {
@@ -916,8 +916,8 @@
    "link": "https://youtube.com/shorts/u6nsRFG0uas",
    "views": 1,
    "likes": 0,
-   "comments": null,
-   "soLuc": "2026-12-22T15:02:04+07:00",
+   "comments": 0,
+   "soLuc": "2026-12-23T11:08:18+07:00",
    "kenhCu": false
   },
   {
@@ -2388,8 +2388,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-15-2",
    "ma": "K7-CP-15-2",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2328496824598501",
    "views": null,
    "likes": null,
    "comments": null,
@@ -2807,6 +2807,23 @@
   {
    "ngay": "2026-12-24",
    "gio": "12:30",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-12-3",
+   "ma": "K1-CP-12-3",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-24",
+   "gio": "12:30",
    "gioYT": "13:00",
    "kenhId": "K7",
    "kenh": "Lyra Voss",
@@ -2899,6 +2916,23 @@
    "video": "Video CP-18-2",
    "ma": "K1-CP-18-2",
    "trangThai": "Đã hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-24",
+   "gio": "15:50",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-18-2",
+   "ma": "K1-CP-18-2",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -3113,6 +3147,23 @@
   {
    "ngay": "2026-12-25",
    "gio": "12:30",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-20-2",
+   "ma": "K1-CP-20-2",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-25",
+   "gio": "12:30",
    "gioYT": "13:00",
    "kenhId": "K7",
    "kenh": "Lyra Voss",
@@ -3205,6 +3256,23 @@
    "video": "Video CP-16-3",
    "ma": "K1-CP-16-3",
    "trangThai": "Đã hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-25",
+   "gio": "15:50",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-16-3",
+   "ma": "K1-CP-16-3",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -3732,6 +3800,23 @@
    "video": "Video CP-15-1",
    "ma": "K7-CP-15-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-27",
+   "gio": "16:30",
+   "gioYT": "17:00",
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nenTang": "Facebook",
+   "video": "Video CP-07-1",
+   "ma": "K2-CP-07-1",
+   "trangThai": "Chưa hẹn",
    "link": "",
    "views": null,
    "likes": null,
@@ -4719,8 +4804,8 @@
    "soSanhVoiNgay": "2026-12-22",
    "tongFb": 1399,
    "soBaiFb": 20,
-   "tongBaiFb": 20,
-   "bai7": 7,
+   "tongBaiFb": 21,
+   "bai7": 8,
    "baiCoSo7": 7,
    "views7": 224,
    "tbViews": 32,
@@ -4801,20 +4886,18 @@
    },
    "K7": {
     "nguoiTheoDoi": 9,
-    "bai7": 7,
+    "bai7": 8,
     "baiCoSo7": 7,
     "views7": 224,
     "tbViews": 32
    }
   }
  },
- "soLieuDung": [
-  "YouTube"
- ],
- "soLieuCapNhat": "2026-12-22T18:15:38+07:00",
+ "soLieuDung": [],
+ "soLieuCapNhat": "2026-12-23T11:08:18+07:00",
  "nenTangLuc": {
   "Instagram": "2026-12-23T09:23:22+07:00",
-  "YouTube": "2026-12-22T15:02:28+07:00",
+  "YouTube": "2026-12-23T11:08:18+07:00",
   "Facebook": "2026-12-23T09:22:20+07:00"
  },
  "soLieuLoi": {}
