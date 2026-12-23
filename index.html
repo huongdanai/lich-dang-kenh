@@ -73,7 +73,7 @@ var CH={},NOQ={K4:1};function quota(d){return d>="2026-12-23"?2:3}function qk(){
 function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Chưa hẹn"&&r.trangThai!="Không lên"}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
-function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"07:00"?r.ngay:addDay(r.ngay,1);
+function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
  return l&&n>=TODAY&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc"}
 function summary(){
  var NA="<td class=na>chưa đọc</td>";
@@ -84,7 +84,7 @@ function summary(){
   h+="<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+f+(t.tongFb==null?NA:"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+"<td class=num>"+t.bai7+"</td>"+(t.views7==null?NA:"<td class=num>"+fmt(t.views7)+cover+"</td>")+(t.tbViews==null?NA:"<td class=num>"+fmt(t.tbViews)+"</td>")+(t.trungVi==null?"<td class=na>-</td>":"<td class=num>"+fmt(t.trungVi)+"</td>")+(t.top?"<td>"+esc(t.top.video)+" · "+esc(t.top.nenTang)+" · "+fmt(t.top.views)+" lượt xem · <a href='"+esc(t.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":NA)+"</tr>"});
  $("sm").innerHTML=h+"</tbody>";
  var pl=D.nenTangLuc||{},ks=Object.keys(pl).sort().map(function(k){return k+" "+hm(pl[k])});
- $("smNote").textContent="Số của từng bài đọc mỗi sáng từ 07:00: bài trong 7 ngày gần nhất đọc hằng ngày, bài cũ hơn mỗi tuần ít nhất một lần. Lần cuối: "+(ks.join(" · ")||"chưa có")+". Tổng lượt xem Facebook cộng mọi bài đã đăng trên Trang. 'Chưa đọc' là chưa lấy được số, không phải 0."}
+ $("smNote").textContent="Số của từng bài đọc mỗi sáng từ 06:00: bài trong 7 ngày gần nhất đọc hằng ngày, bài cũ hơn mỗi tuần ít nhất một lần. Lần cuối: "+(ks.join(" · ")||"chưa có")+". Tổng lượt xem Facebook cộng mọi bài đã đăng trên Trang. 'Chưa đọc' là chưa lấy được số, không phải 0."}
 function matrix(){
  var fb=D.rows.filter(function(r){return r.nenTang=="Facebook"&&!NOQ[r.kenhId]});
  var days=[];fb.forEach(function(r){if(days.indexOf(r.ngay)<0)days.push(r.ngay)});days.sort();

@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-23T11:06:42+07:00",
+ "capNhat": "2026-12-23T11:09:27+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -855,20 +855,20 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo trench màu be nhạt dài kín đáo, quần dài đen, không mũ, cầm ô đen và ly cà phê giấy trơn không chữ, tóc buông layer hơi ướt mưa",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-5s): phố Paris chiều mưa y mẫu (nhà kiểu Haussmann, đá lát ướt, tiệm bánh); nữ đi dưới ô đen, tay cầm ly cà phê giấy trơn; người đi đường mải nhìn điện thoại suýt bước xuống nắp cống mở",
-    "Cảnh 2 (5-10s): taxi đen đỗ ven đường mở cửa, người đàn ông cúi vào xe, cô đi qua không hay",
-    "Cảnh 3 (10-15s): trên cửa sổ tầng cao có người giũ tấm khăn trắng bay xuống đúng chỗ cô vừa bước qua",
-    "Cảnh 4 (15-20s): bên bờ sông Seine, họa sĩ vẽ lên bức tranh xám một nét mặt cười khi cô đi ngang",
-    "Cảnh 5 (20-25s): trước nhà thờ Đức Bà, cô đi qua, chiếc ô cũ của người khác rơi xuống nắp cống mở phía sau, cô quay lại mỉm cười. Cảnh tả theo các khung mẫu, em kiểm lại khi gen"
+    "Cảnh 1 (0-4s): phố Paris mưa, cô thản nhiên dùng mũi ô kéo nắp cống mở ra, người mải nhìn điện thoại rơi xuống",
+    "Cảnh 2 (4-8s): cô gõ ô lên nóc taxi, xe chạy kéo theo người đàn ông bị kẹt cà vạt, cô uống cà phê đi tiếp",
+    "Cảnh 3 (8-12s): cô móc chiếc áo trắng đang phơi hất xuống vũng nước",
+    "Cảnh 4 (12-18s): bên sông Seine, cô chấm mũi ô vào sơn vàng vẽ mặt cười lên tranh của họa sĩ",
+    "Cảnh 5 (18-22s): trước nhà thờ Đức Bà, cô ngửa cổ uống cà phê rồi chính cô rơi xuống cống, chỉ còn chiếc ô vắt ngang miệng cống"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ thản nhiên đi dưới ô, không hay biết sự cố quanh mình, cuối cùng quay lại mỉm cười nhẹ nhõm"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: cô tỉnh bơ, không ngoái lại"
    ],
    "nhac": "Nhạc nền theo mẫu #14 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
-   "model": "seedance-2-5",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "15:30",
    "linkBaiDang": ""
