@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-23T17:30:24+07:00",
+ "capNhat": "2026-12-24T00:00:24+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -5736,8 +5736,8 @@
    "kenh": "AI Như Thật",
    "nguoiTheoDoi": 33,
    "nguoiTheoDoiLuc": "2026-12-23T09:25:31+07:00",
-   "tangGiam": 7,
-   "soSanhVoiNgay": "2026-12-22",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-23",
    "tongFb": 61091,
    "soBaiFb": 38,
    "tongBaiFb": 40,
@@ -5759,7 +5759,7 @@
    "nguoiTheoDoi": 8,
    "nguoiTheoDoiLuc": "2026-12-23T09:25:31+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-22",
+   "soSanhVoiNgay": "2026-12-23",
    "tongFb": 3280,
    "soBaiFb": 25,
    "tongBaiFb": 27,
@@ -5781,7 +5781,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-22T17:12:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-22",
+   "soSanhVoiNgay": "2026-12-23",
    "tongFb": 2448,
    "soBaiFb": 26,
    "tongBaiFb": 28,
@@ -5803,7 +5803,7 @@
    "nguoiTheoDoi": 3,
    "nguoiTheoDoiLuc": "2026-12-23T09:25:31+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-22",
+   "soSanhVoiNgay": "2026-12-23",
    "tongFb": 106,
    "soBaiFb": 2,
    "tongBaiFb": 2,
@@ -5825,7 +5825,7 @@
    "nguoiTheoDoi": 9,
    "nguoiTheoDoiLuc": "2026-12-23T09:25:31+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-22",
+   "soSanhVoiNgay": "2026-12-23",
    "tongFb": 1399,
    "soBaiFb": 20,
    "tongBaiFb": 22,
@@ -5881,6 +5881,43 @@
    }
   },
   "2026-12-23": {
+   "K1": {
+    "nguoiTheoDoi": 33,
+    "bai7": 6,
+    "baiCoSo7": 3,
+    "views7": 21721,
+    "tbViews": 7240
+   },
+   "K2": {
+    "nguoiTheoDoi": 8,
+    "bai7": 6,
+    "baiCoSo7": 3,
+    "views7": 320,
+    "tbViews": 107
+   },
+   "K3": {
+    "nguoiTheoDoi": 0,
+    "bai7": 10,
+    "baiCoSo7": 5,
+    "views7": 815,
+    "tbViews": 163
+   },
+   "K4": {
+    "nguoiTheoDoi": 3,
+    "bai7": 2,
+    "baiCoSo7": 1,
+    "views7": 21,
+    "tbViews": 21
+   },
+   "K7": {
+    "nguoiTheoDoi": 9,
+    "bai7": 12,
+    "baiCoSo7": 7,
+    "views7": 224,
+    "tbViews": 32
+   }
+  },
+  "2026-12-24": {
    "K1": {
     "nguoiTheoDoi": 33,
     "bai7": 6,
