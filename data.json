@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-23T13:00:23+07:00",
+ "capNhat": "2026-12-23T13:30:23+07:00",
  "rows": [
   {
    "ngay": "2026-12-08",
@@ -2473,8 +2473,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-18-1",
    "ma": "K1-CP-18-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2411844679644850",
    "views": null,
    "likes": null,
    "comments": null,
@@ -2524,8 +2524,8 @@
    "nenTang": "Instagram",
    "video": "Video CP-15-2",
    "ma": "K7-CP-15-2",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DhR8WL9vx7O",
    "views": null,
    "likes": null,
    "comments": null,
@@ -2558,7 +2558,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-04-1",
    "ma": "K2-CP-04-1",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Cần kiểm",
    "link": "",
    "views": null,
    "likes": null,
@@ -4082,6 +4082,23 @@
   {
    "ngay": "2026-12-28",
    "gio": "16:30",
+   "gioYT": "17:00",
+   "kenhId": "K2",
+   "kenh": "1 Ảnh Ra Video",
+   "nenTang": "Facebook",
+   "video": "Video CP-03-3",
+   "ma": "K2-CP-03-3",
+   "trangThai": "Chưa hẹn",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-28",
+   "gio": "16:30",
    "gioYT": "",
    "kenhId": "K3",
    "kenh": "Đại Ca Mohawk",
@@ -5383,8 +5400,8 @@
    "soSanhVoiNgay": "2026-12-22",
    "tongFb": 61091,
    "soBaiFb": 38,
-   "tongBaiFb": 38,
-   "bai7": 3,
+   "tongBaiFb": 39,
+   "bai7": 4,
    "baiCoSo7": 3,
    "views7": 21721,
    "tbViews": 7240,
@@ -5472,7 +5489,7 @@
    "tongFb": 1399,
    "soBaiFb": 20,
    "tongBaiFb": 22,
-   "bai7": 9,
+   "bai7": 10,
    "baiCoSo7": 7,
    "views7": 224,
    "tbViews": 32,
@@ -5526,7 +5543,7 @@
   "2026-12-23": {
    "K1": {
     "nguoiTheoDoi": 33,
-    "bai7": 3,
+    "bai7": 4,
     "baiCoSo7": 3,
     "views7": 21721,
     "tbViews": 7240
@@ -5554,7 +5571,7 @@
    },
    "K7": {
     "nguoiTheoDoi": 9,
-    "bai7": 9,
+    "bai7": 10,
     "baiCoSo7": 7,
     "views7": 224,
     "tbViews": 32

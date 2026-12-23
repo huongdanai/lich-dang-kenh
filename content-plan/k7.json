@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-23T12:57:44+07:00",
+ "capNhat": "2026-12-23T13:16:12+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -119,18 +119,19 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo khoác dạ màu kem dài kín đáo, khăn len xanh rêu, quần ống rộng nâu đất, bốt tuyết, tóc buông layer bay trong gió",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-3s): ngay giây 0 nữ chạy giang tay như máy bay trên cánh đồng tuyết phẳng rộng y mẫu (cây sồi trụi lá, rừng thông xa, trời nhiều mây xám dịu), quay từ phía sau",
-    "Cảnh 2 (3-6s): nữ ngã nằm dang tay chân trên tuyết làm hình thiên thần tuyết, góc từ trên nhìn xuống",
-    "Cảnh 3 (6-12s): cận mặt, nữ nằm trên tuyết, gió thổi tóc, nhắm mắt rồi mở mắt cười"
+    "Cảnh 1 (0-2s): nữ chạy dang tay như máy bay trên cánh đồng tuyết phẳng rộng y mẫu, quay từ phía sau rồi xoay mặt về camera",
+    "Cảnh 2 (2-6s): nữ nằm dang tay chân làm hình thiên thần tuyết, máy tiến gần, nhìn từ trên xuống",
+    "Cảnh 3 (6-7,4s): nữ cười, chạy về phía máy rồi ngã nhào xuống tuyết, tuyết văng lên",
+    "Cảnh 4 (7,4-10s): cận thấp sát tuyết, nữ nằm yên, mỉm cười nhẹ, bình yên"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: ngỡ ngàng, háo hức, cười vui khi chạy rồi nằm xuống tuyết, nhắm mắt rồi mở mắt cười"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: háo hức, cười vui khi chạy và ngã xuống tuyết, cuối cùng nằm yên bình yên"
    ],
    "nhac": "Nhạc nền theo mẫu #2 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-30",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -181,17 +182,17 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo cardigan be, quần ống rộng nâu, tóc buông layer, leo thang duyên dáng; nam chính hoodie xám trơn (không logo), quần thể thao đen trơn (không sọc), vật lộn với thang gấp",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:' (chèn khi dựng), nữ leo và tựa trên thang rút giữa sảnh bóng loáng, động tác nhẹ nhàng",
-    "Cảnh 2 (6-13s): chữ 'TÔI:' (chèn khi dựng), nam vật lộn với thang gấp ngoài sân, loạng choạng rồi cười. Hai cảnh gen riêng rồi ghép"
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:' (chèn khi dựng), nữ leo thang rút giữa sảnh khách sạn, tạo dáng, xoay quanh thang hất tóc rồi đứng nhìn camera",
+    "Cảnh 2 (6-12s): chữ 'TÔI:' (chèn khi dựng), nam ôm thang gấp ngoài sân, ngó lên mái nhà, thử dịch thang rồi sững sờ há miệng; không leo, không cười. Hai cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nam vật lộn với thang, ngơ ngác rồi bật cười"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ duyên dáng tự tin; nam lo lắng, ngơ ngác rồi sững sờ há miệng, không cười"
    ],
    "nhac": "Âm thanh gốc của mẫu #4 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-31",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -250,7 +251,7 @@
    ],
    "nhac": "Nhạc nền theo mẫu #5 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
@@ -300,13 +301,13 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo khoác trench kem, quần ống rộng, khăn lụa trơn, túi nâu trơn (không logo), tóc buông layer bay trong gió; nam chính áo sơ mi trơn ngồi ghế cabin",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam. Nữ chính vest xanh navy trơn, áo trắng, quần ngắn cùng màu, khăn lụa chấm bi, giày cao gót đen, túi đỏ rượu trơn (không logo), tóc buông bay trong gió; nam chính áo sơ mi xanh nhạt trơn ngồi ghế cabin",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-2s): cận mặt nữ hét, tóc bay trong gió",
-    "Cảnh 2 (2-5s): cảnh rộng nữ bám một tay ngoài cánh máy bay; cắt vào trong cabin, nam lướt điện thoại, nhìn ra cửa sổ thấy nữ",
-    "Cảnh 3 (5-8s): nữ nhìn vào cửa sổ rồi nghiêng người tạo dáng thanh lịch (chân đứng yên, không giơ chân); nam bình thản giơ điện thoại chụp",
-    "Cảnh 4 (8-10s): màn hình điện thoại đang chụp qua cửa sổ. Các cảnh gen riêng rồi ghép"
+    "Cảnh 1 (0-1s): cận mặt nữ hét, một tay giơ cao bám cánh máy bay, tóc bay trong gió",
+    "Cảnh 2 (1-4s): cảnh rộng nữ treo một tay ngoài cánh máy bay trên biển mây; cắt vào trong cabin, nam bình thản lướt điện thoại, qua cửa sổ thấy nữ",
+    "Cảnh 3 (4-7,5s): nam giơ điện thoại lên chụp; nữ thôi hét, tạo dáng như người mẫu, nâng một chân lên như mẫu",
+    "Cảnh 4 (7,5-8,5s): màn hình điện thoại đang chụp nữ tạo dáng qua cửa sổ. Các cảnh gen riêng rồi ghép"
    ],
    "thoaiVi": [
     "Chỉ tiếng la như mẫu, không có câu thoại. Nữ (hét to, vừa sợ vừa phấn khích, rồi lấy lại vẻ duyên dáng): Á á á!",
@@ -316,7 +317,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -529,21 +530,22 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len be, quần dài; nam chính áo sơ mi trơn",
-   "boiCanhMoi": "Tiệm sách có kệ gỗ cao, ánh sáng ấm",
+   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo len kem trơn, quần ống rộng nâu; nam chính áo len xám than cổ tròn, quần kaki",
+   "boiCanhMoi": "Phòng khách sáng như mẫu: tường kem, sofa trắng, rèm voan, sàn gỗ sáng",
    "tomTatCanh": [
-    "Cảnh 1 (0-4s): nam với cuốn sách trên kệ cao, nữ nhảy lên không với tới",
-    "Cảnh 2 (4-9s): nữ bĩu môi dỗi, nam cười hạ cuốn sách xuống",
-    "Cảnh 3 (9-14s): nam đưa sách cho nữ rồi xoa đầu, nữ cười ôm sách vào ngực"
+    "Cảnh 1 (0-5s): nam đưa lòng bàn tay thấp rồi cao cho nữ đập, sau đó giơ thật cao, nữ nhảy với",
+    "Cảnh 2 (5-8,5s): nam úp lòng bàn tay lên đỉnh đầu nữ như đo chiều cao, nữ vung tay với không tới, cười",
+    "Cảnh 3 (8,5-11,5s): hai người đứng đối diện, nữ phồng má dỗi, nam nhìn xuống cười",
+    "Cảnh 4 (11,5-14s): nam dang tay, nữ ngượng che mặt rồi được ôm, đầu nữ ngang cằm nam"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ nhảy lên với sách rồi bĩu môi dỗi, sau đó cười ngượng ôm sách; nam trêu rồi dịu dàng xoa đầu; chỉ có tiếng cười nhẹ như mẫu"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ cười, phồng má dỗi rồi ngượng khi được ôm; nam trêu rồi dịu dàng; chỉ có tiếng cười nhẹ như mẫu"
    ],
    "nhac": "Âm thanh gốc của mẫu #9 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
-   "model": "seedance-2-5",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-01",
    "gioDang": "15:30",
    "linkBaiDang": ""
