@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-23T11:09:27+07:00",
+ "capNhat": "2026-12-23T11:50:54+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -128,9 +128,9 @@
    ],
    "nhac": "Nhạc nền theo mẫu #2 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-30",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -314,9 +314,9 @@
    ],
    "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -661,19 +661,19 @@
    "nhanVatMoi": "Nam chính (nhân vật nam cố định: tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Nam chính áo sơ mi trơn, quần tây, đặt ví lên bàn đá",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vô nhà hàng sang' (chèn khi dựng, theo mẫu #11), nam đặt ví lên bàn đá trong nhà vệ sinh nhà hàng sang",
-    "Cảnh 2 (2-9s): nam xòe hai tay dưới các giọt treo, vẫy, thử nhiều vị trí",
-    "Cảnh 3 (9-12s): nam cầm một giọt treo bóp, xoay thử",
-    "Cảnh 4 (12-15s): nam đứng thẳng nhìn quanh định đi tìm nhân viên, vòi bật ra nước đúng lúc, nam giật mình rồi cười"
+    "Cảnh 1 (0-2s): chữ 'POV: Lần đầu vô nhà hàng sang' (theo mẫu), nam đặt túi lên bàn đá trong nhà vệ sinh nhà hàng sang",
+    "Cảnh 2 (2-8s): nam xòe tay dưới các giọt treo, vẫy, đổi vị trí, không có nước",
+    "Cảnh 3 (8-11s): nam cầm giọt treo xoay, bóp thử, vẫn không có nước",
+    "Cảnh 4 (11-13s): nam bỏ cuộc, xách túi đi ra"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nam lúng túng xòe tay vẫy dưới vòi, thử các vị trí, giật mình rồi cười ngượng"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: lúng túng, rồi tỉnh bơ xách túi đi"
    ],
    "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -759,18 +759,19 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun kem, tóc buông layer; nam chính áo thun xám trơn; cả hai đứng trước gương bồn rửa mặt",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-3s): phòng tắm sáng ấm y mẫu (gương lớn, đèn downlight ấm, vách kính phòng tắm phía sau); giây 1 nữ bóp kem trắng lên bàn chải, nam đứng sau nhìn",
-    "Cảnh 2 (3-9s): nữ nhìn tuýp kem, thấy lạ, ngửi thử",
-    "Cảnh 3 (9-15s): cả hai nhìn bàn chải rồi nhìn nhau, nam nhăn mặt, nữ che miệng cười. Không quay cảnh đưa vào miệng"
+    "Cảnh 1 (0-6s): phòng tắm sáng ấm, nữ chuốt mascara miệng há chữ O, nam đứng sau nhại theo rồi cả hai cúi nhìn tuýp mascara",
+    "Cảnh 2 (6-9s): nữ giơ dao cạo lông mày nhựa, áp lên má, chu môi",
+    "Cảnh 3 (9-11s): nữ dựng dao cạo dưới mũi thành bộ ria, nhắm mắt",
+    "Cảnh 4 (11-14s): nữ nhìn camera tỉnh bơ, phẩy tay; nam đứng sau đơ mặt"
    ],
    "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ tò mò cau mày rồi ngửi thử; nam nhăn mặt ngượng; nữ che miệng cười"
+    "Không lời (mẫu gốc không có thoại); biểu cảm: nữ nghiêm túc rồi tỉnh bơ, nam đơ mặt nhìn camera"
    ],
    "nhac": "Âm thanh gốc của mẫu #12 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -1015,20 +1016,20 @@
    "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Đảo vai: nam chính (áo thun xám trơn) gian lận tháo bịt mắt; nữ chính (áo thun xanh mint trơn, quần jean) chặn bằng một âu inox, cuối cùng úp âu lên đầu nam. Đạo cụ chính y mẫu: chai nhựa rỗng nhẹ để ném và âu inox",
    "boiCanhMoi": "",
    "tomTatCanh": [
-    "Cảnh 1 (0-2s): phòng khách trang trí Noel y mẫu (vòng thông phủ đèn vàng, cây thông, sàn gỗ tối); cả hai bịt mắt, nữ cầm âu inox trước bụng, nam cầm chai nhựa rỗng; giây 1-2 nam kéo bịt mắt ra, nhìn thẳng camera (hook)",
-    "Cảnh 2 (2-8s): nam ném chai nhựa rỗng, nữ dùng âu inox chặn rồi nhảy cười",
-    "Cảnh 3 (8-12s): nam ném tiếp, nữ cúi né",
-    "Cảnh 4 (12-15s): nữ úp âu inox lên đầu nam, nam ngã ngồi xuống sàn, nữ ôm bụng cười"
+    "Cảnh 1 (0-3s): phòng khách Noel, cả hai bịt mắt, nữ ôm âu inox, nam cầm chai nhựa; nam kéo bịt mắt lên nhìn thẳng camera (hook)",
+    "Cảnh 2 (3-10s): nam đã bỏ bịt mắt, ném chai liên tục; nữ vẫn bịt mắt, đỡ bằng âu và né",
+    "Cảnh 3 (10-16s): nữ giơ âu che mặt, nam vừa ném vừa cười, nữ loạng choạng",
+    "Cảnh 4 (16-22s): nữ mất thăng bằng, tự ngã ngửa với âu úp trên mặt, nam cười quỳ xuống bên cô"
    ],
    "thoaiVi": [
-    "Nam (thốt lên, dở khóc dở cười, lúc nồi úp lên đầu): Trời ơi!",
-    "Nữ: không lời; biểu cảm: nhảy cười, cuối ôm bụng cười ngặt nghẽo"
+    "Nam (thì thầm, nhìn camera, khoảng giây 2-3): Trời ơi!",
+    "Nữ: không lời, chỉ cười"
    ],
    "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
    "thoiLuongGiay": null,
-   "model": "seedance-2-0",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "12:30",
    "linkBaiDang": ""

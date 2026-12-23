@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-23T11:12:16+07:00",
+ "capNhat": "2026-12-23T11:45:58+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -902,9 +902,9 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:30",
    "linkBaiDang": ""
   },
   {
@@ -1201,7 +1201,7 @@
    "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
@@ -1277,9 +1277,9 @@
    "thoiLuongGiay": 18,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "16:30",
    "linkBaiDang": ""
   },
   {
@@ -1683,7 +1683,7 @@
    "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
@@ -1836,9 +1836,9 @@
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "10:30",
    "linkBaiDang": ""
   },
   {
@@ -1875,7 +1875,7 @@
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""

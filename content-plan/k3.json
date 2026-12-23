@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "KOL cơ bắp tóc đỏ",
- "capNhat": "2026-12-23T11:29:41+07:00",
+ "capNhat": "2026-12-23T11:56:12+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -117,10 +117,10 @@
    "thoiLuongGiay": 13,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-23",
    "gioDang": "11:15",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1179100844523978/"
   },
   {
    "id": "K3-CP-06-1",
@@ -815,12 +815,12 @@
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 15,
+   "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "16:00",
    "linkBaiDang": ""
   },
   {
