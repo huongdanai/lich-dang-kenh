@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-24T18:01:57+07:00",
+ "capNhat": "2026-12-24T18:08:21+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4224,6 +4224,23 @@
    "video": "Video CP-01-2",
    "ma": "K3-CP-01-2",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-25",
+   "gio": "14:35",
+   "gioYT": "",
+   "kenhId": "K8",
+   "kenh": "Oops Couple",
+   "nenTang": "Facebook",
+   "video": "Video OC-01-1",
+   "ma": "K8-OC-01-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9139,8 +9156,8 @@
   {
    "kenhId": "K8",
    "kenh": "Oops Couple",
-   "nguoiTheoDoi": null,
-   "nguoiTheoDoiLuc": null,
+   "nguoiTheoDoi": 0,
+   "nguoiTheoDoiLuc": "2026-12-24T18:04:49+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "tongFb": null,
@@ -9266,7 +9283,7 @@
     "tbViews": 45
    },
    "K8": {
-    "nguoiTheoDoi": null,
+    "nguoiTheoDoi": 0,
     "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,

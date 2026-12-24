@@ -11,7 +11,7 @@ button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
 #dayPick{display:inline-flex;align-items:center;gap:6px;padding:0 9px;border:1px solid #c5cad0;border-radius:6px;background:#fff;cursor:pointer}#dayPick input{border:0;background:none;color:inherit;font:inherit;padding:5px 0;min-width:112px;outline:0}#dayPick:focus-within{outline:2px solid #8fb0ff;outline-offset:1px}
 #dayPick.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8;color-scheme:dark}
 .s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
-.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Chờ-đăng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn,.s-Không-lên{background:#e6e8eb;color:#444}
+.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Chờ-đăng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Đang-làm{background:#fff3c4;color:#6b5200}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn,.s-Không-lên{background:#e6e8eb;color:#444}
 .wrap{overflow-x:auto;background:#fff;border:1px solid #dcdfe3;border-radius:8px}
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:6px 9px;text-align:left;white-space:nowrap}th{background:#fafbfc;font-size:12px;position:sticky;top:0}
 td.v{white-space:normal;min-width:150px}tr.today td:first-child{border-left:4px solid #1d4ed8}tr.day td{background:#eef2f6;font-weight:600}
@@ -57,7 +57,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </main>
 <script>
 var D=null,day="from",showEmpty=false,wk=null,shownW=null,today=function(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})},TODAY=today();
-var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Chờ đăng","Đã duyệt, có giờ, tới giờ máy tự đăng (tính là đủ)"],["Đã hẹn","Đã hẹn sẵn trên Facebook hoặc YouTube, tới giờ tự lên"],["Cần kiểm","Đã tới giờ đăng, đang chờ xác nhận bài lên; chờ quá lâu thì báo đỏ"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
+var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Chờ đăng","Đã duyệt, có giờ, tới giờ máy tự đăng (tính là đủ)"],["Đã hẹn","Đã hẹn sẵn trên Facebook hoặc YouTube, tới giờ tự lên"],["Đang làm","Video đang làm, chưa duyệt (chưa tính là đủ)"],["Cần kiểm","Đã tới giờ đăng, đang chờ xác nhận bài lên; chờ quá lâu thì báo đỏ"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
 var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function isDate(d){return/^\d/.test(d)}
@@ -75,7 +75,7 @@ var CH={};function qk(){return Object.keys(CH).sort()}
 function quota(d,k,n){if(k=="K8")return d=="2026-12-25"?1:0;if(k=="K4")return d<"2026-12-22"?0:d<"2026-12-24"?n:2;return d>="2026-12-25"||d<"2026-12-23"?3:2}
 // Past its time and still not confirmed. Posts scheduled on the platform itself (K1, K2, K7 until 27/12) get their link in two rounds a day, so they wait longer.
 function late(r){return r.trangThai=="Cần kiểm"&&Date.now()-new Date(r.ngay+"T"+(r.gio||"23:59")+":00+07:00")>(r.ngay<="2026-12-27"&&/K[127]/.test(r.kenhId)?240:90)*6e4}
-function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Không lên"&&!late(r)}
+function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Không lên"&&r.trangThai!="Đang làm"&&!late(r)}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
 function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
@@ -113,7 +113,7 @@ function matrix(){
   var pz=ps(d,k);if(pz)return"<td class=mute title='"+esc(pz.lyDo)+"'><span class=full>Tạm dừng"+(function(){var q=rd(d,k).filter(function(r){return r.trangThai=="Đã hẹn"}).length;return q?" <small>· còn "+q+" bài đã hẹn</small>":""})()+"</span><span class=short>–</span></td>";
   if(nodata)return"<td class=mute><span class=full>chưa có dữ liệu</span><span class=short>–</span></td>";
   if(d>TODAY){if(!rs.length&&k!="K8")return"<td class=mute><span class=full>chưa có lịch</span><span class=short>–</span></td>";
-   return"<td class=fut>"+n+"/"+g+"<small> · "+(n<g?"thiếu "+(g-n):n>g?"dư "+(n-g):"đủ")+"</small></td>"}
+   return"<td class=fut>"+n+"/"+g+"<small> · "+(n<g?(rs.some(function(r){return r.trangThai=="Đang làm"})?"đang làm":"thiếu "+(g-n)):n>g?"dư "+(n-g):"đủ")+"</small></td>"}
   if(!rs.length&&d<TODAY)return"<td class=mute><span class=full>chưa ghi nhận</span><span class=short>–</span></td>";
   need[k]+=g;tot[k]+=Math.min(n,g);
   var c=n>=g?(n>g?"warn":"ok"):"bad";
