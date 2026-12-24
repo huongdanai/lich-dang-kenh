@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-24T17:57:23+07:00",
+ "capNhat": "2026-12-24T19:22:30+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -754,6 +754,48 @@
    "doPhanGiai": "",
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-02-1",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7421152204247026977",
+    "tieuDe": "Quy tắc một phần ba (mẫu số 8 tháng 1)",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một người đàn ông ngồi trên khúc gỗ",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người lạ mới: chị áo mưa vàng, anh nông dân",
+   "boiCanhMoi": "Đồi cỏ bên vách biển, ghế gỗ dài, hải đăng trắng phía xa",
+   "tomTatCanh": [
+    "Cảnh 1-2: cảnh lỗi người kẹt giữa, trời quá nhiều; nữ than, nam giải thích",
+    "Cảnh 3-4: chia chín ô, đưa chân trời và người vào vạch",
+    "Cảnh 5-6: cận mặt, mắt ở vạch trên",
+    "Cảnh 7: ly cà phê ở chỗ hai vạch cắt nhau",
+    "Cảnh 8-10: câu lệnh để chép, nhắc lưu lại, theo dõi"
+   ],
+   "thoaiVi": [
+    "Nữ: Cảnh AI của tui đẹp mà sao bố cục cứ kỳ kỳ vậy?",
+    "Nam: Tại trời chiếm quá nhiều, còn người thì kẹt ngay chính giữa. Lưu lại nha.",
+    "Nam (lời dẫn): Kẻ hai vạch dọc, hai vạch ngang, khung hình chia làm chín ô.",
+    "Nam (lời dẫn): Đưa đường chân trời lên vạch ngang phía trên. Đưa người qua vạch dọc bên trái. Nhìn khác liền.",
+    "Nữ: Cận mặt cũng làm vậy được hả?",
+    "Nam (lời dẫn): Được chớ. Cận mặt thì cho đôi mắt nằm ngay vạch ngang phía trên.",
+    "Nam (lời dẫn): Quay ly cà phê thì đặt cái ly ngay chỗ hai vạch cắt nhau, chừa trống bên kia.",
+    "Nữ: Vậy tui gõ sao?",
+    "Nam: Gõ: bố cục một phần ba, chân trời ở vạch trên, người ở vạch bên trái.",
+    "Nam: Lưu video này lại là có đủ câu lệnh nè. Theo dõi phần kế nha."
+   ],
+   "nhac": "Traveling Along (Mixkit, giấy phép miễn phí), chạy liền từ đầu tới cuối, nhỏ hơn giọng",
+   "thoiLuongGiay": 40,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "10:45",
    "linkBaiDang": ""
   }
