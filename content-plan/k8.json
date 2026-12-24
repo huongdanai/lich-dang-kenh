@@ -1,0 +1,40 @@
+{
+ "kenhId": "K8",
+ "tenKenh": "Oops Couple",
+ "capNhat": "2026-12-24T18:01:17+07:00",
+ "videos": [
+  {
+   "id": "K8-OC-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhRDftLALqp/",
+    "tieuDe": "Mi giả khổng lồ: cô chớp mi, việc nhà tự xong (@hisep.ai)",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô tóc nâu dài, nơ hồng, tai nghe trắng, áo be hồng có ngôi sao; anh đầu cạo, xăm, áo be chữ BUGR; thợ nối mi nam có râu (video mẫu)",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím oải hương, kẹp bạc, môi mận bóng, một bộ mi giả khổng lồ đen mọc từ mí che chân mày, áo phao ngắn tím oải hương bóng, quần túi hộp đen dây xanh chanh, giày đế dày đen. Bin: da nâu vàng, tóc đen xoăn, mũ len xanh xô thơm, khuyên tai vòng bạc, dây chuyền bạc, áo thun đen oversize ngoài áo tím tay dài, quần jeans đen rộng, giày trắng đế xanh chanh. Thợ nối mi: nữ, tóc nâu đỏ búi, kính tròn, áo blouse trắng.",
+   "boiCanhMoi": "Tiệm làm đẹp tông hồng; sân sau nắng đẹp (lò than, dây phơi, cầu vồng); sân gạch đỏ lá thu; hồ có thuyền buồm gỗ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1,2s): cận thợ nối mi đặt bộ mi giả khổng lồ lên mắt cô đang nhắm",
+    "Cảnh 2 (1,2-2,87s): cô mở mắt, chớp hai lần, gió từ mi làm tóc thợ dựng cao dần",
+    "Cảnh 3 (2,87-3,97s): toàn cảnh tiệm, cô nhảy khỏi ghế, vui",
+    "Cảnh 4-5 (3,97-9,2s): lò than: cô giật quạt khỏi tay anh, chớp mi, lửa bùng, anh há hốc",
+    "Cảnh 6-8 (9,2-14,83s): phơi đồ: cô lấy kẹp phơi, chớp mi, đồ xám thành sáng khô, cầu vồng, anh ôm đầu",
+    "Cảnh 9-11 (14,83-19,03s): quét lá: cô giành cây cào, chớp mi, lá bay sạch, cận anh sốc",
+    "Cảnh 12-14 (19,03-24,3s): thuyền: cô lấy mái chèo, chớp mi trước cánh buồm, kéo lùi toàn cảnh thuyền lướt xa"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc tách từ video mẫu (Sếp nhận rủi ro bản quyền), một bản liền 24,3s; không lời, không chữ chèn",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  }
+ ]
+}

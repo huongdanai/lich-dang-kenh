@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-24T18:00:03+07:00",
+ "capNhat": "2026-12-24T18:01:57+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -9000,6 +9000,13 @@
    "nenTang": "TikTok",
    "trangThai": "Tạm hoãn",
    "ghiChu": "Tạm hoãn"
+  },
+  {
+   "kenhId": "K8",
+   "kenh": "Oops Couple",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Kênh chỉ đăng Facebook"
   }
  ],
  "tamDung": [
@@ -9015,7 +9022,8 @@
   "K2": true,
   "K3": true,
   "K7": true,
-  "K4": false
+  "K4": false,
+  "K8": false
  },
  "tongKenh": [
   {
@@ -9127,6 +9135,23 @@
     "link": "https://www.instagram.com/lyravoss9/reel/DhSRFc3p8Od",
     "views": 145
    }
+  },
+  {
+   "kenhId": "K8",
+   "kenh": "Oops Couple",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null
   }
  ],
  "lichSuTong": {
@@ -9239,6 +9264,13 @@
     "baiCoSo7": 12,
     "views7": 540,
     "tbViews": 45
+   },
+   "K8": {
+    "nguoiTheoDoi": null,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
    }
   }
  },
