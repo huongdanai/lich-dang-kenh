@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-24T09:12:21+07:00",
+ "capNhat": "2026-12-24T13:47:15+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -84,10 +84,10 @@
    "thoiLuongGiay": 41,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-24",
    "gioDang": "10:45",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1548339113788476/"
   },
   {
    "id": "K4-CP-06-1",
@@ -241,7 +241,6 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Cảnh phụ: chàng trai pha cà phê tạp dề xanh, nam ca sĩ tóc dài sơ mi trắng, người phụ nữ áo khoác đỏ rượu, người đàn ông đầu trọc áo da nâu",
    "boiCanhMoi": "Đồi cỏ trên biển mây giờ vàng; cảnh phụ ở quán cà phê, sân khấu tối, văn phòng cũ có rèm lá sách, phòng bê tông một bóng đèn",
    "tomTatCanh": [
-    "CHỜ DUYỆT: video đã dựng xong, chưa duyệt",
     "Cảnh 1-3 (0-6,2s): nữ hỏi sao AI làm mặt ai cũng phẳng lì; nam bảo chưa chọn hướng ánh sáng",
     "Cảnh 4-5 (6,2-12,7s): sáng chính diện, chàng trai pha cà phê đưa ly rồi cười, mặt sáng đều",
     "Cảnh 6-7 (12,7-18,4s): ngược sáng, nam ca sĩ trên sân khấu, viền tóc và vai phát sáng",
@@ -272,9 +271,9 @@
    "thoiLuongGiay": 43,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -292,7 +291,6 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Cảnh phụ: cô dâu áo dài trắng và chú rể vest kem, cô gái tóc bím áo len cam, xe jeep cam, nữ võ sĩ, taxi vàng kiểu cũ",
    "boiCanhMoi": "Ngõ phố đêm đèn neon sau mưa, hai ghế da đỏ giữa phố; cảnh phụ ở tiệc cưới, phòng khách, đường ven biển, phòng tập, phố đêm ướt",
    "tomTatCanh": [
-    "CHỜ DUYỆT: video đã dựng xong, chưa duyệt",
     "Cảnh 1-3 (0-6,5s): nữ than hình làm ra giống đồ hoạ máy tính; nam bảo phải chọn loại phim nhựa",
     "Cảnh 4 (6,5-11,2s): Kodak Portra 400, cô dâu chú rể khiêu vũ, màu da mềm",
     "Cảnh 5 (11,2-17s): Fuji Superia 400, cô gái cười giữa tiệc, bóng ngả xanh lá",
@@ -322,9 +320,9 @@
    "thoiLuongGiay": 48,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -342,7 +340,6 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Cảnh phụ: người đàn ông ria mép áo sơ mi hoa, ông cụ đeo tạp dề, cô gái áo vàng, cô đầu bếp áo đỏ",
    "boiCanhMoi": "Hiên biệt thự nhìn ra biển hoàng hôn; cảnh phụ ở bàn ăn cạnh hồ bơi, tiệc đêm, bếp nhà và bếp nhà hàng",
    "tomTatCanh": [
-    "CHỜ DUYỆT: video đã dựng xong, chưa duyệt",
     "Cảnh 1 (0-3,8s): nữ than video AI chán, hai người ngồi trên hiên",
     "Cảnh 2 (3,8-8,7s): nam rủ chôm bốn chiêu quay phim, nhắc lưu lại",
     "Cảnh 3a (8,7-15,4s): dolly zoom, người đàn ông áo hoa ngồi yên, căn phòng phía sau giãn ra",
@@ -366,13 +363,13 @@
     "Nữ: Còn chiêu nào nữa không?",
     "Nam: Lưu video này lại là có đủ bốn chiêu nè. Theo dõi phần 10 nha."
    ],
-   "nhac": "Nhạc nền của video mẫu số 4, kéo dài cho đủ video, có một chỗ nối khoảng giây 36-37 đang chờ duyệt, nhỏ hơn giọng",
+   "nhac": "Nhạc nền của video mẫu số 4, kéo dài cho đủ video, có một chỗ nối khoảng giây 36-37, nhỏ hơn giọng",
    "thoiLuongGiay": 47,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -421,8 +418,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -440,7 +437,7 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Không có người lạ",
    "boiCanhMoi": "Ghế da giữa vùng đất lạ bên hồ, màu cả cảnh đổi theo từng bảng màu",
    "tomTatCanh": [
-    "CHỜ DUYỆT: mới có kịch bản, chưa làm video",
+    "Kịch bản đã duyệt, đang làm video",
     "Cảnh 1-2 (0-6,3s): nữ than cảnh rối mắt; nam bảo nhiều màu quá, phim luôn chọn sẵn bảng màu",
     "Cảnh 3 (6,3-10,6s): màu phấn, cát hồng và hồ xanh ngọc",
     "Cảnh 4 (10,6-14,7s): màu đất, cận nữ tông nâu cam, nền đá đỏ",
@@ -460,7 +457,7 @@
     "Nam (lời dẫn): Đơn sắc. Một màu từ đầu đến chân, từ mặt đất lên tới bầu trời.",
     "Nam: Mạnh mẽ và hơi bất an.",
     "Nam (lời dẫn): Một điểm màu. Mọi thứ đều xám, trừ đúng một thứ, nên bạn chỉ thấy mỗi thứ đó.",
-    "Nữ: Vậy làm sao tui có được cái nhìn đó?",
+    "Nữ: Vậy làm sao tui ra được kiểu hình đó?",
     "Nam: Gọi tên bảng màu, rồi liệt kê các màu. Vậy là xong.",
     "Nữ: Cho tui xin thêm bảng màu nữa được không?",
     "Nam: Lưu video này lại là có đủ bốn bảng màu nè. Theo dõi phần 12 nha."
@@ -469,9 +466,9 @@
    "thoiLuongGiay": 37,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -489,7 +486,7 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Không có người lạ",
    "boiCanhMoi": "Hai ghế đỏ trên băng tuyết, núi tuyết hoàng hôn; nữ uống trà nóng từ bình giữ nhiệt",
    "tomTatCanh": [
-    "CHỜ DUYỆT: mới có kịch bản, chưa làm video",
+    "Kịch bản đã duyệt, đang làm video",
     "Cảnh 1-4 (0-8s): nữ than video chán; nam bảo vì cảnh nào cũng một góc, rồi cho xem một cảnh tám góc",
     "Góc 1/8 (8-9,8s): thấp và nghiêng, tay nữ mở nắp bình",
     "Góc 2/8 (9,8-11,7s): cận sát mặt nữ nhắm mắt",
@@ -522,9 +519,9 @@
    "thoiLuongGiay": 31,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -542,7 +539,7 @@
    "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Trên các bảng nhân vật: một cô gái hư cấu, không dùng hình có thật",
    "boiCanhMoi": "Hai ghế da trên vách đá trắng bên vịnh giờ vàng, bàn gỗ nhỏ có bình thuỷ tinh",
    "tomTatCanh": [
-    "CHỜ DUYỆT: mới có kịch bản, chưa làm video",
+    "Kịch bản đã duyệt, đang làm video",
     "Cảnh 1-3 (0-7,2s): nữ hỏi sao nhân vật AI nhìn giả; nam bảo ai cũng mắc đúng ba lỗi",
     "Cảnh 4-6 (7,2-14,3s): lỗi một, bảng nhân vật nền trắng nhiều tư thế rối; nữ bảo ai cũng dùng",
     "Cảnh 7-9 (14,3-23,7s): bảng đúng cách trên bàn gỗ, ba khung cận mặt, chính diện, quay lưng, nền xám",
@@ -554,7 +551,7 @@
    ],
    "thoaiVi": [
     "Nữ: Sao nhân vật AI của tui nhìn giả quá vậy?",
-    "Nam: Vì bạn đang mắc đúng ba lỗi như ai cũng mắc.",
+    "Nam: Vì bạn đang mắc đúng ba lỗi mà ai cũng mắc.",
     "Nam: Nói cụ thể nè.",
     "Nam: Một, đừng dùng kiểu bảng nhân vật như vầy. Nền trắng, hai chục tư thế lộn xộn.",
     "Nữ: Nhưng ai cũng dùng kiểu này mà.",
@@ -575,59 +572,9 @@
    "thoiLuongGiay": 44,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K4-CP-07-1",
-   "stt": 13,
-   "mauGoc": {
-    "stt": 6,
-    "link": "https://www.facebook.com/share/v/1EDGg5H8ch/",
-    "tieuDe": "Mẫu số 6: Kiếm tiền cắt clip game từ livestream bằng công cụ của Everygen (Everygen)",
-    "thoiLuongGiay": 38
-   },
-   "bienThe": 1,
-   "loaiBienThe": "",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "",
-   "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
-   "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K4-CP-16-1",
-   "stt": 14,
-   "mauGoc": {
-    "stt": 15,
-    "link": "https://www.facebook.com/share/v/1G9MCbHiHi/",
-    "tieuDe": "Mẫu số 15: Tiêu cự 24, 70, 135, 200mm làm khung hình thay đổi (Everygen)",
-    "thoiLuongGiay": 33
-   },
-   "bienThe": 1,
-   "loaiBienThe": "",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "",
-   "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
-   "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -640,19 +587,131 @@
     "thoiLuongGiay": 37
    },
    "bienThe": 1,
-   "loaiBienThe": "",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "",
-   "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nữ mũ nồi xanh áo măng tô be; nam gi-lê be cà vạt; cảnh phụ: cô gái áo choàng đen, thợ cắt tóc đầu trọc, đội trống",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người lạ mới: cô gái trên sân thượng, thợ cắt tóc, đội trống diễu hành",
+   "boiCanhMoi": "Hai ghế da đỏ trên đường băng sân bay hoàng hôn; cảnh phụ ở sân thượng đêm, tiệm cắt tóc, quảng trường, đỉnh núi tuyết",
+   "tomTatCanh": [
+    "Kịch bản đã duyệt, đang làm video",
+    "Cảnh 1-2 (0-6,5s): nữ hỏi nền mờ như phim làm sao; nam cầm ống kính bảo nhờ khẩu độ",
+    "Cảnh 3 (F/1.2): cô gái trên sân thượng, đèn thành phố thành đốm tròn",
+    "Cảnh 4 (F/4): thợ cắt tóc nét, vẫn thấy phía sau",
+    "Cảnh 5 (F/11): đội trống diễu hành, cả đám đông đều nét",
+    "Cảnh 6 (F/16): nam trên đỉnh núi tuyết, núi và mây đều nét",
+    "Cảnh 7-8 (24,5-31,5s): nữ hỏi số nhỏ là nền mờ hả; nam giải thích, ghi số vô cuối câu lệnh",
+    "Cảnh 9-10 (31,5-37,3s): nữ xin danh sách; nam nhắc lưu lại, hẹn phần 15"
+   ],
+   "thoaiVi": [
+    "Nữ: Sao phim ảnh làm được cái nền mờ mờ đó vậy?",
+    "Nam: Nhờ khẩu độ hết đó, một thông số trên ống kính thôi. Lưu lại nha, sẽ cần đó.",
+    "Nam (lời dẫn): Ép một chấm hai: mặt cổ nét căng, còn đèn thành phố phía sau thành mấy đốm tròn mờ mờ.",
+    "Nam (lời dẫn): Ép bốn: thợ cắt tóc nét, mà vẫn nhận ra phía sau có gì.",
+    "Nam (lời dẫn): Ép mười một: giờ cả đám đông đều nét.",
+    "Nam (lời dẫn): Ép mười sáu: ngọn núi nào, đám mây nào cũng nét, không chỗ nào mờ.",
+    "Nữ: Vậy số nhỏ là nền mờ hả?",
+    "Nam: Số nhỏ thì mờ, rất điện ảnh. Số lớn thì nét hết. Cứ ghi số đó vô cuối câu lệnh.",
+    "Nữ: Cho tui xin danh sách nha?",
+    "Nam: Lưu video này lại là có đủ bốn số nè. Theo dõi phần 15 nha."
+   ],
+   "nhac": "Dự kiến dùng nhạc nền của video mẫu số 11, nhỏ hơn giọng",
+   "thoiLuongGiay": 37,
+   "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-MX-01-1",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.facebook.com/share/r/1DmM1DSjTt/",
+    "tieuDe": "Mẫu Sếp gửi 23/12: bốn yếu tố làm nhân vật AI nhìn thật (MagentX)",
+    "thoiLuongGiay": 56
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một cô gái dẫn chuyện",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người lạ mới: chị bán hoa, chú ngư dân, cô gái trên phà, anh thợ sửa đồng hồ",
+   "boiCanhMoi": "Phòng trưng bày tượng sáp, tường xanh đậm, đèn vàng; tượng hư cấu",
+   "tomTatCanh": [
+    "Kịch bản đã duyệt, đang làm video",
+    "Cảnh 1-2: nữ than nhân vật đơ như tượng sáp; nam nói tại đẹp quá",
+    "Cảnh 3-4: nữ hỏi gõ thêm gì; nam giơ bốn ngón tay",
+    "Cảnh 5-8: bốn cặp hình trước và sau: khuôn mặt, làn da, mái tóc, đôi mắt",
+    "Cảnh 9-10: nữ hỏi không gõ thì sao; nam chỉ bức tượng mỗi mắt ngó một nơi",
+    "Cảnh 11-13: nam nói vậy chưa đủ, nhắc lưu lại; bảng đủ bốn câu lệnh hiện tới hết video"
+   ],
+   "thoaiVi": [
+    "Nữ: Trời ơi, tui gõ prompt dài cả trang mà nhân vật ra cứ đơ như tượng sáp!",
+    "Nam: Tại nhân vật của bạn đẹp quá. Người thật ai cũng có khuyết điểm hết.",
+    "Nữ: Vậy phải gõ thêm cái gì?",
+    "Nam: Bốn câu nè. Lưu lại nha.",
+    "Nam (lời dẫn): Một là khuôn mặt. Mặt người ta đâu có bên nào y bên nào. Gõ thêm: hai bên mặt không đều, chân mày hơi cao thấp.",
+    "Nam (lời dẫn): Hai là làn da. Da láng như trái táo thì ai mà tin. Gõ thêm: lỗ chân lông rõ, vài nốt tàn nhang nhạt.",
+    "Nam (lời dẫn): Ba là mái tóc. Tóc cứng ngắc như đội nón bảo hiểm là lộ liền. Gõ thêm: vài sợi tóc con bay, vài sợi rớt xuống trán.",
+    "Nam (lời dẫn): Bốn là đôi mắt. Mắt đờ như cá ươn là thua. Gõ thêm: có đốm sáng trong mắt, hai mắt cùng nhìn một điểm.",
+    "Nữ: Không gõ thì sao?",
+    "Nam: Thì coi chừng mỗi mắt ngó một nơi.",
+    "Nữ: Gõ đủ bốn câu là giống y người thật luôn hả?",
+    "Nam: Giống hơn nhiều, chứ chưa đủ đâu. Còn ống kính với ánh sáng, coi lại phần 4, phần 5 nha.",
+    "Nam: Lưu video này lại là có đủ bốn câu nè. Theo dõi phần kế nha."
+   ],
+   "nhac": "Một bài nhạc miễn phí bản quyền, chạy liền từ đầu tới cuối",
+   "thoiLuongGiay": 48,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-CP-16-1",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.facebook.com/share/v/1G9MCbHiHi/",
+    "tieuDe": "Mẫu số 15: Tiêu cự 24, 70, 135, 200mm làm khung hình thay đổi (Everygen)",
+    "thoiLuongGiay": 33
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nữ áo khoác đỏ tóc buộc cao; nam áo len xanh, kính cam",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người lạ: nhân viên trạm xăng ngủ gật",
+   "boiCanhMoi": "Cánh đồng tulip hồng có mặt trăng lớn; phố và trạm xăng sa mạc",
+   "tomTatCanh": [
+    "Kịch bản đã duyệt, đang làm video",
+    "Cảnh 1-2 (0-6,7s): nữ hỏi sao gõ cận mặt mà AI quay cả người; nam giải thích tiêu cự",
+    "Cảnh 3 (6,7-10,8s): nam đi ngang cửa tiệm, xe bán tải chạy qua che khung",
+    "Cảnh 4 (24mm): nam đứng cả người ở trạm xăng",
+    "Cảnh 5 (70mm): nam nửa người, bớt nền",
+    "Cảnh 6 (135mm): cận mặt nam, nền mờ",
+    "Cảnh 7 (200mm): máy ở trong tiệm phóng ra tới cận mặt nam",
+    "Cảnh 8-9 (22,2-29,1s): nữ hiểu ra số nhỏ thấy nhiều hơn; nam nói số lớn khung hẹp lại",
+    "Cảnh 10 (29,1-33s): nam nhắc lưu lại, hẹn phần 16"
+   ],
+   "thoaiVi": [
+    "Nữ: Sao tui gõ cận mặt mà AI quay luôn cả người vậy?",
+    "Nam: Nói cụ thể nè. Lưu lại nha. Tui giải thích tiêu cự cho.",
+    "Nam (lời dẫn): Mấy con số này là tiêu cự của ống kính. Đổi số là khung hình đổi theo liền.",
+    "Nam (lời dẫn): Hai mươi bốn ly.",
+    "Nam (lời dẫn): Bảy mươi ly, bớt nền, người to hơn.",
+    "Nam (lời dẫn): Một trăm ba lăm ly, dồn hết vô khuôn mặt và phản ứng.",
+    "Nam (lời dẫn): Còn hai trăm ly, đứng từ xa vẫn quay được cận mặt.",
+    "Nữ: À, hiểu rồi. Số nhỏ thì thấy được nhiều hơn hả?",
+    "Nam: Đúng rồi. Số lớn thì khung hình hẹp lại. Đứng gần hay đứng xa cũng làm nó đổi.",
+    "Nam: Lưu video này lại là có đủ bốn tiêu cự nè. Theo dõi phần 16 nha."
+   ],
+   "nhac": "Dự kiến dùng nhạc nền của video mẫu số 15, nhỏ hơn giọng",
+   "thoiLuongGiay": 33,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -665,19 +724,44 @@
     "thoiLuongGiay": 36
    },
    "bienThe": 1,
-   "loaiBienThe": "",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "",
-   "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nữ áo khoác đỏ tóc buộc; nam áo thể thao trắng kính bạc; bảng nhân vật là ông giáo sư tóc bạc",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Trên các bảng nhân vật: một bác sĩ nữ hư cấu",
+   "boiCanhMoi": "Hai ghế đạo diễn trên bãi tuyết bên hồ xanh, mặt trăng lớn sau núi",
+   "tomTatCanh": [
+    "Kịch bản đã duyệt, đang làm video",
+    "Cảnh 1-3 (0-6,1s): nữ hỏi sao nhân vật AI nhìn giả; nam bảo mắc đúng ba lỗi",
+    "Cảnh 4-6 (6,1-12s): lỗi một, bảng nền trắng nhiều tư thế lộn xộn",
+    "Cảnh 7-9 (12-18s): dùng bảng ba khung nền xám",
+    "Cảnh 10-12 (18-23,3s): lỗi hai, tả địa điểm bằng chữ; nên đưa bảng địa điểm",
+    "Cảnh 13-15 (23,3-31,5s): lỗi ba, chưa chỉ đạo ống kính, ánh sáng và cách máy di chuyển",
+    "Cảnh 16-17 (31,5-35,7s): nữ hỏi lấy ở đâu; nam nhắc lưu lại, mời theo dõi"
+   ],
+   "thoaiVi": [
+    "Nữ: Sao nhân vật AI tui làm nhìn giả vậy trời?",
+    "Nam: Tại bạn mắc đúng ba lỗi mà ai cũng mắc.",
+    "Nam: Nói cụ thể nè.",
+    "Nam: Một, bạn đưa lên tấm nền trắng với hai chục tư thế lộn xộn.",
+    "Nữ: Nhưng ai cũng dùng vậy mà.",
+    "Nam: Nên nhân vật của ai cũng loạn hết.",
+    "Nam: Dùng cái này nè.",
+    "Nam (lời dẫn): Ba khung: cận mặt thật lớn, chính diện, quay lưng.",
+    "Nam: Nền xám nha, nền trắng phá ánh sáng.",
+    "Nam: Hai, đừng tả địa điểm nữa. Đưa nó một bảng địa điểm.",
+    "Nữ: Tui toàn tả bằng chữ không hà.",
+    "Nam: Ba, bạn chưa chỉ đạo cảnh quay.",
+    "Nữ: Tui có viết 'chuyển động máy điện ảnh' mà.",
+    "Nam: Vậy chưa phải chỉ đạo. Phải ghi rõ ống kính, ánh sáng và máy di chuyển ra sao.",
+    "Nữ: Rồi, vậy tui lấy ba thứ đó ở đâu?",
+    "Nam: Lưu video này lại là đủ ba thứ nè. Theo dõi tui nha."
+   ],
+   "nhac": "Dự kiến dùng nhạc nền của video mẫu số 13, nhỏ hơn giọng",
+   "thoiLuongGiay": 35,
+   "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   }
  ]

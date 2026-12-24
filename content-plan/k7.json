@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-23T17:12:00+07:00",
+ "capNhat": "2026-12-24T12:59:09+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -32,10 +32,10 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-24",
    "gioDang": "12:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1683116626634700"
   },
   {
    "id": "K7-CP-01-2",
@@ -64,8 +64,8 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "2027-01-03",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "12:30",
    "linkBaiDang": ""
   },
@@ -131,7 +131,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -192,8 +192,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
-   "gioDang": "15:30",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -253,7 +253,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -317,8 +317,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
-   "gioDang": "12:30",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -349,8 +349,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "12:30",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -380,40 +380,9 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "15:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K7-CP-07-3",
-   "stt": 13,
-   "mauGoc": {
-    "stt": 7,
-    "link": "https://www.instagram.com/reel/DgYGIboIT8D/",
-    "tieuDe": "Hỗn loạn: quần áo tung lên trời",
-    "thoiLuongGiay": 27
-   },
-   "bienThe": 3,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Người mẹ ngồi làm việc, mấy đứa trẻ liên tục tung quần áo lên trời trong phòng hồng",
-   "nhanVatMoi": "Nam chính (nhân vật nam cố định: tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Nam chính áo len trơn ngồi làm việc một mình; đồ đạc tự bay như có phép",
-   "boiCanhMoi": "",
-   "tomTatCanh": [
-    "Cảnh 1 (0-2s): nam ngồi làm việc; giây 1-2 một chồng quần áo và gối tự bay lên quanh người (hook); bối cảnh trong phòng y mẫu: rèm hồng dài, đèn cầu tròn trên trần, bàn làm việc trắng với ghế hồng, thảm be, dải lụa hồng treo, giỏ giặt xanh đầy quần áo",
-    "Cảnh 2 (2-14s): đồ đạc tiếp tục bay lên quanh anh theo nhịp, anh vẫn gõ máy",
-    "Cảnh 3 (14-20s): đồ bay lên tới trần rồi rơi, anh ngẩng lên thở dài. Một cú quay liền, chỉ một người"
-   ],
-   "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: nam thản nhiên gõ máy, đồ bay quanh người, ngẩng lên thở dài bất lực"
-   ],
-   "nhac": "Nhạc nền theo mẫu #7 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
-   "thoiLuongGiay": null,
-   "model": "seedance-2-5",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -448,39 +417,6 @@
    "ngayDuKien": "2026-12-23",
    "gioDang": "12:30",
    "linkBaiDang": "https://www.facebook.com/reel/1866028217879553"
-  },
-  {
-   "id": "K7-CP-08-2",
-   "stt": 15,
-   "mauGoc": {
-    "stt": 8,
-    "link": "https://www.instagram.com/reel/DguqcsiMnqZ/",
-    "tieuDe": "Tóc thành cây thông Noel",
-    "thoiLuongGiay": 16
-   },
-   "bienThe": 2,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Cô gái mái bằng xịt tóc dựng thành chóp, quấn dây thông, đèn, châu, ngôi sao thành cây thông trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng). Nữ chính áo len bạc kín đáo, chân váy dài; giữ khuôn mặt và tóc layer nhận diện rõ ở đầu và cuối video",
-   "boiCanhMoi": "Phòng khách ấm có cây thông Noel nhỏ phía sau, tường be",
-   "tomTatCanh": [
-    "Cảnh 1 (0-2s): nữ nhìn camera, tóc buông layer đúng nhận diện, cầm lon xịt tóc (lon trơn, không chữ)",
-    "Cảnh 2 (2-5s): xịt lên tóc buông, vuốt dựng thành chóp trên đỉnh đầu (ngoại lệ biến hình tóc, khung đầu và cuối thấy rõ mặt)",
-    "Cảnh 3 (5-9s): quấn dây lá thông xanh, thêm dây đèn nhấp nháy",
-    "Cảnh 4 (9-12s): gắn quả châu đỏ vàng, nơ, ngôi sao vàng trên đỉnh",
-    "Cảnh 5 (12-15s): cắt nhanh các cú cận cây thông trên đầu, nữ cười nháy mắt"
-   ],
-   "thoaiVi": [
-    "Không lời (mẫu gốc không có thoại); biểu cảm: tinh nghịch, nháy mắt, cười rạng rỡ khi cây trên đầu hoàn thành"
-   ],
-   "nhac": "Nhạc nền theo mẫu #8 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
-   "thoiLuongGiay": null,
-   "model": "seedance-2-0",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
-   "linkBaiDang": ""
   },
   {
    "id": "K7-CP-09-1",
@@ -545,8 +481,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "15:30",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:30",
    "linkBaiDang": ""
   },
   {
@@ -610,8 +546,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-29",
-   "gioDang": "12:30",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -675,8 +611,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "12:30",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -707,10 +643,10 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-24",
    "gioDang": "09:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1205149165280625"
   },
   {
    "id": "K7-CP-12-2",
@@ -773,7 +709,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "15:30",
    "linkBaiDang": ""
   },
@@ -871,8 +807,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-29",
-   "gioDang": "15:30",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -1031,41 +967,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "12:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K7-CP-17-3",
-   "stt": 33,
-   "mauGoc": {
-    "stt": 17,
-    "link": "https://www.instagram.com/reel/DfuryOKxMLF/",
-    "tieuDe": "Cặp đôi bịt mắt đấu nhau: gian lận rồi ném gối",
-    "thoiLuongGiay": 27
-   },
-   "bienThe": 3,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Cặp đôi bịt mắt, cô gian lận tháo bịt mắt rồi ném chai, anh chặn bằng chậu, cuối cùng anh ngã ngồi với chậu trên đầu",
-   "nhanVatMoi": "Nữ chính (nhân vật đã chốt: tóc nâu xám layer ngang vai, mái bay, da trắng hồng) và nam chính (tóc đen nâu mái rèm layer, mặt thon, mắt dài, mũi cao, da trắng sáng, dáng cao mảnh). Chiều cao: nam khoảng 1m78, nữ khoảng 1m58, nam cao hơn nữ khoảng 20 cm, đỉnh đầu nữ khoảng ngang cằm/cổ nam, giày đế bệt. Nữ chính áo thun trắng trơn, quần jean; nam chính áo sơ mi xanh navy trơn xắn tay, quần kaki; đạo cụ chính y mẫu: âu inox và chai nhựa rỗng nhẹ",
-   "boiCanhMoi": "Bản 18s đổi thứ tự trò so với mẫu gốc (úp âu trước, ném chai sau); bối cảnh và đạo cụ giữ y mẫu",
-   "tomTatCanh": [
-    "Cảnh 1 (0-3s): phòng khách trang trí Noel y mẫu (vòng thông phủ đèn vàng, cây thông, sàn gỗ tối); cả hai bịt mắt đứng cạnh nhau; giây 1-2 nữ kéo bịt mắt ra, rón rén đi ra sau lưng nam, nhìn camera (hook)",
-    "Cảnh 2 (3-8s): nữ úp âu inox lên đầu nam, nam giật mình loạng choạng",
-    "Cảnh 3 (8-14s): nữ nhảy múa, ném chai nhựa rỗng, nam dùng tay che chắn",
-    "Cảnh 4 (14-18s): nam ngã ngồi xuống sàn, âu trên đầu, nữ quay lưng đi cười rồi quay lại quỳ xuống bên anh"
-   ],
-   "thoaiVi": [
-    "Nam (giật mình thốt lên, lúc âu úp lên đầu): Trời ơi!",
-    "Nữ: không lời; biểu cảm: rón rén tinh nghịch, nhảy múa, cuối quay lại quỳ xuống bên anh cười"
-   ],
-   "nhac": "Nhạc nền theo mẫu #17 (tách từ video mẫu, cắt theo độ dài video) trộn với âm thanh hiện trường do video gen tạo ra",
-   "thoiLuongGiay": null,
-   "model": "seedance-2-5",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
    "linkBaiDang": ""
   },
   {
