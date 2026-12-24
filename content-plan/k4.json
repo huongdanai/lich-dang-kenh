@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-24T19:22:30+07:00",
+ "capNhat": "2026-12-24T20:46:33+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -796,6 +796,43 @@
    "doPhanGiai": "",
    "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-30",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-03-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7421152204247026977",
+    "tieuDe": "Quy tắc một phần ba (mẫu số 8 tháng 1)",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một người đàn ông ngồi trên khúc gỗ",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4 chỉ có tiếng. Không có người lạ",
+   "boiCanhMoi": "Đồng cỏ, khúc gỗ lớn, tháp đá cũ phía xa, nhìn qua màn hình chụp ảnh điện thoại",
+   "tomTatCanh": [
+    "Trời trong ảnh nhiều quá",
+    "Nữ chỉ tay lên: dùng quy tắc một phần ba",
+    "Máy hạ xuống",
+    "Vạch chân trời, rồi vạch người",
+    "Bấm chụp, ra ảnh hoàn chỉnh; thích, lưu, chia sẻ"
+   ],
+   "thoaiVi": [
+    "Nam (lời dẫn): Trời trong ảnh nhiều quá nè.",
+    "Nữ: Dùng quy tắc một phần ba đi!",
+    "Nam (lời dẫn): Đường chân trời nằm ở vạch này.",
+    "Nam (lời dẫn): Còn người nằm ở vạch này.",
+    "Nữ: Thích, lưu, rồi chia sẻ nha!"
+   ],
+   "nhac": "Gimme that Groove! (Mixkit, giấy phép miễn phí), nhỏ hơn giọng",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-06",
    "gioDang": "10:45",
    "linkBaiDang": ""
   }
