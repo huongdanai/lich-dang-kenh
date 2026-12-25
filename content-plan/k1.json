@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-26T04:10:30+07:00",
+ "capNhat": "2026-12-26T04:55:24+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2772,7 +2772,7 @@
    "mauGoc": {
     "stt": 37,
     "link": "https://www.youtube.com/shorts/IJoYZYUT4Kw",
-    "tieuDe": "Đêm: xích lô thành ghế đẩu, gà con thành củ khoai",
+    "tieuDe": "Đêm: chiếc xe thành ghế đẩu, gà con thành củ khoai",
     "thoiLuongGiay": 30
    },
    "bienThe": 2,
@@ -2781,11 +2781,11 @@
    "nhanVatMoi": "Khuê; Long",
    "boiCanhMoi": "Sân gạch trước nhà vườn ban đêm, ban ngày, rồi trong nhà",
    "tomTatCanh": [
-    "Đêm: xích lô thành ghế đẩu, gà con thành củ khoai"
+    "Đêm: chiếc xe thành ghế đẩu, gà con thành củ khoai"
    ],
    "thoaiVi": [
     "[0-4s] Khuê: Mọi thứ trên mạng giờ toàn là giả, nên đừng tin gì hết nha.",
-    "[4-6.7s] Khuê: Coi xích lô đẹp nè. Thiệt ra là cái ghế đẩu.",
+    "[4-6.7s] Khuê: Coi chiếc xe đẹp nè. Thiệt ra là cái ghế đẩu.",
     "[7-9.5s] Khuê: Giỡn thôi, làm gì có cái ghế nào.",
     "[9.5-12s] Khuê: Coi con gà con tui đang cầm nè.",
     "[12-14.5s] Khuê: Thiệt ra tui đang cầm củ khoai lang.",
@@ -2800,7 +2800,7 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-16",
    "gioDang": "15:20",
    "linkBaiDang": ""
