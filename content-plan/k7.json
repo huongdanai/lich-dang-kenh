@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-24T12:59:09+07:00",
+ "capNhat": "2026-12-25T12:58:17+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -513,10 +513,10 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-25",
    "gioDang": "09:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1192514846608300"
   },
   {
    "id": "K7-CP-10-2",
@@ -741,10 +741,10 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-25",
    "gioDang": "12:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1708329854024361"
   },
   {
    "id": "K7-CP-13-2",
