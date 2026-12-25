@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T19:57:59+07:00",
+ "capNhat": "2026-12-25T20:25:18+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -189,7 +189,7 @@
     "stt": 7,
     "link": "https://www.tiktok.com/@lucasthepuglife/video/7707363076479192341",
     "tieuDe": "Bộ ba nhảy đồng đều dưới mưa bên vũng nước",
-    "thoiLuongGiay": 13
+    "thoiLuongGiay": 12
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
@@ -202,11 +202,11 @@
     "Cảnh 3: golden nhảy sai nhịp, hai bạn quay sang nhìn"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Nhạc: \"Fun and Games\", Mixkit, miễn phí bản quyền",
+   "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -232,11 +232,11 @@
     "Cảnh 4: golden bị bắt ngồi vào giỏ đồ, hai bạn ăn trước mặt"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -266,7 +266,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-03",
    "gioDang": "13:15",
    "linkBaiDang": ""
