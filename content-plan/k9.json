@@ -1,7 +1,7 @@
 {
  "kenhId": "K9",
  "tenKenh": "Directed by Cat",
- "capNhat": "2026-12-25T16:58:39+07:00",
+ "capNhat": "2026-12-25T18:04:47+07:00",
  "videos": [
   {
    "id": "K9-CP-01-1",
@@ -103,10 +103,10 @@
     "Mèo: Theo dõi phần sau, tui dạy sen hết trơn về màu ánh sáng."
    ],
    "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
-   "thoiLuongGiay": 43,
+   "thoiLuongGiay": 51,
    "model": "",
    "doPhanGiai": "1080p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-29",
    "gioDang": "12:15",
    "linkBaiDang": ""

@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T18:00:04+07:00",
+ "capNhat": "2026-12-25T18:08:03+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -10645,7 +10645,7 @@
    "kenhId": "K3",
    "kenh": "Đại Ca Mohawk",
    "nenTang": "Facebook",
-   "video": "Video CP-28-2 · Ngâm bể nước nóng ban đêm, gồng cơ (chưa bắt đầu)",
+   "video": "Video CP-28-2 · Ngâm bể nước nóng ban đêm, gồng cơ",
    "ma": "K3-CP-28-2",
    "trangThai": "Đang làm",
    "link": "",
@@ -12268,7 +12268,7 @@
    "kenh": "Oops Couple",
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
-   "ghiChu": "Kênh chỉ đăng Facebook"
+   "ghiChu": "Chưa có tài khoản"
   },
   {
    "kenhId": "K9",
@@ -12289,7 +12289,7 @@
    "kenh": "Good Boy Studio",
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
-   "ghiChu": "Kênh chỉ đăng Facebook"
+   "ghiChu": "Chưa có tài khoản"
   },
   {
    "kenhId": "K12",
@@ -12768,7 +12768,7 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa có kênh",
+     "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
      "bai7": 0,
@@ -12842,7 +12842,7 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa có kênh",
+     "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
      "bai7": 0,
@@ -12990,7 +12990,7 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa có kênh",
+     "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
      "bai7": 0,
@@ -13064,7 +13064,7 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa có kênh",
+     "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
      "bai7": 0,
@@ -13138,7 +13138,7 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa có kênh",
+     "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
      "bai7": 0,
