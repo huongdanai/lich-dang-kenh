@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-25T16:48:38+07:00",
+ "capNhat": "2026-12-25T17:12:47+07:00",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -167,33 +167,6 @@
    "stt": 6,
    "mauGoc": {
     "stt": 6,
-    "link": "https://www.instagram.com/reel/DhHdvt4twDE/",
-    "tieuDe": "Tiệm làm mày và cà phê với bạn thân",
-    "thoiLuongGiay": 22
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Cô búp bê tóc xoăn; bạn thân; thợ làm mày trong video mẫu",
-   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
-   "boiCanhMoi": "Tiệm làm mày và quán cà phê",
-   "tomTatCanh": [
-    "Khoảng 14 cảnh: Vy làm mày ở tiệm, rồi ngồi cà phê với bạn thân, bạn khóc cười, cuối Vy soi gương selfie cùng thợ"
-   ],
-   "thoaiVi": [],
-   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
-   "thoiLuongGiay": 22,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
-   "gioDang": "14:35",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K8-OC-07-1",
-   "stt": 7,
-   "mauGoc": {
-    "stt": 7,
     "link": "https://www.instagram.com/reel/DbjBflQtLJr/",
     "tieuDe": "Cặp đôi vào phòng nha",
     "thoiLuongGiay": 17
@@ -209,6 +182,33 @@
    "thoaiVi": [],
    "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
    "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-07-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.instagram.com/reel/DhHdvt4twDE/",
+    "tieuDe": "Tiệm làm mày và cà phê với bạn thân",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc xoăn; bạn thân; thợ làm mày trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Tiệm làm mày và quán cà phê",
+   "tomTatCanh": [
+    "Khoảng 14 cảnh: Vy làm mày ở tiệm, rồi ngồi cà phê với bạn thân, bạn khóc cười, cuối Vy soi gương selfie cùng thợ"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 22,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",

@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-25T15:48:16+07:00",
+ "capNhat": "2026-12-25T17:29:48+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -1060,7 +1060,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "09:30",
    "linkBaiDang": ""
@@ -1092,7 +1092,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -1173,11 +1173,11 @@
    "bienThe": 3,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
-   "nhanVatMoi": "Nam chính leo thang duyên dáng; nữ chính áo thun xám, quần yếm vật lộn với thang gấp",
-   "boiCanhMoi": "Kho sách cũ của trường; sân sau nhà ngày nhiều mây",
+   "nhanVatMoi": "Người ta: nam chính sơ mi trắng, quần đen. Tôi: nữ chính áo thun xám, quần yếm bò",
+   "boiCanhMoi": "Nhà thể thao của trường rộng và sáng; sân sau nhà ngày nhiều mây",
    "tomTatCanh": [
-    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:', người leo thang nhẹ nhàng, tạo dáng, xoay quanh thang",
-    "Cảnh 2 (6-13s): chữ 'TÔI:', người ôm thang gấp nặng, ngó lên, thử dịch thang rồi sững sờ"
+    "Cảnh 1 (0-6,5s): chữ 'NGƯỜI TA:', nam leo tới đỉnh thang, lộn ngược một vòng rồi đứng cười",
+    "Cảnh 2 (6,5-13s): chữ 'TÔI:', nữ dò từng bước mới tới bậc hai đã sợ, bám chặt thang đứng đơ"
    ],
    "thoaiVi": [
     "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
@@ -1186,7 +1186,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-01",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -1203,8 +1203,8 @@
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cặp đôi áo khoác dài trong hành lang vòm đá ban đêm",
-   "nhanVatMoi": "Nữ áo khoác dạ đỏ rượu, áo len cổ cao trắng ngà; nam áo khoác dạ nâu đậm, áo cổ lọ đen",
-   "boiCanhMoi": "Hành lang vòm đá cũ ban đêm, đèn tường thường",
+   "nhanVatMoi": "Nữ áo khoác dạ đỏ rượu, áo len cổ cao trắng ngà; nam áo khoác dạ nâu đậm, áo cổ lọ xám nhạt",
+   "boiCanhMoi": "Hành lang vòm của toà nhà cũ ban đêm, đèn vàng nhạt, bệ xi măng",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): cô xoay hai vòng tới, áo khoác và tóc bay, anh đỡ lưng cô. Chữ như mẫu: 'luật: không được hôn'",
     "Cảnh 2 (3-13s): hai người sát mặt nhau, cười, cố không hôn, máy lại gần chậm"
@@ -1216,7 +1216,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-01",
    "gioDang": "15:30",
    "linkBaiDang": ""
