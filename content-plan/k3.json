@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-25T14:46:44+07:00",
+ "capNhat": "2026-12-25T15:47:17+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1145,7 +1145,7 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-03",
    "gioDang": "16:15",
    "linkBaiDang": ""
@@ -1163,12 +1163,12 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ cởi trần, quần cargo đen, sàn gym trắng, chai nước cạnh bên",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần túi hộp dài ống rộng màu xanh navy, bốt đen",
-   "boiCanhMoi": "Võ đường sàn chiếu",
+   "boiCanhMoi": "Võ đường nhỏ cũ ban ngày, thảm tập sờn mép, tường ố, đèn tuýp",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): quỳ ôm bó gậy bóng chày trước ngực",
     "Cảnh 2 (3-8s): nằm nghiêng xuống sàn, ép bó gậy dưới thân người",
     "Cảnh 3 (8-14s): gồng ép gãy gậy, chai nước lăn đổ, người phụ nữ đứng xem phía sau",
-    "Đổi so với mẫu: bối cảnh mới (Võ đường sàn chiếu); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần túi hộp dài ống rộng màu xanh navy, bốt đen); 1 chi tiết nhỏ (gậy gỗ sẫm)."
+    "Đổi so với mẫu: bối cảnh mới (Võ đường nhỏ cũ ban ngày, thảm tập sờn mép, tường ố, đèn tuýp); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần túi hộp dài ống rộng màu xanh navy, bốt đen); 1 chi tiết nhỏ (gậy gỗ sẫm)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1223,12 +1223,12 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần dài đen, đội vương miện, phòng gym đèn xanh lá",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài tím than, vương miện bạc",
-   "boiCanhMoi": "Sân khấu nhà hát, rèm nhung",
+   "boiCanhMoi": "Sân khấu nhà văn hoá quận cũ lúc tập dượt, rèm nhung bạc màu, đèn trần trắng",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): từ phía sau, lấy hai quả tạ trên giá",
     "Cảnh 2 (1-4s): xoay người bước đi, máy quay theo bên hông",
     "Cảnh 3 (4-10s): cuốn tạ luân phiên, nghiến răng gồng",
-    "Đổi so với mẫu: bối cảnh mới (Sân khấu nhà hát, rèm nhung); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần dài tím than, vương miện bạc); 1 chi tiết nhỏ (tạ viền bạc)."
+    "Đổi so với mẫu: bối cảnh mới (Sân khấu nhà văn hoá quận cũ lúc tập dượt, rèm nhung bạc màu, đèn trần trắng); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần dài tím than, vương miện bạc); 1 chi tiết nhỏ (tạ viền bạc)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1282,12 +1282,12 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, quần dài đen ướt nước, bể nước nóng ban đêm",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài đen ướt nước",
-   "boiCanhMoi": "Hồ nước nóng trên sân thượng ban đêm",
+   "boiCanhMoi": "Hồ nước nóng trên sân thượng khách sạn bình dân ban đêm, bồn nước inox, dây phơi",
    "tomTatCanh": [
     "Cảnh 1 (0-7s): đứng trong nước rồi ngồi tựa bờ, dang tay, ngửa đầu thư giãn",
     "Cảnh 2 (7-9s): đứng gồng hai bắp tay, nhìn thẳng máy quay",
     "Cảnh 3 (9-12s): hai tay sau đầu, gồng bụng",
-    "Đổi so với mẫu: bối cảnh mới (Hồ nước nóng trên sân thượng ban đêm); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần dài đen ướt nước); 1 chi tiết nhỏ (khăn xanh)."
+    "Đổi so với mẫu: bối cảnh mới (Hồ nước nóng trên sân thượng khách sạn bình dân ban đêm, bồn nước inox, dây phơi); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần dài đen ướt nước); 1 chi tiết nhỏ (khăn xanh)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1312,13 +1312,13 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay, quần dài đen, hai vách bê tông cao",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở xanh lá, quần dài nâu",
-   "boiCanhMoi": "Hẻm hẹp giữa hai toà nhà gạch cũ",
+   "boiCanhMoi": "Hẻm hẹp giữa hai toà nhà gạch cũ, nắng trưa gắt một bên tường",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): chạy vào khe",
     "Cảnh 2 (2-10s): đạp hai vách leo lên cao",
     "Cảnh 3 (10-13s): lộn ngược rơi xuống đệm",
     "Cảnh 4 (13-15s): đứng dậy dang tay",
-    "Đổi so với mẫu: bối cảnh mới (Hẻm hẹp giữa hai toà nhà gạch cũ); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (sơ mi ngắn tay cổ mở xanh lá, quần dài nâu); 1 chi tiết nhỏ (đệm hơi xanh)."
+    "Đổi so với mẫu: bối cảnh mới (Hẻm hẹp giữa hai toà nhà gạch cũ, nắng trưa gắt một bên tường); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (sơ mi ngắn tay cổ mở xanh lá, quần dài nâu); 1 chi tiết nhỏ (đệm hơi xanh)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1374,11 +1374,11 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, sơ mi đen ngắn tay cổ mở viền tay trắng, quần túi hộp dài đen, thảm đỏ ban ngày",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi ngắn tay cổ mở đen viền tay trắng, quần túi hộp dài màu kem",
-   "boiCanhMoi": "Lễ hội phim ven biển, buổi chiều",
+   "boiCanhMoi": "Lễ hội phim nhỏ ngoài trời bên biển, trời nhiều mây, thảm xanh trải tạm",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): bước trên thảm đỏ, vệ sĩ theo sau",
     "Cảnh 2 (3-6s): đưa tay về phía người hâm mộ, cúi ký tặng",
-    "Đổi so với mẫu: bối cảnh mới (Lễ hội phim ven biển, buổi chiều); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (sơ mi ngắn tay cổ mở đen viền tay trắng, quần túi hộp dài màu kem); 1 chi tiết nhỏ (thảm xanh)."
+    "Đổi so với mẫu: bối cảnh mới (Lễ hội phim nhỏ ngoài trời bên biển, trời nhiều mây, thảm xanh trải tạm); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (sơ mi ngắn tay cổ mở đen viền tay trắng, quần túi hộp dài màu kem); 1 chi tiết nhỏ (thảm xanh)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1434,12 +1434,12 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc đỏ, cởi trần, khăn quấn trắng dài, dây chuyền vàng, công viên nắng có người quay phim",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, khăn quấn dài màu đỏ gạch có họa tiết",
-   "boiCanhMoi": "Sân đình cổ, lá vàng rơi",
+   "boiCanhMoi": "Sân đình cổ trời nhiều mây, lá bàng vàng rơi, đống lá quét dở",
    "tomTatCanh": [
     "Cảnh 1 (0-1s): chạy đà",
     "Cảnh 2 (1-4s): bật nhảy xoay người, kiếm lượn quanh thân",
     "Cảnh 3 (4-7s): đáp xuống thế tấn, dựng kiếm rồi đứng thẳng",
-    "Đổi so với mẫu: bối cảnh mới (Sân đình cổ, lá vàng rơi); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, khăn quấn dài màu đỏ gạch có họa tiết); 1 chi tiết nhỏ (cán kiếm quấn vải đen)."
+    "Đổi so với mẫu: bối cảnh mới (Sân đình cổ trời nhiều mây, lá bàng vàng rơi, đống lá quét dở); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, khăn quấn dài màu đỏ gạch có họa tiết); 1 chi tiết nhỏ (cán kiếm quấn vải đen)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1478,6 +1478,35 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-07",
+   "gioDang": "16:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-05-2",
+   "stt": 50,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.tiktok.com/@dikke.appien/video/7705797944766778656",
+    "tieuDe": "Sân golf ban đêm: vung gậy rồi nhảy múa",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam trung niên tóc vàng áo sọc đỏ, quần đen, tập đánh golf trên sân tập ban đêm",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun ngắn tay ôm màu xám, quần túi hộp dài màu nâu, bốt",
+   "boiCanhMoi": "Sân tập golf ngoại ô ban ngày, trời nhiều mây, lưới cũ, cỏ xơ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): bước tới thảm tập, vung gậy rồi tiếp đà",
+    "Cảnh 2 (6-15s): thả gậy, nhảy múa vui vẻ, tạo dáng gồng tay",
+    "Đổi so với mẫu: bối cảnh mới (Sân tập golf ngoại ô ban ngày, trời nhiều mây, lưới cũ, cỏ xơ); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo thun ngắn tay ôm màu xám, quần túi hộp dài màu nâu, bốt); 1 chi tiết nhỏ (xô bóng nhựa cũ cạnh chân)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
    "gioDang": "16:15",
    "linkBaiDang": ""
   }

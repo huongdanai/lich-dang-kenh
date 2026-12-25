@@ -1,0 +1,152 @@
+{
+ "kenhId": "K11",
+ "tenKenh": "Good Boy Studio",
+ "capNhat": "2026-12-25T15:45:45+07:00",
+ "videos": [
+  {
+   "id": "K11-LOVE-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhSo_sDmbAu/",
+    "tieuDe": "Chó dùng thân mình làm chữ còn thiếu trong LOVE",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden nâu vàng, yếm trắng",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu",
+   "boiCanhMoi": "Sân thượng hoàng hôn, chữ gỗ trên tủ, thay cho phòng khách có cây thông",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1,2s): chó cúi đầu xuống sàn trước hàng chữ thiếu chữ V",
+    "Cảnh 2 (1,2-8,7s): chó trồng chuối, xoè hai chân sau thành chữ V, hàng chữ đọc ra LOVE",
+    "Cảnh 3 (8,7-12,2s): chó hạ xuống, quay lại, chạy sát máy cười"
+   ],
+   "thoaiVi": [],
+   "nhac": "Apple Cider của SeventhSeeker (CC0), một đoạn liền",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-M4-01-1",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626829581881806087",
+    "tieuDe": "Bạn được thịt, mình được rau: lăn ra ăn vạ",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó chihuahua, chó bully, chó pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bếp nhà thật thay cho góc cửa sàn gỗ",
+   "tomTatCanh": [
+    "Cảnh 1: hai bạn lần lượt được bát thịt viên",
+    "Cảnh 2: golden nhận đúng một cây bông cải",
+    "Cảnh 3: cận mặt golden hụt hẫng",
+    "Cảnh 4: golden lăn ra ăn vạ, hé mắt xem có ai nhìn, rồi gào tiếp"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-M3-01-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7627932241049554183",
+    "tieuDe": "Lén xem điện thoại ban đêm, bị thu máy vẫn còn máy giấu",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó chihuahua, chó pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng",
+   "boiCanhMoi": "Sofa phòng khách cũ ban đêm thay cho giường ngủ",
+   "tomTatCanh": [
+    "Cảnh 1: hai chó xem điện thoại, chủ thu máy",
+    "Cảnh 2: golden khóc, bạn vỗ cho nín",
+    "Cảnh 3: bạn lôi ra máy giấu dưới gối",
+    "Cảnh 4: cả hai cười, liếc ra cửa rồi đứng hình"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-M5-01-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7627188046483524882",
+    "tieuDe": "Chạy bộ trên máy, bị bạn bấm tăng tốc",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó bully, chó chihuahua, chó pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng khách bừa vừa phải, chậu đất thay hộp bột",
+   "tomTatCanh": [
+    "Cảnh 1: golden đi bộ trên máy",
+    "Cảnh 2: bạn bấm điều khiển tăng tốc",
+    "Cảnh 3: golden trượt xuống nệm, đất rơi lên đầu",
+    "Cảnh 4: golden mặt đơ",
+    "Cảnh 5: hai bạn lăn ra cười, golden nhìn cái điều khiển"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BALE-01-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.instagram.com/reel/DhNa2tKEzOL/",
+    "tieuDe": "Chó múa ba lê nghiêm túc",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden nâu vàng, váy xoè trắng",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu",
+   "boiCanhMoi": "Bối cảnh khác phòng tập, từ ảnh nền thật",
+   "tomTatCanh": [],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "",
+   "linkBaiDang": ""
+  }
+ ]
+}

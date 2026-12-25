@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-25T13:46:17+07:00",
+ "capNhat": "2026-12-25T15:47:18+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -834,6 +834,394 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-04-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7635292224955174166",
+    "tieuDe": "Làm nét ảnh vỡ hạt bằng một câu lệnh (mẫu số 13 tháng 1)",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một chàng trai đeo kính nói trước máy; ảnh ví dụ là người nổi tiếng và ảnh chế",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người trong ảnh mới, hư cấu: chàng trai chắp tay, người đàn ông đầu trọc lái xe, chú có ria cười lớn",
+   "boiCanhMoi": "Tiệm chụp hình xưa, tường treo khung ảnh, đèn bàn vàng",
+   "tomTatCanh": [
+    "Cảnh 1: ảnh vỡ hạt thành nét, hai cặp (chàng trai chắp tay, người đàn ông lái xe)",
+    "Cảnh 2: cặp thứ ba, chú có ria cười lớn; nam nói là AI đó",
+    "Cảnh 3: màn hình tạo ảnh, tải tấm ảnh vỡ hạt lên",
+    "Cảnh 4-5: nam nhắc theo dõi, lưu lại; nữ nói ngày nào cũng đăng",
+    "Cảnh 6: dán câu lệnh dưới phần mô tả",
+    "Cảnh 7: kết quả, tấm trước rồi tấm sau",
+    "Cảnh 8: hai người nhắc lưu câu lệnh, theo dõi"
+   ],
+   "thoaiVi": [
+    "Nam: Biến tấm ảnh vỡ hạt thành ảnh nét 4K, khoảng một phút thôi.",
+    "Nữ: Không phải chỉnh tay, không phải phần mềm sửa ảnh hả?",
+    "Nam: Là AI đó.",
+    "Nam: Mở mục Tạo Ảnh, tải tấm ảnh vỡ hạt của bạn lên.",
+    "Nam: Rồi gõ câu lệnh sau. Mà khoan, nhớ theo dõi với lưu video này lại trước đã.",
+    "Nữ: Ngày nào tụi tui cũng đăng nội dung về AI đó.",
+    "Nam: Câu lệnh tui để dưới phần mô tả, dán vô là xong.",
+    "Nữ: AI dựng lại từng chi tiết,",
+    "Nam: rồi trả cho bạn một tấm ảnh chuyên nghiệp luôn.",
+    "Nam: Lưu câu lệnh lại. Theo dõi phần kế nha."
+   ],
+   "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
+   "thoiLuongGiay": 29,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-01-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.tiktok.com/@rourke.heath/video/7475644834573864214",
+    "tieuDe": "Cảnh góc nhìn người thứ nhất bằng AI (mẫu số 3 tháng 1)",
+    "thoiLuongGiay": 42
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một người đàn ông nói trước máy, hình ví dụ ở nửa trên",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Tay đua trong cảnh phụ là người Việt hư cấu",
+   "boiCanhMoi": "Rạp phim cũ trống, ghế nhung đỏ; cảnh ví dụ: biển mây, đường đua, thác nước, cung điện trên mây, rồng đen, sân đua chổi bay, thuyền đỏ",
+   "tomTatCanh": [
+    "Cảnh 1: hai bàn chân trên biển mây, rồi tay đua trong xe",
+    "Cảnh 2: nữ hỏi cách làm; hai bàn tay trước thác, hai bàn chân trên giường",
+    "Cảnh 3: nam trả lời; con rồng đen và mũi kiếm",
+    "Cảnh 4-5: màn hình khung chat, nhờ viết câu lệnh đua chổi bay",
+    "Cảnh 6: tạo ảnh, ra mấy tấm đua chổi bay",
+    "Cảnh 7-8: làm nét ảnh, để ý hai bàn tay",
+    "Cảnh 9: xoá trái bóng và dải cờ",
+    "Cảnh 10: đưa ảnh vô tạo video",
+    "Cảnh 11: thuyền đỏ, rồi hai người nhắc lưu lại, theo dõi"
+   ],
+   "thoaiVi": [
+    "Nam: Tui vừa dụ được AI làm ra cả loạt cảnh góc nhìn lạ vầy nè.",
+    "Nữ: Kiểu góc nhìn người thứ nhất này làm sao? Chỉ tui với!",
+    "Nam: Để tui chỉ cho, bằng mấy công cụ AI xịn nhất bây giờ. Làm cho thương hiệu hay chuyện buôn bán của bạn đều được.",
+    "Nam: Mở khung chat AI, nhờ nó viết câu lệnh bắt đầu bằng 'góc nhìn người thứ nhất của', rồi ghi chủ thể vô.",
+    "Nữ: Vậy tui chọn đua chổi bay nha.",
+    "Nam: Rồi đem câu lệnh đó qua mục Tạo Ảnh, ra được mấy tấm này.",
+    "Nam: Có ảnh rồi thì đem qua mục Upscale Ảnh cho nét. Để ý hai bàn tay nè, khác hẳn luôn.",
+    "Nữ: Tấm nào muốn cho cử động thì mình cũng làm y vậy.",
+    "Nam: Xong thì qua mục Sửa Vùng, xoá mấy thứ rối mắt đi.",
+    "Nam: Rồi đưa ảnh đó vô mục Tạo Video, cho nó chuyển động.",
+    "Nam: Muốn tự làm thử thì lưu video này lại, đủ các bước nè. Theo dõi phần kế nha."
+   ],
+   "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
+   "thoiLuongGiay": 44,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-05-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.tiktok.com/@ohneis652/video/7491455965670264086",
+    "tieuDe": "Ảnh AI nhìn giả vì quá sạch: thêm góc lạ và lỗi nhẹ (mẫu số 1 tháng 1)",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chữ chạy theo nhạc, mỗi ý một ảnh minh hoạ: quá sạch thì giả, thêm góc máy lạ, thêm lỗi nhẹ"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-06-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.tiktok.com/@rourke.heath/video/7532781319512673558",
+    "tieuDe": "Viết câu lệnh dạng JSON để AI làm đúng ý (mẫu số 2 tháng 1)",
+    "thoiLuongGiay": 51
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Người dẫn chỉ cách viết câu lệnh theo từng mục, minh hoạ bằng cảnh đồng hồ và sản phẩm sang trọng"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-07-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.tiktok.com/@magentx.ai/video/7696325410845445383",
+    "tieuDe": "Chuẩn bị đầu vào cho AI: thẻ Đừng và Hãy (mẫu số 4 tháng 1)",
+    "thoiLuongGiay": 32
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Mỗi thẻ một hình sai và một hình đúng về cách chuẩn bị đầu vào"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-08-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@ai.for.real.life/video/7698706629843242253",
+    "tieuDe": "Video AI xấu là do ảnh nguồn (mẫu số 7 tháng 1)",
+    "thoiLuongGiay": 57
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Người dẫn so ảnh nét với ảnh bị làm quá tay, rồi so kết quả video"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-09-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@badbaly6/video/7644999276472372512",
+    "tieuDe": "Ảnh phẳng thành ảnh nắng kịch tính bằng một câu lệnh (mẫu số 9 tháng 1)",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Tấm trước và tấm sau: cùng một người, thêm cửa sổ và bóng nắng"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-10-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@magentx.ai/video/7695793830934695169",
+    "tieuDe": "Lỗi nằm ở đầu vào, không phải ở công cụ (mẫu số 10 tháng 1)",
+    "thoiLuongGiay": 32
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Một người nói trước máy: hình ra xấu là do đầu vào"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-11-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@ohneis652/video/7490740420494757142",
+    "tieuDe": "Cảnh đẹp là do câu lệnh, không phải may mắn (mẫu số 11 tháng 1)",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chữ chạy theo nhạc, kèm ảnh vật và con vật phong cách sang trọng"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-12-1",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 28,
+    "link": "https://www.tiktok.com/@byrvm_contentcreation/video/7624174222507560224",
+    "tieuDe": "Vài ảnh sản phẩm thành cú máy bay xuyên chi tiết (mẫu số 12 tháng 1)",
+    "thoiLuongGiay": 42
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chụp vài ảnh món đồ, rồi cho AI làm cú máy bay qua từng chi tiết"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-13-1",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@profesiondelfuturo/video/7515449133814058246",
+    "tieuDe": "Cảnh bay kiểu flycam đua trong vài giây (mẫu số 15 tháng 1)",
+    "thoiLuongGiay": 31
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chọn kiểu máy bay có sẵn, đưa ảnh vào, ra cảnh bay nhanh"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-14-1",
+   "stt": 30,
+   "mauGoc": {
+    "stt": 30,
+    "link": "https://www.tiktok.com/@itsbetterwithai/video/7580072136425934110",
+    "tieuDe": "Xoá người ở nền video bằng một câu lệnh (mẫu số 16 tháng 1)",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Video có người lạ phía sau, gõ một câu, người lạ biến mất"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-15-1",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 31,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7610823187395333396",
+    "tieuDe": "Ảnh áo mưa trên phố thành cảnh vest dưới mưa bằng khung đầu (mẫu số 18 tháng 1)",
+    "thoiLuongGiay": 44
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Nội dung mẫu: Từ một ảnh áo mưa, đổi thành vest, rồi dùng làm khung đầu cho cảnh mưa"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   }
  ]
