@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-25T12:58:17+07:00",
+ "capNhat": "2026-12-25T14:04:33+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -774,8 +774,8 @@
    "model": "seedance-2-0",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "12:30",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -1032,6 +1032,70 @@
    "ngayDuKien": "2026-12-22",
    "gioDang": "12:30",
    "linkBaiDang": "https://www.facebook.com/reel/1493383602973552"
+  },
+  {
+   "id": "K7-CP-11-3",
+   "stt": 36,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/Df4bw98sBto/",
+    "tieuDe": "Lần đầu đi nhà hàng sang: loay hoay với vòi cảm ứng",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
+   "nhanVatMoi": "Nữ chính, tóc buông, váy dạ tiệc satin xanh ngọc dài tay, túi xách nhỏ bạc trơn quai cứng",
+   "boiCanhMoi": "Nhà vệ sinh nhà hàng sang ban đêm, bàn đá trắng vân xám, tường sáng đèn ấm, vòi giọt đen treo, đèn thành phố ngoài kính",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): nữ bước tới bàn đá, đặt túi. Chữ như mẫu: 'POV: Lần đầu vô nhà hàng sang'",
+    "Cảnh 2 (2-9,5s): ngửa hai tay dưới giọt treo chờ nước, chỉ ngón tay vào vòi, cúi nhìn từ dưới lên",
+    "Cảnh 3 (9,5-12,7s): hai tay cầm giọt treo vặn, kéo dây, vẫn không có nước",
+    "Cảnh 4 (12,7-15s): đứng thẳng, hé miệng chịu thua, xách túi, mím cười như không có gì rồi đi"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Âm thanh gốc của mẫu #11 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-10-3",
+   "stt": 37,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dgm73WUsa8w/",
+    "tieuDe": "Cặp đôi ngượng trên phố đêm",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
+   "nhanVatMoi": "Nữ chính cardigan len đỏ, quần ống đứng màu kem; nam chính áo khoác dạ nâu, áo thun trắng, quần đen",
+   "boiCanhMoi": "Sân thượng quán cà phê lúc hoàng hôn, dây đèn vàng, vài khách ngồi xa phía sau",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,5s): anh bế cô lùi ra xa máy, xoay người đặt cô xuống",
+    "Cảnh 2 (2,5-7s): cô nhảy, thỉnh thoảng khoanh tay nhìn anh; anh khoanh tay mặt tỉnh nhưng chân vẫn nhảy theo, rồi phì cười",
+    "Cảnh 3 (7-8,7s): anh ôm đầu cười ngượng, cô vẫn nhảy",
+    "Cảnh 4 (8,7-10s): anh bước tới kéo cô vào ôm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Âm thanh gốc của mẫu #10 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
   }
  ]
 }

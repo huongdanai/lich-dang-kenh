@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T13:27:50+07:00",
+ "capNhat": "2026-12-25T14:21:47+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -1388,7 +1388,7 @@
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "15:20",
    "linkBaiDang": ""
@@ -1781,8 +1781,84 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-10-2",
+   "id": "K1-CP-26-1",
    "stt": 41,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@terencesia/video/7700923032579329301",
+    "tieuDe": "Thử thách AI: xoay vòng, nhăn mặt, ăn bánh",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái tóc hồng hai chùm trong phòng khách, cuối hiện ra chàng trai áo đen",
+   "nhanVatMoi": "Thảo (nữ 22, tóc nâu hạt dẻ xoăn nhẹ ngang vai, sơ mi trắng oversize tay dài, quần jean ống suông, khuyên tai tròn nhỏ); Bảo (nam 28, tóc đen rẽ lệch, áo thun cổ V đen, quần nâu đậm)",
+   "boiCanhMoi": "Phòng khách nhà phố Việt Nam sáng đèn",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): Cận mặt Thảo",
+    "Cảnh 2 (3-6.5s): Xoay một vòng tại chỗ",
+    "Cảnh 3 (6.5-9.5s): Đổi nét mặt liên tục",
+    "Cảnh 4 (9.5-14s): Cử động thật nhanh",
+    "Cảnh 5 (14-21.5s): Cắn miếng bánh chuối nướng",
+    "Cảnh 6 (21.5-28s): Nói với camera, đưa tay che ống kính rồi hiện ra Bảo cùng chỗ ngồi"
+   ],
+   "thoaiVi": [
+    "[0-2.7s] Thảo: Tui muốn biết bạn có nhận ra là AI hông.",
+    "[2.7-6.5s] Thảo: Đầu tiên, để tui xoay một vòng 360 độ nha,",
+    "[6.5-9.5s] Thảo: rồi cho bạn coi từng nét mặt của tui nè. Đó.",
+    "[9.5-14s] Thảo: Giờ tui cử động thiệt nhanh nè. AI theo kịp hông? Nhanh lắm luôn!",
+    "[14-17.5s] Thảo: Cuối cùng, tui cắn một miếng bánh nha.",
+    "[21.5-23.5s] Thảo: Vậy bạn có nhận ra là AI hông?",
+    "[24-26.5s] Thảo: Nói tui nghe với, rồi chia sẻ video này",
+    "[26.5-28s] Bảo: để mọi người cùng biết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng, chữ trắng, hiện suốt video, đúng kiểu mẫu: 'BẠN PHẢI CHIA SẺ VIDEO NÀY!'",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-24-1",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@ainsteinsora/video/7564919767279127839",
+    "tieuDe": "Chuông cửa: ông cụ hỏi con đà điểu cần giúp gì",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Ông cụ tóc bạc ló ra sau cánh cửa, con đà điểu đứng ngoài hiên",
+   "nhanVatMoi": "Ông Ba (nam 70, ông ngoại, tóc bạc, áo ba lỗ trắng, quần đùi kaki)",
+   "boiCanhMoi": "Hiên nhà Việt Nam nhìn từ camera chuông cửa",
+   "tomTatCanh": [
+    "Cảnh 1 (0-15s): Camera chuông cửa ban ngày, con đà điểu đứng ngoài hiên, Ông Ba ló ra sau cánh cửa, hai bên nhìn nhau"
+   ],
+   "thoaiVi": [
+    "[4-5s] Ông Ba: Ờ,",
+    "[6-7.5s] Ông Ba: cần tui giúp gì hông?",
+    "[12-13s] Ông Ba: Ừ, rồi.",
+    "Chữ trên hình: không có tiêu đề (mẫu không có)",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-10-2",
+   "stt": 43,
    "mauGoc": {
     "stt": 10,
     "link": "https://www.facebook.com/share/r/1ACVt7QAus/",
@@ -1826,8 +1902,81 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K1-CP-27-1",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7512205667743075640",
+    "tieuDe": "Bốn người AI kể nối nhau một câu chuyện",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Ba người trên phố, người đàn ông ria mép ở quán cà phê, chàng trai quán bar, cô giáo trong lớp",
+   "nhanVatMoi": "Ngân (nữ 20, phong cách Y2K, tóc buộc hai chùm, áo khoác thể thao đen trắng, váy xếp ly dài qua gối, tất cao trắng, giày đế dày); Long (nam 31, thợ sửa xe, áo thun xám dính dầu nhẹ, quần bò, găng tay vải); Khoa (nam 26, tóc đen rẽ ngôi, áo thun trắng oversize, quần jean xanh nhạt); Dũng (nam 42, kỹ sư, sơ mi xanh nhạt xắn tay, quần tây xám, kính gọng mảnh); Kiên (nam 26, sơ mi trắng, túi đeo chéo đen); Hạnh (nữ 28, chủ shop online, sơ mi sọc xanh, quần tây be, tóc buộc thấp)",
+   "boiCanhMoi": "Vỉa hè Sài Gòn, quán cà phê, quán bar, lớp học Việt Nam",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): Ngân đứng giữa Long và Khoa trên vỉa hè, trả lời phỏng vấn",
+    "Cảnh 2 (7-14s): Dũng ngồi quán cà phê, nói xong nhấp cà phê",
+    "Cảnh 3 (14-20s): Kiên trong quán bar",
+    "Cảnh 4 (20-28s): Hạnh trong lớp học, đi lại gần camera"
+   ],
+   "thoaiVi": [
+    "[0-7s] Ngân: Hông, tụi tui đâu phải người thiệt. Tụi tui do kênh AI Như Thật tạo ra bằng AI, từ một cái máy tính á.",
+    "[7-14s] Dũng: Bạn ơi, cả đời tụi tui, mấy lần trò chuyện, tới cuộc phỏng vấn này, hết thảy đều do AI làm ra.",
+    "[14-20s] Kiên: Mà biết đâu bạn, người đang coi tụi tui nè, cũng do ai đó hay thứ gì đó tạo ra mà hổng hay.",
+    "[20-28s] Hạnh: Rồi sẽ tới lúc mấy bạn hổng phân biệt nổi đâu là thiệt, đâu là do AI làm ra. Chuyện đó đang xảy ra rồi, đúng hông?",
+    "Chữ trên hình: không có tiêu đề (mẫu không có)",
+    "Phụ đề: không có (mẫu không có phụ đề)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-25-1",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@soulforgeai1/video/7609342408731495694",
+    "tieuDe": "Cô gái trong xe: tui đâu có tồn tại",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô gái tóc hồng vàng ngồi trong xe ban ngày, cuối là ba bảng hướng dẫn",
+   "nhanVatMoi": "Mai Anh (nữ 23, tóc đen dài thẳng, áo len cổ lọ kem, chân váy midi xám, giày sneaker trắng)",
+   "boiCanhMoi": "Trong xe hơi ban ngày, cây xanh ngoài cửa kính",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): Mai Anh ngồi trong xe nói với camera",
+    "Cảnh 2 (6-9s): Cận mặt",
+    "Cảnh 3 (9-12s): Ba bảng chữ hướng dẫn cách làm"
+   ],
+   "thoaiVi": [
+    "[0-2s] Mai Anh: Nói thiệt đi, tui có giống thiệt hông?",
+    "[2-6s] Mai Anh: Tại vì... hì, tui đâu có tồn tại.",
+    "[6-7.5s] Mai Anh: Đây là AI á.",
+    "[7.5-9s] Mai Anh: Để tui chỉ bạn cách làm.",
+    "Chữ trên hình: không có tiêu đề (mẫu không có)",
+    "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K1-CP-18-3",
-   "stt": 42,
+   "stt": 46,
    "mauGoc": {
     "stt": 18,
     "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
@@ -1868,6 +2017,44 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-28-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 28,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7513001778066033926",
+    "tieuDe": "Phỏng vấn người đi mua sắm: tụi mình là AI",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cụ bà, ông cụ, cô xách túi, đôi bạn trẻ trong trung tâm thương mại",
+   "nhanVatMoi": "Bà Tư (nữ 68, bà ngoại, tóc bạc búi gọn, áo bà ba hoa nhí, quần lụa đen); Ông Ba (nam 70, ông ngoại, tóc bạc, áo ba lỗ trắng, quần đùi kaki); Khuê (nữ 26, tóc bob đen ngang cằm, áo blazer đen rộng, quần ống rộng trắng, khuyên tai bạc); Trang (nữ 22, tóc nâu đỏ buộc nửa đầu, hoodie xám, quần jean xanh đậm); Quân (nam 23, sinh viên, hoodie be, quần cargo đen, balo một quai)",
+   "boiCanhMoi": "Trung tâm thương mại Việt Nam, biển hiệu để trống",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8.5s): Phóng viên đưa micro hỏi, Bà Tư trả lời",
+    "Cảnh 2 (8.5-13s): Ông Ba",
+    "Cảnh 3 (13-20s): Khuê xách túi",
+    "Cảnh 4 (20-28s): Trang đứng cạnh Quân"
+   ],
+   "thoaiVi": [
+    "[0-3s] Phóng viên: Bà thấy sao khi hay tin tụi mình là AI?",
+    "[3-8.5s] Bà Tư: Trời con ơi, tụi bà biết rồi. Con coi, tụi mình đâu phải người thiệt, còn hổng biết sao tới được đây nữa, hen?",
+    "[8.5-13s] Ông Ba: Trời con ơi, nếu kênh AI Như Thật tạo ra ông thì xoá nợ ngân hàng cho ông đi.",
+    "[13-20s] Khuê: Thiệt hả? Xác nhận rồi hả? Ôi trời ơi. Mong kênh AI Như Thật chỉnh câu lệnh lại để tui mua được cái túi mới.",
+    "[20-28s] Trang: Có chứ, tụi em hay tin rồi. Mà nghe nói mọi người càng ngày càng khó phân biệt cái nào thiệt, cái nào do AI làm ra đó.",
+    "Chữ trên hình: không có tiêu đề (mẫu không có)",
+    "Phụ đề: không có (mẫu không có phụ đề)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   }
  ]
