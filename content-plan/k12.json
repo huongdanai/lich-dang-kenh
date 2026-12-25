@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-25T17:47:11+07:00",
+ "capNhat": "2026-12-25T18:14:16+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -48,7 +48,7 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc hồng, sơ mi hồng, quần đen, gậy gôn hồng",
    "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
-   "boiCanhMoi": "Dự kiến: sân tập gôn nhỏ cũ ở nước ngoài, lúc chiều muộn, thay cho sân tập gôn của mẫu",
+   "boiCanhMoi": "Sân tập gôn cũ ven đường ở nước ngoài, buổi chiều có nắng, thay cho sân tập gôn lúc chạng vạng",
    "tomTatCanh": [
     "Một góc máy, không cắt",
     "Đoạn đầu (0-7s): cầm gậy gôn, chuẩn bị rất nghiêm túc rồi vung gậy",
@@ -61,6 +61,34 @@
    "doPhanGiai": "720p",
    "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-29",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-05-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7696592005937253665",
+    "tieuDe": "Áo choàng tắm biến hình sát ống kính",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai nam cơ bắp: tóc hồng ria hồng, bím tóc vàng, áo choàng tắm trắng rồi áo ba lỗ",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu",
+   "boiCanhMoi": "Dự kiến: phòng nhà trọ ven đường ở nước ngoài, giấy dán tường cũ, thay cho phòng có cửa trắng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1,9s): hai người mặc áo choàng tắm, đi ngang sát ống kính",
+    "Cảnh 2 (1,9-14s): biến hình sang đồ da, cùng múa tay, vuốt ria, lắc vai sát máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -93,7 +121,35 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-06-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7714077157588208935",
+    "tieuDe": "Hai người nhảy đồng bộ trên sân thượng",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai người cơ bắp nhảy đồng bộ: nam tóc hồng và nữ tóc đen",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu",
+   "boiCanhMoi": "Dự kiến: sân thượng chung cư cũ ở nước ngoài, thay cho sân thượng của mẫu",
+   "tomTatCanh": [
+    "Một góc máy, không cắt",
+    "Hai người nhảy đồng bộ, bắt chéo tay, nhún gối, mặt nghiêm"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -122,36 +178,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-31",
-   "gioDang": "18:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K12-CP-05-1",
-   "stt": 5,
-   "mauGoc": {
-    "stt": 5,
-    "link": "https://www.tiktok.com/@barboy.tv/video/7696592005937253665",
-    "tieuDe": "Áo choàng tắm biến hình sát ống kính",
-    "thoiLuongGiay": 14
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Hai nam cơ bắp: tóc hồng ria hồng, bím tóc vàng, áo choàng tắm trắng rồi áo ba lỗ",
-   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; một anh em trong hội",
-   "boiCanhMoi": "Dự kiến: phòng nhà trọ ven đường ở nước ngoài, giấy dán tường cũ, thay cho phòng có cửa trắng",
-   "tomTatCanh": [
-    "Cảnh 1 (0-1,9s): hai người mặc áo choàng tắm, đi ngang sát ống kính",
-    "Cảnh 2 (1,9-14s): biến hình sang đồ da, cùng múa tay, vuốt ria, lắc vai sát máy"
-   ],
-   "thoaiVi": [],
-   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
-   "thoiLuongGiay": 14,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "18:30",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   }
  ]

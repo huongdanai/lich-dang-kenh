@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T17:54:54+07:00",
+ "capNhat": "2026-12-25T18:27:28+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -1955,7 +1955,7 @@
    "tomTatCanh": [
     "Cảnh 1 (0-6s): Mai Anh ngồi trong xe nói với camera",
     "Cảnh 2 (6-9s): Cận mặt",
-    "Cảnh 3 (9-12s): Ba bảng chữ hướng dẫn cách làm"
+    "Cảnh 3 (9-14s): Ba bảng chữ hướng dẫn: tạo nhân vật AI, cho nhân vật cử động, mời bình luận CÁCH"
    ],
    "thoaiVi": [
     "[0-2s] Mai Anh: Nói thiệt đi, tui có giống thiệt hông?",
@@ -1965,11 +1965,11 @@
     "Chữ trên hình: không có tiêu đề (mẫu không có)",
     "Phụ đề: Phụ đề chữ trắng đậm bám sát lời nói, đốt bằng công cụ dựng riêng"
    ],
-   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
-   "thoiLuongGiay": 12,
+   "nhac": "Nhạc nhịp không lời từ lúc cắt cận mặt, nhỏ dưới lời nói rồi lớn hơn ở phần ba bảng hướng dẫn",
+   "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "12:00",
    "linkBaiDang": ""
