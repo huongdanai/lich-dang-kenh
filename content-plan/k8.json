@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-24T20:53:49+07:00",
+ "capNhat": "2026-12-25T14:44:48+07:00",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -31,10 +31,10 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-25",
    "gioDang": "14:35",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/2661673374256140"
   }
  ]
 }

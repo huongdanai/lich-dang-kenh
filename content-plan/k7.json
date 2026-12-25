@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-25T14:04:33+07:00",
+ "capNhat": "2026-12-25T14:55:47+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -317,8 +317,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "09:30",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   },
   {
@@ -349,8 +349,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-25",
-   "gioDang": "15:30",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   },
   {
@@ -807,7 +807,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-26",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "09:30",
    "linkBaiDang": ""
   },
@@ -1045,7 +1045,7 @@
    "bienThe": 3,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
-   "nhanVatMoi": "Nữ chính, tóc buông, váy dạ tiệc satin xanh ngọc dài tay, túi xách nhỏ bạc trơn quai cứng",
+   "nhanVatMoi": "Nữ chính, tóc buông, váy dạ tiệc satin xanh ngọc dài tay, túi da nhỏ đỏ rượu quai cứng",
    "boiCanhMoi": "Nhà vệ sinh nhà hàng sang ban đêm, bàn đá trắng vân xám, tường sáng đèn ấm, vòi giọt đen treo, đèn thành phố ngoài kính",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ bước tới bàn đá, đặt túi. Chữ như mẫu: 'POV: Lần đầu vô nhà hàng sang'",
@@ -1092,9 +1092,73 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-06-2",
+   "stt": 38,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/Df9-vibIj6t/",
+    "tieuDe": "Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
+   "nhanVatMoi": "Nữ chính vest và quần ngắn trắng kem, khăn lụa đỏ, cao gót đỏ, túi xanh lá đậm; người chụp là bà tóc bạc đeo khuyên ngọc trai",
+   "boiCanhMoi": "Ngoài cánh máy bay riêng lúc hoàng hôn, mây hồng cam; khoang cabin cửa sổ tròn",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,8s): cận mặt cô la, máy lùi ra: cô treo một tay ngoài cánh máy bay, ôm túi, đạp chân",
+    "Cảnh 2 (2,8-5,8s): khách trong cabin thản nhiên lướt điện thoại, quay ra thấy cô, giơ máy lên chụp",
+    "Cảnh 3 (5,8-9s): cô im bặt, ngẩng cằm, co một chân tạo dáng như người mẫu",
+    "Cảnh 4 (9-10s): màn hình điện thoại đang chụp cô tạo dáng"
+   ],
+   "thoaiVi": [
+    "Không lời, chỉ tiếng la ở đầu như mẫu gốc"
+   ],
+   "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-06-3",
+   "stt": 39,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/Df9-vibIj6t/",
+    "tieuDe": "Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
+   "nhanVatMoi": "Nữ chính vest và quần ngắn đỏ tươi, khăn lụa bạc, cao gót bạc, túi vàng tươi; người chụp là người đàn ông khoảng 50 tuổi đeo kính tròn",
+   "boiCanhMoi": "Ngoài cánh máy bay riêng ban đêm, trăng tròn, mây bạc; khoang cabin đèn vàng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,8s): cận mặt cô la, máy lùi ra: cô treo một tay ngoài cánh máy bay, ôm túi, đạp chân",
+    "Cảnh 2 (2,8-5,8s): khách trong cabin thản nhiên lướt điện thoại, quay ra thấy cô, giơ máy lên chụp",
+    "Cảnh 3 (5,8-9s): cô im bặt, ngẩng cằm, co một chân tạo dáng như người mẫu",
+    "Cảnh 4 (9-10s): màn hình điện thoại đang chụp cô tạo dáng"
+   ],
+   "thoaiVi": [
+    "Không lời, chỉ tiếng la ở đầu như mẫu gốc"
+   ],
+   "nhac": "Âm thanh gốc của mẫu #6 nếu có nhạc (tách từ video mẫu, cắt theo độ dài) trộn với âm thanh hiện trường do video gen tạo ra; mẫu không có nhạc thì chỉ dùng âm thanh gen",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "09:30",
    "linkBaiDang": ""
   }
  ]
