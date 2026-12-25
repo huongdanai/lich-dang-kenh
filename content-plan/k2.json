@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-25T16:11:34+07:00",
+ "capNhat": "2026-12-25T16:25:30+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -1971,11 +1971,11 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Lướt nhanh 3 bộ, mỗi bộ nửa giây",
-    "Look 1: sơ mi lụa navy, quần navy ống rộng; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
-    "Look 2: áo thun len trắng kẻ đen, quần camel; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
-    "Look 3: blazer trắng ngắn, áo trắng, quần đen; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
-    "Look 4: áo kem chấm bi đen, quần nâu sẫm; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
-    "Look 5: áo xanh nhạt tay phồng, quần trắng; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ"
+    "Look 1: sơ mi lụa trắng ngà, quần nâu sô cô la; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
+    "Look 2: áo len tay ngắn xanh rêu, quần kem; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
+    "Look 3: blazer xám nhạt ngắn, áo trắng, quần navy; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
+    "Look 4: áo đỏ rượu, quần xám nhạt; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ",
+    "Look 5: áo trắng tay phồng thắt nơ, quần camel; đứng giữa phòng, đổi dáng tay, nghiêng người nhẹ"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2184,12 +2184,12 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Đứng cầm nhiều chiếc quần jean trên móc treo, chữ mở đầu",
-    "Look 1: áo len đỏ rượu viền ren, jeans xanh đen; đứng giữa phòng, đưa tay khoe áo và quần",
-    "Look 2: áo lụa đỏ tay phồng, jeans xanh; đứng giữa phòng, đưa tay khoe áo và quần",
-    "Look 3: áo khoác tweed nâu ngắn, quần kem; đứng giữa phòng, đưa tay khoe áo và quần",
-    "Look 4: áo hồng tay ngắn, jeans xanh đậm; đứng giữa phòng, đưa tay khoe áo và quần",
-    "Look 5: áo khoác bomber đỏ rượu, jeans xanh nhạt; đứng giữa phòng, đưa tay khoe áo và quần",
-    "Look 6: áo len kem kẻ đen, jeans xanh; đứng giữa phòng, đưa tay khoe áo và quần"
+    "Look 1: áo len kem viền ren, jeans xám đậm; đứng giữa phòng, đưa tay khoe áo và quần",
+    "Look 2: áo lụa xanh ngọc tay phồng, jeans trắng; đứng giữa phòng, đưa tay khoe áo và quần",
+    "Look 3: áo tweed đỏ ngắn, jeans xanh nhạt; đứng giữa phòng, đưa tay khoe áo và quần",
+    "Look 4: áo vàng bơ ôm, jeans đen; đứng giữa phòng, đưa tay khoe áo và quần",
+    "Look 5: áo khoác bomber kem, jeans xanh đậm; đứng giữa phòng, đưa tay khoe áo và quần",
+    "Look 6: áo len đỏ, jeans be; đứng giữa phòng, đưa tay khoe áo và quần"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2295,14 +2295,14 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Mặc đồ ngủ, dụi mắt đi từ mép trái vào giữa phòng rồi mỉm cười, chữ mở đầu",
-    "Look 1: gile lông camel, chân váy đen dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 2: gile lông kem, chân váy đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 3: áo khoác tweed đỏ rượu, quần trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 4: áo khoác đen cài nút, quần trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 5: áo dạ be hai hàng nút, chân váy đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 6: áo khoác len xám, chân váy xám; đi từ mép trái vào, dừng giữa phòng",
-    "Look 7: áo khoác kem cổ tròn, chân váy trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 8: áo xếp ly kaki, chân váy kaki; đi từ mép trái vào, dừng giữa phòng"
+    "Look 1: gile lông nâu sô cô la, chân váy be dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 2: gile lông đen, váy len xám; đi từ mép trái vào, dừng giữa phòng",
+    "Look 3: áo tweed xanh navy, quần be; đi từ mép trái vào, dừng giữa phòng",
+    "Look 4: áo khoác nâu cài nút, quần đen; đi từ mép trái vào, dừng giữa phòng",
+    "Look 5: áo dạ xanh rêu hai hàng nút, chân váy be; đi từ mép trái vào, dừng giữa phòng",
+    "Look 6: áo len đen cổ cao, chân váy camel; đi từ mép trái vào, dừng giữa phòng",
+    "Look 7: áo khoác xám than cổ tròn, chân váy đỏ rượu; đi từ mép trái vào, dừng giữa phòng",
+    "Look 8: áo xếp ly đen, chân váy xám; đi từ mép trái vào, dừng giữa phòng"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2412,14 +2412,14 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Mặc đồ ngủ, dụi mắt đi từ mép trái vào giữa phòng rồi mỉm cười, chữ mở đầu",
-    "Look 1: áo khoác xám than, quần trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 2: áo khoác nâu, chân váy be; đi từ mép trái vào, dừng giữa phòng",
-    "Look 3: áo len đỏ, chân váy đỏ dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 4: áo be thắt nơ đen, quần trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 5: áo dạ be cổ đứng, chân váy đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 6: áo len xanh cổ trắng, chân váy xám dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 7: áo dạ đen thắt eo, quần trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 8: áo khoác đỏ rượu ngắn, váy trắng; đi từ mép trái vào, dừng giữa phòng"
+    "Look 1: áo khoác chần kem, quần nâu sô cô la; đi từ mép trái vào, dừng giữa phòng",
+    "Look 2: áo len vàng mù tạt, chân váy xanh rêu; đi từ mép trái vào, dừng giữa phòng",
+    "Look 3: áo ren trắng, chân váy đỏ dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 4: áo hồng thắt nơ, quần xám; đi từ mép trái vào, dừng giữa phòng",
+    "Look 5: áo dạ xanh lá nhạt, chân váy kem; đi từ mép trái vào, dừng giữa phòng",
+    "Look 6: áo cổ cao đỏ, chân váy caro be; đi từ mép trái vào, dừng giữa phòng",
+    "Look 7: áo dạ camel thắt eo, quần trắng; đi từ mép trái vào, dừng giữa phòng",
+    "Look 8: váy lụa sâm panh dài; đi từ mép trái vào, dừng giữa phòng"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2548,7 +2548,7 @@
    "thoiLuongGiay": 19,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "10:30",
    "linkBaiDang": ""
@@ -2649,14 +2649,14 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Mặc đồ ngủ, dụi mắt đi từ mép trái vào giữa phòng rồi mỉm cười, chữ mở đầu",
-    "Look 1: áo da nâu, chân váy đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 2: áo len xám cổ tròn, chân váy trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 3: áo kem hai hàng nút, quần đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 4: áo tweed xanh ô liu, chân váy trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 5: cardigan navy cổ nơ trắng, chân váy kem dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 6: áo nhung đen, áo ren trắng, quần đen; đi từ mép trái vào, dừng giữa phòng",
-    "Look 7: áo dạ vàng nhạt cổ tròn, chân váy trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 8: áo tweed caro hồng, chân váy kem; đi từ mép trái vào, dừng giữa phòng"
+    "Look 1: áo da kem, chân váy đỏ rượu; đi từ mép trái vào, dừng giữa phòng",
+    "Look 2: áo len đỏ cổ tròn, quần đen; đi từ mép trái vào, dừng giữa phòng",
+    "Look 3: áo xanh nhạt hai hàng nút, quần trắng; đi từ mép trái vào, dừng giữa phòng",
+    "Look 4: áo tweed hồng, chân váy xám; đi từ mép trái vào, dừng giữa phòng",
+    "Look 5: áo len trắng cổ nơ đỏ, chân váy nâu dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 6: áo nhung xanh rêu, áo ren kem, quần kem; đi từ mép trái vào, dừng giữa phòng",
+    "Look 7: áo dạ tím nhạt cổ tròn, chân váy navy; đi từ mép trái vào, dừng giữa phòng",
+    "Look 8: áo tweed caro đen trắng, chân váy đỏ; đi từ mép trái vào, dừng giữa phòng"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2766,15 +2766,15 @@
    "boiCanhMoi": "Phòng khách rèm voan trắng (phòng C), cảnh đời thường, ánh sáng ngày bình thường",
    "tomTatCanh": [
     "Mở đầu: Mặc đồ ngủ, quay lưng buộc tóc rồi xoay lại, chữ mở đầu",
-    "Look 1: váy lụa trắng dài tay ren; đi từ mép trái vào, dừng giữa phòng",
-    "Look 2: váy ren kem qua gối; đi từ mép trái vào, dừng giữa phòng",
-    "Look 3: váy đen cổ trắng; đi từ mép trái vào, dừng giữa phòng",
-    "Look 4: váy bèo xanh lá nhạt; đi từ mép trái vào, dừng giữa phòng",
-    "Look 5: váy trắng ngà dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 6: váy đen dài tay voan; đi từ mép trái vào, dừng giữa phòng",
-    "Look 7: áo kem, chân váy lụa trắng dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 8: váy len nâu dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 9: váy lụa sâm panh; đi từ mép trái vào, dừng giữa phòng"
+    "Look 1: váy lụa hồng đất dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 2: váy ren navy qua gối; đi từ mép trái vào, dừng giữa phòng",
+    "Look 3: váy xanh ngọc không tay thắt eo; đi từ mép trái vào, dừng giữa phòng",
+    "Look 4: váy voan bèo hồng đào; đi từ mép trái vào, dừng giữa phòng",
+    "Look 5: váy xanh nhạt dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 6: váy nhung đỏ rượu dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 7: áo tím nhạt, chân váy bạc dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 8: váy xếp ly cam đất dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 9: váy lụa vàng hồng có áo choàng ngắn; đi từ mép trái vào, dừng giữa phòng"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
