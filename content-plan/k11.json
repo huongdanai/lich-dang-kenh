@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T21:24:36+07:00",
+ "capNhat": "2026-12-25T21:51:37+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -351,11 +351,11 @@
     "Cảnh 4: dachshund đứng hình giữa điệu nhảy"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Nhạc: \"Dance Like There's No Tomorrow\", Mixkit, miễn phí bản quyền",
+   "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "13:15",
    "linkBaiDang": ""
