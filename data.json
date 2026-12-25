@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T15:17:32+07:00",
+ "capNhat": "2026-12-25T15:30:04+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4323,8 +4323,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-16-3",
    "ma": "K1-CP-16-3",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1156149820461657",
    "views": null,
    "likes": null,
    "comments": null,
@@ -4340,7 +4340,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-06-1",
    "ma": "K7-CP-06-1",
-   "trangThai": "Xếp hàng",
+   "trangThai": "Cần kiểm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9178,6 +9178,40 @@
   },
   {
    "ngay": "2027-01-05",
+   "gio": "15:20",
+   "gioYT": "15:50",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "Facebook",
+   "video": "Video CP-24-1",
+   "ma": "K1-CP-24-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-05",
+   "gio": "15:50",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-24-1",
+   "ma": "K1-CP-24-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-05",
    "gio": "16:30",
    "gioYT": "17:00",
    "kenhId": "K2",
@@ -9661,8 +9695,8 @@
    "soSanhVoiNgay": "2026-12-24",
    "tongFb": 87703,
    "soBaiFb": 42,
-   "tongBaiFb": 44,
-   "bai7": 14,
+   "tongBaiFb": 45,
+   "bai7": 15,
    "baiCoSo7": 10,
    "views7": 50353,
    "tbViews": 5035,
@@ -9959,7 +9993,7 @@
   "2026-12-25": {
    "K1": {
     "nguoiTheoDoi": 43,
-    "bai7": 14,
+    "bai7": 15,
     "baiCoSo7": 10,
     "views7": 50353,
     "tbViews": 5035

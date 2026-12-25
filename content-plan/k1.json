@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T15:05:42+07:00",
+ "capNhat": "2026-12-25T15:24:50+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -460,10 +460,10 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-25",
    "gioDang": "15:20",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1156149820461657"
   },
   {
    "id": "K1-CP-08-1",
@@ -1851,7 +1851,7 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "15:20",
    "linkBaiDang": ""
