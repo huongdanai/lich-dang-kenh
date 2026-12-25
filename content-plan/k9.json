@@ -1,7 +1,7 @@
 {
  "kenhId": "K9",
  "tenKenh": "Directed by Cat",
- "capNhat": "2026-12-25T18:04:47+07:00",
+ "capNhat": "2026-12-25T18:36:34+07:00",
  "videos": [
   {
    "id": "K9-CP-01-1",
@@ -106,7 +106,7 @@
    "thoiLuongGiay": 51,
    "model": "",
    "doPhanGiai": "1080p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "12:15",
    "linkBaiDang": ""
@@ -218,6 +218,327 @@
    "doPhanGiai": "1080p",
    "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-31",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-05-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.facebook.com/share/v/1CQyCagn62/",
+    "tieuDe": "4 chiêu quay phim điện ảnh: dolly zoom, máy gắn người, whip pan, crash zoom",
+    "thoiLuongGiay": 38
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Phòng khách, mèo nằm dài trên sofa ngáp",
+    "Cảnh 2: Mèo bật dậy, giơ một chân trước",
+    "Cảnh 3: Mặt mèo hoảng hốt đứng yên, hành lang phía sau giãn dài ra (tô ăn trống không ở cuối)",
+    "Cảnh 4: Mèo đi loạng choạng trong nhà, mặt cố định giữa khung, nền chao",
+    "Cảnh 5: Quét nhoè từ mèo sang con chó vàng hàng xóm đang ăn vụng trong bếp",
+    "Cảnh 6: Máy lao vào mặt mèo đang trợn mắt nhìn con chó",
+    "Cảnh 7: Trở lại sofa, mèo nhìn máy",
+    "Cảnh 8: Mèo khoanh tay, gật gù",
+    "Cảnh 9: Cận mặt mèo, chớp mắt",
+    "Cảnh 10: Mèo gõ chân hai cái xuống bàn theo hai phần",
+    "Cảnh 11: Mèo thở dài",
+    "Cảnh 12: Mèo chỉ máy, rồi con chó thò đầu vào khung"
+   ],
+   "thoaiVi": [
+    "Chủ: Sao cái gì trong video AI của tui cũng chán vậy trời?",
+    "Mèo: Đơn giản. Chôm bốn chiêu quay phim này nè. Lưu lại đi. Giờ nói cụ thể nè.",
+    "Mèo: Dolly zoom. Máy đẩy tới, còn ống kính thì zoom ra. Mặt đứng yên, mà cả căn phòng phía sau giãn ra.",
+    "Mèo: Snorricam. Máy cột thẳng vô người tui, nên tui đứng yên trong khung, còn cả thế giới chao đảo quanh tui.",
+    "Mèo: Whip pan. Máy quét lẹ tới mức nhoè luôn, rồi dừng ngay ở một đứa khác.",
+    "Mèo: Crash zoom. Lao cái vèo thẳng vô mặt. Hợp nhất cho mấy khúc hài.",
+    "Chủ: Khoan, mấy chiêu này là của phim thật hả?",
+    "Mèo: Thật hết. Quay bình thường không đủ là đạo diễn lôi mấy chiêu này ra.",
+    "Chủ: Vậy tui chỉ cần gọi tên chiêu hả?",
+    "Mèo: Gọi tên chiêu, rồi nói máy làm gì. Ví dụ, dolly zoom đẩy vô mặt tui nè.",
+    "Chủ: Còn chiêu nào nữa không?",
+    "Mèo: Xài hết bốn chiêu này đi đã. Lưu lại đi, rồi theo dõi phần sau."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 43,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-06-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.facebook.com/share/v/199eX7NCRg/",
+    "tieuDe": "Thời tiết làm cảnh bớt chán: mưa, gió, sương mù, giông",
+    "thoiLuongGiay": 37
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Sân thượng, mèo ngồi ghế nhựa nhìn trời trong veo",
+    "Cảnh 2: Mèo chỉ chân trước lên trời",
+    "Cảnh 3: Mèo ngồi ngoài mép hiên, ngước mặt trong mưa lất phất, lông ướt",
+    "Cảnh 4: Mèo đứng trên sân thượng, khăn đỏ và đồ phơi bay ngang",
+    "Cảnh 5: Con hẻm quen phủ tuyết, treo dây đèn nháy, mèo ngửa mặt hứng tuyết",
+    "Cảnh 6: Mèo gật đầu, tuyết trên đầu",
+    "Cảnh 7: Mèo phủi tuyết trên đầu",
+    "Cảnh 8: Con hẻm mờ sương, thấy bóng mèo mờ trước, rồi hai mắt xanh, rồi mèo bước ra",
+    "Cảnh 9: Cửa sổ phòng khách, sét loé, mèo dựng lông",
+    "Cảnh 10: Sét loé, mèo chui tọt vào chăn, chỉ thò mắt",
+    "Cảnh 11: Mèo thò đầu ra khỏi chăn",
+    "Cảnh 12: Bàn chân mèo hứng mưa phùn, rồi mưa trút xuống ướt sũng cả con",
+    "Cảnh 13: Mèo ướt sũng nhìn máy",
+    "Cảnh 14: Mèo rũ nước bắn vào ống kính"
+   ],
+   "thoaiVi": [
+    "Chủ: Làm sao cho cảnh AI của tui bớt chán vậy?",
+    "Mèo: Dễ ợt, điều khiển thời tiết. Lưu lại đi. Giờ nói cụ thể nè.",
+    "Mèo: Mưa nhẹ. Buồn đứt ruột liền, khỏi ai nói tiếng nào.",
+    "Mèo: Gió mạnh. Tự nhiên thấy như sắp có chuyện gì thay đổi.",
+    "Mèo: Tuyết rơi. Cả cảnh thành ngày lễ liền.",
+    "Chủ: Vậy thời tiết chính là tâm trạng hả?",
+    "Mèo: Ờ, đúng rồi đó. Bầu trời tạo cảm xúc trước khi ai kịp nhúc nhích.",
+    "Mèo: Sương mù dày. Bỗng nhiên thành bí ẩn.",
+    "Mèo: Giông bão. Căng thẳng tột độ.",
+    "Mèo: Mỗi lần sét loé là nín thở.",
+    "Chủ: Vậy tui chỉ cần thêm thời tiết vô cảnh thôi hả?",
+    "Mèo: Thêm thời tiết, cộng với nặng nhẹ cỡ nào. Mưa phùn với mưa trút nước là hai bộ phim khác nhau.",
+    "Chủ: Cho tui xin hết mấy loại nha?",
+    "Mèo: Lưu video này lại là sen có đủ rồi. Theo dõi phần sau, tui dạy sen chọn bảng màu."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 41,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-07-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.facebook.com/share/v/1ARikLRLpX/",
+    "tieuDe": "Bảng màu cho cảnh: pastel, màu đất, đơn sắc, một điểm màu",
+    "thoiLuongGiay": 37
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Phòng khách đầy đồ sặc sỡ, mèo ngồi giữa, quấn dây kim tuyến",
+    "Cảnh 2: Mèo gạt đống đồ sặc sỡ ra khỏi bàn",
+    "Cảnh 3: Tiệm bánh nhỏ tường hồng nhạt, quầy xanh bạc hà, rèm màu kem; riêng cảnh này khăn mèo màu hồng nhạt; mèo cầm que kem, mặt vẫn lạnh",
+    "Cảnh 4: Sân gạch nhà quê, chum sành nâu, tàu lá và áo ghế xanh ô liu, khăn ngả đỏ gỉ sét, mèo ngồi ghế tre uống trà",
+    "Cảnh 5: Trở lại phòng khách, mèo nhìn máy",
+    "Cảnh 6: Mèo lấy chân đẩy quả bóng xanh lá ra khỏi khung, căn phòng còn lại chỉ bốn màu",
+    "Cảnh 7: Con hẻm chìm trong một màu đỏ, mèo cũng ám đỏ",
+    "Cảnh 8: Cận mặt mèo phủ tím, mắt nheo lại",
+    "Cảnh 9: Hình đen trắng, chỉ khăn của mèo màu đỏ",
+    "Cảnh 10: Vẫn hình đen trắng khăn đỏ",
+    "Cảnh 11: Mèo gõ chân hai cái theo hai phần",
+    "Cảnh 12: Mèo ôm mặt",
+    "Cảnh 13: Mèo chỉ vào máy, khăn đỏ bay"
+   ],
+   "thoaiVi": [
+    "Chủ: Sao cảnh của tui nhìn rối mắt quá, dù ánh sáng đẹp rồi?",
+    "Mèo: Tại sen xài nhiều màu quá. Phim người ta chọn sẵn bảng màu. Lưu lại đi. Giờ nói cụ thể nè.",
+    "Mèo: Màu phấn. Hồng nhạt, xanh bạc hà, với màu kem. Ngọt ngào, dịu dàng, hơi mơ mộng.",
+    "Mèo: Màu đất. Nâu, đỏ gỉ sét, với xanh ô liu. Ấm áp, vững chãi, như ở nhà.",
+    "Chủ: Vậy là chỉ xài có vài màu thôi hả?",
+    "Mèo: Ba hoặc bốn màu. Tối đa. Mấy màu còn lại để ngoài khung hình.",
+    "Mèo: Đơn sắc. Một màu thôi, từ đầu tới chân, từ mặt đất lên tới trời.",
+    "Mèo: Mạnh, mà nhìn hơi bất an.",
+    "Mèo: Một điểm màu. Cái gì cũng xám, trừ đúng một thứ, nên mắt chỉ thấy mỗi thứ đó.",
+    "Chủ: Vậy làm sao tui ra được kiểu đó?",
+    "Mèo: Gọi tên bảng màu, rồi kể từng màu ra. Vậy thôi.",
+    "Chủ: Cho tui xin thêm bảng màu nữa nha?",
+    "Mèo: Bốn bảng này xài cho hết đi đã. Lưu lại đi, rồi theo dõi phần sau."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 43,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-08-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.facebook.com/share/v/1CbF7jNYoW/",
+    "tieuDe": "Một cảnh tám góc máy khác nhau",
+    "thoiLuongGiay": 32
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: Một cảnh tám góc máy khác nhau"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 36,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-09-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.facebook.com/share/v/1CYbMNmnKL/",
+    "tieuDe": "Bảng nhân vật 3 khung nền xám, bảng địa điểm, chỉ đạo ống kính ánh sáng",
+    "thoiLuongGiay": 45
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: Bảng nhân vật 3 khung nền xám, bảng địa điểm, chỉ đạo ống kính ánh sáng"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 48,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-10-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.facebook.com/share/r/1DmM1DSjTt/",
+    "tieuDe": "bốn yếu tố làm nhân vật AI nhìn thật",
+    "thoiLuongGiay": 56
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: bốn yếu tố làm nhân vật AI nhìn thật"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 45,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-11-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7421152204247026977",
+    "tieuDe": "Quy tắc một phần ba",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: Quy tắc một phần ba"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 20,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-12-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.facebook.com/share/v/1CQD46htq7/",
+    "tieuDe": "Khẩu độ: F1.2, F4, F11, F16 và độ mờ nền",
+    "thoiLuongGiay": 37
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: Khẩu độ: F1.2, F4, F11, F16 và độ mờ nền"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 42,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-13-1",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.facebook.com/share/v/1BLvbZzX4V/",
+    "tieuDe": "Tiêu cự ống kính 24, 50, 85, 200mm: số càng lớn cảnh càng gần",
+    "thoiLuongGiay": 38
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Đang viết kịch bản. Nội dung theo mẫu: Tiêu cự ống kính 24, 50, 85, 200mm: số càng lớn cảnh càng gần"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 43,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-09",
    "gioDang": "12:15",
    "linkBaiDang": ""
   }

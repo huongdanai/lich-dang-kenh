@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T18:11:19+07:00",
+ "capNhat": "2026-12-25T18:45:17+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -111,14 +111,14 @@
     "Cảnh 2: bạn bấm điều khiển tăng tốc",
     "Cảnh 3: golden trượt xuống nệm, đất rơi lên đầu",
     "Cảnh 4: golden mặt đơ",
-    "Cảnh 5: hai bạn lăn ra cười, golden nhìn cái điều khiển"
+    "Cảnh 5: hai bạn cười, bị nhìn thì đứng hình, dachshund lén đẩy điều khiển sang cho bạn"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -143,12 +143,309 @@
     "Cảnh 3: golden đi ngang, đá cao chân qua cái thau nhựa, đứng lại nhìn máy cười"
    ],
    "thoaiVi": [],
+   "nhac": "Waltz of the Flowers (Tchaikovsky), The U.S. Army Band 2019, phạm vi công cộng, một đoạn liền",
+   "thoiLuongGiay": 8,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-PHAO-01-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626526289574268167",
+    "tieuDe": "Úp xô giấu đồ nổ, lừa bạn tò mò mở ra",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó chihuahua, chó pug, chó bully",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Sân trước nhà kiểu Mỹ chiều cuối năm; pháo giấy thay pháo thật",
+   "tomTatCanh": [
+    "Cảnh 1: dachshund giấu ống pháo giấy dưới cái xô rồi giả vờ không biết gì",
+    "Cảnh 2: golden tò mò, đẩy cái xô",
+    "Cảnh 3: pháo giấy nổ tung, xô úp lên đầu golden",
+    "Cảnh 4: golden ngồi đơ, giấy màu đầy người, hai bạn cười"
+   ],
+   "thoaiVi": [],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2026-12-30",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-MUA-01-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.tiktok.com/@lucasthepuglife/video/7707363076479192341",
+    "tieuDe": "Bộ ba nhảy đồng đều dưới mưa bên vũng nước",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Ba chó pug mặc váy len",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Lối đi trước nhà kiểu Mỹ, trời mưa ban ngày, ba áo mưa",
+   "tomTatCanh": [
+    "Cảnh 1: ba chó mặc áo mưa đứng hàng ngang, nhảy cùng nhịp",
+    "Cảnh 2: cận chân đạp vũng nước",
+    "Cảnh 3: golden nhảy sai nhịp, hai bạn quay sang nhìn"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BAY-01-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626406176829295879",
+    "tieuDe": "Giả vờ ngủ bên đĩa thịt, ai lấy trộm thì bị bắt",
+    "thoiLuongGiay": 19
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó rottweiler, chihuahua, bully, pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng khách kiểu Mỹ, thịt viên chín thay thịt sống",
+   "tomTatCanh": [
+    "Cảnh 1: chăn cừu nằm ngủ bên đĩa thịt viên, dachshund lấy trộm trót lọt",
+    "Cảnh 2: golden rón rén tới lượt mình",
+    "Cảnh 3: chăn cừu mở một mắt, golden đứng hình",
+    "Cảnh 4: golden bị bắt ngồi vào giỏ đồ, hai bạn ăn trước mặt"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-NGAY-01-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.tiktok.com/@lucasthepuglife/video/7705905593315249428",
+    "tieuDe": "Tìm cách chặn tiếng ngáy, càng chặn càng to",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai chó pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng ngủ kiểu Mỹ ban đêm, khăn tay đắp mũi thay băng dán",
+   "tomTatCanh": [
+    "Cảnh 1: golden ngáy vang, dachshund mở mắt trừng trừng",
+    "Cảnh 2: dachshund đắp khăn lên mũi golden",
+    "Cảnh 3: khăn bay phập phồng, ngáy to hơn",
+    "Cảnh 4: dachshund chui xuống dưới chăn"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-NUT-01-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7625916796800994567",
+    "tieuDe": "Bạn bấm nút, mình ăn gõ, tới lượt mình thì hụt",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó chihuahua, chó pug, chó bulldog",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Hiên nhà kiểu Mỹ, gà cao su thay cây thông bồn",
+   "tomTatCanh": [
+    "Cảnh 1: dachshund bày trò bấm nút nhanh tay",
+    "Cảnh 2: golden bấm hụt, bị gà cao su gõ nhẹ lên đầu",
+    "Cảnh 3: chăn cừu cười, cũng bị gõ",
+    "Cảnh 4: golden giành con gà, dachshund bỏ chạy"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-XI-01-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@tuckerbudzyn/video/7421531344276131118",
+    "tieuDe": "Nghe tiếng xì lạ, cả nhà nghi ngờ nhau",
+    "thoiLuongGiay": 41
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai chó golden thật",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Ghế sofa nhà kiểu Mỹ, ba chó ngồi cạnh nhau",
+   "tomTatCanh": [
+    "Cảnh 1: ba chó ngồi xem tivi, có tiếng xì",
+    "Cảnh 2: golden từ từ quay sang nhìn chăn cừu, chăn cừu nhìn dachshund",
+    "Cảnh 3: dachshund lặng lẽ tuột xuống ghế đi mất"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-NHAY-01-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626524312010280200",
+    "tieuDe": "Đang ngủ thì bạn bật loa nhảy một mình",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó chihuahua mặc đồ đen đội mũ, pug, chó đốm",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng khách kiểu Mỹ, mũ rơm và áo gi lê",
+   "tomTatCanh": [
+    "Cảnh 1: hai bạn đang ngủ, dachshund bật loa",
+    "Cảnh 2: dachshund nhảy hăng say",
+    "Cảnh 3: golden mở mắt, với chân tắt loa",
+    "Cảnh 4: dachshund đứng hình giữa điệu nhảy"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-GIO-01-1",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.tiktok.com/@tuckerbudzyn/video/7617213151439850766",
+    "tieuDe": "Gió lớn, chó lớn đứng hưởng gió, bạn chạy phía sau",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai chó golden thật",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bãi cỏ nhà kiểu Mỹ ngày gió to",
+   "tomTatCanh": [
+    "Cảnh 1: golden đứng nhắm mắt hưởng gió, lông bay",
+    "Cảnh 2: chăn cừu bị gió thổi tung tóc, lộ hai mắt",
+    "Cảnh 3: dachshund bị gió đẩy trượt ngang qua phía sau"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-GO-01-1",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626831142120934663",
+    "tieuDe": "Bị gõ đầu, quay lại không biết đứa nào",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó pug, chihuahua, bully",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bếp kiểu Mỹ, ống xốp bơi thay cây thông bồn",
+   "tomTatCanh": [
+    "Cảnh 1: golden ngồi trước, bị ống xốp gõ nhẹ lên đầu",
+    "Cảnh 2: golden quay lại, hai bạn nhìn trần nhà",
+    "Cảnh 3: bị gõ lần nữa, golden đơ mặt nhìn máy",
+    "Cảnh 4: golden giơ gương soi, thấy đủ cả hai"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-TUYET-01-1",
+   "stt": 15,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.tiktok.com/@tuckerbudzyn/video/7598201407002512654",
+    "tieuDe": "Trời âm độ, chó vẫn ngồi ngoài tuyết canh sân như vua",
+    "thoiLuongGiay": 19
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden thật",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Sân sau nhà kiểu Mỹ phủ tuyết",
+   "tomTatCanh": [
+    "Cảnh 1: trong nhà, hai bạn quấn chăn nhìn qua cửa sổ",
+    "Cảnh 2: golden ngồi oai giữa sân tuyết, tuyết phủ đầu",
+    "Cảnh 3: cửa mở, golden nhìn một cái rồi quay đi",
+    "Cảnh 4: hắt xì một cái, tuyết rơi hết, vẫn làm mặt oai"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
    "gioDang": "13:15",
    "linkBaiDang": ""
   }

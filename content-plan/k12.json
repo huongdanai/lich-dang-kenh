@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-25T18:14:16+07:00",
+ "capNhat": "2026-12-25T18:52:37+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -55,11 +55,11 @@
     "Đoạn sau (7-15s): quay sang nhún nhảy đúng nhịp, mặt không cười"
    ],
    "thoaiVi": [],
-   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
+   "nhac": "Nhạc điện tử Mixkit mã 507, giấy phép miễn phí của Mixkit, một bản liền",
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "18:30",
    "linkBaiDang": ""
@@ -87,7 +87,7 @@
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-30",
    "gioDang": "18:30",
    "linkBaiDang": ""
