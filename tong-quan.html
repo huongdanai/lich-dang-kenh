@@ -19,10 +19,10 @@ a{color:#0b5fff}.note{font-size:12px;color:#5f6670;margin:6px 0}
 <main>
 <h2 style="margin-top:6px">Tổng quan các kênh <small style="font-weight:400">(7 ngày gần nhất, tách theo từng nền tảng)</small></h2>
 <div class="wrap k"><table id="sm"></table></div>
+<p class="note">Trung vị là số lượt xem ở giữa khi xếp các bài từ thấp đến cao, ít bị một video nổ kéo lệch như trung bình. Tính trên cùng các bài có số của cột Trung bình; dòng Tổng tính lại từ mọi bài của kênh, không lấy trung bình các trung vị.</p>
 <p class="note" id="smNote"></p>
 <h2>Số khác của từng kênh</h2>
 <div class="wrap" style="max-width:640px"><table id="sm2"></table></div>
-<p class="note">Trung vị là số lượt xem ở giữa khi xếp các bài từ thấp đến cao, ít bị một video nổ kéo lệch như trung bình.</p>
 </main>
 <script>
 var D=null,$=function(i){return document.getElementById(i)};
@@ -37,16 +37,16 @@ function summary(){
  function num(n,l){return n==null?na("chưa đọc",l):"<td class=num"+lb(l)+">"+fmt(n)+"</td>"}
  function cells(x){ // posts, views, average, best video of the last 7 days
   var part=x.baiCoSo7<x.bai7?" <small>("+x.baiCoSo7+"/"+x.bai7+" bài có số)</small>":"";
-  return"<td class=num data-l='Bài đã đăng'>"+x.bai7+"</td>"+(x.views7==null?na("chưa đọc","Lượt xem"):"<td class=num"+lb("Lượt xem")+">"+fmt(x.views7)+part+"</td>")+num(x.tbViews,"Trung bình mỗi bài")+(x.top?"<td class=topv"+lb("Xem nhiều nhất")+">"+esc(x.top.video)+" · "+fmt(x.top.views)+" lượt xem · <a href='"+esc(x.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":na("chưa đọc","Xem nhiều nhất"))}
- var h="<thead><tr><th>Kênh</th><th>Nền tảng</th><th class=num>Người theo dõi</th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình<br><small>mỗi bài</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead>";
+  return"<td class=num data-l='Bài đã đăng'>"+x.bai7+"</td>"+(x.views7==null?na("chưa đọc","Lượt xem"):"<td class=num"+lb("Lượt xem")+">"+fmt(x.views7)+part+"</td>")+num(x.tbViews,"Trung bình mỗi bài")+num(x.trungVi,"Trung vị mỗi bài")+(x.top?"<td class=topv"+lb("Xem nhiều nhất")+">"+esc(x.top.video)+" · "+fmt(x.top.views)+" lượt xem · <a href='"+esc(x.top.link)+"' target=_blank rel=noopener>Xem bài</a></td>":na("chưa đọc","Xem nhiều nhất"))}
+ var h="<thead><tr><th>Kênh</th><th>Nền tảng</th><th class=num>Người theo dõi</th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình<br><small>mỗi bài</small></th><th class=num>Trung vị<br><small>mỗi bài, 7 ngày</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead>";
  (D.tongKenh||[]).forEach(function(t){var ps=t.theoNenTang||[],miss=ps.filter(function(p){return p.tinhTrang!="chưa có kênh"&&p.nguoiTheoDoi==null}).map(function(p){return p.nenTang});
-  h+="<tbody><tr class=sum><td class=kn rowspan="+(ps.length+1)+">"+esc(t.kenhId+" "+t.kenh)+"</td><td class=pl>Tổng</td>"+(t.tongTheoDoi==null?na(miss.length?"chưa đọc":"chưa có kênh","Người theo dõi"):"<td class=num"+lb("Người theo dõi")+">"+fmt(t.tongTheoDoi)+(miss.length?" <small>(chưa đọc "+esc(miss.join(", "))+")</small>":"")+"</td>")+(t.bai7?cells(t):"<td class=na colspan=4>chưa đăng</td>")+"</tr>"+
-  ps.map(function(p){if(p.tinhTrang=="chưa có kênh")return"<tr><td class=pl>"+p.nenTang+"</td><td class=na colspan=5>chưa có kênh</td></tr>";
+  h+="<tbody><tr class=sum><td class=kn rowspan="+(ps.length+1)+">"+esc(t.kenhId+" "+t.kenh)+"</td><td class=pl>Tổng</td>"+(t.tongTheoDoi==null?na(miss.length?"chưa đọc":"chưa có kênh","Người theo dõi"):"<td class=num"+lb("Người theo dõi")+">"+fmt(t.tongTheoDoi)+(miss.length?" <small>(chưa đọc "+esc(miss.join(", "))+")</small>":"")+"</td>")+(t.bai7?cells(t):"<td class=na colspan=5>chưa đăng</td>")+"</tr>"+
+  ps.map(function(p){if(p.tinhTrang=="chưa có kênh")return"<tr><td class=pl>"+p.nenTang+"</td><td class=na colspan=6>chưa có kênh</td></tr>";
    var f=p.nguoiTheoDoi==null?na("chưa đọc","Người theo dõi"):"<td class=num"+lb("Người theo dõi")+">"+fmt(p.nguoiTheoDoi)+(p.nenTang=="Facebook"&&t.tangGiam!=null?" <small>("+(t.tangGiam>0?"+":"")+t.tangGiam+" so với "+dmy(t.soSanhVoiNgay).slice(0,5)+")</small>":"")+"</td>";
-   return"<tr><td class=pl>"+p.nenTang+"</td>"+f+(p.bai7?cells(p):"<td class=na colspan=4>"+esc(p.tinhTrang)+"</td>")+"</tr>"}).join("")+"</tbody>"});
+   return"<tr><td class=pl>"+p.nenTang+"</td>"+f+(p.bai7?cells(p):"<td class=na colspan=5>"+esc(p.tinhTrang)+"</td>")+"</tr>"}).join("")+"</tbody>"});
  $("sm").innerHTML=h;
- $("sm2").innerHTML="<thead><tr><th>Kênh</th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th><th class=num>Trung vị lượt xem<br><small>mỗi bài, 7 ngày</small></th></tr></thead><tbody>"+(D.tongKenh||[]).map(function(t){
-  return"<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+(t.tongFb==null?na(t.tongBaiFb?"chưa đọc":"chưa có bài"):"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+(t.trungVi==null?na(t.bai7?"chưa đọc":"chưa có bài"):"<td class=num>"+fmt(t.trungVi)+"</td>")+"</tr>"}).join("")+"</tbody>";
+ $("sm2").innerHTML="<thead><tr><th>Kênh</th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th></tr></thead><tbody>"+(D.tongKenh||[]).map(function(t){
+  return"<tr><td><b>"+esc(t.kenhId+" "+t.kenh)+"</b></td>"+(t.tongFb==null?na(t.tongBaiFb?"chưa đọc":"chưa có bài"):"<td class=num>"+fmt(t.tongFb)+" <small>("+(t.soBaiFb<t.tongBaiFb?t.soBaiFb+"/"+t.tongBaiFb+" bài có số":t.soBaiFb+" bài")+")</small></td>")+"</tr>"}).join("")+"</tbody>";
  var pl=D.nenTangLuc||{},ks=Object.keys(pl).sort().map(function(k){return k+" "+hm(pl[k])});
  $("smNote").textContent="Số của từng bài đọc mỗi sáng từ 06:00: bài trong 7 ngày gần nhất đọc hằng ngày, bài cũ hơn mỗi tuần ít nhất một lần. Lần cuối: "+(ks.join(" · ")||"chưa có")+". Tổng lượt xem Facebook cộng mọi bài đã đăng trên Trang. Dòng Tổng cộng các nền tảng bên dưới, không tính tài khoản đã bỏ. 'Chưa đọc' là chưa lấy được số, không phải 0; 'chưa có kênh' là chưa lập tài khoản."}
 function load(){
