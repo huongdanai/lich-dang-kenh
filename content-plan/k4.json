@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-25T20:59:24+07:00",
+ "capNhat": "2026-12-26T00:22:10+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1297,6 +1297,52 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "",
    "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T1-16-1",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 32,
+    "link": "https://www.facebook.com/share/r/1A6bG5MJsi/",
+    "tieuDe": "3 loại lens: gọi tên chưa đủ, phải tả (mẫu Sếp gửi 26/12)",
+    "thoiLuongGiay": 58
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một anh hỏi, một chị tóc ngắn giải thích",
+   "nhanVatMoi": "Nữ chính K4: tóc nâu ngang vai, áo yếm xanh xám, dây chuyền rồng, quần ống rộng màu kem, giày trắng. Nam chính K4: tóc đen, sơ mi đen khoác ngoài áo thun trắng, dây chuyền bạc, quần đen, giày trắng. Người trong hình minh hoạ là người Việt hư cấu",
+   "boiCanhMoi": "Bến phà nhỏ ven sông, trời nhiều mây",
+   "tomTatCanh": [
+    "Cảnh 1: Khung đầu: nữ chìa điện thoại vô ống kính, trên màn hình là một cảnh phẳng lì.",
+    "Cảnh 2: Nam ngồi ghế nhựa, lắc đầu cười.",
+    "Cảnh 3: Nữ nhíu mày, chồm tới.",
+    "Cảnh 4: Nam giơ ba ngón tay.",
+    "Cảnh 5: Nam đứng nhỏ xíu giữa sân chung cư cũ rộng, thấy hết bốn phía. Tới \"sát mặt người\": mặt nam sát ống kính, mũi to, mặt méo.",
+    "Cảnh 6: Hai người ngồi bậc thềm chợ ăn ổi, nửa người, phía sau còn nhìn ra cô bán hàng và sạp trái cây.",
+    "Cảnh 7: Cận mặt nữ trên cầu lúc chập tối, đèn xe phía sau tan thành đốm bầu dục.",
+    "Cảnh 8: Hai người ở bến phà, nam gật đầu.",
+    "Cảnh 9: Hai người ở bến phà, nam nhìn ống kính."
+   ],
+   "thoaiVi": [
+    "Nữ: Sao video AI của tui nhìn vẫn như quay bằng điện thoại vậy? Tui ghi cinematic, ghi luôn cả tên lens rồi mà.",
+    "Nam: Tại bạn mới gọi tên lens, chứ chưa tả nó quay ra hình như thế nào.",
+    "Nữ: Tả là tả làm sao?",
+    "Nam: Phim điện ảnh hay dùng ba loại lens này. Lấy giấy bút ra ghi đi nha.",
+    "Nam: Hai mươi bốn ly: góc rộng, thấy cả không gian. Dùng cho cảnh bối cảnh. Đừng đưa sát mặt người, méo liền.",
+    "Nam: Năm mươi ly: gần giống mắt mình nhìn. Mặt rõ, nền phía sau vẫn kể được chuyện. Dùng cho cảnh trung, nửa người.",
+    "Nam: Còn tám mươi lăm ly: nền tan ra thành mấy đốm sáng hình bầu dục, mặt lên đẹp tự nhiên. Dùng cho cận mặt.",
+    "Nữ: Vậy mỗi cảnh phải chọn lens khác nhau hả?",
+    "Nam: Ừ.",
+    "Nam: Lưu video này lại là có đủ ba lens nè. Theo dõi phần kế nha."
+   ],
+   "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
+   "thoiLuongGiay": 38,
+   "model": "magic-video",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   }
  ]

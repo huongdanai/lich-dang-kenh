@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T23:28:14+07:00",
+ "capNhat": "2026-12-26T00:09:11+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2369,7 +2369,7 @@
    "thoiLuongGiay": 41,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "15:20",
    "linkBaiDang": ""
@@ -2652,7 +2652,7 @@
    "mauGoc": {
     "stt": 36,
     "link": "https://www.youtube.com/shorts/ttap0LawK24",
-    "tieuDe": "Một video không cắt: đổi đèn, đổi chỗ, đổi người",
+    "tieuDe": "Đổi đèn, đổi chỗ, đổi luôn người",
     "thoiLuongGiay": 29
    },
    "bienThe": 1,
@@ -2661,11 +2661,10 @@
    "nhanVatMoi": "Bảo; Ngân",
    "boiCanhMoi": "Phòng làm việc tối, công viên đêm, công viên nắng chiều",
    "tomTatCanh": [
-    "Một video không cắt: đổi đèn, đổi chỗ, đổi người"
+    "Đổi đèn, đổi chỗ, đổi luôn người"
    ],
    "thoaiVi": [
     "[0-2.1s] Bảo: Hết thảy cái bạn đang coi là làm bằng [tên công cụ].",
-    "[2.1-4.8s] Bảo: Một video duy nhất, hổng cắt, hổng ghép.",
     "[4.8-7.8s] Bảo: Tui dời ánh đèn từ trái qua phải cũng được nè,",
     "[7.8-9.3s] Bảo: hay cho nó vàng ấm lên.",
     "[9.3-11.5s] Bảo: Hay là đèn rọi từ sau lưng?",
@@ -2677,7 +2676,7 @@
     "[20.6-22.8s] Bảo: Cho nắng chiều xuống được hông?",
     "[22.8-25s] Bảo: Hay đổi luôn tui thành con gái.",
     "[25.5-29s] Ngân: Coi nè, nét mặt y chang, hổng đổi gì hết, vẫn là tui.",
-    "Chữ trên hình: tiêu đề cố định trên cùng: \"KHÔNG THỂ TIN GÌ NỮA!\", có phụ đề"
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"HẾT BIẾT TIN AI LUÔN!\", có phụ đề"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 29,
