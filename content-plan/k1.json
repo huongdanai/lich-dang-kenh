@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-26T01:58:20+07:00",
+ "capNhat": "2026-12-26T02:29:21+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2566,7 +2566,7 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-11",
    "gioDang": "12:00",
    "linkBaiDang": ""
@@ -2684,7 +2684,7 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-12",
    "gioDang": "12:00",
    "linkBaiDang": ""
@@ -2720,7 +2720,7 @@
    "thoiLuongGiay": 32,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-13",
    "gioDang": "12:00",
    "linkBaiDang": ""
@@ -2908,7 +2908,7 @@
     "[15.8-17.8s] Việt: Hay tui đi vòng vòng luôn nè.",
     "[17.8-19.8s] Việt: Bạn có nhận ra là AI hông?",
     "[19.8-21.8s] Thảo: Bình luận nha, rồi chia sẻ giùm tui.",
-    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐỐ BẠN BIẾT ĐÂY LÀ AI?\", có phụ đề"
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"CÁI NÀY THIỆT HAY AI?\", có phụ đề"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 22,
