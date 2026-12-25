@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T21:57:28+07:00",
+ "capNhat": "2026-12-25T22:36:40+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -1936,7 +1936,7 @@
    "thoiLuongGiay": 28,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2057,7 +2057,7 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2131,7 +2131,7 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "15:20",
    "linkBaiDang": ""
