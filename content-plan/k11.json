@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T20:25:18+07:00",
+ "capNhat": "2026-12-25T20:51:22+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -262,11 +262,11 @@
     "Cảnh 4: dachshund chui xuống dưới chăn"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Tiếng động: Mixkit, miễn phí bản quyền",
+   "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -292,11 +292,11 @@
     "Cảnh 4: golden giành con gà, dachshund bỏ chạy"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "13:15",
    "linkBaiDang": ""

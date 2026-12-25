@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-25T19:41:33+07:00",
+ "capNhat": "2026-12-25T20:59:24+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1183,10 +1183,10 @@
     "Nam: Và bây giờ, đó là kỹ năng bị xem nhẹ nhất trong cả ngành sáng tạo."
    ],
    "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
-   "thoiLuongGiay": 18,
+   "thoiLuongGiay": 20,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "10:45",
    "linkBaiDang": ""

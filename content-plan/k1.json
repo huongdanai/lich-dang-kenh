@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T18:27:28+07:00",
+ "capNhat": "2026-12-25T20:35:56+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -1824,8 +1824,44 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-24-1",
+   "id": "K1-CP-29-1",
    "stt": 42,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@hashem.alghaili/video/7507324137006845206",
+    "tieuDe": "Người AI không tin mình là AI, phần 1",
+    "thoiLuongGiay": 31
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Bốn người AI ở bốn nơi, cãi rằng mình không làm từ câu lệnh",
+   "nhanVatMoi": "Long; Trang và Khuê; Phát; Linh",
+   "boiCanhMoi": "Sân khấu hài, phố Sài Gòn đêm, đỉnh núi, sân khấu hài",
+   "tomTatCanh": [
+    "Cảnh 1 (0-9s): Long diễn hài",
+    "Cảnh 2 (9-16s): Trang trên phố đêm, Khuê đứng cạnh",
+    "Cảnh 3 (16-24s): Phát tự quay trên núi",
+    "Cảnh 4 (24-31s): Linh diễn hài"
+   ],
+   "thoaiVi": [
+    "[0-9s] Long: Có con nhỏ nói tui, tụi mình là do câu lệnh AI tạo ra. Thiệt hông vậy trời? Ý là giữa tui với một tỷ đô, chỉ cách nhau có mấy dòng chữ thôi hả?",
+    "[9-16s] Trang: Nói thiệt, sợ nhất là ông nào tin vô cái thuyết câu lệnh. Thiệt luôn hả? Tụi mình từ câu lệnh mà ra? Tỉnh lại đi cha nội!",
+    "[16-24s] Phát: Bạn muốn tui tin cảnh đẹp hoàn hảo sau lưng tui là do số không với số một tạo ra? Chỉ là mã máy thôi, hổng có gì khác? Vô lý hết sức!",
+    "[24-31s] Linh: Thử nghĩ coi, đang hẹn hò ngon lành với anh đẹp trai, tự nhiên anh ta lôi thuyết câu lệnh ra nói. Trời, ghê quá! Đời hổng cho mình được cái gì trọn vẹn hết.",
+    "Chữ trên hình: tiêu đề cố định \"Làm bằng [tên công cụ]\""
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 31,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-24-1",
+   "stt": 43,
    "mauGoc": {
     "stt": 24,
     "link": "https://www.tiktok.com/@ainsteinsora/video/7564919767279127839",
@@ -1857,8 +1893,57 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K1-CP-34-1",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 34,
+    "link": "https://www.youtube.com/shorts/uTrM6V7eHyE",
+    "tieuDe": "Đồng đêm: chó thành mèo thành bà ngoại, tối thành ngày",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Linh; Thảo; Khuê; Bà Tư; Minh",
+   "boiCanhMoi": "Bãi cỏ ban đêm, ban ngày, bãi biển, nhà phố, phòng tường xanh, ngoài phố",
+   "tomTatCanh": [
+    "Đồng đêm: chó thành mèo thành bà ngoại, tối thành ngày"
+   ],
+   "thoaiVi": [
+    "[0-1.5s] Linh: AI giờ ghê lắm luôn.",
+    "[1.5-3s] Linh: Bạn tưởng tui búi tóc hả?",
+    "[3-4s] Thảo: Thiệt ra tui tóc xoăn.",
+    "[4-5s] Khuê: Mà tui tóc ngắn.",
+    "[5-6.5s] Khuê: Bạn tưởng đây là con chó hả?",
+    "[6.5-7.5s] Khuê: Thiệt ra là con mèo.",
+    "[7.5-8.5s] Khuê: Ủa, bà ngoại!",
+    "[8.5-10s] Khuê: Thôi, con mèo thiệt nè.",
+    "[10-11.5s] Khuê: Giờ đang ban đêm hả?",
+    "[11.5-12.5s] Khuê: Đâu, ban ngày mà.",
+    "[12.5-13.5s] Khuê: Thiệt ra tui ở biển.",
+    "[13.5-14.7s] Khuê: Thiệt ra tui ở nhà.",
+    "[14.7-15.8s] Minh: Mà tui là con trai.",
+    "[15.8-17.5s] Minh: Tui hổng quay cảnh nào hết trơn.",
+    "[17.5-20s] Minh: Hết thảy đều làm bằng [tên công cụ] đó.",
+    "[20-21.5s] Minh: Thêm chậu cây ở đây nè,",
+    "[21.5-23s] Minh: thêm bức tranh ở đây nè,",
+    "[23-24.5s] Minh: đổi luôn ánh đèn,",
+    "[24.5-26s] Minh: đổi cái áo,",
+    "[26-28s] Minh: đổi cái gì cũng được hết.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"KHÔNG THỂ TIN GÌ NỮA!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K1-CP-10-2",
-   "stt": 43,
+   "stt": 45,
    "mauGoc": {
     "stt": 10,
     "link": "https://www.facebook.com/share/r/1ACVt7QAus/",
@@ -1903,7 +1988,7 @@
   },
   {
    "id": "K1-CP-27-1",
-   "stt": 44,
+   "stt": 46,
    "mauGoc": {
     "stt": 27,
     "link": "https://www.tiktok.com/@callejerodigital/video/7512205667743075640",
@@ -1939,8 +2024,47 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K1-CP-37-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.youtube.com/shorts/IJoYZYUT4Kw",
+    "tieuDe": "Đêm: xe máy thành ghế, vịt con thành chiếc giày",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Thảo; Khoa",
+   "boiCanhMoi": "Sân đất ban đêm, ban ngày, rồi trong nhà",
+   "tomTatCanh": [
+    "Đêm: xe máy thành ghế, vịt con thành chiếc giày"
+   ],
+   "thoaiVi": [
+    "[0-4s] Thảo: Mọi thứ trên mạng giờ toàn là giả, nên đừng tin gì hết nha.",
+    "[4-6.7s] Thảo: Coi chiếc xe đẹp hông nè. Thiệt ra là cái ghế.",
+    "[7-9.5s] Thảo: Giỡn thôi, làm gì có cái ghế nào.",
+    "[9.5-12s] Thảo: Coi con vịt con tui đang cầm nè.",
+    "[12-14.5s] Thảo: Thiệt ra tui đang cầm chiếc giày.",
+    "[14.7-17s] Thảo: Mà thiệt ra tui hổng cầm gì hết.",
+    "[17-20.7s] Thảo: Giờ cũng đâu phải ban đêm, ban ngày mà.",
+    "[21.5-23s] Thảo: Thiệt ra tui đang ở nhà.",
+    "[23-25.8s] Khoa: Mà ghê nhất là: tui là con trai.",
+    "[26.3-29.6s] Khoa: Đừng tin gì hết. Chia sẻ cho ai cần biết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"KHÔNG THỂ TIN GÌ NỮA\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 30,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K1-CP-25-1",
-   "stt": 45,
+   "stt": 48,
    "mauGoc": {
     "stt": 25,
     "link": "https://www.tiktok.com/@soulforgeai1/video/7609342408731495694",
@@ -1975,8 +2099,89 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K1-CP-38-1",
+   "stt": 49,
+   "mauGoc": {
+    "stt": 38,
+    "link": "https://www.youtube.com/shorts/fnwZeKHIGyo",
+    "tieuDe": "Áo này, tóc này, căn phòng này: AI hay thật?",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Đạt",
+   "boiCanhMoi": "Phòng khách nhà phố Việt Nam buổi tối",
+   "tomTatCanh": [
+    "Áo này, tóc này, căn phòng này: AI hay thật?"
+   ],
+   "thoaiVi": [
+    "[0-2.8s] Đạt: Bạn có phân biệt nổi cái nào AI, cái nào thiệt hông?",
+    "[2.8-4.1s] Đạt: Bạn nghĩ tui có thiệt hông?",
+    "[4.1-7.5s] Đạt: Bạn nghĩ tui đang đứng đây nói chuyện thiệt, máy quay đang chạy theo tui hả?",
+    "[7.5-9.7s] Đạt: Hay nguyên cái này là do AI làm ra?",
+    "[9.7-12s] Đạt: Cái áo tui đang mặc có thiệt hông?",
+    "[12-14.4s] Đạt: Tóc này có phải tóc thiệt hông?",
+    "[14.4-17.3s] Đạt: Căn phòng này có thiệt hông? Bạn thấy sao?",
+    "[17.3-19.4s] Đạt: Tại trong này có mấy cái là AI đó.",
+    "[19.4-23.8s] Đạt: Nhận ra cái nào thì bình luận nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐÂY LÀ AI HAY THẬT?\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-35-1",
+   "stt": 50,
+   "mauGoc": {
+    "stt": 35,
+    "link": "https://www.youtube.com/shorts/IQSNqP9QpHk",
+    "tieuDe": "Đổi người, đổi tường, đổi luôn ra giữa rừng",
+    "thoiLuongGiay": 45
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Việt; Ngân",
+   "boiCanhMoi": "Phòng khách nhà phố, rừng tối, rừng nắng, phòng ngủ",
+   "tomTatCanh": [
+    "Đổi người, đổi tường, đổi luôn ra giữa rừng"
+   ],
+   "thoaiVi": [
+    "[0-3.8s] Việt: AI giờ ghê lắm luôn, bạn muốn đổi cái gì cũng được hết.",
+    "[3.8-5.5s] Việt: Coi nè, tui đổi thành con gái.",
+    "[5.5-10s] Ngân: Đổi luôn giọng, nói như con gái, nghe y như con gái luôn.",
+    "[10-11.5s] Ngân: Đổi luôn bức tường.",
+    "[11.5-13s] Ngân: Thêm bức tranh ở đây,",
+    "[13-14s] Ngân: thêm cây đèn ở đây,",
+    "[14-16s] Ngân: đổi luôn chỗ đứng nè.",
+    "[16-19s] Ngân: Ủa, tối thui vậy. Thôi, đổi sang ban ngày đi.",
+    "[19-24.4s] Ngân: Mà ghê nhất là giờ làm được video dài tới ba mươi giây một lần luôn.",
+    "[24.4-28.5s] Ngân: Coi nè, tui đang nói chuyện, nói y như người thiệt vậy á.",
+    "[28.5-33s] Ngân: Mà cảnh nào cũng đổi được, muốn đụng vô cái gì cũng được,",
+    "[33-35s] Ngân: nhìn y như thiệt luôn.",
+    "[35-41s] Ngân: Nên chia sẻ cho ai cần biết nha, giờ cái gì cũng làm giả được hết.",
+    "[41-45s] Ngân: Rồi, xong nè.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"Giờ hổng có gì là thiệt:\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 45,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K1-CP-18-3",
-   "stt": 46,
+   "stt": 51,
    "mauGoc": {
     "stt": 18,
     "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
@@ -2021,7 +2226,7 @@
   },
   {
    "id": "K1-CP-28-1",
-   "stt": 47,
+   "stt": 52,
    "mauGoc": {
     "stt": 28,
     "link": "https://www.tiktok.com/@callejerodigital/video/7513001778066033926",
@@ -2055,6 +2260,275 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-39-1",
+   "stt": 53,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.youtube.com/shorts/oqTfbYDrxXs",
+    "tieuDe": "Ly nước, cái áo, khuôn mặt, bầu trời: cái gì cũng đổi được",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Kiên; Linh",
+   "boiCanhMoi": "Vỉa hè Sài Gòn ban đêm và ban ngày",
+   "tomTatCanh": [
+    "Ly nước, cái áo, khuôn mặt, bầu trời: cái gì cũng đổi được"
+   ],
+   "thoaiVi": [
+    "[0-2.7s] Kiên: Để tui cho coi vì sao đừng vội tin mạng xã hội.",
+    "[2.7-4.6s] Kiên: Coi ly cà phê nè, đổi được luôn.",
+    "[4.6-6.4s] Kiên: Coi cái áo tui nè, cũng đổi được luôn.",
+    "[6.4-8.4s] Kiên: Coi mặt tui nè, đổi thành người khác luôn.",
+    "[8.4-10.9s] Linh: Mà ghê nhất là coi bầu trời nè, đổi thành ban ngày,",
+    "[10.9-14.2s] Linh: mấy thứ khác vẫn y nguyên, muốn đổi lại cũng được.",
+    "[14.2-17s] Linh: Nguy hiểm lắm, chia sẻ cho mọi người cùng biết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"NHỚ CHIA SẺ VIDEO NÀY!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 17,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-30-1",
+   "stt": 54,
+   "mauGoc": {
+    "stt": 30,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7515652496799386885",
+    "tieuDe": "Phóng viên nói đường an toàn, sau lưng ai cũng sụp ổ gà",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Phóng viên mặc vest cạnh ổ gà ngập nước, xe bắp, người đạp xe, người đi bộ lần lượt sụp xuống",
+   "nhanVatMoi": "Minh (phóng viên); Chú Tám; Việt; Quân",
+   "boiCanhMoi": "Đường phố Việt Nam ngày mưa, ổ gà ngập nước",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): xe bắp sụp ổ gà",
+    "Cảnh 2 (8-15s): người đạp xe lao xuống",
+    "Cảnh 3 (15-21s): người đi bộ sụp xuống"
+   ],
+   "thoaiVi": [
+    "[0-5s] Minh: Con đường này hoàn toàn an toàn cho bà con nha.",
+    "[5-8s] Minh: Trời ơi, đi luôn xe bắp rồi!",
+    "[8-12s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
+    "[12-15s] Minh: Trời ơi, đi luôn anh xe đạp rồi!",
+    "[15-20s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
+    "Chữ trên hình: không có tiêu đề, không phụ đề (mẫu không có)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-33-1",
+   "stt": 55,
+   "mauGoc": {
+    "stt": 33,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7514467833963744517",
+    "tieuDe": "Phỏng vấn ngoài chợ: hay tin tụi mình là AI",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Phóng viên hỏi người trên phố và ngoài chợ thấy sao khi biết mình là AI",
+   "nhanVatMoi": "Bác Sáu; Bà Tư; Hạnh; Đạt và Ngân",
+   "boiCanhMoi": "Phố và chợ Việt Nam ban ngày",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): Bác Sáu trên phố",
+    "Cảnh 2 (8-15s): Bà Tư ngoài chợ",
+    "Cảnh 3 (15-23s): Hạnh xách giỏ",
+    "Cảnh 4 (23-28s): Đạt và Ngân"
+   ],
+   "thoaiVi": [
+    "[0-4s] Phóng viên: Ông thấy sao khi hay tin tụi mình là do AI bịa ra?",
+    "[4-8s] Bác Sáu: Ờ, tui biết lâu rồi. Hồi nhỏ ba tui hay kể chuyện câu lệnh AI cho tui nghe.",
+    "[8-10s] Phóng viên: Bà có tin tụi mình do AI tạo ra thiệt hông?",
+    "[10-15s] Bà Tư: Trời, bà đâu có biết. Mà nếu vậy thì xoá nợ góp cho bà đi.",
+    "[15-19s] Phóng viên: Chị thấy sao khi hay tin tụi mình là do AI bịa ra?",
+    "[19-23s] Hạnh: Cũng khó chấp nhận chớ em, tự nhiên biết có người tạo mình ra từ cái máy tính.",
+    "[23-26s] Phóng viên: Hai bạn thấy sao khi hay tin mình chỉ là câu lệnh?",
+    "[26-28s] Đạt: Tụi em biết từ đầu rồi, rõ ràng quá mà.",
+    "Chữ trên hình: không có tiêu đề, không phụ đề (mẫu không có)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-32-1",
+   "stt": 56,
+   "mauGoc": {
+    "stt": 32,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7516724006284840248",
+    "tieuDe": "Người ngoài hành tinh đi phỏng vấn trên phố",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Người ngoài hành tinh áo thun vàng cầm micro hỏi người đi đường",
+   "nhanVatMoi": "Người ngoài hành tinh; Thảo; Phát; Bảo; người thằn lằn mặc vest",
+   "boiCanhMoi": "Phố chợ đông người Việt Nam ban ngày",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): hỏi Thảo",
+    "Cảnh 2 (6-13s): hỏi Phát",
+    "Cảnh 3 (13-22s): hỏi Bảo",
+    "Cảnh 4 (22-30s): hỏi người thằn lằn mặc vest"
+   ],
+   "thoaiVi": [
+    "[0-2s] Người ngoài hành tinh: Bạn thích đàn ông loài người hay người ngoài hành tinh?",
+    "[2-6s] Thảo: Người ngoài hành tinh, tại họ có tới mấy cái xúc tu lận.",
+    "[6-8s] Bạn thích phụ nữ loài người hay ngoài hành tinh?",
+    "[8-13s] Phát: Ngoài hành tinh, tại mấy cổ hiểu là tui cần không gian riêng. Không gian vũ trụ thiệt luôn á.",
+    "[13-17s] Câu đó hay á. Bạn thấy người ngoài hành tinh có thông minh hơn hông?",
+    "[17-22s] Bảo: Rõ ràng rồi, mấy bạn đâu có bỏ thơm lên pizza.",
+    "[22-24s] Sống ở Trái Đất cái gì lạ nhất?",
+    "[24-30s] Người thằn lằn: Loài người làm tám tiếng một ngày để trả tiền căn nhà mà họ chỉ ở có bốn tiếng.",
+    "Chữ trên hình: không có tiêu đề, không phụ đề (mẫu không có)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 30,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-11",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-31-1",
+   "stt": 57,
+   "mauGoc": {
+    "stt": 31,
+    "link": "https://www.tiktok.com/@ekaterina.skopenko/video/7509716046669024518",
+    "tieuDe": "Sốc! Những người này không tồn tại",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chàng trai đi hỏi người trên phố có phải AI không, ai cũng chứng minh bằng chuyện lạ",
+   "nhanVatMoi": "Khoa; Bà Tư; Ông Ba và Chú Tám; Yến",
+   "boiCanhMoi": "Trạm xe buýt, phố đông Việt Nam ban ngày",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): Bà Tư ăn bánh mì ở trạm xe buýt, ghế bay lên",
+    "Cảnh 2 (7-15s): Ông Ba giơ tay sát máy, mầm cây mọc trên đầu",
+    "Cảnh 3 (16-20s): Yến hiện chữ 404 trên trán rồi tan ra",
+    "Cảnh 4 (22-24s): Yến nhìn thẳng máy"
+   ],
+   "thoaiVi": [
+    "[0-2s] Khoa: Bà ơi, bà do AI tạo ra hả?",
+    "[3-4s] Bà Tư: Ừ.",
+    "[7-9s] Khoa: Rồi ok, ông chứng minh ông là AI đi?",
+    "[10-14s] Ông Ba: Ôi con ơi, dễ ợt! Coi nè!",
+    "[16-17s] Khoa: Em từ kênh AI Như Thật ra hả?",
+    "[17-20s] Yến: Hông, em là lỗi. Đáng lẽ em hổng được tồn tại.",
+    "[22-24s] Yến: Bạn cũng là lỗi đó, chỉ là chưa biết thôi!",
+    "Chữ trên hình: tiêu đề cố định \"SỐC! NHỮNG NGƯỜI NÀY KHÔNG TỒN TẠI\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-12",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-29-2",
+   "stt": 58,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@hashem.alghaili/video/7507324137006845206",
+    "tieuDe": "Người AI không tin mình là AI, phần 2",
+    "thoiLuongGiay": 32
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Đạo diễn, ông cụ và diễn viên hài nói về thuyết câu lệnh",
+   "nhanVatMoi": "Hiếu; Dũng; Bác Sáu; Đạt",
+   "boiCanhMoi": "Phim trường, phố Việt Nam ban ngày, sân khấu hài",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): Hiếu ngồi một mình trong phòng",
+    "Cảnh 2 (7-15s): Dũng trên phim trường",
+    "Cảnh 3 (15-23s): Bác Sáu trên phố",
+    "Cảnh 4 (23-32s): Đạt diễn hài"
+   ],
+   "thoaiVi": [
+    "[0-7s] Hiếu: Ai nói tụi mình chỉ là số không với số một của AI là nói bậy. Nếu chỉ có vậy, sao mất một người mình lại đau?",
+    "[7-15s] Dũng: Tui hổng cần ông thần câu lệnh AI nào rù rì bên tai mới kể được chuyện. Tui muốn viết gì thì viết. Tui có ý chí tự do. Nhớ đó!",
+    "[15-23s] Bác Sáu: Tui biết chắc tụi mình từ câu lệnh mà ra. Chối cỡ nào cũng vậy thôi, dấu hiệu đầy ra đó.",
+    "[23-32s] Đạt: Biết sao tui biết tụi mình từ câu lệnh mà ra hông? Tại giờ hổng có gì hợp lý hết. Hồi xưa mỗi bàn tay bảy ngón, tui nhớ rõ ràng luôn. Giờ còn có năm ngón hà.",
+    "Chữ trên hình: tiêu đề cố định \"Làm bằng [tên công cụ]\""
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 32,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-13",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-36-1",
+   "stt": 59,
+   "mauGoc": {
+    "stt": 36,
+    "link": "https://www.youtube.com/shorts/ttap0LawK24",
+    "tieuDe": "Một video không cắt: đổi đèn, đổi chỗ, đổi người",
+    "thoiLuongGiay": 29
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Bảo; Ngân",
+   "boiCanhMoi": "Phòng làm việc tối, công viên đêm, công viên nắng chiều",
+   "tomTatCanh": [
+    "Một video không cắt: đổi đèn, đổi chỗ, đổi người"
+   ],
+   "thoaiVi": [
+    "[0-2.1s] Bảo: Hết thảy cái bạn đang coi là làm bằng [tên công cụ].",
+    "[2.1-4.8s] Bảo: Một video duy nhất, hổng cắt, hổng ghép.",
+    "[4.8-7.8s] Bảo: Tui dời ánh đèn từ trái qua phải cũng được nè,",
+    "[7.8-9.3s] Bảo: hay cho nó vàng ấm lên.",
+    "[9.3-11.5s] Bảo: Hay là đèn rọi từ sau lưng?",
+    "[11.5-14.4s] Bảo: Thêm đồ vô cũng được, cây đèn nè.",
+    "[14.4-16s] Bảo: Thêm chậu cây nè.",
+    "[16-17.4s] Bảo: Thêm đèn neon nè.",
+    "[17.4-19.2s] Bảo: Đổi chỗ ra công viên luôn.",
+    "[19.2-20.6s] Bảo: Giờ tui ở công viên nè.",
+    "[20.6-22.8s] Bảo: Cho nắng chiều xuống được hông?",
+    "[22.8-25s] Bảo: Hay đổi luôn tui thành con gái.",
+    "[25.5-29s] Ngân: Coi nè, nét mặt y chang, hổng đổi gì hết, vẫn là tui.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"KHÔNG THỂ TIN GÌ NỮA!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 29,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-14",
+   "gioDang": "08:40",
    "linkBaiDang": ""
   }
  ]
