@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T11:06:50+07:00",
+ "capNhat": "2026-12-25T11:30:04+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4019,8 +4019,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-20-2",
    "ma": "K3-CP-20-2",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1198744052531621",
    "views": null,
    "likes": null,
    "comments": null,
@@ -4036,8 +4036,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-02-1",
    "ma": "K4-CP-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/_kdCyPpQmyk",
    "views": null,
    "likes": null,
    "comments": null,
@@ -9096,8 +9096,8 @@
    "soSanhVoiNgay": "2026-12-24",
    "tongFb": 4093,
    "soBaiFb": 30,
-   "tongBaiFb": 30,
-   "bai7": 14,
+   "tongBaiFb": 31,
+   "bai7": 15,
    "baiCoSo7": 14,
    "views7": 2967,
    "tbViews": 212,
@@ -9119,7 +9119,7 @@
    "tongFb": 381,
    "soBaiFb": 4,
    "tongBaiFb": 5,
-   "bai7": 7,
+   "bai7": 8,
    "baiCoSo7": 6,
    "views7": 1565,
    "tbViews": 261,
@@ -9307,14 +9307,14 @@
    },
    "K3": {
     "nguoiTheoDoi": 0,
-    "bai7": 14,
+    "bai7": 15,
     "baiCoSo7": 14,
     "views7": 2967,
     "tbViews": 212
    },
    "K4": {
     "nguoiTheoDoi": 4,
-    "bai7": 7,
+    "bai7": 8,
     "baiCoSo7": 6,
     "views7": 1565,
     "tbViews": 261
