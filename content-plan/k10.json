@@ -1,0 +1,139 @@
+{
+ "kenhId": "K10",
+ "tenKenh": "Wait, It's AI",
+ "capNhat": "2026-12-25T15:02:45+07:00",
+ "videos": [
+  {
+   "id": "K10-29",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7582847318412512534",
+    "tieuDe": "Cô gái đi trên bãi biển: bạn vừa bị lừa",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh liền (0-9s): cô gái đứng trên bãi biển nắng chiều, đi về phía máy, máy tiến dần vào cận mặt"
+   ],
+   "thoaiVi": [
+    "[0-3s] Cô gái: Bạn vừa bị lừa đó. Nhìn mình thật lắm, đúng không?",
+    "[3-7s] Cô gái: Nhưng mình không tồn tại. Từng điểm ảnh bạn thấy đều do AI tạo.",
+    "[7-9s] Cô gái: Bình luận \"CÁCH\", mình dạy cho."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 9,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-dang",
+   "ngayDuKien": "2026-12-25",
+   "gioDang": "14:56",
+   "linkBaiDang": "https://www.facebook.com/reel/1074782052156992"
+  },
+  {
+   "id": "K10-M03",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 103,
+    "link": "https://www.facebook.com/share/r/1GK3UrxCSy/",
+    "tieuDe": "Cô gái xoay một vòng, nhảy, ăn bánh: có nhận ra AI không",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): trong phòng ngủ, cô gái xoay một vòng rồi ghé sát máy",
+    "Cảnh 2 (7-13s): cô di chuyển nhanh, nhảy",
+    "Cảnh 3 (13-28s): cô cắn miếng bánh kem rồi hỏi người xem"
+   ],
+   "thoaiVi": [
+    "[0-2s] Cô gái: Mình muốn biết bạn có nhận ra đây là AI không?",
+    "[2-7s] Cô gái: Đầu tiên mình xoay một vòng 360 độ, rồi cho bạn xem biểu cảm xíu nhỏ trên mặt mình nhé!",
+    "[7-12s] Cô gái: Giờ mình di chuyển thật nhanh, xem AI có theo kịp không? Nhảy nè!",
+    "[13-16s] Cô gái: Và cuối cùng mình cắn một miếng bánh.",
+    "[21-27s] Cô gái: Vậy bạn có nhận ra đây là AI không? Cho mình biết nhé, và chia sẻ để mọi người biết nữa."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 28,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-08",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7607412852147752214",
+    "tieuDe": "Chàng trai cận mặt: AI giống người thật tới đâu",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): máy trượt cực cận từ trán xuống miệng rồi lùi ra cả mặt",
+    "Cảnh 2 (8-13s): màn chữ ba bước làm và lời mời xem bio"
+   ],
+   "thoaiVi": [
+    "[0-3,5s] Chàng trai: Đây là AI năm 2026. Trông giống người thật?",
+    "[3,5-5s] Chàng trai: Đó mới là chỗ đáng sợ.",
+    "[5-7s] Chàng trai: Làm theo từng bước, cách làm đây."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 13,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-21",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7591244170895854870",
+    "tieuDe": "Cô gái trên đường chạy: tưởng là người thật",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1s): cô gái ngồi trên đường chạy xanh, máy lao vào cận mặt",
+    "Cảnh 2 (1-6,5s): cận mặt, nhíu mày rồi cười",
+    "Cảnh 3 (6,5-8s): màn hình điện thoại",
+    "Cảnh 4 (8-9s): cô gái hôn gió"
+   ],
+   "thoaiVi": [
+    "[1-4s] Cô gái: Chắc bạn đang tưởng mình là người thật. Đó mới là chỗ đáng sợ.",
+    "[4-6,5s] Cô gái: Mình không tồn tại. AI làm ra đó.",
+    "[6,5-8s] Cô gái: Tạo thử ở link bio nha."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 9,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  }
+ ]
+}
