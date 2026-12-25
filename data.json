@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T15:00:04+07:00",
+ "capNhat": "2026-12-25T15:01:17+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4259,6 +4259,23 @@
    "ma": "K8-OC-01-1",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/2661673374256140",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-25",
+   "gio": "14:56",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 29",
+   "ma": "K10-29",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1074782052156992",
    "views": null,
    "likes": null,
    "comments": null,
@@ -9415,6 +9432,13 @@
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
    "ghiChu": "Kênh chỉ đăng Facebook"
+  },
+  {
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Kênh chỉ đăng Facebook"
   }
  ],
  "tamDung": [
@@ -9431,7 +9455,8 @@
   "K3": true,
   "K7": true,
   "K4": false,
-  "K8": false
+  "K8": false,
+  "K10": false
  },
  "tongKenh": [
   {
@@ -9551,6 +9576,23 @@
    "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
    "tangGiam": 0,
    "soSanhVoiNgay": "2026-12-24",
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 1,
+   "bai7": 1,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null
+  },
+  {
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 1,
@@ -9719,6 +9761,13 @@
    },
    "K8": {
     "nguoiTheoDoi": 0,
+    "bai7": 1,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K10": {
+    "nguoiTheoDoi": null,
     "bai7": 1,
     "baiCoSo7": 0,
     "views7": null,
