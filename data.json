@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T15:05:30+07:00",
+ "capNhat": "2026-12-25T15:16:02+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -8974,6 +8974,40 @@
   },
   {
    "ngay": "2027-01-05",
+   "gio": "08:40",
+   "gioYT": "09:10",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "Facebook",
+   "video": "Video CP-26-1",
+   "ma": "K1-CP-26-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-05",
+   "gio": "09:10",
+   "gioYT": "",
+   "kenhId": "K1",
+   "kenh": "AI Như Thật",
+   "nenTang": "YouTube",
+   "video": "Video CP-26-1",
+   "ma": "K1-CP-26-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-05",
    "gio": "10:30",
    "gioYT": "11:00",
    "kenhId": "K2",
@@ -9517,6 +9551,13 @@
    "ghiChu": "Kênh chỉ đăng Facebook"
   },
   {
+   "kenhId": "K9",
+   "kenh": "Directed by Cat",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Chưa có tài khoản"
+  },
+  {
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "TikTok",
@@ -9539,6 +9580,7 @@
   "K7": true,
   "K4": false,
   "K8": false,
+  "K9": false,
   "K10": false
  },
  "tongKenh": [
@@ -9667,7 +9709,41 @@
    "views7": null,
    "tbViews": null,
    "trungVi": null,
-   "top": null
+   "top": null,
+   "mucTieu": [
+    {
+     "tu": "2026-12-25",
+     "den": "2026-12-25",
+     "so": 1
+    },
+    {
+     "tu": "2026-12-27",
+     "so": 1
+    }
+   ]
+  },
+  {
+   "kenhId": "K9",
+   "kenh": "Directed by Cat",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null,
+   "mucTieu": [
+    {
+     "tu": "2026-12-28",
+     "so": 1
+    }
+   ]
   },
   {
    "kenhId": "K10",
@@ -9684,7 +9760,13 @@
    "views7": null,
    "tbViews": null,
    "trungVi": null,
-   "top": null
+   "top": null,
+   "mucTieu": [
+    {
+     "tu": "2026-12-25",
+     "so": 1
+    }
+   ]
   }
  ],
  "lichSuTong": {
@@ -9845,6 +9927,13 @@
    "K8": {
     "nguoiTheoDoi": 0,
     "bai7": 1,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K9": {
+    "nguoiTheoDoi": null,
+    "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,
     "tbViews": null
