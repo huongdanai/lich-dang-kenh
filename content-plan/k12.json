@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-25T20:59:41+07:00",
+ "capNhat": "2026-12-25T21:04:37+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -150,6 +150,267 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-01",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-07-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7706292194876951841",
+    "tieuDe": "Cưỡi ngựa cùng kiểu tóc với mình",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng cưỡi ngựa hồng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; ngựa đen có bờm cắt úp bát giống chủ",
+   "boiCanhMoi": "Đồng cỏ nông trại cũ ở nước ngoài, trời quang",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): nhìn từ lưng ngựa, bờm ngựa cắt úp bát",
+    "Cảnh 2 (4-8,3s): tự quay cận mặt trên lưng ngựa, mặt nghiêm",
+    "Cảnh 3 (8,3-13s): toàn cảnh, ngựa nhún bước tại chỗ đúng nhịp"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-08-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7711509906376936737",
+    "tieuDe": "Cắt dần ống hút của bạn",
+    "thoiLuongGiay": 19
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng vest hồng và một cô gái tóc vàng bên hồ bơi",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát đỏ gạch dài, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Bàn ngoài trời quán ăn ven đường ở nước ngoài, thay cho hồ bơi biệt thự",
+   "tomTatCanh": [
+    "Người tóc đỏ gạch uống nước bằng ống hút",
+    "Nhân vật chính lặng lẽ cắt ngắn ống hút từng khúc, mặt tỉnh bơ",
+    "Người tóc đỏ gạch cúi thấp dần rồi phát hiện, sững người"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 19,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-09-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7714458757169745185",
+    "tieuDe": "Đón bạn ở sân bay bằng một điệu nhảy",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng và một cô gái cơ bắp, sân bay đông khách",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu",
+   "boiCanhMoi": "Bến xe khách đường dài cũ ở nước ngoài, thay cho sân bay",
+   "tomTatCanh": [
+    "Một cảnh liền, máy đi theo",
+    "Bạn kéo va li tới, hai người thả đồ xuống",
+    "Cả hai nhảy đối mặt nhau, mặt nghiêm, khách phía sau đứng nhìn"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-10-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7710003973608017185",
+    "tieuDe": "Đu xích đu bay luôn khỏi giày",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng đu xích đu ở sân chơi",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Sân chơi khu dân cư cũ ở nước ngoài",
+   "tomTatCanh": [
+    "Đu xích đu tròn, đôi giày để lại dưới đất",
+    "Bay khỏi xích đu, lơ lửng giữa trời, mặt tỉnh bơ, giơ hai ngón tay",
+    "Đáp xuống ngồi xổm sát ống kính"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-11-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7708487874089356576",
+    "tieuDe": "Lần thứ hai vào quán sang",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng và một cô gái mặc đồ trắng trong quán cà phê sang",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; một phụ nữ hư cấu mặc đồ màu be",
+   "boiCanhMoi": "Quán cà phê nhỏ ở nước ngoài, tường gạch, thay cho quán đá đen",
+   "tomTatCanh": [
+    "Một góc máy, không cắt",
+    "Nhân vật chính ngồi quay ra, thấy người bên cạnh ngồi quay vào tường",
+    "Anh đứng dậy, quay ghế lại, ngồi y hệt người bên cạnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-12-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7699900743414762785",
+    "tieuDe": "Hai anh em nhảy trong phòng khách",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai nam cơ bắp, tóc hồng và bím tóc vàng, biệt thự hồng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu",
+   "boiCanhMoi": "Phòng khách nhà cũ ở nước ngoài, thảm sờn, thay cho biệt thự hồng",
+   "tomTatCanh": [
+    "Một góc máy",
+    "Từng người nhảy từ phòng trong ra",
+    "Hai người thay nhau áp sát ống kính, nhảy đúng nhịp"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-13-1",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7707253008815476001",
+    "tieuDe": "Để anh trả tiền",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng, một người phục vụ, nhà hàng sang",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; một người phục vụ hư cấu",
+   "boiCanhMoi": "Quán ăn nhỏ ở nước ngoài, thay cho nhà hàng sang",
+   "tomTatCanh": [
+    "Phục vụ đưa hoá đơn, anh chặn tay bạn đòi trả",
+    "Anh mở túi, bên trong chỉ có miếng bọt biển rửa bát",
+    "Anh được dẫn vào bếp, đứng trước chồng bát bẩn"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-14-1",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7718162801352527143",
+    "tieuDe": "Bị bàn tay khổng lồ điều khiển",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam tóc hồng đứng trên sân thượng, hai bàn tay lớn trước ống kính",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Mái nhà nhìn xuống khu phố cũ ở nước ngoài",
+   "tomTatCanh": [
+    "Một góc máy, không cắt",
+    "Hai bàn tay sát ống kính búng, đẩy, xoay",
+    "Nhân vật ở xa giật và quay người theo từng cái búng"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-15-1",
+   "stt": 15,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7717059941177068839",
+    "tieuDe": "Hai anh em nâng tay cho đại ca bước",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Ba nam cơ bắp áo đen ở trạm xăng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu; nam tóc úp bát đỏ gạch dài, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Trạm xăng cũ ven đường ở nước ngoài, không bảng hiệu",
+   "tomTatCanh": [
+    "Ba người đứng hàng ngang",
+    "Nhân vật chính bước tới, hai anh em hai bên đưa tay theo từng nhịp",
+    "Cả ba lắc người, mặt nghiêm"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc điện tử có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },

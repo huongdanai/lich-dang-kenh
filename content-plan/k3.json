@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-25T20:44:05+07:00",
+ "capNhat": "2026-12-25T21:24:48+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1115,7 +1115,7 @@
    "thoiLuongGiay": 6,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "11:15",
    "linkBaiDang": ""
@@ -1202,10 +1202,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 5,
+   "thoiLuongGiay": 7,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-04",
    "gioDang": "13:45",
    "linkBaiDang": ""
