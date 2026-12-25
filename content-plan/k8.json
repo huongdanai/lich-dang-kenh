@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-25T15:48:05+07:00",
+ "capNhat": "2026-12-25T16:48:38+07:00",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -63,10 +63,10 @@
    ],
    "thoaiVi": [],
    "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
-   "thoiLuongGiay": 14,
+   "thoiLuongGiay": 15,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-26",
    "gioDang": "14:35",
    "linkBaiDang": ""
