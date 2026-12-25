@@ -79,7 +79,7 @@ function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm ho
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
 function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
- return l&&n>=TODAY&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc"}
+ return l&&(n>TODAY||n==TODAY&&new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Ho_Chi_Minh"})<"08:00")&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc được số"}
 function summary(){
  var NA="<td class=na>chưa đọc</td>";
  var h="<thead><tr><th>Kênh</th><th class=num>Người theo dõi Page Facebook<br><small>(so với hôm trước)</small></th><th class=num>Tổng lượt xem Facebook<br><small>từ trước tới nay</small></th><th class=num>Bài đã đăng<br><small>7 ngày</small></th><th class=num>Tổng lượt xem<br><small>7 ngày</small></th><th class=num>Trung bình lượt xem<br><small>mỗi bài</small></th><th class=num>Trung vị lượt xem<br><small>mỗi bài, 7 ngày</small></th><th>Video xem nhiều nhất<br><small>7 ngày</small></th></tr></thead><tbody>";
