@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-26T01:28:34+07:00",
+ "capNhat": "2026-12-26T01:58:20+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2407,7 +2407,7 @@
    "thoiLuongGiay": 22,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2605,7 +2605,7 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-11",
    "gioDang": "15:20",
    "linkBaiDang": ""
@@ -2711,7 +2711,7 @@
    ],
    "thoaiVi": [
     "[0-7s] Hiếu: Ai nói tụi mình chỉ là số không với số một của AI là nói bậy. Nếu chỉ có vậy, sao mất một người mình lại đau?",
-    "[7-15s] Dũng: Tui hổng cần ông thần câu lệnh AI nào rù rì bên tai mới kể được chuyện. Tui muốn viết gì thì viết. Tui có ý chí tự do. Nhớ đó!",
+    "[7-15s] Dũng: Tui hổng cần ông thần câu lệnh AI nào rù rì bên tai mới kể được chuyện. Tui muốn kể gì thì kể. Tui có ý chí tự do. Nhớ đó!",
     "[15-23s] Bác Sáu: Tui biết chắc tụi mình từ câu lệnh mà ra. Chối cỡ nào cũng vậy thôi, dấu hiệu đầy ra đó.",
     "[23-32s] Đạt: Biết sao tui biết tụi mình từ câu lệnh mà ra hông? Tại giờ hổng có gì hợp lý hết. Hồi xưa mỗi bàn tay bảy ngón, tui nhớ rõ ràng luôn. Giờ còn có năm ngón hà.",
     "Chữ trên hình: tiêu đề cố định \"Làm bằng [tên công cụ]\""
