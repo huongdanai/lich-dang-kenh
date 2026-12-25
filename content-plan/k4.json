@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T00:22:10+07:00",
+ "capNhat": "2026-12-26T00:32:22+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1326,12 +1326,12 @@
    ],
    "thoaiVi": [
     "Nữ: Sao video AI của tui nhìn vẫn như quay bằng điện thoại vậy? Tui ghi cinematic, ghi luôn cả tên lens rồi mà.",
-    "Nam: Tại bạn mới gọi tên lens, chứ chưa tả nó quay ra hình như thế nào.",
+    "Nam: Tại bạn mới gọi tên lens, chớ chưa tả nó quay ra hình làm sao.",
     "Nữ: Tả là tả làm sao?",
-    "Nam: Phim điện ảnh hay dùng ba loại lens này. Lấy giấy bút ra ghi đi nha.",
-    "Nam: Hai mươi bốn ly: góc rộng, thấy cả không gian. Dùng cho cảnh bối cảnh. Đừng đưa sát mặt người, méo liền.",
-    "Nam: Năm mươi ly: gần giống mắt mình nhìn. Mặt rõ, nền phía sau vẫn kể được chuyện. Dùng cho cảnh trung, nửa người.",
-    "Nam: Còn tám mươi lăm ly: nền tan ra thành mấy đốm sáng hình bầu dục, mặt lên đẹp tự nhiên. Dùng cho cận mặt.",
+    "Nam: Phim điện ảnh hay xài ba loại lens này. Lấy giấy bút ra ghi đi nha.",
+    "Nam: Hai mươi bốn ly: góc rộng, thấy cả không gian. Xài khi cần cho thấy bối cảnh. Đừng đưa sát mặt người, méo liền.",
+    "Nam: Năm mươi ly: gần giống mắt mình nhìn. Mặt rõ, nền phía sau vẫn kể được chuyện. Xài cho cảnh trung, nửa người.",
+    "Nam: Còn tám mươi lăm ly: nền tan ra thành mấy đốm sáng hình bầu dục, mặt lên đẹp tự nhiên. Xài cho cảnh cận mặt.",
     "Nữ: Vậy mỗi cảnh phải chọn lens khác nhau hả?",
     "Nam: Ừ.",
     "Nam: Lưu video này lại là có đủ ba lens nè. Theo dõi phần kế nha."
@@ -1340,7 +1340,7 @@
    "thoiLuongGiay": 38,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-10",
    "gioDang": "10:45",
    "linkBaiDang": ""
