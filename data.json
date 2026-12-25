@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T16:30:04+07:00",
+ "capNhat": "2026-12-25T16:34:28+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4425,8 +4425,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-06-2 · Có nàng nào cũng mê chân váy dài không",
    "ma": "K2-CP-06-2",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1203528099281155",
    "views": null,
    "likes": null,
    "comments": null,
@@ -10985,7 +10985,7 @@
    "kenhId": "K1",
    "kenh": "AI Như Thật",
    "nenTang": "Facebook",
-   "video": "Video CP-28-1 · Phỏng vấn người đi mua sắm: tụi mình là AI (chưa bắt đầu)",
+   "video": "Video CP-28-1 · Phỏng vấn người đi mua sắm: tụi mình là AI",
    "ma": "K1-CP-28-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -11532,6 +11532,13 @@
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
    "ghiChu": "Chưa có tài khoản"
+  },
+  {
+   "kenhId": "K13",
+   "kenh": "Paid in Tuna",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Chưa có tài khoản"
   }
  ],
  "tamDung": [
@@ -11552,7 +11559,8 @@
   "K9": false,
   "K10": false,
   "K11": false,
-  "K12": false
+  "K12": false,
+  "K13": false
  },
  "tongKenh": [
   {
@@ -11641,8 +11649,8 @@
    "soSanhVoiNgay": "2026-12-24",
    "tongFb": 3795,
    "soBaiFb": 32,
-   "tongBaiFb": 34,
-   "bai7": 14,
+   "tongBaiFb": 35,
+   "bai7": 15,
    "baiCoSo7": 10,
    "views7": 1818,
    "tbViews": 182,
@@ -11659,7 +11667,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 8,
      "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
-     "bai7": 9,
+     "bai7": 10,
      "baiCoSo7": 7,
      "views7": 445,
      "tbViews": 64,
@@ -12293,6 +12301,76 @@
      "so": 1
     }
    ]
+  },
+  {
+   "kenhId": "K13",
+   "kenh": "Paid in Tuna",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": null,
+   "mucTieu": [
+    {
+     "tu": "2026-12-25",
+     "so": 0
+    }
+   ]
   }
  ],
  "lichSuTong": {
@@ -12424,7 +12502,7 @@
    },
    "K2": {
     "nguoiTheoDoi": 8,
-    "bai7": 14,
+    "bai7": 15,
     "baiCoSo7": 10,
     "views7": 1818,
     "tbViews": 182
@@ -12479,6 +12557,13 @@
     "tbViews": null
    },
    "K12": {
+    "nguoiTheoDoi": null,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K13": {
     "nguoiTheoDoi": null,
     "bai7": 0,
     "baiCoSo7": 0,
