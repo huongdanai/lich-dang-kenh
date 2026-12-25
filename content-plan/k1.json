@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-25T22:36:40+07:00",
+ "capNhat": "2026-12-25T23:28:14+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2168,13 +2168,13 @@
     "[33-35s] Ngân: nhìn y như thiệt luôn.",
     "[35-41s] Ngân: Nên chia sẻ cho ai cần biết nha, giờ cái gì cũng làm giả được hết.",
     "[41-45s] Ngân: Rồi, xong nè.",
-    "Chữ trên hình: tiêu đề cố định trên cùng: \"Giờ hổng có gì là thiệt:\", có phụ đề"
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"Giờ hổng có gì là thiệt\", có phụ đề"
    ],
    "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
    "thoiLuongGiay": 45,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2293,7 +2293,7 @@
    "thoiLuongGiay": 17,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2310,7 +2310,7 @@
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Phóng viên mặc vest cạnh ổ gà ngập nước, xe bắp, người đạp xe, người đi bộ lần lượt sụp xuống",
-   "nhanVatMoi": "Minh (phóng viên); Chú Tám; Việt; Quân",
+   "nhanVatMoi": "Minh (phóng viên); Chú Tám; Việt; Đạt",
    "boiCanhMoi": "Đường phố Việt Nam ngày mưa, ổ gà ngập nước",
    "tomTatCanh": [
     "Cảnh 1 (0-8s): xe bắp sụp ổ gà",
@@ -2329,14 +2329,92 @@
    "thoiLuongGiay": 21,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "12:00",
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-33-1",
+   "id": "K1-CP-40-1",
    "stt": 55,
+   "mauGoc": {
+    "stt": 40,
+    "link": "https://www.youtube.com/shorts/UfuWrKEPuOQ",
+    "tieuDe": "Tai nghe, cái nón, túi đi chợ: thiệt hay giả?",
+    "thoiLuongGiay": 41
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Trang",
+   "boiCanhMoi": "Phòng trọ sáng đèn, thùng giấy, túi giấy",
+   "tomTatCanh": [
+    "Tai nghe, cái nón, túi đi chợ: thiệt hay giả?"
+   ],
+   "thoaiVi": [
+    "[0-4.6s] Trang: Nói thiệt, AI giờ giống thiệt tới mức tui hổng biết cái nào thiệt, cái nào giả luôn.",
+    "[4.6-8.6s] Trang: Coi tui nè. Tui gõ vô cái thùng nè. Mở thùng ra luôn cũng được.",
+    "[8.6-12.7s] Trang: Lấy cái tai nghe xịn này ra, rồi tui đeo lên.",
+    "[12.7-14.8s] Trang: Bạn nghĩ nó thiệt hay giả?",
+    "[14.8-17.3s] Trang: Cái tai nghe này là thiệt, hay là giả?",
+    "[17.3-19.3s] Trang: Còn cái này thì sao? Coi cái túi nè.",
+    "[19.3-22s] Trang: Tui lấy ra được cái nón đẹp này luôn.",
+    "[22.7-25.4s] Trang: Bạn nghĩ cái nón này thiệt hay giả?",
+    "[25.4-28s] Trang: Đó, nhận ra thiệt hay giả thì bình luận nha.",
+    "[28-29.3s] Trang: Cái gì thiệt? Cái gì giả?",
+    "[29.3-33.3s] Trang: Chia sẻ cho mọi người biết là giờ cái gì cũng làm giả được hết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐỪNG TIN CÁI GÌ HẾT!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 41,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-42-1",
+   "stt": 56,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.youtube.com/shorts/VRkwPc1XhFo",
+    "tieuDe": "Ăn mì, uống nước, che mặt: đố bạn nhận ra AI",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Yến; Khoa",
+   "boiCanhMoi": "Quán mì bình dân, tường trơn, không kệ hàng",
+   "tomTatCanh": [
+    "Ăn mì, uống nước, che mặt: đố bạn nhận ra AI"
+   ],
+   "thoaiVi": [
+    "[0-2s] Yến: Đố bạn biết đây có phải AI hông?",
+    "[2-5.5s] Yến: Coi tui ăn mì nè.",
+    "[6-8s] Yến: Coi từng nét mặt của tui nè.",
+    "[8-11.8s] Yến: Còn tui uống nước thì sao?",
+    "[11.8-13.8s] Yến: À, nước ngon ghê.",
+    "[13.8-15.8s] Yến: Tui che mặt lại thì sao?",
+    "[15.8-17.8s] Yến: Hay tui đi vòng vòng luôn nè.",
+    "[17.8-19.8s] Yến: Bạn có nhận ra là AI hông?",
+    "[19.8-21.8s] Khoa: Bình luận nha, rồi chia sẻ giùm tui.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"GIỜ BIẾT TIN CÁI NÀO?\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 22,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-33-1",
+   "stt": 57,
    "mauGoc": {
     "stt": 33,
     "link": "https://www.tiktok.com/@callejerodigital/video/7514467833963744517",
@@ -2375,8 +2453,87 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K1-CP-43-1",
+   "stt": 58,
+   "mauGoc": {
+    "stt": 43,
+    "link": "https://www.youtube.com/shorts/LuL87eF_kw0",
+    "tieuDe": "Biển đêm: coi mặt tui, coi cái bàn này nè",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Mai Anh; Tùng",
+   "boiCanhMoi": "Bãi biển ban đêm có bàn gỗ, ly giấy; khung cuối là phòng trong nhà",
+   "tomTatCanh": [
+    "Biển đêm: coi mặt tui, coi cái bàn này nè"
+   ],
+   "thoaiVi": [
+    "[0-4s] Mai Anh: Nói thiệt đi, bạn có phân biệt nổi cái nào AI, cái nào thiệt hông?",
+    "[4-7s] Mai Anh: Coi mặt tui nè. Coi lỗ chân lông của tui nè.",
+    "[7-9.8s] Mai Anh: Coi cái má nhúc nhích lúc tui nói chuyện nè.",
+    "[11.6-13s] Mai Anh: Nhìn y như thiệt, đúng hông?",
+    "[13-16s] Mai Anh: Giờ coi cái bàn này nè.",
+    "[16-19s] Mai Anh: Đồ trên bàn tui đụng được, dời đi cũng được.",
+    "[20-24s] Mai Anh: Tui nói hết thảy đều do AI tạo ra, bạn có tin hông?",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"Giờ hổng còn gì là thiệt\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-41-1",
+   "stt": 59,
+   "mauGoc": {
+    "stt": 41,
+    "link": "https://www.youtube.com/shorts/ZKAig005AIQ",
+    "tieuDe": "Đổi người hai lần, vô rừng gặp con mèo hoá con chó",
+    "thoiLuongGiay": 45
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Quân; Linh; Khuê",
+   "boiCanhMoi": "Phòng trong nhà buổi tối, rừng gió, rừng nắng",
+   "tomTatCanh": [
+    "Đổi người hai lần, vô rừng gặp con mèo hoá con chó"
+   ],
+   "thoaiVi": [
+    "[0-2.8s] Quân: AI giờ ghê lắm luôn, cái gì cũng đổi được hết.",
+    "[2.8-4.3s] Quân: Tui đổi thành con gái nè,",
+    "[4.3-5.7s] Linh: đổi thành cô khác cũng được,",
+    "[5.7-7s] Khuê: đổi luôn giọng nói nữa.",
+    "[7-8.8s] Khuê: Đó, giờ nghe y như con gái luôn.",
+    "[8.8-11s] Khuê: Đổi cảnh sau lưng thành khu rừng luôn.",
+    "[11.1-14s] Khuê: Ừm, chỗ này gió quá. Thôi, rừng nắng đi.",
+    "[14-17.6s] Khuê: Rồi, vầy đẹp hơn. Coi con mèo trong rừng nè.",
+    "[17.6-21.8s] Khuê: Thiệt ra nó là mèo của tui. Vuốt được nè, mà đổi thành con chó cũng được.",
+    "[21.8-23.9s] Khuê: Đó, giờ em là chó rồi. Sủa được hông?",
+    "[23.9-29.4s] Khuê: Ha ha, hay là tui bế con chó giả này lên? Đó, bế được luôn nè.",
+    "[29.4-33.7s] Khuê: Ghê hông? Mà ghê nhất là làm được tới ba mươi giây một lần luôn.",
+    "[33.7-38.9s] Khuê: Coi nè, tui đứng đây, quay một vòng, che mặt lại, mà vẫn y như cũ.",
+    "[38.9-43.4s] Khuê: Ghê hông? Chia sẻ cho ai cần biết nha, nguy hiểm lắm đó.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"HẾT TIN NỔI LUÔN!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 45,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-11",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K1-CP-32-1",
-   "stt": 56,
+   "stt": 60,
    "mauGoc": {
     "stt": 32,
     "link": "https://www.tiktok.com/@callejerodigital/video/7516724006284840248",
@@ -2416,7 +2573,7 @@
   },
   {
    "id": "K1-CP-31-1",
-   "stt": 57,
+   "stt": 61,
    "mauGoc": {
     "stt": 31,
     "link": "https://www.tiktok.com/@ekaterina.skopenko/video/7509716046669024518",
@@ -2455,7 +2612,7 @@
   },
   {
    "id": "K1-CP-29-2",
-   "stt": 58,
+   "stt": 62,
    "mauGoc": {
     "stt": 29,
     "link": "https://www.tiktok.com/@hashem.alghaili/video/7507324137006845206",
@@ -2491,7 +2648,7 @@
   },
   {
    "id": "K1-CP-36-1",
-   "stt": 59,
+   "stt": 63,
    "mauGoc": {
     "stt": 36,
     "link": "https://www.youtube.com/shorts/ttap0LawK24",
