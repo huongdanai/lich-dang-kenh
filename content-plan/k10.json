@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-25T15:02:45+07:00",
+ "capNhat": "2026-12-25T15:05:24+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -64,7 +64,7 @@
    "thoiLuongGiay": 28,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-26",
    "gioDang": "17:50",
    "linkBaiDang": ""
@@ -96,7 +96,7 @@
    "thoiLuongGiay": 13,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-27",
    "gioDang": "17:50",
    "linkBaiDang": ""
@@ -130,7 +130,7 @@
    "thoiLuongGiay": 9,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "17:50",
    "linkBaiDang": ""
