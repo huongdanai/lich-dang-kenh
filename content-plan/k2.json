@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-25T19:21:43+07:00",
+ "capNhat": "2026-12-25T19:52:50+07:00",
  "videos": [
   {
    "id": "K2-CP-01-1",
@@ -2200,7 +2200,7 @@
    "thoiLuongGiay": 18,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-10",
    "gioDang": "13:30",
    "linkBaiDang": ""
@@ -2767,14 +2767,14 @@
    "tomTatCanh": [
     "Mở đầu: Mặc đồ ngủ, quay lưng buộc tóc rồi xoay lại, chữ mở đầu",
     "Look 1: váy lụa hồng đất dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 2: váy ren navy qua gối; đi từ mép trái vào, dừng giữa phòng",
-    "Look 3: váy xanh ngọc không tay thắt eo; đi từ mép trái vào, dừng giữa phòng",
+    "Look 2: váy ren navy; đi từ mép trái vào, dừng giữa phòng",
+    "Look 3: váy xanh lá không tay thắt eo; đi từ mép trái vào, dừng giữa phòng",
     "Look 4: váy voan bèo hồng đào; đi từ mép trái vào, dừng giữa phòng",
-    "Look 5: váy xanh nhạt dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 6: váy nhung đỏ rượu dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 7: áo tím nhạt, chân váy bạc dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 8: váy xếp ly cam đất dài; đi từ mép trái vào, dừng giữa phòng",
-    "Look 9: váy lụa vàng hồng có áo choàng ngắn; đi từ mép trái vào, dừng giữa phòng"
+    "Look 5: váy nhung đỏ rượu dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 6: áo lụa tím nhạt, chân váy bạc dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 7: váy xếp ly cam đất dài; đi từ mép trái vào, dừng giữa phòng",
+    "Look 8: váy lụa vàng hồng có áo choàng ngắn; đi từ mép trái vào, dừng giữa phòng",
+    "Look 9: váy xanh nhạt thắt nơ dài; đi từ mép trái vào, dừng giữa phòng"
    ],
    "thoaiVi": [
     "Không thoại (mẫu không thoại)",
@@ -2785,7 +2785,7 @@
    "thoiLuongGiay": 17,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-09",
    "gioDang": "10:30",
    "linkBaiDang": ""

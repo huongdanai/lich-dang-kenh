@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-25T19:27:29+07:00",
+ "capNhat": "2026-12-25T19:36:43+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -77,17 +77,17 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Hai nam cơ bắp: tóc hồng ria hồng, bím tóc vàng, áo choàng tắm trắng rồi áo ba lỗ",
    "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu",
-   "boiCanhMoi": "Dự kiến: phòng nhà trọ ven đường ở nước ngoài, giấy dán tường cũ, thay cho phòng có cửa trắng",
+   "boiCanhMoi": "Phòng nhà nghỉ ven đường cũ ở nước ngoài, giấy dán tường bong, thay cho phòng có cửa trắng",
    "tomTatCanh": [
     "Cảnh 1 (0-1,9s): hai người mặc áo choàng tắm, đi ngang sát ống kính",
     "Cảnh 2 (1,9-14s): biến hình sang đồ da, cùng múa tay, vuốt ria, lắc vai sát máy"
    ],
    "thoaiVi": [],
-   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
+   "nhac": "Nhạc điện tử Other World, Mixkit mã 723, giấy phép miễn phí của Mixkit, một bản liền",
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "18:30",
    "linkBaiDang": ""

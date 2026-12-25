@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-25T16:53:17+07:00",
+ "capNhat": "2026-12-25T19:41:33+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -964,10 +964,10 @@
     "Nữ: Câu lệnh của bạn đỉnh chưa? Chưa thì lưu lại, sửa thử nha."
    ],
    "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
-   "thoiLuongGiay": 27,
+   "thoiLuongGiay": 34,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "16:45",
    "linkBaiDang": ""
@@ -1038,10 +1038,10 @@
     "Nam: Hãy học cách nói chuyện với AI: giữ gì, đổi gì, muốn làm hành động gì."
    ],
    "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
-   "thoiLuongGiay": 29,
+   "thoiLuongGiay": 31,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "10:45",
    "linkBaiDang": ""
