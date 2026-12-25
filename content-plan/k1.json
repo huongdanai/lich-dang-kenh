@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-26T00:09:11+07:00",
+ "capNhat": "2026-12-26T01:28:34+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2380,20 +2380,20 @@
    "mauGoc": {
     "stt": 42,
     "link": "https://www.youtube.com/shorts/VRkwPc1XhFo",
-    "tieuDe": "Ăn mì, uống nước, che mặt: đố bạn nhận ra AI",
+    "tieuDe": "Ăn phở, uống nước, che mặt: đố bạn nhận ra AI",
     "thoiLuongGiay": 22
    },
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
    "nhanVatMoi": "Yến; Khoa",
-   "boiCanhMoi": "Quán mì bình dân, tường trơn, không kệ hàng",
+   "boiCanhMoi": "Quán phở bình dân, tường trơn, không kệ hàng",
    "tomTatCanh": [
-    "Ăn mì, uống nước, che mặt: đố bạn nhận ra AI"
+    "Ăn phở, uống nước, che mặt: đố bạn nhận ra AI"
    ],
    "thoaiVi": [
     "[0-2s] Yến: Đố bạn biết đây có phải AI hông?",
-    "[2-5.5s] Yến: Coi tui ăn mì nè.",
+    "[2-5.5s] Yến: Coi tui ăn phở nè.",
     "[6-8s] Yến: Coi từng nét mặt của tui nè.",
     "[8-11.8s] Yến: Còn tui uống nước thì sao?",
     "[11.8-13.8s] Yến: À, nước ngon ghê.",
@@ -2447,7 +2447,7 @@
    "thoiLuongGiay": 28,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "12:00",
    "linkBaiDang": ""
@@ -2483,7 +2483,7 @@
    "thoiLuongGiay": 24,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "15:20",
    "linkBaiDang": ""
@@ -2526,7 +2526,7 @@
    "thoiLuongGiay": 45,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-11",
    "gioDang": "08:40",
    "linkBaiDang": ""
@@ -2572,8 +2572,87 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-31-1",
+   "id": "K1-CP-44-1",
    "stt": 61,
+   "mauGoc": {
+    "stt": 44,
+    "link": "https://www.youtube.com/shorts/vq4g3DDKhx8",
+    "tieuDe": "Ôm con mèo hoá ra cái túi, xe hơi hoá ra máy đạp xe",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Tùng",
+   "boiCanhMoi": "Bãi đậu xe trống có cây, rồi công viên có máy tập, ban ngày thành ban đêm",
+   "tomTatCanh": [
+    "Ôm con mèo hoá ra cái túi, xe hơi hoá ra máy đạp xe"
+   ],
+   "thoaiVi": [
+    "[0-3.8s] Tùng: Đừng vội tin mọi thứ trên mạng, vì giờ cái gì cũng làm giả được.",
+    "[3.8-7.2s] Tùng: Bạn tưởng tui đang ôm con mèo hả? Thiệt ra tui đang ôm cái túi.",
+    "[7.2-8.5s] Tùng: Cái túi thiệt đây nè.",
+    "[8.5-10.8s] Tùng: Coi xe hơi của tui nè. Đẹp hông?",
+    "[10.8-12.2s] Tùng: Thiệt ra là xe máy.",
+    "[12.2-15.2s] Tùng: Để tui leo lên cho coi.",
+    "[15.2-17.3s] Tùng: Mà thiệt ra cũng đâu phải xe máy.",
+    "[17.3-19.8s] Tùng: Chỗ này mới là chỗ thiệt nè,",
+    "[19.8-22.2s] Tùng: mà cũng đâu phải ban ngày, ban đêm đó.",
+    "[22.2-24.2s] Tùng: Đừng để bị gạt, hổng có gì thiệt đâu.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐỪNG ĐỂ BỊ GẠT NHA!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-11",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-45-1",
+   "stt": 62,
+   "mauGoc": {
+    "stt": 45,
+    "link": "https://www.youtube.com/shorts/XwaNipt82sc",
+    "tieuDe": "Bảng cài đặt của đời thiệt: bấm một cái, đêm thành ngày",
+    "thoiLuongGiay": 40
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Kiên",
+   "boiCanhMoi": "Sân bóng rổ trong khu chung cư, ban đêm, ban ngày, hoàng hôn",
+   "tomTatCanh": [
+    "Bảng cài đặt của đời thiệt: bấm một cái, đêm thành ngày"
+   ],
+   "thoaiVi": [
+    "[0-2s] Kiên: Tui mới tìm ra bảng cài đặt đời thiệt.",
+    "[2-5.6s] Kiên: Tăng sáng lên coi. Ủa, gì vậy? Trời đất ơi!",
+    "[5.6-8.4s] Kiên: Rồi, sáng như ban ngày luôn. Coi nè.",
+    "[8.4-11s] Kiên: Thấy bóng của tui luôn. Hổng cần đồ nghề mắc tiền.",
+    "[11-16.5s] Kiên: Cảnh này, hiệu ứng này, hết thảy đều làm bằng [tên công cụ].",
+    "[16.5-20.5s] Kiên: Rồi, bật đèn pin. Hay hông? Thôi, bỏ đi.",
+    "[20.5-21.9s] Kiên: Cho sáng lại luôn.",
+    "[21.9-25.4s] Kiên: Chụp một tấm coi. Cười lên nào! AI đó.",
+    "[25.4-28s] Kiên: Rồi, gửi cho bạn bè coi. Xong!",
+    "[33.6-37.2s] Kiên: Cuối cùng, bấm cái này. Đẹp. Vậy đó.",
+    "[37.2-39.8s] Kiên: Có đủ hết rồi đó, làm thử đi.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"BẢNG CÀI ĐẶT CỦA ĐỜI THIỆT\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 40,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-12",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-31-1",
+   "stt": 63,
    "mauGoc": {
     "stt": 31,
     "link": "https://www.tiktok.com/@ekaterina.skopenko/video/7509716046669024518",
@@ -2612,7 +2691,7 @@
   },
   {
    "id": "K1-CP-29-2",
-   "stt": 62,
+   "stt": 64,
    "mauGoc": {
     "stt": 29,
     "link": "https://www.tiktok.com/@hashem.alghaili/video/7507324137006845206",
@@ -2648,7 +2727,7 @@
   },
   {
    "id": "K1-CP-36-1",
-   "stt": 63,
+   "stt": 65,
    "mauGoc": {
     "stt": 36,
     "link": "https://www.youtube.com/shorts/ttap0LawK24",
@@ -2682,9 +2761,198 @@
    "thoiLuongGiay": 29,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-14",
    "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-37-2",
+   "stt": 66,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.youtube.com/shorts/IJoYZYUT4Kw",
+    "tieuDe": "Đêm: xích lô thành ghế đẩu, gà con thành củ khoai",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Khuê; Long",
+   "boiCanhMoi": "Sân gạch trước nhà vườn ban đêm, ban ngày, rồi trong nhà",
+   "tomTatCanh": [
+    "Đêm: xích lô thành ghế đẩu, gà con thành củ khoai"
+   ],
+   "thoaiVi": [
+    "[0-4s] Khuê: Mọi thứ trên mạng giờ toàn là giả, nên đừng tin gì hết nha.",
+    "[4-6.7s] Khuê: Coi xích lô đẹp nè. Thiệt ra là cái ghế đẩu.",
+    "[7-9.5s] Khuê: Giỡn thôi, làm gì có cái ghế nào.",
+    "[9.5-12s] Khuê: Coi con gà con tui đang cầm nè.",
+    "[12-14.5s] Khuê: Thiệt ra tui đang cầm củ khoai lang.",
+    "[14.7-17s] Khuê: Mà thiệt ra tui hổng cầm gì hết.",
+    "[17-20.7s] Khuê: Giờ cũng đâu phải ban đêm, ban ngày mà.",
+    "[21.5-23s] Khuê: Thiệt ra tui đang ở nhà.",
+    "[23-25.8s] Long: Mà ghê nhất là: tui là con trai.",
+    "[26.3-29.6s] Long: Đừng tin gì hết. Chia sẻ cho ai cần biết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"MẠNG XÃ HỘI GIỜ TOÀN LÀ GIẢ\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 30,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-16",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-39-2",
+   "stt": 67,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.youtube.com/shorts/oqTfbYDrxXs",
+    "tieuDe": "Trái dừa, cái áo, khuôn mặt, bầu trời: cái gì cũng đổi được",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Trang; Minh",
+   "boiCanhMoi": "Bờ kè bên sông, ban ngày rồi ban đêm",
+   "tomTatCanh": [
+    "Trái dừa, cái áo, khuôn mặt, bầu trời: cái gì cũng đổi được"
+   ],
+   "thoaiVi": [
+    "[0-2.7s] Trang: Để tui cho coi vì sao đừng vội tin mạng xã hội.",
+    "[2.7-4.6s] Trang: Coi trái dừa nè, đổi được luôn.",
+    "[4.6-6.4s] Trang: Coi áo tui nè, cũng đổi được luôn.",
+    "[6.4-8.4s] Trang: Coi mặt tui nè, đổi thành người khác luôn.",
+    "[8.4-10.9s] Minh: Ghê nhất là bầu trời nè, đổi thành ban đêm,",
+    "[10.9-14.2s] Minh: mấy thứ khác vẫn y nguyên, muốn đổi lại cũng được.",
+    "[14.2-17s] Minh: Nguy hiểm lắm, chia sẻ cho mọi người cùng biết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐỪNG VỘI TIN MẠNG XÃ HỘI!\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 17,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-17",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-40-2",
+   "stt": 68,
+   "mauGoc": {
+    "stt": 40,
+    "link": "https://www.youtube.com/shorts/UfuWrKEPuOQ",
+    "tieuDe": "Ông Ba mở thùng: kính râm, nón đỏ, thiệt hay giả?",
+    "thoiLuongGiay": 41
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Ông Ba",
+   "boiCanhMoi": "Hiên nhà Việt Nam buổi sáng, thùng giấy trên bàn, túi vải",
+   "tomTatCanh": [
+    "Ông Ba mở thùng: kính râm, nón đỏ, thiệt hay giả?"
+   ],
+   "thoaiVi": [
+    "[0-4.6s] Ông Ba: Nói thiệt, AI giờ giống thiệt tới mức ông hổng biết cái nào thiệt, cái nào giả luôn.",
+    "[4.6-8.6s] Ông Ba: Coi ông nè. Ông gõ vô cái thùng nè. Mở thùng ra luôn cũng được.",
+    "[8.6-12.7s] Ông Ba: Lấy cái kính râm xịn này ra, rồi ông đeo lên.",
+    "[12.7-14.8s] Ông Ba: Mấy đứa nghĩ nó thiệt hay giả?",
+    "[14.8-17.3s] Ông Ba: Cái kính râm này là thiệt, hay là giả?",
+    "[17.3-19.3s] Ông Ba: Còn cái này thì sao? Coi cái túi nè.",
+    "[19.3-22s] Ông Ba: Ông lấy ra được cái nón đỏ này luôn.",
+    "[22.7-25.4s] Ông Ba: Mấy đứa nghĩ cái nón này thiệt hay giả?",
+    "[25.4-28s] Ông Ba: Đó, nhận ra thiệt hay giả thì bình luận nha.",
+    "[28-29.3s] Ông Ba: Cái gì thiệt? Cái gì giả?",
+    "[29.3-33.3s] Ông Ba: Chia sẻ cho mọi người biết là giờ cái gì cũng làm giả được hết nha.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"CÁI GÌ THIỆT? CÁI GÌ GIẢ?\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 41,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-17",
+   "gioDang": "15:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-42-2",
+   "stt": 69,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.youtube.com/shorts/VRkwPc1XhFo",
+    "tieuDe": "Ăn hủ tiếu lề đường, uống trà đá, che mặt: AI hay thiệt?",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Việt; Thảo",
+   "boiCanhMoi": "Xe hủ tiếu lề đường ban đêm, bàn ghế nhựa thấp, đèn vàng",
+   "tomTatCanh": [
+    "Ăn hủ tiếu lề đường, uống trà đá, che mặt: AI hay thiệt?"
+   ],
+   "thoaiVi": [
+    "[0-2s] Việt: Đố bạn biết đây có phải AI hông?",
+    "[2-5.5s] Việt: Coi tui ăn hủ tiếu nè.",
+    "[6-8s] Việt: Coi từng nét mặt của tui nè.",
+    "[8-11.8s] Việt: Còn tui uống trà đá thì sao?",
+    "[11.8-13.8s] Việt: À, trà đá ngon ghê.",
+    "[13.8-15.8s] Việt: Tui che mặt lại thì sao?",
+    "[15.8-17.8s] Việt: Hay tui đi vòng vòng luôn nè.",
+    "[17.8-19.8s] Việt: Bạn có nhận ra là AI hông?",
+    "[19.8-21.8s] Thảo: Bình luận nha, rồi chia sẻ giùm tui.",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"ĐỐ BẠN BIẾT ĐÂY LÀ AI?\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 22,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-18",
+   "gioDang": "08:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-43-2",
+   "stt": 70,
+   "mauGoc": {
+    "stt": 43,
+    "link": "https://www.youtube.com/shorts/LuL87eF_kw0",
+    "tieuDe": "Coi nếp nhăn của tui nè: bác Sáu là AI hay thiệt?",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
+   "nhanVatMoi": "Bác Sáu; Mai Anh",
+   "boiCanhMoi": "Hiên nhà vườn ban đêm có bàn tre, ấm trà; khung cuối là phòng trong nhà",
+   "tomTatCanh": [
+    "Coi nếp nhăn của tui nè: bác Sáu là AI hay thiệt?"
+   ],
+   "thoaiVi": [
+    "[0-4s] Bác Sáu: Nói thiệt đi, bạn có phân biệt nổi cái nào AI, cái nào thiệt hông?",
+    "[4-7s] Bác Sáu: Coi mặt tui nè. Coi nếp nhăn của tui nè.",
+    "[7-9.8s] Bác Sáu: Coi cái má nhúc nhích lúc tui nói chuyện nè.",
+    "[11.6-13s] Bác Sáu: Nhìn y như thiệt, đúng hông?",
+    "[13-16s] Bác Sáu: Giờ coi cái bàn này nè.",
+    "[16-19s] Bác Sáu: Đồ trên bàn tui đụng được, dời đi cũng được.",
+    "[20-24s] Bác Sáu: Tui nói hết thảy đều do AI tạo ra, bạn có tin hông?",
+    "Chữ trên hình: tiêu đề cố định trên cùng: \"Bạn có tin hông?\", có phụ đề"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 24,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-18",
+   "gioDang": "15:20",
    "linkBaiDang": ""
   }
  ]

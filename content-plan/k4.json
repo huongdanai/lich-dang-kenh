@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T00:32:22+07:00",
+ "capNhat": "2026-12-26T01:13:30+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1144,10 +1144,10 @@
     "Nam: không cần biết quá nhiều công cụ, mà phải biết chọn hình đầu vào và kiểm soát kết quả của mình."
    ],
    "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
-   "thoiLuongGiay": 32,
+   "thoiLuongGiay": 36,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "16:45",
    "linkBaiDang": ""

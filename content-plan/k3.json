@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-26T00:31:27+07:00",
+ "capNhat": "2026-12-26T01:11:47+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1413,10 +1413,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
-   "thoiLuongGiay": 14,
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "11:15",
    "linkBaiDang": ""
@@ -1476,7 +1476,7 @@
    "thoiLuongGiay": 8,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-07",
    "gioDang": "16:15",
    "linkBaiDang": ""
@@ -1493,7 +1493,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam trung niên tóc vàng áo sọc đỏ, quần đen, tập đánh golf trên sân tập ban đêm",
-   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun ngắn tay ôm màu xám, quần túi hộp dài màu nâu, bốt",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), sơ mi dài tay cổ đứng kẻ sọc xanh than và trắng kem, khăn cổ nâu, quần đánh gôn kiểu cổ ống phồng túm dưới gối màu be, tất dài kem, giày da nâu",
    "boiCanhMoi": "Sân tập golf ngoại ô ban ngày, trời nhiều mây, lưới cũ, cỏ xơ",
    "tomTatCanh": [
     "Cảnh 1 (0-6s): bước tới thảm tập, vung gậy rồi tiếp đà",
