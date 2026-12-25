@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-25T15:41:26+07:00",
+ "capNhat": "2026-12-25T15:48:16+07:00",
  "videos": [
   {
    "id": "K7-CP-01-1",
@@ -1046,7 +1046,7 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
    "nhanVatMoi": "Nữ chính, tóc buông, váy dạ tiệc satin xanh ngọc dài tay, túi da nhỏ đỏ rượu quai cứng",
-   "boiCanhMoi": "Nhà vệ sinh nhà hàng sang ban đêm, bàn đá xám, vòi giọt đen treo, đèn trần trắng thường",
+   "boiCanhMoi": "Nhà vệ sinh nhà hàng sang ban đêm, bàn đá nhám, vòi giọt đen treo, đèn trần trắng thường",
    "tomTatCanh": [
     "Cảnh 1 (0-2s): nữ bước tới bàn đá, đặt túi. Chữ như mẫu: 'POV: Lần đầu vô nhà hàng sang'",
     "Cảnh 2 (2-9,5s): ngửa hai tay dưới giọt treo chờ nước, chỉ ngón tay vào vòi, cúi nhìn từ dưới lên",
@@ -1092,7 +1092,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:30",
    "linkBaiDang": ""
@@ -1109,7 +1109,7 @@
    "bienThe": 2,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Cô gái tóc vàng treo ngoài cánh máy bay riêng, hành khách trong cabin giơ điện thoại chụp",
-   "nhanVatMoi": "Nữ chính vest và quần ngắn trắng kem, khăn lụa đỏ, cao gót đỏ, túi xanh lá đậm; người chụp là bà tóc bạc đeo khuyên ngọc trai",
+   "nhanVatMoi": "Nữ chính vest và quần ngắn trắng kem, khăn lụa đỏ, cao gót đỏ, túi xanh lá đậm; người chụp là bà tóc bạc sơ mi lụa xanh nhạt",
    "boiCanhMoi": "Ngoài cánh máy bay riêng giữa trưa nắng gắt, mây trắng tơi; khoang cabin cửa sổ tròn",
    "tomTatCanh": [
     "Cảnh 1 (0-2,8s): cận mặt cô la, máy lùi ra: cô treo một tay ngoài cánh máy bay, ôm túi, đạp chân",
@@ -1159,6 +1159,691 @@
    "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-04",
    "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-04-3",
+   "stt": 40,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/DhIT2AtIfms/",
+    "tieuDe": "Người khác và Tôi: vật lộn với đồ vật",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
+   "nhanVatMoi": "Nam chính leo thang duyên dáng; nữ chính áo thun xám, quần yếm vật lộn với thang gấp",
+   "boiCanhMoi": "Kho sách cũ của trường; sân sau nhà ngày nhiều mây",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:', người leo thang nhẹ nhàng, tạo dáng, xoay quanh thang",
+    "Cảnh 2 (6-13s): chữ 'TÔI:', người ôm thang gấp nặng, ngó lên, thử dịch thang rồi sững sờ"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #4 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-19-1",
+   "stt": 41,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.instagram.com/reel/DfrMQkBIMXM/",
+    "tieuDe": "Luật: không được hôn",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi áo khoác dài trong hành lang vòm đá ban đêm",
+   "nhanVatMoi": "Nữ áo khoác dạ đỏ rượu, áo len cổ cao trắng ngà; nam áo khoác dạ nâu đậm, áo cổ lọ đen",
+   "boiCanhMoi": "Hành lang vòm đá cũ ban đêm, đèn tường thường",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô xoay hai vòng tới, áo khoác và tóc bay, anh đỡ lưng cô. Chữ như mẫu: 'luật: không được hôn'",
+    "Cảnh 2 (3-13s): hai người sát mặt nhau, cười, cố không hôn, máy lại gần chậm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #19 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-09-3",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/Dg7cmUFpaey/",
+    "tieuDe": "Cặp đôi chọc nhau vì chênh chiều cao",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
+   "nhanVatMoi": "Nữ áo hoodie vàng nhạt, quần jean; nam áo thun trắng, sơ mi trơn xanh mở cúc",
+   "boiCanhMoi": "Sân khu tập thể buổi sáng, tường ố, xe máy dựng lệch",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): anh đưa lòng bàn tay thấp rồi cao cho cô đập, giơ thật cao cho cô nhảy với",
+    "Cảnh 2 (5-8,5s): anh úp tay lên đỉnh đầu cô như đo chiều cao, cô vung tay với không tới",
+    "Cảnh 3 (8,5-11,5s): cô phồng má dỗi, anh nhìn xuống cười",
+    "Cảnh 4 (11,5-14s): anh dang tay ôm cô"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #9 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-01-4",
+   "stt": 43,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhLdbDCtF75/",
+    "tieuDe": "Hậu trường chụp ảnh: ném cánh hoa",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
+   "nhanVatMoi": "Nữ váy len dài màu rêu; người tung là cô bạn thân tóc ngắn, tung lá vàng khô",
+   "boiCanhMoi": "Phòng trọ nhỏ tường sơn cũ, nệm trải sàn, điện thoại trên chân máy",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): cô ngồi tạo dáng trước điện thoại trên chân máy, người phía sau ôm chậu đồ, đếm 'Ba, hai, một!'",
+    "Cảnh 2 (5-10s): người phía sau tung một nắm lớn rơi như mưa, cô vẫn giữ dáng",
+    "Cảnh 3 (10-15s): tung đợt lớn bằng hai tay, cô giơ tay đón, cả hai cười",
+    "Cảnh 4 (15-17s): cô với tay tắt máy quay"
+   ],
+   "thoaiVi": [
+    "Người tung (đếm to, đầu video): Ba, hai, một!"
+   ],
+   "nhac": "Nhạc nền theo mẫu #1 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-4",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ áo ngủ lụa xanh nhạt; nam áo ba lỗ trắng",
+   "boiCanhMoi": "Phòng tắm nhỏ gạch cũ, đèn tuýp, khăn vắt lệch",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): cô chuốt mascara miệng há chữ O, anh đứng sau nhại theo",
+    "Cảnh 2 (6-9s): cô giơ dao cạo lông mày áp lên má, chu môi",
+    "Cảnh 3 (9-11s): cô dựng dao cạo dưới mũi thành bộ ria",
+    "Cảnh 4 (11-15s): cô nhìn máy tỉnh bơ, anh đứng sau đơ mặt"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #12 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-20-1",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.instagram.com/reel/DeoGgVcvbJT/",
+    "tieuDe": "Ngả người ở nhiều nơi",
+    "thoiLuongGiay": 6
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi ngả người cùng một dáng ở nhiều nơi",
+   "nhanVatMoi": "Mỗi nơi một bộ đồ đôi, màu trơn",
+   "boiCanhMoi": "Bờ hồ nhiều mây, phố cũ, sân ga, chợ, đồi cỏ khô và bốn nơi khác",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3,3s): cô ngả người thẳng vào ngực anh, ngửa mặt nhìn lên, anh đỡ eo",
+    "Cảnh 2 (3,3-6,6s): cùng dáng đó ở 8 nơi khác, mỗi nơi một bộ đồ, đổi theo nhịp nhạc"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #20 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-10-4",
+   "stt": 46,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dgm73WUsa8w/",
+    "tieuDe": "Cặp đôi ngượng trên phố đêm",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
+   "nhanVatMoi": "Nữ áo len xanh da trời, chân váy đen dài; nam áo gió đen trơn",
+   "boiCanhMoi": "Bãi giữ xe cạnh chợ đêm, đèn tuýp, người qua lại phía xa",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,5s): anh bế cô lùi ra xa máy rồi đặt xuống",
+    "Cảnh 2 (2,5-7s): cô nhảy, anh khoanh tay mặt tỉnh nhưng chân vẫn nhảy theo, rồi phì cười",
+    "Cảnh 3 (7-8,7s): anh ôm đầu cười ngượng",
+    "Cảnh 4 (8,7-10s): anh kéo cô vào ôm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #10 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-21-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.instagram.com/reel/C2LIps_vUp1/",
+    "tieuDe": "Nếm hai ly nước trong xe",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Vợ chồng ngồi trong xe, vợ nếm hai ly nước",
+   "nhanVatMoi": "Nữ áo thun hồng nhạt; nam áo polo xanh đậm",
+   "boiCanhMoi": "Trong xe hơi cũ đậu bên đường, trưa nắng, hai ly nước khác màu",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): hai người ngồi trong xe, cô nếm ly thứ nhất rồi ly thứ hai",
+    "Cảnh 2 (5-10s): cô nghĩ, giữ ly ngon, đưa anh ly còn lại",
+    "Cảnh 3 (10-13s): anh nhận ly, chấp nhận, cô uống ngon lành"
+   ],
+   "thoaiVi": [
+    "Nữ (tỉnh bơ): Em thích ly này hơn, ly kia của anh nha."
+   ],
+   "nhac": "Nhạc nền theo mẫu #21 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-04-4",
+   "stt": 48,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/DhIT2AtIfms/",
+    "tieuDe": "Người khác và Tôi: vật lộn với đồ vật",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
+   "nhanVatMoi": "Nữ chính váy công sở leo thang duyên dáng; nam chính áo bảo hộ cam vật lộn với thang",
+   "boiCanhMoi": "Sảnh văn phòng cũ; mái tôn sau nhà",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:', người leo thang nhẹ nhàng, tạo dáng, xoay quanh thang",
+    "Cảnh 2 (6-13s): chữ 'TÔI:', người ôm thang gấp nặng, ngó lên, thử dịch thang rồi sững sờ"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #4 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-11-4",
+   "stt": 49,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/Df4bw98sBto/",
+    "tieuDe": "Lần đầu đi nhà hàng sang: loay hoay với vòi cảm ứng",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
+   "nhanVatMoi": "Nam chính sơ mi trắng, áo ghi lê đen, túi da nâu",
+   "boiCanhMoi": "Nhà vệ sinh nhà hàng tường gạch thô, đèn trần trắng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): đặt túi lên bàn đá. Chữ như mẫu: 'POV: Lần đầu vô nhà hàng sang'",
+    "Cảnh 2 (2-9,5s): ngửa hai tay dưới vòi giọt treo chờ nước, chỉ ngón tay, cúi nhìn từ dưới lên",
+    "Cảnh 3 (9,5-12,7s): cầm vòi vặn, kéo dây, vẫn không có nước",
+    "Cảnh 4 (12,7-15s): xách túi, mím cười như không có gì rồi đi"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #11 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-5",
+   "stt": 50,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 5,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ áo choàng tắm trắng, tóc kẹp lệch; nam áo thun đen",
+   "boiCanhMoi": "Phòng khách sạn bình dân, gương ố mép",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): cô chuốt mascara miệng há chữ O, anh đứng sau nhại theo",
+    "Cảnh 2 (6-9s): cô giơ dao cạo lông mày áp lên má, chu môi",
+    "Cảnh 3 (9-11s): cô dựng dao cạo dưới mũi thành bộ ria",
+    "Cảnh 4 (11-15s): cô nhìn máy tỉnh bơ, anh đứng sau đơ mặt"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #12 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-01-5",
+   "stt": 51,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.instagram.com/reel/DhLdbDCtF75/",
+    "tieuDe": "Hậu trường chụp ảnh: ném cánh hoa",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 5,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái váy lụa đỏ ngồi ghế cạnh cây thông Noel, ông già ngồi sàn hất chậu cánh hồng lên người cô",
+   "nhanVatMoi": "Nữ áo sơ mi trắng, quần âu đen; người tung là cậu em trai, tung bóng bay nhỏ nhiều màu",
+   "boiCanhMoi": "Phòng khách nhà cũ, quạt cây, tủ gỗ, điện thoại trên chân máy",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): cô ngồi tạo dáng trước điện thoại trên chân máy, người phía sau ôm chậu đồ, đếm 'Ba, hai, một!'",
+    "Cảnh 2 (5-10s): người phía sau tung một nắm lớn rơi như mưa, cô vẫn giữ dáng",
+    "Cảnh 3 (10-15s): tung đợt lớn bằng hai tay, cô giơ tay đón, cả hai cười",
+    "Cảnh 4 (15-17s): cô với tay tắt máy quay"
+   ],
+   "thoaiVi": [
+    "Người tung (đếm to, đầu video): Ba, hai, một!"
+   ],
+   "nhac": "Nhạc nền theo mẫu #1 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-19-2",
+   "stt": 52,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.instagram.com/reel/DfrMQkBIMXM/",
+    "tieuDe": "Luật: không được hôn",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi áo khoác dài trong hành lang vòm đá ban đêm",
+   "nhanVatMoi": "Nữ áo khoác bò, váy trắng; nam áo khoác da đen trơn",
+   "boiCanhMoi": "Cầu thang bộ khu chung cư cũ, trưa, nắng lọt qua ô thoáng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô xoay hai vòng tới, áo khoác và tóc bay, anh đỡ lưng cô. Chữ như mẫu: 'luật: không được hôn'",
+    "Cảnh 2 (3-13s): hai người sát mặt nhau, cười, cố không hôn, máy lại gần chậm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #19 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-09-4",
+   "stt": 53,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/Dg7cmUFpaey/",
+    "tieuDe": "Cặp đôi chọc nhau vì chênh chiều cao",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 4,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chàng cao giơ tay lên, cô gái nhảy chạm không tới, dỗi rồi được ôm",
+   "nhanVatMoi": "Nữ đồng phục phục vụ quán xanh lá; nam tạp dề đen",
+   "boiCanhMoi": "Quán ăn nhỏ lúc dọn hàng, ghế nhựa xếp chồng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): anh đưa lòng bàn tay thấp rồi cao cho cô đập, giơ thật cao cho cô nhảy với",
+    "Cảnh 2 (5-8,5s): anh úp tay lên đỉnh đầu cô như đo chiều cao, cô vung tay với không tới",
+    "Cảnh 3 (8,5-11,5s): cô phồng má dỗi, anh nhìn xuống cười",
+    "Cảnh 4 (11,5-14s): anh dang tay ôm cô"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #9 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-10-5",
+   "stt": 54,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dgm73WUsa8w/",
+    "tieuDe": "Cặp đôi ngượng trên phố đêm",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 5,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo phao kem nhảy trên phố đêm, chàng hoodie đen đứng đơ rồi ôm cô xoay",
+   "nhanVatMoi": "Nữ áo khoác vàng nghệ, quần đen; nam áo len xám, quần kaki",
+   "boiCanhMoi": "Sân trường giờ ra về, trời nhiều mây, vài người đi ngang",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,5s): anh bế cô lùi ra xa máy rồi đặt xuống",
+    "Cảnh 2 (2,5-7s): cô nhảy, anh khoanh tay mặt tỉnh nhưng chân vẫn nhảy theo, rồi phì cười",
+    "Cảnh 3 (7-8,7s): anh ôm đầu cười ngượng",
+    "Cảnh 4 (8,7-10s): anh kéo cô vào ôm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #10 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-20-2",
+   "stt": 55,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.instagram.com/reel/DeoGgVcvbJT/",
+    "tieuDe": "Ngả người ở nhiều nơi",
+    "thoiLuongGiay": 6
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi ngả người cùng một dáng ở nhiều nơi",
+   "nhanVatMoi": "Mỗi nơi một bộ đồ, tông xanh và be",
+   "boiCanhMoi": "Bến phà, hẻm nhỏ, cầu bộ hành, ruộng lúa, bến xe và bốn nơi khác",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3,3s): cô ngả người thẳng vào ngực anh, ngửa mặt nhìn lên, anh đỡ eo",
+    "Cảnh 2 (3,3-6,6s): cùng dáng đó ở 8 nơi khác, mỗi nơi một bộ đồ, đổi theo nhịp nhạc"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #20 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-04-5",
+   "stt": 56,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/DhIT2AtIfms/",
+    "tieuDe": "Người khác và Tôi: vật lộn với đồ vật",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 5,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái đồ trắng leo thang duyên dáng, sau đó chàng trai hoodie vàng vật lộn với thang",
+   "nhanVatMoi": "Nam chính áo len trắng leo thang duyên dáng; nữ chính áo mưa trong vật lộn với thang gấp",
+   "boiCanhMoi": "Tiệm đèn cũ; ban công ngày mưa nhỏ",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): chữ 'NGƯỜI TA:', người leo thang nhẹ nhàng, tạo dáng, xoay quanh thang",
+    "Cảnh 2 (6-13s): chữ 'TÔI:', người ôm thang gấp nặng, ngó lên, thử dịch thang rồi sững sờ"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #4 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-11-5",
+   "stt": 57,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/Df4bw98sBto/",
+    "tieuDe": "Lần đầu đi nhà hàng sang: loay hoay với vòi cảm ứng",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 5,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo vest đen loay hoay không biết bật vòi nước giọt treo trong nhà vệ sinh sang",
+   "nhanVatMoi": "Nữ chính áo dài trắng ngà trơn, túi vải đỏ",
+   "boiCanhMoi": "Nhà vệ sinh nhà hàng trong nhà cổ, tường vôi ố, đèn trần",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): đặt túi lên bàn đá. Chữ như mẫu: 'POV: Lần đầu vô nhà hàng sang'",
+    "Cảnh 2 (2-9,5s): ngửa hai tay dưới vòi giọt treo chờ nước, chỉ ngón tay, cúi nhìn từ dưới lên",
+    "Cảnh 3 (9,5-12,7s): cầm vòi vặn, kéo dây, vẫn không có nước",
+    "Cảnh 4 (12,7-15s): xách túi, mím cười như không có gì rồi đi"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #11 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-21-2",
+   "stt": 58,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.instagram.com/reel/C2LIps_vUp1/",
+    "tieuDe": "Nếm hai ly nước trong xe",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Vợ chồng ngồi trong xe, vợ nếm hai ly nước",
+   "nhanVatMoi": "Nữ áo khoác gió trắng; nam áo thun xám",
+   "boiCanhMoi": "Trong xe tải nhỏ đậu ở trạm nghỉ, trời mưa, hai ly nước khác màu",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): hai người ngồi trong xe, cô nếm ly thứ nhất rồi ly thứ hai",
+    "Cảnh 2 (5-10s): cô nghĩ, giữ ly ngon, đưa anh ly còn lại",
+    "Cảnh 3 (10-13s): anh nhận ly, chấp nhận, cô uống ngon lành"
+   ],
+   "thoaiVi": [
+    "Nữ (tỉnh bơ): Em thích ly này hơn, ly kia của anh nha."
+   ],
+   "nhac": "Nhạc nền theo mẫu #21 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-12-6",
+   "stt": 59,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DfW8C3Lsuwo/",
+    "tieuDe": "Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 6,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái dùng nhầm đồ trang điểm trước gương, chàng đứng sau đơ mặt nhìn camera",
+   "nhanVatMoi": "Nữ áo len tím nhạt; nam áo sơ mi xanh đậm",
+   "boiCanhMoi": "Gương tủ áo trong phòng ngủ bừa quần áo, đèn trần trắng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): cô chuốt mascara miệng há chữ O, anh đứng sau nhại theo",
+    "Cảnh 2 (6-9s): cô giơ dao cạo lông mày áp lên má, chu môi",
+    "Cảnh 3 (9-11s): cô dựng dao cạo dưới mũi thành bộ ria",
+    "Cảnh 4 (11-15s): cô nhìn máy tỉnh bơ, anh đứng sau đơ mặt"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #12 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "09:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-19-3",
+   "stt": 60,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.instagram.com/reel/DfrMQkBIMXM/",
+    "tieuDe": "Luật: không được hôn",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cặp đôi áo khoác dài trong hành lang vòm đá ban đêm",
+   "nhanVatMoi": "Nữ áo len xanh rêu, chân váy dài kem; nam áo măng tô xám",
+   "boiCanhMoi": "Sân ga xe lửa cũ chiều nhiều mây",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô xoay hai vòng tới, áo khoác và tóc bay, anh đỡ lưng cô. Chữ như mẫu: 'luật: không được hôn'",
+    "Cảnh 2 (3-13s): hai người sát mặt nhau, cười, cố không hôn, máy lại gần chậm"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #19 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "12:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-05-3",
+   "stt": 61,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.instagram.com/reel/DhMzhlLNgBC/",
+    "tieuDe": "Thực ra tôi là phù thủy: vỗ tay, tuyết nổ",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 3,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái áo lông xám đứng giữa đồi tuyết, vỗ tay thì tuyết nổ tung sau lưng",
+   "nhanVatMoi": "Nữ áo khoác dạ xanh cobalt, quần đen",
+   "boiCanhMoi": "Sân kho cũ trời nhiều mây, bụi phấn màu nổ sau lưng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô giang hai tay cười rồi vỗ tay",
+    "Cảnh 2 (3-7s): phía sau lưng nổ tung, cô làm hình trái tim theo nhịp",
+    "Cảnh 3 (7-12s): cô nhắm mắt rụt vai rồi xòe hai tay 'làm phép'"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #5 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "15:30",
    "linkBaiDang": ""
   }
  ]

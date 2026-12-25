@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T15:45:45+07:00",
+ "capNhat": "2026-12-25T15:48:01+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -27,9 +27,9 @@
    "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-gen",
    "ngayDuKien": "2026-12-26",
-   "gioDang": "",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   },
   {
@@ -59,7 +59,7 @@
    "doPhanGiai": "720p",
    "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-27",
-   "gioDang": "",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   },
   {
@@ -89,7 +89,7 @@
    "doPhanGiai": "720p",
    "trangThai": "dang-lam",
    "ngayDuKien": "2026-12-28",
-   "gioDang": "",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   },
   {
@@ -120,7 +120,7 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-29",
-   "gioDang": "",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   },
   {
@@ -136,8 +136,12 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Chó golden nâu vàng, váy xoè trắng",
    "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu",
-   "boiCanhMoi": "Bối cảnh khác phòng tập, từ ảnh nền thật",
-   "tomTatCanh": [],
+   "boiCanhMoi": "Sân phơi đồ nhà phố, trời nhiều mây, thay cho phòng tập ba lê",
+   "tomTatCanh": [
+    "Cảnh 1: golden mặc váy xoè, nhún nhảy bằng hai chân sau, mặt nghiêm túc",
+    "Cảnh 2: cận hai chân sau đi nhón từng bước nhỏ",
+    "Cảnh 3: golden đi ngang, đá cao chân qua cái thau nhựa, đứng lại nhìn máy cười"
+   ],
    "thoaiVi": [],
    "nhac": "",
    "thoiLuongGiay": null,
@@ -145,7 +149,7 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-30",
-   "gioDang": "",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   }
  ]

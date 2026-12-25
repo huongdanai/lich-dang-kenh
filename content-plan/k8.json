@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-25T14:44:48+07:00",
+ "capNhat": "2026-12-25T15:48:05+07:00",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -9,7 +9,7 @@
    "mauGoc": {
     "stt": 1,
     "link": "https://www.instagram.com/reel/DhRDftLALqp/",
-    "tieuDe": "Mi giả khổng lồ: cô chớp mi, việc nhà tự xong (@hisep.ai)",
+    "tieuDe": "Mi giả khổng lồ: chớp mắt là xong việc nhà",
     "thoiLuongGiay": 24
    },
    "bienThe": 1,
@@ -27,14 +27,329 @@
     "Cảnh 12-14 (19,03-24,3s): thuyền: cô lấy mái chèo, chớp mi trước cánh buồm, kéo lùi toàn cảnh thuyền lướt xa"
    ],
    "thoaiVi": [],
-   "nhac": "Nhạc tách từ video mẫu (Sếp nhận rủi ro bản quyền), một bản liền 24,3s; không lời, không chữ chèn",
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
    "thoiLuongGiay": 24,
-   "model": "magic-video",
+   "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-dang",
    "ngayDuKien": "2026-12-25",
    "gioDang": "14:35",
    "linkBaiDang": "https://www.facebook.com/reel/2661673374256140"
+  },
+  {
+   "id": "K8-OC-02-1",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.instagram.com/reel/Dcbv74MNAes/",
+    "tieuDe": "Lôi thôi ăn snack, trang điểm biến hình rồi mở cửa gặp cảnh sát",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc vàng búi rối ăn snack có nhãn; anh tóc đen cầm hồng đỏ; cảnh sát giơ ảnh anh trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Phòng khách tối ấm có sofa, ly cà phê, điều khiển, tạp chí; bếp xanh xô thơm sáng; hiên nhà ban đêm có đèn xe xanh đỏ nhấp nháy (không chữ)",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,6s): Vy mặt mộc búi tóc rối gà gật ăn snack trên sofa, giật mình, túi bay, lăn khỏi ghế",
+    "Cảnh 2 (2,6-3,57s): qua lỗ nhòm cửa, Bin ôm bó hồng đỏ cười ngại",
+    "Cảnh 3 (3,57-4,63s): cận mặt Vy mắt nhắm rồi mở bừng, hai tay ôm má há miệng",
+    "Cảnh 4-5 (4,68-6,47s): Vy dán sát tường cạnh cửa liếc ngang sợ hãi rồi chạy vào bếp",
+    "Cảnh 6-10 (6,47-9,13s): cận trang điểm: chuốt mascara (mi dài ra), phấn nền, má hồng, son đỏ, kẹp duỗi tóc",
+    "Cảnh 11-12 (9,13-11,2s): xoáy ánh sáng biến hình, Vy tóc dài thẳng, mi khổng lồ, áo khoác lửng tím, quần ống rộng đen, giày cao gót, tạo dáng",
+    "Cảnh 13-14 (11,2-12,7s): Vy bước ra mở cửa; cảnh sát người lớn nghiêm nghị giơ ảnh Bin (anh đang bị tìm bắt)",
+    "Cảnh 15 (12,7-13,53s): cận mặt Vy sốc, môi đỏ",
+    "Cảnh 16 (13,53-14,6s): Vy ỉu xìu đi cạnh cảnh sát ra xe (cô bị dẫn đi hỏi chuyện; không còng tay, không vũ khí, không chữ)"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-03-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.instagram.com/reel/DbTT2ZYt26i/",
+    "tieuDe": "Hẹn đầu ở quán cà phê: ảnh app và người thật",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc đen dài mặt mộc, áo ba lỗ đen, quần short; anh tóc xoăn râu, áo khoác jean đen trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Quán cà phê gỗ có cửa kính lớn, cây xanh, bàn tròn có hoa oải hương, hai ly latte",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2,47s): Vy mặt mộc bước tới bàn, Bin ngồi quay lưng ở tiền cảnh",
+    "Cảnh 2 (2,47-4,07s): Vy cúi người chống tay xuống bàn rồi ngồi",
+    "Cảnh 3 (4,07-5,83s): Bin nhìn điện thoại, nhăn mặt, nhướng mày",
+    "Cảnh 4 (5,83-7,3s): cận điện thoại có ảnh Vy lộng lẫy, sau đó Vy mặt mộc mờ phía sau",
+    "Cảnh 5 (7,3-11,3s): Vy lén trang điểm tại bàn: cọ, mascara, kẻ mắt, son, thành nụ cười lộng lẫy",
+    "Cảnh 6 (11,3-13,8s): Bin xem điện thoại rồi ngẩng nhìn Vy, mắt sáng lên",
+    "Cảnh 7 (13,8-17,16s): Vy hắt ly cà phê lên áo Bin, đứng dậy cầm túi bỏ đi"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-04-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.instagram.com/reel/Df-5DNwNdHh/",
+    "tieuDe": "Làm trán căng bóng, mặt đứng im",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc vàng pijama lụa hồng; anh cơ bắp áo xám; bác sĩ nam đeo găng trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Phòng khám làm đẹp sáng; phòng khách ấm tối; phòng tắm đá cẩm thạch có gương lớn",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1,8s): cận mặt Vy trên ghế phòng khám, trán nhăn gợn sóng, tay găng nhỏ giọt, trán căng bóng",
+    "Cảnh 2 (1,8-6,37s): Vy pijama lụa quét bụi bằng chổi lông hồng, Bin hớn hở bước vào dang tay, ném áo khoác và túi lên sofa",
+    "Cảnh 3 (6,37-10,03s): phòng tắm: Vy lau gương, Bin đánh răng phun bọt đầy gương",
+    "Cảnh 4-7 (10,03-15,47s): Bin nhìn mặt Vy, nhíu mày, sốc, rồi cười thích thú; mặt Vy đứng im",
+    "Cảnh 8-10 (15,47-18,9s): Bin ra cửa phòng tắm, Vy bước theo gõ chổi lông lên đầu anh, anh quay lại sốc; cận mặt Vy bất động"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 18,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-05-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.instagram.com/reel/DbN4BwYt0XY/",
+    "tieuDe": "Trang điểm tại quầy hộ chiếu sân bay",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc đen; nhân viên nam xét hộ chiếu trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Quầy kiểm hộ chiếu sân bay, giấy tờ không có tên nước hay huy hiệu thật",
+   "tomTatCanh": [
+    "Khoảng 7 cảnh: Vy đến quầy hộ chiếu, ảnh hộ chiếu khác mặt, Vy trang điểm ngay tại quầy cho giống ảnh, nhân viên xét rồi đóng dấu cho qua"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 18,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-06-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/DhHdvt4twDE/",
+    "tieuDe": "Tiệm làm mày và cà phê với bạn thân",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô búp bê tóc xoăn; bạn thân; thợ làm mày trong video mẫu",
+   "nhanVatMoi": "Vy: da be ấm, tóc đen rất dài có lọn tím, mi giả khổng lồ đen mềm, môi đỏ, áo khoác lửng tím, quần ống rộng đen có dây xích (bản mặt mộc: môi nhạt, mi thường, quầng mắt, tóc búi rối). Bin: người lớn, tóc đen xoăn, râu lún phún, khuyên tai vòng bạc, dây chuyền bạc;",
+   "boiCanhMoi": "Tiệm làm mày và quán cà phê",
+   "tomTatCanh": [
+    "Khoảng 14 cảnh: Vy làm mày ở tiệm, rồi ngồi cà phê với bạn thân, bạn khóc cười, cuối Vy soi gương selfie cùng thợ"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 22,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-07-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.instagram.com/reel/DbjBflQtLJr/",
+    "tieuDe": "Cặp đôi vào phòng nha",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cặp răng người (nữ tóc vàng giày đỏ, nam tóc nâu) và nha sĩ trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 9 cảnh: Vy và Bin hớt hải chạy vào phòng nha vì răng ố và niềng, nha sĩ chà răng từng người, phun nước, chiếu đèn xanh (kính che mắt), cuối cả hai cười toe răng trắng đi ra, nha sĩ vẫy tay"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-08-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.instagram.com/reel/DZX_xUJN14-/",
+    "tieuDe": "Khám da laser, chồng kính râm ló cửa",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Quả dừa quý cô lông hồng và chồng dừa kính râm trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 9 cảnh: Vy áo lông, túi trơn đi khám da, bác sĩ đánh dấu chấm bút, bắn laser lên giày và chân (tẩy lông), lau gel lên bụng; cuối Bin áo khoác dài kính râm ló đầu ra cửa rồi hạ kính nhìn, bác sĩ vẫy, hai người đứng cạnh nhau"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-09-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/DXWdqgCjRAf/",
+    "tieuDe": "Spa chăm vợ: gội, mát-xa, dưa chuột",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Anh vest xanh chăm vợ rắn tóc vàng ở spa; chỉ thấy tay người trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 7 cảnh: Bin chăm Vy ở spa: múc nước gội, lau khăn, mát-xa lưng, quấn khăn tóc, đặt dưa chuột lên mắt, thắp nến; Vy nằm im, cuối quấn khăn dưa chuột trên mắt, Bin đứng bên cạnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 12,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-10-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/DaltriRNEc3/",
+    "tieuDe": "Tỉa gọn thành người đẹp rồi soi gương",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Bông hồng nữ và chú cây gỗ trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 9 cảnh: Vy bước vào tiệm, được tỉa lông và tóc con, cắt tỉa tóc, xông hơi, nằm nghỉ, soi gương xoay người; cuối cùng ra cửa kính cùng Bin (ló ra từ chậu cây lớn), bác sĩ vẫy"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-11-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/DdltMgNt5nK/",
+    "tieuDe": "Tiệm gội làm tóc, tóc rối thành suôn mượt",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô nhân vật thân trắng chân xanh tóc dựng và chồng cà tím áo da trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 10 cảnh: Vy tóc bù xù đen điểm tím vào tiệm gội, gội bọt, sấy, tóc dài suôn mượt, soi gương; cuối Bin áo da ló ra cửa rồi hai người đi cùng nhau"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 20,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-12-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/DZ-9Gp7toJc/",
+    "tieuDe": "Cô dâu làm đẹp, chú rể ló cửa",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Cô dâu Ấn Độ hình quả dưa và chồng dưa mặc áo cưới trong video mẫu",
+   "nhanVatMoi": "Vy: tóc đen dài lọn tím, mi giả khổng lồ, đồ kín đáo; Bin người lớn râu lún phún; nhân vật thứ ba (bác sĩ, nha sĩ, thợ) dạng búp bê, blouse trắng, không logo",
+   "boiCanhMoi": "Tiệm làm đẹp, không chữ không logo",
+   "tomTatCanh": [
+    "Khoảng 15 cảnh: Vy cô dâu áo dài cưới đỏ được chăm da (đèn sáng có khói, lau gel, chấm bút, kính hồng); cuối Bin chú rể (áo dài nam hoặc vest, không huy hiệu) ló cửa kính râm rồi hai người nắm tay đứng trước tiệm"
+   ],
+   "thoaiVi": [],
+   "nhac": "nhạc nền theo nhịp video mẫu, không lời, không chữ chèn",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
   }
  ]
 }
