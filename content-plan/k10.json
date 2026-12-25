@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-25T15:05:24+07:00",
+ "capNhat": "2026-12-25T16:16:25+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -132,6 +132,322 @@
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-27",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7583413089790496022",
+    "tieuDe": "Cô gái cầm tai nghe: năm 2026 vẫn có người tưởng thật",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): cô gái trước rèm trắng, có một đoạn cực cận mặt",
+    "Cảnh 2 (7-9s): màn hình điện thoại",
+    "Cảnh 3 (9-12s): màn chữ mời bình luận"
+   ],
+   "thoaiVi": [
+    "[0,5-1,3s] Cô gái: Không thể tin được,",
+    "[1,4-2,4s] Cô gái: năm 2026 rồi",
+    "[2,4-4,0s] Cô gái: mà vẫn có người nghĩ mình là thật.",
+    "[4,1-4,8s] Cô gái: Nhìn kỹ đi,",
+    "[4,9-5,5s] Cô gái: gương mặt này,",
+    "[5,6-6,3s] Cô gái: giọng nói này",
+    "[6,3-7,3s] Cô gái: đều là AI."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 12,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-16-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.facebook.com/share/r/1PN2k9FjuT/",
+    "tieuDe": "Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-11s): bãi đất đêm, bồ câu trên tay biến thành cục đá rồi biến mất",
+    "Cảnh 2 (11-18s): bế con mèo xuống, tảng đá thành ghế gấp",
+    "Cảnh 3 (18-24s): xe máy thành ghế đẩu đỏ",
+    "Cảnh 4 (24-30s): đêm thành ngày, rồi thành trong nhà"
+   ],
+   "thoaiVi": [
+    "[0,2-1,8s] Chàng trai: Ê, bạn có phân biệt được",
+    "[1,8-2,9s] Chàng trai: cái nào là AI hông?",
+    "[3,0-4,4s] Chàng trai: Giờ cái gì cũng giả được hết.",
+    "[4,7-6,5s] Chàng trai: Nè, tui đang cầm con bồ câu nha.",
+    "[7,0-8,1s] Chàng trai: Ủa, cục đá!",
+    "[8,5-10,5s] Chàng trai: Mà thôi, tui hổng cầm gì hết.",
+    "[12,2-13,9s] Chàng trai: Còn con mèo này thì thiệt nha.",
+    "[15,9-17,1s] Chàng trai: Nhưng nó đâu có ngồi trên đá.",
+    "[17,3-18,7s] Chàng trai: Tảng đá là cái ghế gấp á!",
+    "[18,9-20,3s] Chàng trai: Còn cái xe tui đang sờ nè?",
+    "[21,4-23,0s] Chàng trai: Ghế đẩu của tui chớ xe gì.",
+    "[23,2-24,4s] Chàng trai: Mà trời đâu có tối.",
+    "[25,2-25,9s] Chàng trai: Thấy chưa,",
+    "[26,0-26,9s] Chàng trai: nắng nè.",
+    "[27,5-28,6s] Chàng trai: Tui ở nhà nha.",
+    "[28,9-30s] Chàng trai: Chia sẻ nè."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 30,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-12-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.facebook.com/share/r/1FFq1kCeSe/",
+    "tieuDe": "Ông cụ gãi lưng, ngồi ghế, ăn bánh tráng trộn",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cận mặt ông cụ trong phòng khách, máy lùi ra",
+    "Cảnh 2 (4-10s): cầm cây gãi lưng",
+    "Cảnh 3 (10-19s): ngồi xuống ghế, ăn bánh tráng trộn",
+    "Cảnh 4 (19-24s): hỏi người xem, vẫy tay"
+   ],
+   "thoaiVi": [
+    "[0,1-1,9s] Ông cụ: Bạn có nhận ra đây là AI không?",
+    "[2,2-3,4s] Ông cụ: Ông là ông ngoại đây.",
+    "[3,6-4,8s] Ông cụ: Đây là cây gãi lưng.",
+    "[5,2-6,8s] Ông cụ: Nhìn nó gãi vào lưng ông nè.",
+    "[8,6-10,4s] Ông cụ: Gãi vào là đã ghê luôn.",
+    "[11,0-12,7s] Ông cụ: Giờ ông ngồi xuống nghỉ một chút.",
+    "[13,3-15,8s] Ông cụ: Giờ ông ăn thử miếng bánh tráng trộn.",
+    "[17,4-18,9s] Ông cụ: Nhìn nét mặt này nè.",
+    "[19,3-21,3s] Ông cụ: Vậy bạn có nhận ra là AI không?",
+    "[21,7-22,4s] Ông cụ: Cho ông biết nha,",
+    "[22,4-24s] Ông cụ: và chia sẻ cho ai cần biết."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 24,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-34",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 34,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7567056719189183766",
+    "tieuDe": "Cô gái đeo kính tự quay trên phố cổ",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh liền (0-7s): cô gái tự quay trên vỉa hè phố cổ, nắng xuyên cây"
+   ],
+   "thoaiVi": [
+    "[0,2-1,2s] Cô gái: Đây là nhân vật AI",
+    "[1,2-2,8s] Cô gái: giống người nhất mà mình từng làm.",
+    "[3,1-4,5s] Cô gái: Nhìn mình thật 100%, đúng không?",
+    "[4,7-5,7s] Cô gái: Muốn học cách làm không?",
+    "[5,8-6,3s] Cô gái: Bình luận “CÁCH”",
+    "[6,3-7,1s] Cô gái: mình chỉ cho."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 7,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-20-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.facebook.com/share/v/1JxN5FouM3/",
+    "tieuDe": "Chàng trai, bồ câu, xe và ghế đẩu giữa bãi cỏ đêm",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-9s): bãi cỏ đêm, bồ câu thành cục đá rồi biến mất",
+    "Cảnh 2 (9-17s): xe hơi thành xe máy cũ, thành ghế nhựa",
+    "Cảnh 3 (17-20s): đêm thành ngày",
+    "Cảnh 4 (20-24s): căn phòng trắng"
+   ],
+   "thoaiVi": [
+    "[0,4-1,7s] Chàng trai: Đừng tin gì trên mạng lúc này,",
+    "[1,9-3,4s] Chàng trai: vì cái gì cũng có thể là giả.",
+    "[3,6-5,3s] Chàng trai: Tôi đang cầm con bồ câu.",
+    "[5,5-6,3s] Chàng trai: Mà thật ra,",
+    "[6,3-7,4s] Chàng trai: đây là cục đá.",
+    "[7,7-9,0s] Chàng trai: Mà thôi, tôi chẳng cầm gì cả.",
+    "[9,0-10,7s] Chàng trai: Còn đây là chiếc xe của tôi.",
+    "[11,9-12,4s] Chàng trai: Không,",
+    "[12,5-13,9s] Chàng trai: đây mới là xe Wave cũ của tôi.",
+    "[14,0-15,5s] Chàng trai: Thật ra là cái ghế của tôi.",
+    "[16,3-17,2s] Chàng trai: Giờ là ban đêm...",
+    "[17,3-18,0s] Chàng trai: Đùa thôi,",
+    "[18,0-19,2s] Chàng trai: giờ là ban ngày rồi.",
+    "[20,1-21,1s] Chàng trai: Đây mới là nhà tôi.",
+    "[21,3-22,9s] Chàng trai: Mạng xã hội giờ chẳng có gì thật,",
+    "[22,9-24s] Chàng trai: cẩn thận kẻo bị lừa."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 24,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-06",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7615322050869120278",
+    "tieuDe": "Chàng trai áo ba lỗ: chắc tôi không nên nói chuyện này",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): cận mặt, cực cận mắt, góc nghiêng bên cửa sổ",
+    "Cảnh 2 (7-10s): màn chữ ba bước"
+   ],
+   "thoaiVi": [
+    "[0,5-1,1s] Chàng trai: Chắc tôi không nên",
+    "[1,1-1,7s] Chàng trai: nói chuyện này,",
+    "[1,8-2,6s] Chàng trai: nhưng tôi không có thật.",
+    "[2,8-3,5s] Chàng trai: Nhìn da đi,",
+    "[3,6-4,4s] Chàng trai: nhìn từng chi tiết.",
+    "[4,4-5,6s] Chàng trai: Tôi là AI siêu thực,",
+    "[5,7-6,5s] Chàng trai: và tôi sẽ chỉ bạn",
+    "[6,5-7,3s] Chàng trai: cách tạo lại tôi."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 10,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-09",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7604571072033197334",
+    "tieuDe": "Cô gái đeo tai nghe trắng: trông thật lắm đúng không",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5,6s): cận mặt rồi lùi ra góc phòng có kệ sách",
+    "Cảnh 2 (5,6-8s): màn chữ ba bước"
+   ],
+   "thoaiVi": [
+    "[0,2-1,1s] Cô gái: Trông mình thật lắm,",
+    "[1,1-1,6s] Cô gái: đúng không?",
+    "[1,7-2,7s] Cô gái: Nhưng mình không tồn tại.",
+    "[3,2-4,3s] Cô gái: Đây là AI,",
+    "[4,5-5,6s] Cô gái: và đây là cách làm."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 8,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-03",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.tiktok.com/@ineffable.ai22/video/7579681775639809302",
+    "tieuDe": "Cô gái phát trực tiếp trong phòng chơi game",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): phòng chơi game đèn xanh, cận mặt",
+    "Cảnh 2 (3-5s): góc nghiêng, hiện ảnh gốc",
+    "Cảnh 3 (5-8s): cận mặt, mời bình luận"
+   ],
+   "thoaiVi": [
+    "[0,2-1,0s] Cô gái: Trông thật hả?",
+    "[1,3-1,9s] Cô gái: Không phải đâu.",
+    "[1,9-2,4s] Cô gái: Gương mặt này,",
+    "[2,4-3,0s] Cô gái: cử động này,",
+    "[3,1-3,9s] Cô gái: toàn AI.",
+    "[4,0-5,3s] Cô gái: Tạo ra từ đúng một tấm ảnh.",
+    "[5,8-6,4s] Cô gái: Bình luận “CÁCH”",
+    "[6,4-7,6s] Cô gái: để làm lại video này nha!"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 8,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-05",
    "gioDang": "17:50",
    "linkBaiDang": ""
   }

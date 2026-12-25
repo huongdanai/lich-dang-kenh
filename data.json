@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T16:00:05+07:00",
+ "capNhat": "2026-12-25T16:20:44+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -978,7 +978,7 @@
    "likes": 29,
    "comments": 1,
    "soLuc": "2026-12-24T06:25:15+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-10",
@@ -1091,7 +1091,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-25T06:28:10+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-10",
@@ -1251,7 +1251,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-11",
@@ -1397,7 +1397,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-11",
@@ -1622,7 +1622,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-11",
@@ -3326,7 +3326,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-25T06:23:35+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-23",
@@ -4374,8 +4374,8 @@
    "nenTang": "Instagram",
    "video": "Video CP-06-1 · Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
    "ma": "K7-CP-06-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DhXaqbhhGcZ",
    "views": null,
    "likes": null,
    "comments": null,
@@ -4391,8 +4391,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-06-1 · Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
    "ma": "K7-CP-06-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/TIWpz7Y1PRI",
    "views": null,
    "likes": null,
    "comments": null,
@@ -4408,8 +4408,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-07-2 · Gym: quấn và bẻ thanh sắt",
    "ma": "K3-CP-07-2",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2067531660609634",
    "views": null,
    "likes": null,
    "comments": null,
@@ -7053,6 +7053,23 @@
   },
   {
    "ngay": "2026-12-29",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 16-1 · Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
+   "ma": "K10-16-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-29",
    "gio": "18:30",
    "gioYT": "",
    "kenhId": "K12",
@@ -7682,6 +7699,23 @@
   },
   {
    "ngay": "2026-12-30",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 27 · Cô gái cầm tai nghe: năm 2026 vẫn có người tưởng thật",
+   "ma": "K10-27",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-30",
    "gio": "18:30",
    "gioYT": "",
    "kenhId": "K12",
@@ -8243,6 +8277,23 @@
   },
   {
    "ngay": "2026-12-31",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 12-1 · Ông cụ gãi lưng, ngồi ghế, ăn bánh tráng trộn",
+   "ma": "K10-12-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-31",
    "gio": "18:30",
    "gioYT": "",
    "kenhId": "K12",
@@ -8668,6 +8719,23 @@
   },
   {
    "ngay": "2027-01-01",
+   "gio": "16:45",
+   "gioYT": "17:15",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video T1-05-1 · Ảnh AI nhìn giả vì quá sạch: thêm góc lạ và lỗi nhẹ (mẫu số 1 tháng 1)",
+   "ma": "K4-T1-05-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
    "gio": "17:00",
    "gioYT": "",
    "kenhId": "K2",
@@ -8692,6 +8760,23 @@
    "nenTang": "YouTube",
    "video": "Video CP-31-1 · Xem điện thoại, ngẩng lên nháy mắt",
    "ma": "K3-CP-31-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 34 · Cô gái đeo kính tự quay trên phố cổ",
+   "ma": "K10-34",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -8778,6 +8863,23 @@
    "video": "Video CP-16-1 · Nếu có một chiếc cardigan vàng bạn sẽ mặc thế nào",
    "ma": "K2-CP-16-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "10:45",
+   "gioYT": "11:15",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video T1-07-1 · Chuẩn bị đầu vào cho AI: thẻ Đừng và Hãy (mẫu số 4 tháng 1)",
+   "ma": "K4-T1-07-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9076,6 +9178,23 @@
   },
   {
    "ngay": "2027-01-02",
+   "gio": "16:45",
+   "gioYT": "17:15",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video T1-09-1 · Ảnh phẳng thành ảnh nắng kịch tính bằng một câu lệnh (mẫu số 9 tháng…",
+   "ma": "K4-T1-09-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-02",
    "gio": "17:00",
    "gioYT": "",
    "kenhId": "K2",
@@ -9101,6 +9220,23 @@
    "video": "Video CP-09-2 · Gym tối: quay lưng khoe cơ lưng",
    "ma": "K3-CP-09-2",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 20-1 · Chàng trai, bồ câu, xe và ghế đẩu giữa bãi cỏ đêm",
+   "ma": "K10-20-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9186,6 +9322,23 @@
    "video": "Video CP-24-1 · Cardigan kem mặc thế nào cho đẹp",
    "ma": "K2-CP-24-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "10:45",
+   "gioYT": "11:15",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video T1-11-1 · Cảnh đẹp là do câu lệnh, không phải may mắn (mẫu số 11 tháng 1)",
+   "ma": "K4-T1-11-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9441,6 +9594,23 @@
    "video": "Video CP-06-1 · Có nàng nào cũng mê chân váy dài không",
    "ma": "K2-CP-06-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 06 · Chàng trai áo ba lỗ: chắc tôi không nên nói chuyện này",
+   "ma": "K10-06",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -9772,6 +9942,23 @@
    "kenhCu": false
   },
   {
+   "ngay": "2027-01-04",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 09 · Cô gái đeo tai nghe trắng: trông thật lắm đúng không",
+   "ma": "K10-09",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
    "ngay": "2027-01-05",
    "gio": "08:40",
    "gioYT": "09:10",
@@ -10095,6 +10282,23 @@
    "kenhCu": false
   },
   {
+   "ngay": "2027-01-05",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 03 · Cô gái phát trực tiếp trong phòng chơi game",
+   "ma": "K10-03",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
    "ngay": "2027-01-06",
    "gio": "09:30",
    "gioYT": "10:00",
@@ -10359,6 +10563,23 @@
    "video": "Video CP-10-1 · Váy dài nâu hoa nhí phối thế nào",
    "ma": "K2-CP-10-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-06",
+   "gio": "16:45",
+   "gioYT": "17:15",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video T1-10-1 · Lỗi nằm ở đầu vào, không phải ở công cụ (mẫu số 10 tháng 1)",
+   "ma": "K4-T1-10-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -11337,7 +11558,62 @@
     "nenTang": "Facebook",
     "link": "https://www.facebook.com/reel/2008734750097633",
     "views": 8214
-   }
+   },
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 43,
+     "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
+     "bai7": 10,
+     "baiCoSo7": 7,
+     "views7": 48176,
+     "tbViews": 6882,
+     "top": {
+      "video": "Video CP-16-1 · Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
+      "link": "https://www.facebook.com/reel/2008734750097633",
+      "views": 8214
+     }
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 20,
+     "nguoiTheoDoiLuc": "2026-12-25T16:15:12+07:00",
+     "bai7": 6,
+     "baiCoSo7": 3,
+     "views7": 2177,
+     "tbViews": 726,
+     "top": {
+      "video": "Video CP-12-1 · Ông cụ gãi lưng, ngồi ghế, ăn snack: AI hay thật?",
+      "link": "https://www.youtube.com/shorts/AXacaXI2eYs",
+      "views": 1175
+     }
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "tạm dừng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:15:33+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "tạm dừng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:15:54+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 63
   },
   {
    "kenhId": "K2",
@@ -11359,7 +11635,62 @@
     "nenTang": "YouTube",
     "link": "https://www.youtube.com/shorts/UqNfT8yuYWk",
     "views": 906
-   }
+   },
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 8,
+     "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
+     "bai7": 9,
+     "baiCoSo7": 7,
+     "views7": 445,
+     "tbViews": 64,
+     "top": {
+      "video": "Video CP-01-1 · Đừng để chân váy xếp ly được phép nghỉ ngơi",
+      "link": "https://www.facebook.com/reel/993541210260082",
+      "views": 169
+     }
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 1,
+     "nguoiTheoDoiLuc": "2026-12-25T16:16:20+07:00",
+     "bai7": 5,
+     "baiCoSo7": 3,
+     "views7": 1373,
+     "tbViews": 458,
+     "top": {
+      "video": "Video CP-04-1 · Gile len lông thỏ đen phối thế nào",
+      "link": "https://www.youtube.com/shorts/UqNfT8yuYWk",
+      "views": 906
+     }
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:16:42+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 9
   },
   {
    "kenhId": "K3",
@@ -11370,18 +11701,73 @@
    "soSanhVoiNgay": "2026-12-24",
    "tongFb": 4093,
    "soBaiFb": 30,
-   "tongBaiFb": 32,
+   "tongBaiFb": 33,
    "bai7": 20,
-   "baiCoSo7": 14,
-   "views7": 2967,
-   "tbViews": 212,
+   "baiCoSo7": 13,
+   "views7": 2966,
+   "tbViews": 228,
    "trungVi": 164,
    "top": {
     "video": "Video CP-07-1 · Gym: quấn và bẻ thanh sắt",
     "nenTang": "Facebook",
     "link": "https://www.facebook.com/reel/1179100844523978",
     "views": 596
-   }
+   },
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-22T17:12:18+07:00",
+     "bai7": 10,
+     "baiCoSo7": 7,
+     "views7": 2165,
+     "tbViews": 309,
+     "top": {
+      "video": "Video CP-07-1 · Gym: quấn và bẻ thanh sắt",
+      "link": "https://www.facebook.com/reel/1179100844523978",
+      "views": 596
+     }
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 2,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:17:31+07:00",
+     "bai7": 8,
+     "baiCoSo7": 6,
+     "views7": 801,
+     "tbViews": 134,
+     "top": {
+      "video": "Video CP-20-1 · Quán mì: cúi ăn mì cay, mặt gồng",
+      "link": "https://www.instagram.com/daicamohawk/reel/DhPOfHvOZV6",
+      "views": 164
+     }
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 0
   },
   {
    "kenhId": "K4",
@@ -11403,7 +11789,62 @@
     "nenTang": "YouTube",
     "link": "https://www.youtube.com/shorts/MWiOHakn6-A",
     "views": 1110
-   }
+   },
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 4,
+     "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
+     "bai7": 4,
+     "baiCoSo7": 3,
+     "views7": 295,
+     "tbViews": 98,
+     "top": {
+      "video": "Video CP-04-1 · Mẫu số 3: Góc máy: ngang tầm mắt, góc cao, góc thấp, góc nghiêng (Eve…",
+      "link": "https://www.facebook.com/reel/1548339113788476",
+      "views": 140
+     }
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 11,
+     "nguoiTheoDoiLuc": "2026-12-25T16:17:52+07:00",
+     "bai7": 4,
+     "baiCoSo7": 3,
+     "views7": 1270,
+     "tbViews": 423,
+     "top": {
+      "video": "Video CP-04-1 · Mẫu số 3: Góc máy: ngang tầm mắt, góc cao, góc thấp, góc nghiêng (Eve…",
+      "link": "https://www.youtube.com/shorts/MWiOHakn6-A",
+      "views": 1110
+     }
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:18:14+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:18:35+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 15
   },
   {
    "kenhId": "K7",
@@ -11415,7 +11856,7 @@
    "tongFb": 1763,
    "soBaiFb": 24,
    "tongBaiFb": 27,
-   "bai7": 25,
+   "bai7": 27,
    "baiCoSo7": 19,
    "views7": 7086,
    "tbViews": 373,
@@ -11425,13 +11866,72 @@
     "nenTang": "YouTube",
     "link": "https://www.youtube.com/shorts/aPMoN4Y3Twc",
     "views": 5980
-   }
+   },
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 9,
+     "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
+     "bai7": 10,
+     "baiCoSo7": 7,
+     "views7": 456,
+     "tbViews": 65,
+     "top": {
+      "video": "Video CP-12-1 · Cặp đôi trước gương: dùng nhầm đồ trang điểm",
+      "link": "https://www.facebook.com/reel/1205149165280625",
+      "views": 233
+     }
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 14,
+     "nguoiTheoDoiLuc": "2026-12-25T16:18:57+07:00",
+     "bai7": 6,
+     "baiCoSo7": 3,
+     "views7": 6040,
+     "tbViews": 2013,
+     "top": {
+      "video": "Video CP-01-1 · Hậu trường chụp ảnh: ném cánh hoa",
+      "link": "https://www.youtube.com/shorts/aPMoN4Y3Twc",
+      "views": 5980
+     }
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 1,
+     "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
+     "bai7": 11,
+     "baiCoSo7": 9,
+     "views7": 590,
+     "tbViews": 66,
+     "top": {
+      "video": "Video CP-01-1 · Hậu trường chụp ảnh: ném cánh hoa",
+      "link": "https://www.instagram.com/lyravoss9/reel/DhU2GeSM02U",
+      "views": 146
+     }
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 24
   },
   {
    "kenhId": "K8",
    "kenh": "Oops Couple",
    "nguoiTheoDoi": 0,
-   "nguoiTheoDoiLuc": "2026-12-25T06:13:25+07:00",
+   "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
    "tangGiam": 0,
    "soSanhVoiNgay": "2026-12-24",
    "tongFb": null,
@@ -11443,6 +11943,53 @@
    "tbViews": null,
    "trungVi": null,
    "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
+     "bai7": 1,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 0,
    "mucTieu": [
     {
      "tu": "2026-12-25",
@@ -11466,6 +12013,53 @@
    "tbViews": null,
    "trungVi": null,
    "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": null,
    "mucTieu": [
     {
      "tu": "2026-12-28",
@@ -11476,8 +12070,8 @@
   {
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
-   "nguoiTheoDoi": null,
-   "nguoiTheoDoiLuc": null,
+   "nguoiTheoDoi": 0,
+   "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "tongFb": null,
@@ -11489,6 +12083,53 @@
    "tbViews": null,
    "trungVi": null,
    "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "đang đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
+     "bai7": 1,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 0,
    "mucTieu": [
     {
      "tu": "2026-12-25",
@@ -11499,8 +12140,8 @@
   {
    "kenhId": "K11",
    "kenh": "Good Boy Studio",
-   "nguoiTheoDoi": null,
-   "nguoiTheoDoiLuc": null,
+   "nguoiTheoDoi": 8,
+   "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "tongFb": null,
@@ -11512,6 +12153,53 @@
    "tbViews": null,
    "trungVi": null,
    "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 8,
+     "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 8,
    "mucTieu": [
     {
      "tu": "2026-12-26",
@@ -11535,6 +12223,53 @@
    "tbViews": null,
    "trungVi": null,
    "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": null,
    "mucTieu": [
     {
      "tu": "2026-12-29",
@@ -11680,9 +12415,9 @@
    "K3": {
     "nguoiTheoDoi": 0,
     "bai7": 20,
-    "baiCoSo7": 14,
-    "views7": 2967,
-    "tbViews": 212
+    "baiCoSo7": 13,
+    "views7": 2966,
+    "tbViews": 228
    },
    "K4": {
     "nguoiTheoDoi": 4,
@@ -11693,7 +12428,7 @@
    },
    "K7": {
     "nguoiTheoDoi": 9,
-    "bai7": 25,
+    "bai7": 27,
     "baiCoSo7": 19,
     "views7": 7086,
     "tbViews": 373
@@ -11713,14 +12448,14 @@
     "tbViews": null
    },
    "K10": {
-    "nguoiTheoDoi": null,
+    "nguoiTheoDoi": 0,
     "bai7": 1,
     "baiCoSo7": 0,
     "views7": null,
     "tbViews": null
    },
    "K11": {
-    "nguoiTheoDoi": null,
+    "nguoiTheoDoi": 8,
     "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,
@@ -11743,5 +12478,7 @@
   "Facebook": "2026-12-25T06:13:00+07:00",
   "TikTok": "2026-12-25T06:33:20+07:00"
  },
- "soLieuLoi": {}
+ "soLieuLoi": {
+  "Người theo dõi": "2026-12-25T16:19:21+07:00 không thấy số: K3 YouTube"
+ }
 }
