@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-25T16:34:39+07:00",
+ "capNhat": "2026-12-25T17:34:15+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -16,7 +16,7 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Ba nam cơ bắp tóc kỳ quặc: tóc hồng áo ba lỗ trắng, áo đỏ, áo đen quần xanh",
    "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam tóc úp bát bạch kim mái xéo, đồ da đỏ rượu; nam tóc úp bát đỏ gạch dài, râu cằm, đồ da xanh cô ban",
-   "boiCanhMoi": "Lối xe bê tông trước nhà ngoại ô cũ ở nước ngoài, nắng trưa gắt, thay cho sân bóng ngoài trời",
+   "boiCanhMoi": "Sân sau khu chung cư cũ, trời nhiều mây, thay cho sân bóng ngoài trời",
    "tomTatCanh": [
     "Cảnh 1 (0-5,9s): hai anh em đứng yên như hai cột, nhân vật chính từ xa nhún bước tới, lách qua giữa rồi đi lên trước",
     "Cảnh 2 (5,9-7,9s): máy sát đất, cả ba đá gối, vung tay theo nhịp",
@@ -26,12 +26,12 @@
     "Cảnh 6 (12,5-13s): cả ba khom người giữ dáng"
    ],
    "thoaiVi": [],
-   "nhac": "Nhạc điện tử nhịp mạnh có giấy phép dùng thương mại, một bản liền",
+   "nhac": "Nhạc điện tử Mixkit mã 745, giấy phép miễn phí của Mixkit, một bản liền",
    "thoiLuongGiay": 13,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2026-12-29",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -48,10 +48,10 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc hồng, sơ mi hồng, quần đen, gậy gôn hồng",
    "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
-   "boiCanhMoi": "Dự kiến: sân cầu lông trên bãi cỏ sau nhà ngoại ô nước ngoài, nắng trưa, đánh cầu lông thay cho đánh gôn",
+   "boiCanhMoi": "Dự kiến: sân tập gôn nhỏ cũ ở nước ngoài, lúc chiều muộn, thay cho sân tập gôn của mẫu",
    "tomTatCanh": [
     "Một góc máy, không cắt",
-    "Đoạn đầu (0-7s): chuẩn bị rất nghiêm túc rồi vung vợt",
+    "Đoạn đầu (0-7s): cầm gậy gôn, chuẩn bị rất nghiêm túc rồi vung gậy",
     "Đoạn sau (7-15s): quay sang nhún nhảy đúng nhịp, mặt không cười"
    ],
    "thoaiVi": [],
@@ -60,7 +60,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -93,7 +93,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -110,10 +110,10 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Nam cơ bắp tóc hồng, vest hồng, sân tập gôn ban đêm",
    "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
-   "boiCanhMoi": "Dự kiến: bến cá nhỏ ven hồ ở nước ngoài, ban đêm, đèn cột, câu cá thay cho đánh gôn",
+   "boiCanhMoi": "Dự kiến: sân tập gôn bình dân ở nước ngoài, ban đêm, đèn cột, thay cho sân gôn của mẫu",
    "tomTatCanh": [
     "Một góc máy, không cắt",
-    "Đoạn đầu: quăng cần rất nghiêm túc",
+    "Đoạn đầu: vung gậy gôn rất nghiêm túc",
     "Đoạn sau: đứng nhún vai, nhún nhảy đúng nhịp, mặt không cười"
    ],
    "thoaiVi": [],
@@ -122,7 +122,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-01",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "18:30",
    "linkBaiDang": ""
   },
@@ -150,7 +150,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-02",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "18:30",
    "linkBaiDang": ""
   }
