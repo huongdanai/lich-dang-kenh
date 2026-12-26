@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T02:24:59+07:00",
+ "capNhat": "2026-12-27T02:58:23+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -2097,20 +2097,20 @@
    ],
    "thoaiVi": [
     "Nữ: Tấm ảnh lá đỏ sáng tạo kế tiếp của bạn nè.",
-    "Nữ: Một: chụp chiếc lá.",
+    "Nữ: Một: chụp một chiếc lá.",
     "Nữ: Hai: chụp bạn từ trên xuống.",
-    "Nữ: Mở tấm đó ra, nhấn giữ lên người bạn để tách thành nhãn dán.",
+    "Nữ: Mở tấm đó ra, nhấn giữ lên người bạn, tách ra làm nhãn dán.",
     "Nữ: Lướt qua tấm chiếc lá, thả nhãn dán vô.",
-    "Nữ: Chỉnh cỡ với chỗ đứng.",
-    "Nam: Trước.",
+    "Nữ: Phóng to thu nhỏ, chọn chỗ đứng.",
+    "Nữ: Trước.",
     "Nữ: Còn không thì gõ một câu cho AI là xong.",
     "Nam: Lưu ý này lại nha!"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 30,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "16:45",
    "linkBaiDang": ""
@@ -2130,9 +2130,16 @@
    "nhanVatMoi": "",
    "boiCanhMoi": "Từ hẻm nhỏ bay lên sân thượng. Dùng ảnh đầu và ảnh cuối trong Tạo Video. Mẫu không có lời, K4 thêm lời ngắn.",
    "tomTatCanh": [
-    "Nội dung mẫu: Chỉ hai ảnh điện thoại mà ra cú máy lao xuyên từ chỗ này sang chỗ kia. Nhìn tưởng quay rất công phu."
+    "Cảnh 1: Hai bàn tay đặt hai tấm ảnh lên bàn: con hẻm, sân thượng",
+    "Cảnh 2: Khu phố nhỏ nổi lên từ tấm ảnh con hẻm, máy lao thẳng vô",
+    "Cảnh 3: Bay qua hẻm, vọt lên khỏi dây điện, lướt trên mái nhà, đáp xuống sân thượng",
+    "Cảnh 4: Về lại hai tấm ảnh trên bàn. Chữ: KHUNG ĐẦU, KHUNG CUỐI"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Tui chỉ có hai tấm ảnh thôi.",
+    "Nữ: Mà ra nguyên một cú bay như vầy nè.",
+    "Nam: Tấm đầu làm khung đầu, tấm sau làm khung cuối. Khúc giữa để AI lo."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -2182,10 +2189,10 @@
     "Nữ: Ai làm thử rồi thì khoe hình ở bình luận nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 24,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "10:45",
    "linkBaiDang": ""
