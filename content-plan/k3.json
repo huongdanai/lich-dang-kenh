@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-26T08:59:43+07:00",
+ "capNhat": "2026-12-26T09:28:14+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1536,7 +1536,7 @@
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "11:15",
    "linkBaiDang": ""
@@ -1570,6 +1570,154 @@
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
+   "gioDang": "13:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-38-1",
+   "stt": 53,
+   "mauGoc": {
+    "stt": 38,
+    "link": "https://www.tiktok.com/@theloganchitwood/video/7422745240261414187",
+    "tieuDe": "Thách đấu máy đấm bốc",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc dài, áo thun cổ tim đen, quần đen ống rộng",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun ngắn tay cổ tim xanh navy viền kem, quần dài ống rộng nâu đất",
+   "boiCanhMoi": "Hội chợ quê buổi chiều tối",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): đứng cạnh máy, giơ hai tay chào khán giả",
+    "Cảnh 2 (4-7s): đấm một cú, đứng chờ kết quả",
+    "Cảnh 3 (7-10s): cười khẩy, ngửa mặt cười rồi bỏ đi",
+    "Đổi so với mẫu: bối cảnh mới (Hội chợ quê buổi chiều tối); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo thun ngắn tay cổ tim xanh navy viền kem, quần dài ống rộng nâu đất); 1 chi tiết nhỏ (máy đấm bốc màu xanh dương và vàng, trơn không chữ)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "11:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-39-1",
+   "stt": 54,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.tiktok.com/@theloganchitwood/video/7511024442961628447",
+    "tieuDe": "Bấm đóng cửa thang máy trước mặt người chạy tới",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc đỏ dài, áo thun cổ tim đen; cô gái tóc vàng áo ba lỗ đen",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun ngắn tay cổ tim xanh rêu viền kem, quần dài ống rộng xám đậm. Cô gái: người hư cấu, tóc ngắn ngang cằm, áo không tay xanh nhạt",
+   "boiCanhMoi": "Chung cư cũ, thang máy vách thép",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): đút tay túi quần đi vào thang máy",
+    "Cảnh 2 (2-4s): cô gái chạy tới, vẫy tay gọi chờ",
+    "Cảnh 3 (4-9s): anh bấm nút đóng cửa liên tục",
+    "Cảnh 4 (9-15s): cửa khép, anh cười ngặt nghẽo",
+    "Đổi so với mẫu: bối cảnh mới (Chung cư cũ, thang máy vách thép); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo thun ngắn tay cổ tim xanh rêu viền kem, quần dài ống rộng xám đậm. Cô gái: người hư cấu, tóc ngắn ngang cằm, áo không tay xanh nhạt); 1 chi tiết nhỏ (hành lang có chậu cây và dép trước cửa)."
+   ],
+   "thoaiVi": [
+    "Wait!"
+   ],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "11:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-40-1",
+   "stt": 55,
+   "mauGoc": {
+    "stt": 40,
+    "link": "https://www.tiktok.com/@alexsaunes/video/7712856288446647574",
+    "tieuDe": "Chênh chiều cao: cần cái thang không",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam rất cao râu rậm, áo khoác dài đỏ rượu; cô gái áo đen cổ cao",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo khoác dài màu xám than. Cô gái: người hư cấu, tóc xoăn, áo dài tay cổ cao màu kem",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): hai người đứng sát nhau, anh cúi nhìn",
+    "Cảnh 2 (3-9s): anh đứng thẳng cao dần, cô ngước nhìn cười"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 9,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "13:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-41-1",
+   "stt": 56,
+   "mauGoc": {
+    "stt": 41,
+    "link": "https://www.tiktok.com/@seanhasjokes/video/7708165874859003150",
+    "tieuDe": "Ăn sushi như đang trị liệu",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam râu vàng buộc tóc, áo nỉ đen có mũ",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo nỉ dài tay có mũ màu xanh than",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): nhắm mắt thưởng thức từng miếng sushi",
+    "Cảnh 2 (4-8s): gắp miếng tiếp theo, mặt mãn nguyện"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 8,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "16:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-42-1",
+   "stt": 57,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.tiktok.com/@jackhanma_irl/video/7709668284022476063",
+    "tieuDe": "Xé đôi cả bộ bài bằng tay không",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc vàng cắt ngắn, cởi trần, quần đen",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài màu xanh rêu",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-7s): giơ hộp bài, mở hộp, lấy bộ bài ra",
+    "Cảnh 2 (7-12s): siết hai tay xé đôi bộ bài",
+    "Cảnh 3 (12-14s): giơ hai nửa lên trước máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
    "gioDang": "13:45",
    "linkBaiDang": ""
   }

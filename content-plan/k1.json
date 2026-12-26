@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-26T08:43:14+07:00",
+ "capNhat": "2026-12-26T09:23:46+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -2690,74 +2690,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-48-1",
-   "stt": 64,
-   "mauGoc": {
-    "stt": 48,
-    "link": "https://www.tiktok.com/@ekaterina.skopenko/video/7511213560916233478",
-    "tieuDe": "Viện dưỡng lão của dân làm tự do bị AI thay việc",
-    "thoiLuongGiay": 30
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
-   "nhanVatMoi": "Long; Chú Bảy; Cô Ba; Bác Sáu",
-   "boiCanhMoi": "Nhà cũ bỏ hoang; phòng cũ có nắng; sân viện có cây lớn",
-   "tomTatCanh": [
-    "Viện dưỡng lão của dân làm tự do bị AI thay việc"
-   ],
-   "thoaiVi": [
-    "[0-3.6s] Long: Đây là nơi dưỡng già của những người bị AI giành mất việc.",
-    "[4.4-12.4s] Chú Bảy: Tui làm thiết kế mười lăm năm, toàn xài phần mềm xịn. Giờ tui tô bút chì màu, cho khỏi quên nghề.",
-    "[13.2-21.2s] Cô Ba: Hồi đó một lúc tui hâm nóng mười hai nhóm khách hàng. Giờ tui chỉ hâm nóng cái khớp gối.",
-    "[22-30s] Bác Sáu: AI viết giùm tụi mình rồi, vậy ai buồn giùm tụi mình đây?",
-    "Chữ trên hình: tiêu đề theo từng cảnh: \"Viện dưỡng lão của dân làm tự do\", \"Nhà thiết kế về hưu\", \"Dân chạy quảng cáo về hưu\", \"Người viết bài một thời\", có phụ đề"
-   ],
-   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
-   "thoiLuongGiay": 30,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-12",
-   "gioDang": "15:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K1-CP-47-1",
-   "stt": 65,
-   "mauGoc": {
-    "stt": 47,
-    "link": "https://www.tiktok.com/@callejerodigital/video/7515285347966749958",
-    "tieuDe": "Phỏng vấn xong là lộn nhào",
-    "thoiLuongGiay": 32
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
-   "nhanVatMoi": "Minh; Bà Tư; Trang; Ông Ba; Quân; Bảo; Khoa; Tùng",
-   "boiCanhMoi": "Bờ sông ban ngày; sân trường đại học",
-   "tomTatCanh": [
-    "Phỏng vấn xong là lộn nhào"
-   ],
-   "thoaiVi": [
-    "[0-7.5s] Minh: Bí quyết trẻ lâu của bà là gì vậy? / Bà Tư: Trời, bí quyết là đừng trả lời mấy câu vô duyên như vầy đó con.",
-    "[7.5-15s] Trang: Ông khuyên gì cho người trẻ bây giờ? / Ông Ba: Bớt tào lao lại, lo mà đi làm.",
-    "[15-24s] Quân: Đi học đại học, bạn học được điều gì lạ nhất? / Bảo: Học đâu phải là nhớ công thức, mà là hết sợ đặt câu hỏi.",
-    "[24-32s] Khoa: Bạn thích môn nào nhất? / Tùng: Môn hả? Môn Kệ Đời.",
-    "Chữ trên hình: không tiêu đề, không phụ đề"
-   ],
-   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
-   "thoiLuongGiay": 32,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-13",
-   "gioDang": "08:40",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K1-CP-29-2",
-   "stt": 66,
+   "stt": 64,
    "mauGoc": {
     "stt": 29,
     "link": "https://www.tiktok.com/@hashem.alghaili/video/7507324137006845206",
@@ -2792,40 +2726,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K1-CP-46-1",
-   "stt": 67,
-   "mauGoc": {
-    "stt": 46,
-    "link": "https://www.tiktok.com/@callejerodigital/video/7516320096915115269",
-    "tieuDe": "Má la đứa con người ngoài hành tinh quên rã đông thịt",
-    "thoiLuongGiay": 21
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Chủ kênh gốc và các nhân vật AI của kênh",
-   "nhanVatMoi": "Hạnh; người ngoài hành tinh nhỏ",
-   "boiCanhMoi": "Bếp và phòng khách nhà Việt",
-   "tomTatCanh": [
-    "Má la đứa con người ngoài hành tinh quên rã đông thịt"
-   ],
-   "thoaiVi": [
-    "[0-5s] Hạnh: Má dặn lấy thịt ra rã đông rồi mà! Cái thằng này!",
-    "[5-12s] Hạnh: Dầu còn chưa nóng nữa, con ơi là con!",
-    "[12-21s] Hạnh: Đó, thấy chưa! Cứ dán mắt vô điện thoại, riết rồi lú luôn!",
-    "Chữ trên hình: không tiêu đề, không phụ đề"
-   ],
-   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
-   "thoiLuongGiay": 21,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-13",
-   "gioDang": "15:20",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K1-CP-36-1",
-   "stt": 68,
+   "stt": 65,
    "mauGoc": {
     "stt": 36,
     "link": "https://www.youtube.com/shorts/ttap0LawK24",
@@ -2866,7 +2768,7 @@
   },
   {
    "id": "K1-CP-37-2",
-   "stt": 69,
+   "stt": 66,
    "mauGoc": {
     "stt": 37,
     "link": "https://www.youtube.com/shorts/IJoYZYUT4Kw",
@@ -2905,7 +2807,7 @@
   },
   {
    "id": "K1-CP-39-2",
-   "stt": 70,
+   "stt": 67,
    "mauGoc": {
     "stt": 39,
     "link": "https://www.youtube.com/shorts/oqTfbYDrxXs",
@@ -2941,7 +2843,7 @@
   },
   {
    "id": "K1-CP-40-2",
-   "stt": 71,
+   "stt": 68,
    "mauGoc": {
     "stt": 40,
     "link": "https://www.youtube.com/shorts/UfuWrKEPuOQ",
@@ -2981,7 +2883,7 @@
   },
   {
    "id": "K1-CP-42-2",
-   "stt": 72,
+   "stt": 69,
    "mauGoc": {
     "stt": 42,
     "link": "https://www.youtube.com/shorts/VRkwPc1XhFo",
@@ -3019,7 +2921,7 @@
   },
   {
    "id": "K1-CP-43-2",
-   "stt": 73,
+   "stt": 70,
    "mauGoc": {
     "stt": 43,
     "link": "https://www.youtube.com/shorts/LuL87eF_kw0",
