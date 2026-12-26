@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-26T09:28:14+07:00",
+ "capNhat": "2026-12-26T09:49:42+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1598,7 +1598,7 @@
    "thoiLuongGiay": 10,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-09",
    "gioDang": "11:15",
    "linkBaiDang": ""
@@ -1631,7 +1631,7 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-10",
    "gioDang": "11:15",
    "linkBaiDang": ""
@@ -1649,10 +1649,11 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam rất cao râu rậm, áo khoác dài đỏ rượu; cô gái áo đen cổ cao",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo khoác dài màu xám than. Cô gái: người hư cấu, tóc xoăn, áo dài tay cổ cao màu kem",
-   "boiCanhMoi": "",
+   "boiCanhMoi": "Quán cà phê nhà phố cũ Hà Nội buổi tối mùa đông",
    "tomTatCanh": [
     "Cảnh 1 (0-3s): hai người đứng sát nhau, anh cúi nhìn",
-    "Cảnh 2 (3-9s): anh đứng thẳng cao dần, cô ngước nhìn cười"
+    "Cảnh 2 (3-9s): anh đứng thẳng cao dần, cô ngước nhìn cười",
+    "Đổi so với mẫu: bối cảnh mới (Quán cà phê nhà phố cũ Hà Nội buổi tối mùa đông); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo khoác dài màu xám than); 1 chi tiết nhỏ (xe đạp dựng trong quán)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1677,10 +1678,11 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam râu vàng buộc tóc, áo nỉ đen có mũ",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo nỉ dài tay có mũ màu xanh than",
-   "boiCanhMoi": "",
+   "boiCanhMoi": "Quán sushi bình dân tường gạch men xanh ngọc",
    "tomTatCanh": [
     "Cảnh 1 (0-4s): nhắm mắt thưởng thức từng miếng sushi",
-    "Cảnh 2 (4-8s): gắp miếng tiếp theo, mặt mãn nguyện"
+    "Cảnh 2 (4-8s): gắp miếng tiếp theo, mặt mãn nguyện",
+    "Đổi so với mẫu: bối cảnh mới (Quán sushi bình dân tường gạch men xanh ngọc); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo nỉ dài tay có mũ màu xanh than); 1 chi tiết nhỏ (bát đậu nành luộc thay đĩa bánh rán)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
@@ -1705,11 +1707,12 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "Nam cơ bắp tóc vàng cắt ngắn, cởi trần, quần đen",
    "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), cởi trần, quần dài màu xanh rêu",
-   "boiCanhMoi": "",
+   "boiCanhMoi": "Gara xe máy cũ buổi tối",
    "tomTatCanh": [
     "Cảnh 1 (0-7s): giơ hộp bài, mở hộp, lấy bộ bài ra",
     "Cảnh 2 (7-12s): siết hai tay xé đôi bộ bài",
-    "Cảnh 3 (12-14s): giơ hai nửa lên trước máy"
+    "Cảnh 3 (12-14s): giơ hai nửa lên trước máy",
+    "Đổi so với mẫu: bối cảnh mới (Gara xe máy cũ buổi tối); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (cởi trần, quần dài màu xanh rêu); 1 chi tiết nhỏ (hộp bài màu xanh lá trơn không chữ)."
    ],
    "thoaiVi": [],
    "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",

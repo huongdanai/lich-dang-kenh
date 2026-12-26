@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T07:14:53+07:00",
+ "capNhat": "2026-12-26T09:59:21+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -659,8 +659,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -705,7 +705,7 @@
    "doPhanGiai": "",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
-   "gioDang": "16:45",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -753,7 +753,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-05",
+   "ngayDuKien": "2027-01-03",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -832,8 +832,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-06",
-   "gioDang": "10:45",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -876,8 +876,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "dang-lam",
-   "ngayDuKien": "2026-12-30",
-   "gioDang": "16:45",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -922,9 +922,9 @@
    "thoiLuongGiay": 44,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "10:45",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -1104,7 +1104,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "dang-lam",
-   "ngayDuKien": "2027-01-02",
+   "ngayDuKien": "2027-01-04",
    "gioDang": "16:45",
    "linkBaiDang": ""
   },
@@ -1148,7 +1148,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-06",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "16:45",
    "linkBaiDang": ""
   },
@@ -1187,7 +1187,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
+   "ngayDuKien": "2027-01-02",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -1341,8 +1341,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-10",
-   "gioDang": "10:45",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   }
  ]

@@ -1,7 +1,7 @@
 {
  "kenhId": "K9",
  "tenKenh": "Directed by Cat",
- "capNhat": "2026-12-26T04:46:41+07:00",
+ "capNhat": "2026-12-26T09:42:33+07:00",
  "videos": [
   {
    "id": "K9-CP-01-1",
@@ -48,7 +48,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
+   "ngayDuKien": "2026-12-26",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -107,7 +107,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-29",
+   "ngayDuKien": "2026-12-27",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -162,7 +162,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-28",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -217,7 +217,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -268,7 +268,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -323,7 +323,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -376,7 +376,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -439,7 +439,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
+   "ngayDuKien": "2027-01-02",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -482,7 +482,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-05",
+   "ngayDuKien": "2027-01-03",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -537,7 +537,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-06",
+   "ngayDuKien": "2027-01-04",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -588,7 +588,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-07",
+   "ngayDuKien": "2027-01-05",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -635,7 +635,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-08",
+   "ngayDuKien": "2027-01-06",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -682,7 +682,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-09",
+   "ngayDuKien": "2027-01-07",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -718,7 +718,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-10",
+   "ngayDuKien": "2027-01-08",
    "gioDang": "12:15",
    "linkBaiDang": ""
   },
@@ -756,7 +756,7 @@
    "model": "",
    "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-11",
+   "ngayDuKien": "2027-01-09",
    "gioDang": "12:15",
    "linkBaiDang": ""
   }
