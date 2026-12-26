@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T15:59:12+07:00",
+ "capNhat": "2026-12-26T16:03:28+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -752,7 +752,7 @@
    "thoiLuongGiay": 26,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-04",
    "gioDang": "09:50",
    "linkBaiDang": ""
