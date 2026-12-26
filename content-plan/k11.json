@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T12:59:04+07:00",
+ "capNhat": "2026-12-26T13:02:14+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -790,6 +790,510 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-THUHAI-01-1",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 28,
+    "link": "https://www.instagram.com/reel/De6xWcTzzgV/",
+    "tieuDe": "Ghét thứ Hai, trút giận một mình",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Hành lang nhà cạnh móc treo áo và cặp táp",
+   "tomTatCanh": [
+    "Sáng thứ Hai chó đứng một mình trong phòng, càng nghĩ càng bực, vung tay múa chân trút giận",
+    "Hành lang nhà cạnh móc treo áo và cặp táp. Golden bực với cái đồng hồ báo thức; lạp xưởng thò đầu ra nhìn, golden đứng im giả vờ bình thường."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BOTBANH-01-1",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.instagram.com/reel/De9CPrkzBYs/",
+    "tieuDe": "Bạn pha chế giùm, đổ khắp bếp",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Lạp xưởng trộn bột bánh kếp giùm golden, bột và sữa đổ khắp bếp",
+   "tomTatCanh": [
+    "Bạn đòi pha cà phê giùm, đổ bột và sữa tràn cả bàn, chó chính lấy tay che mặt",
+    "Lạp xưởng trộn bột bánh kếp giùm golden, bột và sữa đổ khắp bếp. Golden úp mặt vào tô."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-KEN-01-1",
+   "stt": 30,
+   "mauGoc": {
+    "stt": 30,
+    "link": "https://www.instagram.com/reel/DhQAlUSzo_F/",
+    "tieuDe": "Ngồi thổi một mình rất cô đơn",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bậc thềm sau nhà lúc chạng vạng",
+   "tomTatCanh": [
+    "Chó ngồi bờ sông một mình thổi sáo, máy tiến lại gần, vẻ mặt rất cô đơn",
+    "Bậc thềm sau nhà lúc chạng vạng. Golden kéo kèn harmonica; máy lùi ra thì thấy chăn cừu và lạp xưởng đeo bịt tai."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-NGUOITUYET-01-1",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 31,
+    "link": "https://www.instagram.com/reel/DfsZf5jTv9n/",
+    "tieuDe": "Tặng khăn cho người tuyết, người tuyết ôm lại",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Công viên khu phố có tuyết",
+   "tomTatCanh": [
+    "Chó đút bánh cho bức tượng, tượng sống dậy ôm lại",
+    "Công viên khu phố có tuyết. Golden quàng khăn cho người tuyết, người tuyết ôm lại nó. Rút 24 giây còn 14."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-LANH-01-1",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 32,
+    "link": "https://www.instagram.com/reel/DhAtMc9T-9M/",
+    "tieuDe": "Lạnh ban đêm và lạnh buổi sáng",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Hai phần có chữ tiếng Việt \"Lạnh ban đêm\" và \"Lạnh buổi sáng\"",
+   "tomTatCanh": [
+    "Lạnh đêm thì khoái chí cọ chân trong chăn, lạnh sáng thì quấn chăn ngồi run không chịu dậy",
+    "Hai phần có chữ tiếng Việt \"Lạnh ban đêm\" và \"Lạnh buổi sáng\". Golden với chăn cừu làm gối ôm; sáng ra golden quấn chăn đi lấy đồ ăn."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-KHUON-01-1",
+   "stt": 33,
+   "mauGoc": {
+    "stt": 33,
+    "link": "https://www.instagram.com/reel/De3jYiZzng4/",
+    "tieuDe": "Úp khuôn mà bánh không ra",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Golden úp khuôn bánh trước hai bạn đang cầm muỗng",
+   "tomTatCanh": [
+    "Úp nồi ra dĩa, gõ mấy cái, nhấc lên chẳng có gì",
+    "Golden úp khuôn bánh trước hai bạn đang cầm muỗng. Nhấc khuôn lên dĩa trống, bánh dính trên đầu golden."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-TONUOC-01-1",
+   "stt": 34,
+   "mauGoc": {
+    "stt": 34,
+    "link": "https://www.instagram.com/reel/Dg7dPRezNcN/",
+    "tieuDe": "Suýt chết đuối trong tô nước",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Golden úp mặt vào tô nước uống rồi lăn ra thở",
+   "tomTatCanh": [
+    "Mặt chó chìm trong khay nước, nhấc khay ra thì nó làm như vừa thoát chết",
+    "Golden úp mặt vào tô nước uống rồi lăn ra thở. Lạp xưởng nhìn cái tô cạn tới mắt cá. Nằm nghiêng, không ngửa bụng."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-KINH-01-1",
+   "stt": 35,
+   "mauGoc": {
+    "stt": 35,
+    "link": "https://www.instagram.com/reel/DhShjS2BPYf/",
+    "tieuDe": "Bẹp mặt vào mặt kính",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Máy đặt dưới bàn kính ngoài sân",
+   "tomTatCanh": [
+    "Chó từ trời rơi xuống mặt kính ngay trên máy quay, bẹp mũi rồi liếm",
+    "Máy đặt dưới bàn kính ngoài sân. Golden nhảy lên bàn, bẹp mặt vào kính vì thấy miếng bánh bên dưới."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 8,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-TRUOT-01-1",
+   "stt": 36,
+   "mauGoc": {
+    "stt": 36,
+    "link": "https://www.instagram.com/reel/DgB9G-uzbPR/",
+    "tieuDe": "Trượt té rồi trống đệm",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Golden trượt trên sàn bếp mới lau",
+   "tomTatCanh": [
+    "Chó trượt té, cắt sang chó đánh trống đệm đúng lúc",
+    "Golden trượt trên sàn bếp mới lau. Lạp xưởng ngồi góc bếp gõ nồi chảo làm trống đệm."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-CONG-01-1",
+   "stt": 37,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.instagram.com/reel/Df1zSdABz4F/",
+    "tieuDe": "Mở cửa trêu rồi đóng",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Cửa hàng rào sân sau",
+   "tomTatCanh": [
+    "Chó mở cửa, múa trêu người đứng ngoài, thấy động thì chạy vào đóng cửa",
+    "Cửa hàng rào sân sau. Lạp xưởng trêu chăn cừu, golden đứng sau cánh cửa giữ sẵn then."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-LAUNHA-01-1",
+   "stt": 38,
+   "mauGoc": {
+    "stt": 38,
+    "link": "https://www.instagram.com/reel/DftdAwhzLQP/",
+    "tieuDe": "Lau nhà điêu luyện",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phần đầu là chăn cừu nhảy bậc trên tivi, phần sau golden lau nhà cùng nhịp chân",
+   "tomTatCanh": [
+    "Cắt từ vận động viên chạy bước nhỏ sang chó quét nhà cũng điêu luyện y vậy",
+    "Phần đầu là chăn cừu nhảy bậc trên tivi, phần sau golden lau nhà cùng nhịp chân. Không người, không áo đội."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-XINBANH-01-1",
+   "stt": 39,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.instagram.com/reel/Df0fPkhzaON/",
+    "tieuDe": "Xin miếng bánh, cho mẩu vụn",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Chân lạp xưởng thay tay người",
+   "tomTatCanh": [
+    "Có người xin miếng bánh, chó bẻ đúng một mẩu vụn đưa cho",
+    "Chân lạp xưởng thay tay người. Golden bẻ một mẩu cà rốt sấy; lạp xưởng lấy luôn cả tô."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-XE-01-1",
+   "stt": 40,
+   "mauGoc": {
+    "stt": 40,
+    "link": "https://www.instagram.com/reel/DgPznK6z5I-/",
+    "tieuDe": "Lái xe chiều thứ Sáu",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Đăng đúng tối thứ Sáu",
+   "tomTatCanh": [
+    "Chó lái xe mặt đờ, rồi nhạc nổi lên thì lắc hết mình",
+    "Đăng đúng tối thứ Sáu. Xe bán tải cũ đậu trong sân, không chạy ngoài đường. Golden lái, hai bạn ngồi sau lắc theo."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-OM-01-1",
+   "stt": 41,
+   "mauGoc": {
+    "stt": 41,
+    "link": "https://www.instagram.com/reel/Dfl0bXcB3jC/",
+    "tieuDe": "Ôm qua màn hình",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bậc cửa trước nhà sáng sớm",
+   "tomTatCanh": [
+    "Chó nhìn máy, giơ tay ôm người xem qua màn hình",
+    "Bậc cửa trước nhà sáng sớm. Golden ôm máy; cuối clip lạp xưởng chen vào đòi ôm chung."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-GAMSOFA-01-1",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.instagram.com/reel/Df4W2NVhJK-/",
+    "tieuDe": "Thịt viên dụ vô gầm sofa",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Trong nhà, một hàng thịt viên dẫn tới gầm sofa",
+   "tomTatCanh": [
+    "Chó đi theo mấy trái bóng đỏ tới gầm xe rồi bị kéo tuột vào",
+    "Trong nhà, một hàng thịt viên dẫn tới gầm sofa. Golden ăn dần rồi bị kéo vào; chăn cừu dưới đó cũng đang ăn. Không gợi phim kinh dị."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 9,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-KHONGQUEN-01-1",
+   "stt": 43,
+   "mauGoc": {
+    "stt": 43,
+    "link": "https://www.instagram.com/reel/DfEz-CZz3oi/",
+    "tieuDe": "Làm như không quen",
+    "thoiLuongGiay": 8
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Tiệc nướng sân sau ban ngày, không rượu",
+   "tomTatCanh": [
+    "Bạn nhảy tưng bừng giữa quán, chó chính quay đi làm như không quen",
+    "Tiệc nướng sân sau ban ngày, không rượu. Lạp xưởng nhảy trên bàn, golden lấy tờ báo che mặt."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-THOTAY-01-1",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 44,
+    "link": "https://www.instagram.com/reel/DgKbTc3BjQ4/",
+    "tieuDe": "Ai thò tay ra vậy",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Ngăn tủ bếp thay ổ cắm điện, để không gợi trò nguy hiểm",
+   "tomTatCanh": [
+    "Trong góc tối có bàn tay lông thò ra mò ổ cắm, rồi cái đầu ló ra, cuối cùng một bạn khác ló sát đất",
+    "Ngăn tủ bếp thay ổ cắm điện, để không gợi trò nguy hiểm. Chân golden, rồi chân lạp xưởng, rồi chân chăn cừu lần lượt thò ra mò hũ bánh."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-RUTKHAN-01-1",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 45,
+    "link": "https://www.instagram.com/reel/DfW5Go0hLSi/",
+    "tieuDe": "Rút khăn trải bàn, tô không đổ",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Chồng tô nhựa trong bếp, golden rút khăn trải bàn",
+   "tomTatCanh": [
+    "Chó rút hết giấy kê giữa chồng ly mà ly không đổ",
+    "Chồng tô nhựa trong bếp, golden rút khăn trải bàn. Tô đứng yên, golden cúi chào thì tay áo quét đổ hết."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "13:15",
    "linkBaiDang": ""
   }
  ]
