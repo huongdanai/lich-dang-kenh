@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-26T12:56:20+07:00",
+ "capNhat": "2026-12-26T14:30:11+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -1113,6 +1113,222 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-26",
    "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-41-1",
+   "stt": 41,
+   "mauGoc": {
+    "stt": 41,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7702063375068450081",
+    "tieuDe": "Đứng im rồi bung",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Ba anh em: nhân vật chính đồ da hồng rực, số 1 tóc bạch kim đồ đỏ rượu, số 2 tóc đỏ gạch đồ xanh cô ban",
+   "boiCanhMoi": "Sân thượng bãi đậu xe nhiều tầng ở nước ngoài",
+   "tomTatCanh": [
+    "Máy ở trên cao, hai anh em đứng im như cột, đại ca lách ra trước rồi cả hội bung nhảy cùng lúc."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "15:12",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-42-1",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7708116747273964832",
+    "tieuDe": "Ba anh em, ba góc máy",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Ba anh em: nhân vật chính đồ da hồng rực, số 1 tóc bạch kim đồ đỏ rượu, số 2 tóc đỏ gạch đồ xanh cô ban",
+   "boiCanhMoi": "Bến cảng cá cũ, thùng gỗ, trời xanh",
+   "tomTatCanh": [
+    "Ba người nhảy đều, máy đổi ba góc: chéo, chính diện, trên cao."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-43-1",
+   "stt": 43,
+   "mauGoc": {
+    "stt": 43,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7702213764573039904",
+    "tieuDe": "Từ đôi giày lên mặt",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Ba anh em: nhân vật chính đồ da hồng rực, số 1 tóc bạch kim đồ đỏ rượu, số 2 tóc đỏ gạch đồ xanh cô ban",
+   "boiCanhMoi": "Công viên ban đêm, đèn cột sáng",
+   "tomTatCanh": [
+    "Mở đầu chỉ thấy mấy đôi giày, máy ngửa dần lên mới lộ cả hội khoanh tay rồi nhảy."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-44-1",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 44,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7704676521771814176",
+    "tieuDe": "Dựa đầu xe chờ anh em",
+    "thoiLuongGiay": 25
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Ba anh em: nhân vật chính đồ da hồng rực, số 1 tóc bạch kim đồ đỏ rượu, số 2 tóc đỏ gạch đồ xanh cô ban",
+   "boiCanhMoi": "Đường ven biển, xe hồng của kênh",
+   "tomTatCanh": [
+    "Anh đứng dựa đầu xe một mình chờ, hai anh em từ hai bên bước vào, ba người nhảy."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-45-1",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 45,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7696416097049775392",
+    "tieuDe": "Quẩy ở đám cưới",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da hồng rực, xích bạc",
+   "boiCanhMoi": "Đám cưới trong nhà kho gỗ có đèn dây, khách hư cấu",
+   "tomTatCanh": [
+    "Khách mời to nhất đám cưới quẩy hết mình giữa sàn nhảy, ai cũng mặc lịch sự."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 9,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-46-1",
+   "stt": 46,
+   "mauGoc": {
+    "stt": 46,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7700590646939143456",
+    "tieuDe": "Kẹt giữa đêm nhạc",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Số 1: tóc bạch kim, ria mảnh, đồ da đỏ rượu",
+   "boiCanhMoi": "Hội chợ mùa hè ở thị trấn, đám đông hư cấu",
+   "tomTatCanh": [
+    "Anh kẹt giữa đám đông đêm nhạc, vừa lắc vừa huơ tay, người đứng cạnh phải né."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "18:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-47-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 47,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7698671235084848417",
+    "tieuDe": "Khăn tắm và cú đấm",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nhân vật chính đồ da hồng rực và số 2 tóc đỏ gạch đồ xanh cô ban",
+   "boiCanhMoi": "Phòng thay đồ hồ bơi cũ",
+   "tomTatCanh": [
+    "Hai người quấn khăn tắm nhìn máy, đấm vào ống kính một cái là đã mặc đồ xong, rồi ôm miệng cười khúc khích."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 7,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-48-1",
+   "stt": 48,
+   "mauGoc": {
+    "stt": 48,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7700529350860410145",
+    "tieuDe": "Khoe niềng răng",
+    "thoiLuongGiay": 19
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da hồng rực, xích bạc",
+   "boiCanhMoi": "Suối nước nóng ngoài trời, có đá và hơi nước",
+   "tomTatCanh": [
+    "Cận mặt anh nhe hàm răng niềng sáng loáng, cắt sang cảnh anh đứng giữa hồ vẩy nước khoe bắp tay."
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "07:40",
    "linkBaiDang": ""
   }
  ]

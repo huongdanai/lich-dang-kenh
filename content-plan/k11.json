@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T14:27:51+07:00",
+ "capNhat": "2026-12-26T14:32:56+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -864,7 +864,7 @@
    "boiCanhMoi": "Bậc thềm sau nhà lúc chạng vạng",
    "tomTatCanh": [
     "Chó ngồi bờ sông một mình thổi sáo, máy tiến lại gần, vẻ mặt rất cô đơn",
-    "Bậc thềm sau nhà lúc chạng vạng. Golden kéo kèn harmonica; máy lùi ra thì thấy chăn cừu và lạp xưởng đeo bịt tai."
+    "Bậc thềm sau nhà lúc chạng vạng. Golden thổi sáo bè gỗ; máy lùi ra thì thấy chăn cừu và lạp xưởng đeo bịt tai."
    ],
    "thoaiVi": [],
    "nhac": "",
@@ -1203,11 +1203,11 @@
     "Trong nhà, một hàng thịt viên dẫn tới gầm sofa. Golden ăn dần rồi bị kéo vào; chăn cừu dưới đó cũng đang ăn. Không gợi phim kinh dị."
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 9,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -1294,6 +1294,92 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-10",
    "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-CATTOC-01-1",
+   "stt": 46,
+   "mauGoc": {
+    "stt": 46,
+    "link": "https://www.instagram.com/reel/DfR-DtQz0Iy/",
+    "tieuDe": "Bạn cắt tóc mái giùm, cắt hỏng mà rất hài lòng",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bếp nhà kiểu Mỹ làm tiệm cắt tóc, kéo nhựa đồ chơi",
+   "tomTatCanh": [
+    "Cảnh 1: lạp xưởng úp cái tô lên đầu golden làm khuôn, tỉa lông trán",
+    "Cảnh 2: golden soi gương, mặt hết hồn",
+    "Cảnh 3: chăn cừu đang chờ tới lượt thì lẳng lặng đi mất"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-XICHDU-01-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 47,
+    "link": "https://www.instagram.com/reel/Df_iNMCT6h1/",
+    "tieuDe": "Đu xích đu rồi chúi đầu",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Xích đu lốp xe ở sân sau, đống lá khô thay sông",
+   "tomTatCanh": [
+    "Cảnh 1: golden mặc áo khoác dài đu xích đu, càng lúc càng cao",
+    "Cảnh 2: chúi đầu vào đống lá, chỉ còn cái đuôi vẫy",
+    "Cảnh 3: golden ngồi giữa đống lá, ngơ ngác"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "13:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-CAPHE-01-1",
+   "stt": 48,
+   "mauGoc": {
+    "stt": 48,
+    "link": "https://www.instagram.com/reel/DfC33qjTboM/",
+    "tieuDe": "Rót cà phê rất điệu",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bếp nhà kiểu Mỹ, nước dùng gà thay cà phê",
+   "tomTatCanh": [
+    "Cảnh 1: golden rót nước dùng từ trên cao vào cốc cho hai bạn, như thợ pha chuyên nghiệp",
+    "Cảnh 2: tới cốc của mình thì cạn bình"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "19:50",
    "linkBaiDang": ""
   }
  ]
