@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T13:56:07+07:00",
+ "capNhat": "2026-12-26T14:18:01+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -1007,11 +1007,11 @@
     "Máy đặt dưới bàn kính ngoài sân. Golden nhảy lên bàn, bẹp mặt vào kính vì thấy miếng bánh bên dưới."
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 8,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 6,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "07:30",
    "linkBaiDang": ""
@@ -1063,11 +1063,11 @@
     "Cửa hàng rào sân sau. Lạp xưởng trêu chăn cừu, golden đứng sau cánh cửa giữ sẵn then."
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 10,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "19:50",
    "linkBaiDang": ""
@@ -1091,11 +1091,11 @@
     "Phần đầu là chăn cừu nhảy bậc trên tivi, phần sau golden lau nhà cùng nhịp chân. Không người, không áo đội."
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 10,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "07:30",
    "linkBaiDang": ""
