@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T04:29:45+07:00",
+ "capNhat": "2026-12-27T05:29:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -12430,9 +12430,9 @@
    "kenhId": "K8",
    "kenh": "Oops Couple",
    "nenTang": "Facebook",
-   "video": "Video OC-24-1 · Mẫu Instagram bị khoá, chờ file từ K3 (chưa bắt đầu)",
+   "video": "Video OC-24-1 · Mẫu Instagram bị khoá, chờ file từ K3",
    "ma": "K8-OC-24-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -12449,6 +12449,23 @@
    "nenTang": "Facebook",
    "video": "Video CHAN-01-1 · Đắp chăn cho bạn lần nào cũng bị đạp ra",
    "ma": "K11-CHAN-01-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "20:03",
+   "gioYT": "",
+   "kenhId": "K8",
+   "kenh": "Oops Couple",
+   "nenTang": "YouTube",
+   "video": "Video OC-24-1 · Mẫu Instagram bị khoá, chờ file từ K3",
+   "ma": "K8-OC-24-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
