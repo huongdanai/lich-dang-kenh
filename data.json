@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T10:01:13+07:00",
+ "capNhat": "2026-12-26T10:13:17+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4612,8 +4612,8 @@
    "nenTang": "Instagram",
    "video": "Video CP-07-1 · Hỗn loạn: quần áo tung lên trời",
    "ma": "K7-CP-07-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/lyravoss9/reel/DhZWQtqhwit",
    "views": null,
    "likes": null,
    "comments": null,
@@ -16933,7 +16933,7 @@
    "tongFb": 1770,
    "soBaiFb": 27,
    "tongBaiFb": 28,
-   "bai7": 29,
+   "bai7": 30,
    "baiCoSo7": 25,
    "views7": 35510,
    "tbViews": 1420,
@@ -16982,7 +16982,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-25T16:19:21+07:00",
-     "bai7": 11,
+     "bai7": 12,
      "baiCoSo7": 9,
      "views7": 590,
      "tbViews": 66,
@@ -17325,8 +17325,8 @@
   {
    "kenhId": "K12",
    "kenh": "The Bowl Boys",
-   "nguoiTheoDoi": null,
-   "nguoiTheoDoiLuc": null,
+   "nguoiTheoDoi": 0,
+   "nguoiTheoDoiLuc": "2026-12-26T10:13:07+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "tongFb": null,
@@ -17341,9 +17341,9 @@
    "theoNenTang": [
     {
      "nenTang": "Facebook",
-     "tinhTrang": "chưa có kênh",
-     "nguoiTheoDoi": null,
-     "nguoiTheoDoiLuc": null,
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-26T10:13:07+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -17388,10 +17388,10 @@
      "top": null
     }
    ],
-   "tongTheoDoi": null,
+   "tongTheoDoi": 0,
    "mucTieu": [
     {
-     "tu": "2026-12-29",
+     "tu": "2026-12-26",
      "so": 1
     }
    ]
@@ -17725,7 +17725,7 @@
    },
    "K7": {
     "nguoiTheoDoi": 9,
-    "bai7": 29,
+    "bai7": 30,
     "baiCoSo7": 25,
     "views7": 35510,
     "tbViews": 1420
@@ -17759,7 +17759,7 @@
     "tbViews": null
    },
    "K12": {
-    "nguoiTheoDoi": null,
+    "nguoiTheoDoi": 0,
     "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,
