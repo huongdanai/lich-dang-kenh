@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T11:46:58+07:00",
+ "capNhat": "2026-12-26T12:27:58+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -112,10 +112,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Âm thanh gốc của mẫu (VibeDrop)",
-   "thoiLuongGiay": 20,
-   "model": "",
+   "thoiLuongGiay": 19,
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-27",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -141,9 +141,9 @@
    "thoaiVi": [],
    "nhac": "Âm thanh gốc của mẫu (offmator)",
    "thoiLuongGiay": 15,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -169,10 +169,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Bow Bow Bow, Zeddy Will",
-   "thoiLuongGiay": 13,
-   "model": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -198,10 +198,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Âm thanh gốc của mẫu (GHXZ)",
-   "thoiLuongGiay": 11,
-   "model": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "19:10",
    "linkBaiDang": ""

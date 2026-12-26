@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T11:46:15+07:00",
+ "capNhat": "2026-12-26T12:11:03+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -496,11 +496,11 @@
     "Cảnh 2: máy quay ra sau, golden giấu chậu xương rồng sau lưng"
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 11,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "07:30",
    "linkBaiDang": ""
