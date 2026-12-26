@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T19:47:28+07:00",
+ "capNhat": "2026-12-26T22:58:12+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1446,10 +1446,10 @@
     "Nữ: Chúc bạn làm vui nha!"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 31,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "10:45",
    "linkBaiDang": ""
@@ -1561,10 +1561,10 @@
     "Nam: Lưu lại, đủ từng bước nè. Theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 29,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "10:45",
    "linkBaiDang": ""
@@ -1648,10 +1648,10 @@
     "Nữ: Muốn học làm video AI cho giỏi thì theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 40,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -1687,10 +1687,10 @@
     "Nữ: Muốn giữ năm lệnh này thì lưu video lại nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 17,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "10:45",
    "linkBaiDang": ""
