@@ -1,7 +1,7 @@
 {
  "kenhId": "K13",
  "tenKenh": "Paid in Tuna",
- "capNhat": "2026-12-26T11:50:42+07:00",
+ "capNhat": "2026-12-26T15:07:10+07:00",
  "videos": [
   {
    "id": "K13-22-01-2",
@@ -586,90 +586,351 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-14-01-1",
-   "stt": 14,
+   "id": "K13-28-01-1",
+   "stt": 28,
    "mauGoc": {
-    "stt": 14,
-    "link": "https://www.instagram.com/reel/DgkA9-8SNnN/",
-    "tieuDe": "Đói lúc làm bếp, món rơi ra bàn thì ăn luôn",
-    "thoiLuongGiay": 18
+    "stt": 28,
+    "link": "https://www.tiktok.com/@mrmiloai/video/7578906504259046679",
+    "tieuDe": "Thổi kèn chạy xe lúc nửa đêm",
+    "thoiLuongGiay": 10
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
+   "nhanVatGoc": "Mèo trắng béo, một người",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Bếp nhà hàng nhỏ, bàn inox trầy",
+   "boiCanhMoi": "Phòng ngủ thuê ban đêm, camera trong nhà màu xanh",
    "tomTatCanh": [
-    "Cảnh 1: Hai mèo múc sốt lên đĩa",
-    "Cảnh 2: Một miếng rơi ra bàn",
-    "Cảnh 3: Mèo xám liếc quanh rồi cúi ăn sạch"
+    "Cảnh 1: Mèo xám ngủ, mèo đen chạy xe một bánh thổi kèn quanh giường",
+    "Cảnh 2: Mèo xám bật dậy bất lực",
+    "Cảnh 3: Trùm chăn kín cả mèo lẫn kèn, kèn vẫn kêu"
    ],
    "thoaiVi": [],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-29-01-1",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 29,
+    "link": "https://www.tiktok.com/@titkbeta/video/7592011140306111758",
+    "tieuDe": "Rửa chén, ném đĩa trúng bạn",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Bếp quán ăn Mỹ cũ",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen rửa đĩa, mèo xám bưng chồng đĩa cao",
+    "Cảnh 2: Mèo đen hất đĩa ra sau, chồng đĩa vỡ hết",
+    "Cảnh 3: Còn đúng một cái đĩa, mèo đen hất nốt"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-02",
    "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {
-   "id": "K13-15-01-1",
-   "stt": 15,
+   "id": "K13-30-01-1",
+   "stt": 30,
    "mauGoc": {
-    "stt": 15,
-    "link": "https://www.instagram.com/reel/DgR_bnbSlqQ/",
-    "tieuDe": "Nhảy đôi trước cây thông",
-    "thoiLuongGiay": 15
+    "stt": 30,
+    "link": "https://www.tiktok.com/@cocobean778/video/7606304515372911885",
+    "tieuDe": "Cười to quá bị ăn tát",
+    "thoiLuongGiay": 10
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Phòng khách có dây cờ, bỏ cây thông vì đã qua mùa",
+   "boiCanhMoi": "Phòng khách cũ",
    "tomTatCanh": [
-    "Cảnh 1: Hai mèo nhảy cùng nhịp",
-    "Cảnh 2: Mèo xám trễ nhịp",
-    "Cảnh 3: Mèo đen liếc sang"
+    "Cảnh 1: Mèo xám coi điện thoại cười rũ rượi",
+    "Cảnh 2: Mèo đen tát một cái, mèo xám ngồi im",
+    "Cảnh 3: Mèo đen coi thử rồi cũng phụt cười"
    ],
    "thoaiVi": [],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-02",
    "gioDang": "17:20",
    "linkBaiDang": ""
   },
   {
-   "id": "K13-16-01-1",
-   "stt": 16,
+   "id": "K13-31-01-1",
+   "stt": 31,
    "mauGoc": {
-    "stt": 16,
-    "link": "https://www.instagram.com/reel/Df_93vnyc2b/",
-    "tieuDe": "Tập máy đi bộ ngoài công viên rồi văng",
+    "stt": 31,
+    "link": "https://www.tiktok.com/@titkbeta/video/7600584466360306974",
+    "tieuDe": "Cắt tóc hỏng, khách rượt thợ",
     "thoiLuongGiay": 10
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Khu máy tập ngoài trời trong công viên",
+   "boiCanhMoi": "Tiệm cắt tóc thị trấn Mỹ",
    "tomTatCanh": [
-    "Cảnh 1: Mèo xám tự tin đứng lên máy",
-    "Cảnh 2: Chân văng loạn",
-    "Cảnh 3: Rơi xuống, ôm cột"
+    "Cảnh 1: Mèo đen cắt tóc cho mèo xám, cạo hỏng một mảng",
+    "Cảnh 2: Mèo xám rượt mèo đen quanh ghế",
+    "Cảnh 3: Hai con ngồi cạnh nhau, đầu bị cạo giống hệt"
    ],
    "thoaiVi": [],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-02",
    "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-32-01-1",
+   "stt": 32,
+   "mauGoc": {
+    "stt": 32,
+    "link": "https://www.tiktok.com/@cocobean778/video/7598030109970320654",
+    "tieuDe": "Chùi bồn cầu có đứa phụ phá",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo xám vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Phòng tắm nhà thuê",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen chùi bồn cầu, mèo xám xịt nước phá",
+    "Cảnh 2: Mèo đen quất cây cọ",
+    "Cảnh 3: Mèo đen đóng nắp ngồi lên, chìa cọ cho mèo xám"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-33-01-1",
+   "stt": 33,
+   "mauGoc": {
+    "stt": 33,
+    "link": "https://www.tiktok.com/@titkbeta/video/7587048868022471949",
+    "tieuDe": "Bưng mì ra tới bàn thì đổ",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Quán ăn Mỹ bình dân",
+   "tomTatCanh": [
+    "Cảnh 1: Hai mèo bồi bàn khiêng mâm mì",
+    "Cảnh 2: Tới bàn thì đổ hết, đổ lỗi rồi vật nhau",
+    "Cảnh 3: Cùng dừng lại, cúi xuống ăn mì trên sàn"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "17:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-34-01-1",
+   "stt": 34,
+   "mauGoc": {
+    "stt": 34,
+    "link": "https://www.tiktok.com/@titkbeta/video/7603537438559980814",
+    "tieuDe": "Nằm cạnh đứa ngáy",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo vằn, mèo cam",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Phòng ngủ thuê",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám ngáy, mèo đen trợn mắt",
+    "Cảnh 2: Mèo đen đập một cái, hai con đánh nhau trong chăn",
+    "Cảnh 3: Mèo đen ngủ rồi ngáy to, mèo xám trợn mắt"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-35-01-1",
+   "stt": 35,
+   "mauGoc": {
+    "stt": 35,
+    "link": "https://www.tiktok.com/@cocobean778/video/7604904379166051597",
+    "tieuDe": "Giặt đồ sáng thứ Hai",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo vằn, mèo cam",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Tiệm giặt tự động kiểu Mỹ",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám giặt đồ",
+    "Cảnh 2: Mèo đen đổ nguyên núi đồ lên đầu, hai con vật nhau",
+    "Cảnh 3: Hai cái đầu ló ra từ chung một áo thun"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-36-01-1",
+   "stt": 36,
+   "mauGoc": {
+    "stt": 36,
+    "link": "https://www.tiktok.com/@cocobean778/video/7603382400902597902",
+    "tieuDe": "Rửa táo cũng đánh nhau",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo xám vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Bếp quán ăn cũ",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen rửa táo, mèo xám ăn vụng rồi ném",
+    "Cảnh 2: Rượt nhau khắp bếp, kẹt vào góc",
+    "Cảnh 3: Nguyên thùng táo đổ xuống đầu"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "17:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-37-01-1",
+   "stt": 37,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.tiktok.com/@cocobean778/video/7599646633923448095",
+    "tieuDe": "Thăm bạn qua tấm kính",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Phòng thăm gặp trại giam",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám áo cam gọi điện qua kính",
+    "Cảnh 2: Gào khóc quá đà, mèo đen tỉnh bơ",
+    "Cảnh 3: Mèo đen mở hộp cá ngừ ăn, mèo xám áp mặt vào kính"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-38-01-1",
+   "stt": 38,
+   "mauGoc": {
+    "stt": 38,
+    "link": "https://www.tiktok.com/@titkbeta/video/7630953431326313741",
+    "tieuDe": "Làm đổ nước, bị lấy làm giẻ lau",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai mèo đen trắng",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Hành lang nhà thuê",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen lau nhà, mèo xám đeo tai nghe hất đổ nước cam",
+    "Cảnh 2: Mèo đen đè xuống, lấy mèo xám lau sàn",
+    "Cảnh 3: Dựng mèo xám cạnh cây lau nhà, vẫn gật gù"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-39-01-1",
+   "stt": 39,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.tiktok.com/@cocobean778/video/7604053871542979853",
+    "tieuDe": "Tiệm trà sữa hỗn loạn",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Quầy trà sữa ở trung tâm mua sắm Mỹ",
+   "tomTatCanh": [
+    "Cảnh 1: Hai mèo pha trà sữa, mèo xám đổ sữa tung toé",
+    "Cảnh 2: Hỗn chiến, ly trà vẫn đứng yên",
+    "Cảnh 3: Đậy nắp cẩn thận rồi đuôi mèo xám quét đổ ly"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "17:20",
    "linkBaiDang": ""
   },
   {
@@ -696,96 +957,9 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "07:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-19-01-1",
-   "stt": 19,
-   "mauGoc": {
-    "stt": 19,
-    "link": "https://www.instagram.com/reel/DhSXQQiSba7/",
-    "tieuDe": "Rút tiền, máy phun ngập phòng",
-    "thoiLuongGiay": 8
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Buồng rút tiền cũ ở góc phố",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám bấm máy",
-    "Cảnh 2: Tiền phun không ngừng",
-    "Cảnh 3: Mèo xám ngồi lọt giữa đống tiền"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "17:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-20-01-1",
-   "stt": 20,
-   "mauGoc": {
-    "stt": 20,
-    "link": "https://www.instagram.com/reel/DftsTBqCKjt/",
-    "tieuDe": "Tắm giả vờ rồi chui thẳng vào chăn",
-    "thoiLuongGiay": 11
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Phòng tắm nhà thuê, gạch cũ",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám dội nước ra sàn",
-    "Cảnh 2: Khoanh chân chờ cho đủ lâu",
-    "Cảnh 3: Chui vào chăn, mèo đen nhìn"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-03",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
    "gioDang": "20:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-21-01-1",
-   "stt": 21,
-   "mauGoc": {
-    "stt": 21,
-    "link": "https://www.instagram.com/reel/DgKREBKy1wz/",
-    "tieuDe": "Một ca làm của mèo pha cà phê",
-    "thoiLuongGiay": 27
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Quán cà phê nhỏ ở khu phố",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám chìa máy quẹt thẻ",
-    "Cảnh 2: Mèo đen pha và rót hình",
-    "Cảnh 3: Khách trả bằng hộp cá ngừ"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": null,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "07:20",
    "linkBaiDang": ""
   }
  ]
