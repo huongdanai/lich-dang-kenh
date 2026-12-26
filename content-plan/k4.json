@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T16:51:53+07:00",
+ "capNhat": "2026-12-26T19:16:52+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1482,10 +1482,10 @@
     "Nam: Phim cướp biển: một đèn vàng, ngay trước mặt."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 15,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "16:45",
    "linkBaiDang": ""

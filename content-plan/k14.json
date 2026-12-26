@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T18:56:48+07:00",
+ "capNhat": "2026-12-26T19:29:19+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -1099,7 +1099,7 @@
    "thoiLuongGiay": 30,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-08",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -1128,7 +1128,7 @@
    "thoiLuongGiay": 25,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-08",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -1155,9 +1155,9 @@
    "thoaiVi": [],
    "nhac": "original sound, Kairo Keyz",
    "thoiLuongGiay": 30,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-08",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -1184,9 +1184,9 @@
    "thoaiVi": [],
    "nhac": "original sound, westside toliver",
    "thoiLuongGiay": 28,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-09",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -1213,9 +1213,9 @@
    "thoaiVi": [],
    "nhac": "Pink Pony Club, Chappell Roan",
    "thoiLuongGiay": 18,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-09",
    "gioDang": "14:10",
    "linkBaiDang": ""

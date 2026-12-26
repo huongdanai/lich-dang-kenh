@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-26T18:51:55+07:00",
+ "capNhat": "2026-12-26T19:27:03+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -863,6 +863,52 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-08",
    "gioDang": "21:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-18-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.facebook.com/share/v/1GGcrLZpXb/",
+    "tieuDe": "Công viên đêm: ly cà phê, xe hơi, thật ra ở nhà",
+    "thoiLuongGiay": 29
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): công viên đêm, ly cà phê biến thành cây gậy, xe hơi đỏ hiện ra",
+    "Cảnh 2 (8-19s): cô gái dựa xe hơi, xe biến thành xe máy tay ga",
+    "Cảnh 3 (19-24s): ghế đá ban đêm đổi thành ban ngày",
+    "Cảnh 4 (24-29s): hành lang trong nhà, cô gái đổi thành chàng trai"
+   ],
+   "thoaiVi": [
+    "[0,4-1,7s] Cô gái: Đừng tin gì trên mạng nha.",
+    "[1,8-3,1s] Cô gái: Cái gì cũng giả được á.",
+    "[4,2-6s] Cô gái: Ê, tui đâu có cầm ly cà phê.",
+    "[6,1-7,2s] Cô gái: Tui cầm cây gậy nè.",
+    "[9,3-10s] Cô gái: Xe đẹp hông?",
+    "[10,2-11,5s] Cô gái: Tui đang dựa vào nó nè.",
+    "[14,7-16,4s] Cô gái: Ủa, xe thường à.",
+    "[16,5-17,1s] Cô gái: Giỡn thôi",
+    "[17,2-18,4s] Cô gái: tui đâu có ngồi trong xe.",
+    "[19,4-20,9s] Cô gái: Mà giờ đâu phải ban đêm đâu.",
+    "[22-22,5s] Cô gái: Thấy hông?",
+    "[22,7-23,7s] Cô gái: Ban ngày luôn nè.",
+    "[24-25,1s] Cô gái: Tui đang ở nhà.",
+    "[25,5-26,6s] Cô gái: Mà tui đâu phải con gái.",
+    "[27,2-28,9s] Chàng trai: Tui là con trai."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 29,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "17:50",
    "linkBaiDang": ""
   }
  ]
