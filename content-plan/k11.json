@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-25T23:17:45+07:00",
+ "capNhat": "2026-12-26T11:00:10+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -326,8 +326,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-05",
-   "gioDang": "13:15",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "07:30",
    "linkBaiDang": ""
   },
   {
@@ -356,8 +356,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-06",
-   "gioDang": "13:15",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "19:50",
    "linkBaiDang": ""
   },
   {
@@ -385,8 +385,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-07",
-   "gioDang": "13:15",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "07:30",
    "linkBaiDang": ""
   },
   {
@@ -415,8 +415,8 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-08",
-   "gioDang": "13:15",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "19:50",
    "linkBaiDang": ""
   },
   {
@@ -445,8 +445,351 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-09",
-   "gioDang": "13:15",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-KCAL-01-1",
+   "stt": 16,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.instagram.com/reel/DgWot51TFFc/",
+    "tieuDe": "Lắc người theo video đốt mỡ mà tay vẫn cầm đồ ăn",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng khách nhà kiểu Mỹ, tivi thay phòng tập, tô thịt viên thay pizza",
+   "tomTatCanh": [
+    "Cảnh 1: lạp xưởng và chăn cừu tập thể dục trên tivi",
+    "Cảnh 2: golden ngồi sofa ôm tô thịt viên, lắc đầu theo rồi ăn tiếp"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-GACH-01-1",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.instagram.com/reel/DfWVz85B6oc/",
+    "tieuDe": "Đi men vũng nước, giấu đồ sau lưng nên xe phải chạy chậm",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Đường khu ngoại ô kiểu Mỹ tuyết tan, xe bán tải cũ, chậu xương rồng thay viên gạch",
+   "tomTatCanh": [
+    "Cảnh 1: golden đi men vũng nước, xe chạy qua thật chậm",
+    "Cảnh 2: máy quay ra sau, golden giấu chậu xương rồng sau lưng"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-NHANTIN-01-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.instagram.com/reel/Dgr0jNMT0Bz/",
+    "tieuDe": "Đang nhắn tin thì bị gọi, quăng điện thoại nằm đơ",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Ghế bành phòng khách nhà kiểu Mỹ, đắp chăn",
+   "tomTatCanh": [
+    "Cảnh 1: golden nhắn tin là đang rảnh",
+    "Cảnh 2: chăn cừu gọi tới, golden quăng máy vào giỏ đồ rồi giả ngủ"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-TA-01-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.instagram.com/reel/DfoFL06BWP-/",
+    "tieuDe": "Lắp tạ kỹ, tập một cái rồi ưỡn ngực đi khoe",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Ga-ra nhà kiểu Mỹ, tạ làm bằng cán chổi và hai can nước",
+   "tomTatCanh": [
+    "Cảnh 1: golden lắp tạ rất kỹ",
+    "Cảnh 2: nâng đúng một cái",
+    "Cảnh 3: ưỡn ngực đi khoe, lạp xưởng cầm khăn đứng quạt"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-CHAN-01-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.instagram.com/reel/DfEFxCxzpqY/",
+    "tieuDe": "Đắp chăn cho bạn lần nào cũng bị đạp ra",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Sofa phòng khách nhà kiểu Mỹ thay giường ngủ",
+   "tomTatCanh": [
+    "Cảnh 1: chăn cừu đắp chăn cho golden, golden đạp ra",
+    "Cảnh 2: đắp lần hai, lại đạp ra",
+    "Cảnh 3: chăn cừu cuốn golden tròn như bánh cuốn"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BANH-01-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.instagram.com/reel/DewUif8zKdD/",
+    "tieuDe": "Mua bánh ra dấu rất nghiêm túc",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Quầy bán đồ trước nhà kiểu Mỹ, bánh thịt thay tiramisu",
+   "tomTatCanh": [
+    "Cảnh 1: lạp xưởng cắt bánh, golden ra dấu cắt to thêm",
+    "Cảnh 2: to thêm nữa",
+    "Cảnh 3: golden ôm luôn cả khay"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BOP-01-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.instagram.com/reel/DfdgdF7h7-W/",
+    "tieuDe": "Giành trả tiền, mở bóp chỉ có miếng rửa chén",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Quán ăn sáng kiểu Mỹ ban ngày thay quán bar",
+   "tomTatCanh": [
+    "Cảnh 1: golden giành trả tiền",
+    "Cảnh 2: mở túi vải ra miếng rửa chén",
+    "Cảnh 3: chăn cừu dẫn vào bếp, golden rửa chén"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-RUAMAT-01-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.instagram.com/reel/Dgkab9NTw_m/",
+    "tieuDe": "Rửa mặt mà cứ quay lại xem có ai sau lưng",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng tắm nhà kiểu Mỹ có gương",
+   "tomTatCanh": [
+    "Cảnh 1: golden rửa mặt đầy bọt, quay lại nhìn mấy lần",
+    "Cảnh 2: lạp xưởng đứng sau đưa khăn, golden giật mình văng bọt"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 11,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-GHE-01-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.instagram.com/reel/DgF3uiGzz1S/",
+    "tieuDe": "Ngồi hụt ghế rồi làm như không có gì",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Sân sau nhà kiểu Mỹ ban ngày, ghế nhựa",
+   "tomTatCanh": [
+    "Cảnh 1: golden đi rất ngầu tới ghế, ngồi hụt té lăn",
+    "Cảnh 2: hai bạn quay lại nhìn",
+    "Cảnh 3: golden qua ghế khác ngồi tỉnh bơ"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "07:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-LYNUOC-01-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.instagram.com/reel/DfGgMREzYsq/",
+    "tieuDe": "Ly nước giá 1, 5 và 50 đô",
+    "thoiLuongGiay": 29
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Bàn bán nước trước nhà kiểu Mỹ, nước lọc thay nước ngọt",
+   "tomTatCanh": [
+    "Cảnh 1: ly 1 đô",
+    "Cảnh 2: ly 5 đô",
+    "Cảnh 3: ly 50 đô cắm bông cải và dù giấy, hai bạn đứng hình"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-BOT-01-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.instagram.com/reel/DhPHVzyzvzp/",
+    "tieuDe": "Nghịch bọt xà bông rồi tạt vào mặt người bên cạnh",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Phòng giặt đồ nhà kiểu Mỹ, chăn cừu thay cô chủ",
+   "tomTatCanh": [
+    "Cảnh 1: golden nghịch bọt cạnh chăn cừu",
+    "Cảnh 2: đắp bọt làm râu",
+    "Cảnh 3: thổi một cái, bọt dính đầy mặt chăn cừu"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K11-VUON-01-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.instagram.com/reel/De_n4pwzGTF/",
+    "tieuDe": "Chăm vườn cây mọc ra toàn tiền",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó golden Mango",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Vườn rau sau nhà kiểu Mỹ, bánh thưởng hình xương thay tiền",
+   "tomTatCanh": [
+    "Cảnh 1: golden cầm bình tưới vườn bánh xương",
+    "Cảnh 2: lạp xưởng lén nhổ một cái chạy mất"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 10,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "07:30",
    "linkBaiDang": ""
   }
  ]
