@@ -31,7 +31,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 <div class="legend" id="legend"></div>
 <div id="urgent" style="padding:10px 14px;border-radius:8px;margin-top:10px"></div>
 <div id="igSum" style="margin:8px 0;padding:8px 14px;border-radius:8px;background:#e6f4f7;color:#0b4a5a;font-size:13px"></div>
-<h2>Đủ video Facebook mỗi ngày? <small style="font-weight:400">(ô đỏ = còn thiếu video hoặc quá giờ chưa lên; mục tiêu mỗi kênh: đến hết 22/12 là 3, ngày 23 và 24/12 là 2, từ 25/12 là 3; từ 27/12 K9 là 2, K10 là 1 (từ 30/12 là 2), các kênh khác là 3)</small></h2>
+<h2>Đủ video Facebook mỗi ngày? <small style="font-weight:400">(ô đỏ = còn thiếu video hoặc quá giờ chưa lên; mục tiêu mỗi kênh: đến hết 22/12 là 3, ngày 23 và 24/12 là 2, từ 25/12 là 3; từ 27/12 K9 là 2, K10 là 1 (từ 30/12 là 2), các kênh khác là 3; K13 sau 05/01 chưa đặt mục tiêu)</small></h2>
 <div class="bar wk" id="wkBar"><button id="wkPrev">‹ Tuần trước</button><b id="wkLbl"></b><button id="wkNext">Tuần sau ›</button><button id="wkNow">Tuần này</button><button id="wkPosts">Xem lịch bài tuần này ↓</button></div>
 <div class="wrap"><table class="mx" id="mx"></table></div>
 <p class="note" id="wkNote"></p>
@@ -48,7 +48,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </div>
 <div class="wrap"><table id="tb"><thead><tr><th>Ngày</th><th>Giờ</th><th>Giờ YouTube/TikTok<br>(Facebook + 30 phút)</th><th>Kênh</th><th>Nền tảng</th><th>Video</th><th>Trạng thái</th><th>Bài</th><th class="num">Lượt xem</th><th class="num">Thích</th><th class="num">Bình luận</th><th>Số lấy lúc</th></tr></thead><tbody id="b"></tbody></table></div>
 <p class="note" id="metNote"></p>
-<p class="note" id="otherNote">Chỉ Facebook có mục tiêu số video mỗi ngày (đến hết 22/12 là 3, ngày 23 và 24/12 là 2, từ 25/12 là 3; riêng K4 là 2 từ 24/12 tới 26/12; K8 đến K14 tính từ ngày kênh bắt đầu; từ 27/12 K9 là 2, K10 là 1 (từ 30/12 là 2), các kênh khác là 3; ngày ghi "chờ duyệt plan" là ngày đã có kế hoạch, đang chờ duyệt; ngày ghi "chờ mẫu của Sếp" là ngày chưa có video mẫu). Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube từ 23/12 hiện theo hàng chờ của từng kênh, không báo thiếu. TikTok đang tạm hoãn.</p>
+<p class="note" id="otherNote">Chỉ Facebook có mục tiêu số video mỗi ngày (đến hết 22/12 là 3, ngày 23 và 24/12 là 2, từ 25/12 là 3; riêng K4 là 2 từ 24/12 tới 26/12; K8 đến K14 tính từ ngày kênh bắt đầu; từ 27/12 K9 là 2, K10 là 1 (từ 30/12 là 2), các kênh khác là 3; K13 sau 05/01 chưa đặt mục tiêu; ngày ghi "chờ duyệt plan" là ngày đã có kế hoạch, đang chờ duyệt; ngày ghi "chờ mẫu của Sếp" là ngày chưa có video mẫu; ngày ghi "chờ Sếp xem hiệu quả" là ngày chưa làm thêm video). Instagram hiện theo hàng đợi của từng kênh (không đặt mục tiêu số Reel, không báo thiếu). YouTube từ 23/12 hiện theo hàng chờ của từng kênh, không báo thiếu. TikTok đang tạm hoãn.</p>
 <details><summary>Nền tảng đang tạm hoãn / chưa lên lịch</summary><div id="notes" class="note"></div></details>
 </main>
 <script>
@@ -70,8 +70,8 @@ var CH={};function qk(){return Object.keys(CH).sort(function(a,b){return a.slice
 // Channels added since 25/12/2026 bring their own target: mucTieu in tongKenh, [{tu, den, so}].
 function own(k){return(D.tongKenh||[]).filter(function(t){return t.kenhId==k&&t.mucTieu}).map(function(t){return t.mucTieu})[0]}
 // Videos of that day in a plan waiting for the owner: choDuyet in tongKenh, [{tu, den, so, chu}]; chu replaces the words "chờ duyệt plan".
-function waitN(d,k){return(D.tongKenh||[]).reduce(function(s,t){return t.kenhId==k?(t.choDuyet||[]).reduce(function(u,x){return d>=x.tu&&d<=x.den?u+x.so:u},s):s},0)}
-function waitT(d,k){var c="chờ duyệt plan";(D.tongKenh||[]).forEach(function(t){if(t.kenhId==k)(t.choDuyet||[]).forEach(function(x){if(d>=x.tu&&d<=x.den&&x.chu)c=x.chu})});return c}
+function waitN(d,k){return(D.tongKenh||[]).reduce(function(s,t){return t.kenhId==k?(t.choDuyet||[]).reduce(function(u,x){return d>=x.tu&&(!x.den||d<=x.den)?u+x.so:u},s):s},0)}
+function waitT(d,k){var c="chờ duyệt plan";(D.tongKenh||[]).forEach(function(t){if(t.kenhId==k)(t.choDuyet||[]).forEach(function(x){if(d>=x.tu&&(!x.den||d<=x.den)&&x.chu)c=x.chu})});return c}
 function wip(rs){return rs.filter(function(r){return r.trangThai=="Đang làm"}).length}
 function short(m,w,p,c){w=Math.min(m,w);m-=w;return(m?w?p>=m?(c=="đang làm"?"":"đang làm, "):"thiếu "+m+", ":p?"đang làm":"thiếu "+m:"")+(w?c:"")}
 function quota(d,k,n){var m=own(k);if(m){m=m.filter(function(x){return d>=x.tu&&(!x.den||d<=x.den)});return m.length?m[0].so:0}if(k=="K4")return d<"2026-12-22"?0:d<"2026-12-24"?n:2;return d>="2026-12-25"||d<"2026-12-23"?3:2}
@@ -101,7 +101,7 @@ function matrix(){
   var nodata=stale&&d>last;if(nodata)gray++;
   h+="<tr"+(d==TODAY?" class=td":"")+"><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
   var rs=rd(d,k),n=rs.filter(isSet).length,g=quota(d,k,rs.length),lc=rs.filter(late).length,ck=rs.filter(function(r){return r.trangThai=="Cần kiểm"}).length-lc;
-  if(!g)return"<td class=mute><span class=full>"+(own(k)&&k!="K4"?d<own(k)[0].tu?"chưa chạy":(n?n+" bài, ":"")+"chưa có mục tiêu":d<"2026-12-22"?"chưa chạy":"0 bài Facebook"+(function(y){return y?", "+y+" bài YouTube":""})(D.rows.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.nenTang=="YouTube"&&r.trangThai=="Đã đăng"}).length))+"</span><span class=short>–</span></td>";
+  if(!g)return"<td class=mute><span class=full>"+(own(k)&&k!="K4"?d<own(k)[0].tu?"chưa chạy":(n?n+" bài, ":"")+(waitN(d,k)?waitT(d,k):"chưa có mục tiêu"):d<"2026-12-22"?"chưa chạy":"0 bài Facebook"+(function(y){return y?", "+y+" bài YouTube":""})(D.rows.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.nenTang=="YouTube"&&r.trangThai=="Đã đăng"}).length))+"</span><span class=short>–</span></td>";
   var pz=ps(d,k);if(pz)return"<td class=mute title='"+esc(pz.lyDo)+"'><span class=full>Tạm dừng"+(function(){var q=rd(d,k).filter(function(r){return r.trangThai=="Đã hẹn"}).length;return q?" <small>· còn "+q+" bài đã hẹn</small>":""})()+"</span><span class=short>–</span></td>";
   if(nodata)return"<td class=mute><span class=full>chưa có dữ liệu</span><span class=short>–</span></td>";
   if(d>TODAY){if(!rs.length&&!own(k)&&!waitN(d,k))return"<td class=mute><span class=full>chưa có lịch</span><span class=short>–</span></td>";

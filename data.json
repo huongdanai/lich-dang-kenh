@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T15:05:56+07:00",
+ "capNhat": "2026-12-26T15:06:43+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -9931,9 +9931,9 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 27 · Cô gái cầm tai nghe: năm 2026 vẫn có người tưởng thật",
-   "ma": "K10-27",
-   "trangThai": "Xếp hàng",
+   "video": "Video 12-2 · Ông cụ gãi lưng, ngồi ghế, ăn snack: AI hay thật? (chưa bắt đầu)",
+   "ma": "K10-12-2",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -10103,6 +10103,23 @@
    "nenTang": "YouTube",
    "video": "Video 17-01-1 · Đi tàu lượn, hoá ra đang mơ",
    "ma": "K13-17-01-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-30",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 27 · Cô gái cầm tai nghe: năm 2026 vẫn có người tưởng thật",
+   "ma": "K10-27",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -10968,9 +10985,9 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 12-1 · Ông cụ gãi lưng, ngồi ghế, ăn bánh tráng trộn",
-   "ma": "K10-12-1",
-   "trangThai": "Xếp hàng",
+   "video": "Video 18-2 · Công viên đêm: ly cà phê, xe hơi, thật ra ở nhà (chưa bắt đầu)",
+   "ma": "K10-18-2",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -11158,6 +11175,23 @@
    "video": "Video 23-01-1 · Khoác vai nhau đi về rồi cùng gục",
    "ma": "K13-23-01-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-31",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 22 · Cực cận da: mắt, môi, mắt người thứ ba (chưa bắt đầu)",
+   "ma": "K10-22",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -12022,9 +12056,9 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 34 · Cô gái đeo kính tự quay trên phố cổ",
-   "ma": "K10-34",
-   "trangThai": "Xếp hàng",
+   "video": "Video 12-3 · Ông cụ gãi lưng, ngồi ghế, ăn snack: AI hay thật? (chưa bắt đầu)",
+   "ma": "K10-12-3",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -12178,6 +12212,23 @@
    "video": "Video T2-01-1 · Bông hoa khổng lồ (số 1 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-01-1",
    "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 34 · Cô gái đeo kính tự quay trên phố cổ",
+   "ma": "K10-34",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -12940,9 +12991,9 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 20-1 · Chàng trai, bồ câu, xe và ghế đẩu giữa bãi cỏ đêm",
-   "ma": "K10-20-1",
-   "trangThai": "Xếp hàng",
+   "video": "Video 11-1 · Nằm ghế biển đêm: điện thoại thành chai kem (chưa bắt đầu)",
+   "ma": "K10-11-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -13078,6 +13129,23 @@
    "nenTang": "Facebook",
    "video": "Video T2-04-1 · Ba cỡ cảnh cận (số 4 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-04-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 18 · Chân dung cận mặt, máy đẩy chậm (chưa bắt đầu)",
+   "ma": "K10-18",
    "trangThai": "Đang làm",
    "link": "",
    "views": null,
@@ -13756,8 +13824,8 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 06 · Chàng trai áo ba lỗ: chắc tôi không nên nói chuyện này",
-   "ma": "K10-06",
+   "video": "Video 12-1 · Ông cụ gãi lưng, ngồi ghế, ăn bánh tráng trộn",
+   "ma": "K10-12-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -13843,6 +13911,23 @@
    "nenTang": "Facebook",
    "video": "Video T2-07-1 · Ba từ khoá hay quên khi làm video AI (số 7 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-07-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 17 · Cô gái tự quay trên bãi biển, có hậu trường (chưa bắt đầu)",
+   "ma": "K10-17",
    "trangThai": "Đang làm",
    "link": "",
    "views": null,
@@ -14470,8 +14555,8 @@
    "kenhId": "K10",
    "kenh": "Wait, It's AI",
    "nenTang": "Facebook",
-   "video": "Video 09 · Cô gái đeo tai nghe trắng: trông thật lắm đúng không",
-   "ma": "K10-09",
+   "video": "Video 20-1 · Chàng trai, bồ câu, xe và ghế đẩu giữa bãi cỏ đêm",
+   "ma": "K10-20-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -14558,6 +14643,23 @@
    "video": "Video T1-06-1 · Viết câu lệnh dạng JSON để AI làm đúng ý (mẫu số 2 tháng 1) (chưa bắt đầu)",
    "ma": "K4-T1-06-1",
    "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-04",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 06 · Chàng trai áo ba lỗ: chắc tôi không nên nói chuyện này",
+   "ma": "K10-06",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -15246,6 +15348,23 @@
    "kenhCu": false
   },
   {
+   "ngay": "2027-01-05",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 33 · Cô gái nằm giường tự quay, vẫy tay (chưa bắt đầu)",
+   "ma": "K10-33",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
    "ngay": "2027-01-06",
    "gio": "07:30",
    "gioYT": "",
@@ -15859,6 +15978,23 @@
   },
   {
    "ngay": "2027-01-06",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 16-3 · Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm (chưa bắt đầu)",
+   "ma": "K10-16-3",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-06",
    "gio": "18:15",
    "gioYT": "",
    "kenhId": "K9",
@@ -15969,6 +16105,23 @@
    "video": "Video T2-16-1 · Đèn đi một vòng quanh mặt (số 16 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-16-1",
    "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-06",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 09 · Cô gái đeo tai nghe trắng: trông thật lắm đúng không",
+   "ma": "K10-09",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -16539,6 +16692,23 @@
   },
   {
    "ngay": "2027-01-07",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 13 · Cô gái cầm trái dừa trên ghế bãi biển (chưa bắt đầu)",
+   "ma": "K10-13",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-07",
    "gio": "18:30",
    "gioYT": "",
    "kenhId": "K12",
@@ -16614,6 +16784,23 @@
    "nenTang": "Facebook",
    "video": "Video T2-19-1 · Hai tấm ảnh thành một cú bay (số 19 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-19-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-07",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 20 · Cô gái trùm chăn, có hậu trường (chưa bắt đầu)",
+   "ma": "K10-20",
    "trangThai": "Đang làm",
    "link": "",
    "views": null,
@@ -17185,6 +17372,23 @@
   },
   {
    "ngay": "2027-01-08",
+   "gio": "17:50",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 19 · Chàng trai ở phòng gym, có hậu trường (chưa bắt đầu)",
+   "ma": "K10-19",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-08",
    "gio": "18:30",
    "gioYT": "",
    "kenhId": "K12",
@@ -17243,6 +17447,23 @@
    "nenTang": "Facebook",
    "video": "Video T2-22-1 · Gõ tên phong cách để làm áp phích (số 22 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-22-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-08",
+   "gio": "21:15",
+   "gioYT": "",
+   "kenhId": "K10",
+   "kenh": "Wait, It's AI",
+   "nenTang": "Facebook",
+   "video": "Video 16 · Chân dung mặt mộc, máy đẩy sát (chưa bắt đầu)",
+   "ma": "K10-16",
    "trangThai": "Đang làm",
    "link": "",
    "views": null,
@@ -20042,16 +20263,16 @@
    ],
    "choDuyet": [
     {
+     "chu": "đang làm",
      "tu": "2027-01-01",
      "den": "2027-01-01",
-     "so": 1,
-     "chu": "đang làm"
+     "so": 1
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-02",
      "den": "2027-01-10",
-     "so": 3,
-     "chu": "đang làm"
+     "so": 3
     }
    ]
   },
@@ -20331,6 +20552,13 @@
      "tu": "2026-12-27",
      "so": 2
     }
+   ],
+   "choDuyet": [
+    {
+     "tu": "2027-01-07",
+     "so": 2,
+     "chu": "chờ Sếp xem hiệu quả"
+    }
    ]
   },
   {
@@ -20501,22 +20729,22 @@
    ],
    "choDuyet": [
     {
+     "chu": "đang làm",
      "tu": "2027-01-02",
      "den": "2027-01-02",
-     "so": 1,
-     "chu": "đang làm"
+     "so": 1
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-04",
      "den": "2027-01-04",
-     "so": 1,
-     "chu": "đang làm"
+     "so": 1
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-10",
      "den": "2027-01-10",
-     "so": 1,
-     "chu": "đang làm"
+     "so": 1
     }
    ]
   },
@@ -20600,16 +20828,16 @@
    ],
    "choDuyet": [
     {
+     "chu": "đang làm",
      "tu": "2027-01-04",
      "den": "2027-01-09",
-     "so": 1,
-     "chu": "đang làm"
+     "so": 1
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-10",
      "den": "2027-01-10",
-     "so": 2,
-     "chu": "đang làm"
+     "so": 2
     }
    ]
   },
@@ -20688,18 +20916,26 @@
     },
     {
      "tu": "2026-12-27",
+     "den": "2027-01-05",
      "so": 3
     }
    ],
    "choDuyet": [
     {
+     "chu": "đang làm",
      "tu": "2027-01-01",
      "den": "2027-01-01",
      "so": 1
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-02",
-     "den": "2027-01-10",
+     "den": "2027-01-05",
+     "so": 3
+    },
+    {
+     "chu": "chờ Sếp xem hiệu quả",
+     "tu": "2027-01-06",
      "so": 3
     }
    ]
@@ -20784,16 +21020,16 @@
    ],
    "choDuyet": [
     {
+     "chu": "đang làm",
      "tu": "2026-12-30",
      "den": "2026-12-31",
-     "so": 2,
-     "chu": "đang làm"
+     "so": 2
     },
     {
+     "chu": "đang làm",
      "tu": "2027-01-01",
      "den": "2027-01-10",
-     "so": 3,
-     "chu": "đang làm"
+     "so": 3
     }
    ]
   }
