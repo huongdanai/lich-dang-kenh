@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T14:26:46+07:00",
+ "capNhat": "2026-12-26T14:29:08+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -16612,9 +16612,26 @@
    "kenhId": "K11",
    "kenh": "Good Boy Studio",
    "nenTang": "Facebook",
-   "video": "Video OM-01-1 · Ôm qua màn hình (chưa bắt đầu)",
+   "video": "Video OM-01-1 · Ôm qua màn hình",
    "ma": "K11-OM-01-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-09",
+   "gio": "08:10",
+   "gioYT": "",
+   "kenhId": "K11",
+   "kenh": "Good Boy Studio",
+   "nenTang": "YouTube",
+   "video": "Video OM-01-1 · Ôm qua màn hình",
+   "ma": "K11-OM-01-1",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -19636,17 +19653,20 @@
     {
      "tu": "2027-01-02",
      "den": "2027-01-02",
-     "so": 1
+     "so": 1,
+     "chu": "đang làm"
     },
     {
      "tu": "2027-01-04",
      "den": "2027-01-04",
-     "so": 1
+     "so": 1,
+     "chu": "đang làm"
     },
     {
      "tu": "2027-01-10",
      "den": "2027-01-10",
-     "so": 1
+     "so": 1,
+     "chu": "đang làm"
     }
    ]
   },
