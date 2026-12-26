@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T19:16:52+07:00",
+ "capNhat": "2026-12-26T19:47:28+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -367,10 +367,10 @@
    "thoiLuongGiay": 47,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-26",
    "gioDang": "19:46",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1206247138518257"
   },
   {
    "id": "K4-CP-10-1",
@@ -1518,10 +1518,10 @@
     "Nam: Cận sát, chỉ còn đôi mắt."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 8,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -1604,10 +1604,10 @@
     "Nữ: Ba phần ngang."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 17,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "16:45",
    "linkBaiDang": ""
