@@ -73,7 +73,7 @@ function own(k){return(D.tongKenh||[]).filter(function(t){return t.kenhId==k&&t.
 function waitN(d,k){return(D.tongKenh||[]).reduce(function(s,t){return t.kenhId==k?(t.choDuyet||[]).reduce(function(u,x){return d>=x.tu&&d<=x.den?u+x.so:u},s):s},0)}
 function waitT(d,k){var c="chờ duyệt plan";(D.tongKenh||[]).forEach(function(t){if(t.kenhId==k)(t.choDuyet||[]).forEach(function(x){if(d>=x.tu&&d<=x.den&&x.chu)c=x.chu})});return c}
 function wip(rs){return rs.filter(function(r){return r.trangThai=="Đang làm"}).length}
-function short(m,w,p,c){w=Math.min(m,w);m-=w;return(m?w?p>=m?"đang làm, ":"thiếu "+m+", ":p?"đang làm":"thiếu "+m:"")+(w?c:"")}
+function short(m,w,p,c){w=Math.min(m,w);m-=w;return(m?w?p>=m?(c=="đang làm"?"":"đang làm, "):"thiếu "+m+", ":p?"đang làm":"thiếu "+m:"")+(w?c:"")}
 function quota(d,k,n){var m=own(k);if(m){m=m.filter(function(x){return d>=x.tu&&(!x.den||d<=x.den)});return m.length?m[0].so:0}if(k=="K4")return d<"2026-12-22"?0:d<"2026-12-24"?n:2;return d>="2026-12-25"||d<"2026-12-23"?3:2}
 // Past its time and still not confirmed. Posts scheduled on the platform itself (K1, K2, K7 until 27/12) get their link in two rounds a day, so they wait longer.
 function late(r){return r.trangThai=="Cần kiểm"&&Date.now()-new Date(r.ngay+"T"+(r.gio||"23:59")+":00+07:00")>(r.ngay<="2026-12-27"&&/^K[127]$/.test(r.kenhId)?240:90)*6e4}

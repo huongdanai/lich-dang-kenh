@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T14:00:40+07:00",
+ "capNhat": "2026-12-26T14:02:53+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4969,8 +4969,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-19-1 · Những outfit đơn giản mà vẫn có gu",
    "ma": "K2-CP-19-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/UA9gL19UIyo",
    "views": null,
    "likes": null,
    "comments": null,
@@ -18870,7 +18870,7 @@
    "tongFb": 4079,
    "soBaiFb": 35,
    "tongBaiFb": 37,
-   "bai7": 19,
+   "bai7": 20,
    "baiCoSo7": 16,
    "views7": 5566,
    "tbViews": 348,
@@ -18903,7 +18903,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-26T06:45:58+07:00",
-     "bai7": 7,
+     "bai7": 8,
      "baiCoSo7": 6,
      "views7": 4837,
      "tbViews": 806,
@@ -19863,12 +19863,14 @@
     {
      "tu": "2026-12-30",
      "den": "2026-12-31",
-     "so": 2
+     "so": 2,
+     "chu": "đang làm"
     },
     {
      "tu": "2027-01-01",
      "den": "2027-01-10",
-     "so": 3
+     "so": 3,
+     "chu": "đang làm"
     }
    ]
   }
@@ -20081,7 +20083,7 @@
    },
    "K2": {
     "nguoiTheoDoi": 8,
-    "bai7": 19,
+    "bai7": 20,
     "baiCoSo7": 16,
     "views7": 5566,
     "tbViews": 348
