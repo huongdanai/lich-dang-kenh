@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T15:24:47+07:00",
+ "capNhat": "2026-12-26T15:59:12+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -781,7 +781,7 @@
    "thoiLuongGiay": 22,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-04",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -808,9 +808,9 @@
    "thoaiVi": [],
    "nhac": "original sound, Tom.rmx",
    "thoiLuongGiay": 23,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-04",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -1146,7 +1146,7 @@
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
    "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Trước khách sạn",
+   "boiCanhMoi": "Trước toà thị chính cũ",
    "tomTatCanh": [
     "Cảnh 1: Vừa nói điện thoại bàn vừa đi ra",
     "Cảnh 2: Nhận chìa khoá không nhìn ai",

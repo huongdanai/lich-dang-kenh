@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T15:27:07+07:00",
+ "capNhat": "2026-12-26T16:00:06+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1647,11 +1647,23 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Đồ nhà mình không nhãn: quạt máy, nồi cơm. Làm bằng Tạo Ảnh, hình là kết quả thật.",
+   "boiCanhMoi": "bàn sửa đồ điện ở góc nhà, tua vít, dây điện, hộp ốc. Nam nói ba câu, nữ nói hai câu, chỉ tay qua lại như mẫu.",
    "tomTatCanh": [
-    "Nội dung mẫu: Cùng một món mà ra hình tháo rời, chụp X quang, bản vẽ kỹ thuật, giấy ghi chú, chữ viết tay. Đọc nhanh, hình lạ."
+    "Cảnh 1: Khung đầu: cây quạt bàn, lệnh /explodedview, rồi hình cây quạt tháo rời. Nhãn: LỆNH CHO AI VẼ HÌNH",
+    "Cảnh 2: Con cá ngựa, lệnh /xray, rồi hình X quang",
+    "Cảnh 3: Ngôi đình làng hư cấu, lệnh /blueprint, rồi bản vẽ kỹ thuật nền xanh nét trắng",
+    "Cảnh 4: Hũ đậu phộng rang không nhãn, lệnh /sticknotes, rồi chín tờ giấy ghi chú màu nằm rời. Chữ nhỏ: GHI THÊM Ý BẠN MUỐN",
+    "Cảnh 5: Chiếc xe máy cũ không nhãn, lệnh /handwritten, rồi trang vở viết tay. Chữ nhỏ: GHI THÊM Ý BẠN MUỐN",
+    "Cảnh 6: Hai người ở bàn sửa đồ, nữ nhìn ống kính. Chữ: LƯU LẠI NHA"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Dùng cái này, để làm ra cái này.",
+    "Nữ: Dùng cái này, để làm ra cái này.",
+    "Nam: Dùng cái này, để làm ra cái này.",
+    "Nữ: Dùng cái này, để làm ra cái này.",
+    "Nam: Và dùng cái này, để làm ra cái này.",
+    "Nữ: Muốn giữ năm lệnh này thì lưu video lại nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1674,11 +1686,33 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Nữ đứng đường làng có hoa dại. Thêm chữ gõ cho AI: có hoa mờ ở phía trước.",
+   "boiCanhMoi": "đường làng có bụi hoa đỏ, trời nhiều mây. Nữ là người được chụp, nam cầm điện thoại, chỉ nghe tiếng. Màn hình chụp ảnh không nhãn hiệu.",
    "tomTatCanh": [
-    "Nội dung mẫu: Cùng một chỗ đứng: ảnh đầu nhạt, hạ máy cho hoa vào khung là đẹp hẳn. Trước và sau rất rõ."
+    "Cảnh 1: Khung đầu: tấm ảnh kết quả đã chỉnh màu đầy khung, rồi loá sáng",
+    "Cảnh 2: Nữ đứng giữa đường làng, hoa nằm xa một bên. Chữ: 99% MẮC LỖI NÀY",
+    "Cảnh 3: Nữ giơ hai ngón tay, bấm chụp, dấu X đỏ hiện ra",
+    "Cảnh 4: Nút chế độ chuyển sang chân dung. Chữ: CHẾ ĐỘ CHÂN DUNG",
+    "Cảnh 5: Máy hạ xuống vô bụi hoa, hoa đỏ to dần ở phía trước. Chữ: LẤY HOA ĐÓNG KHUNG",
+    "Cảnh 6: Ô lấy nét nằm trên người nữ. Chữ: LẤY NÉT VÔ NGƯỜI",
+    "Cảnh 7: Thanh sáng kéo xuống, trời đậm lại. Chữ: HẠ SÁNG XUỐNG",
+    "Cảnh 8: Bấm chụp. Chữ: KẾT QUẢ",
+    "Cảnh 9: Tấm đầu tiên. Chữ: ẢNH GỐC",
+    "Cảnh 10: Tấm có hoa mờ phía trước. Chữ: BỐ CỤC ĐẸP HƠN",
+    "Cảnh 11: Tấm đó, màu ấm và đậm hơn. Chữ: CHỈNH MÀU XONG",
+    "Cảnh 12: Một dòng ngắn trong ô gõ: *Phía trước là hoa đỏ mờ nhoè, phía sau người đứng nét rõ, máy đặt thật thấp*, rồi ra tấm AI làm. Chữ: CÂU ĐẦY ĐỦ Ở PHẦN MÔ TẢ"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Chín mươi chín phần trăm mắc lỗi này!",
+    "Nam: Chuyển qua chế độ chân dung, cho có chiều sâu.",
+    "Nam: Lấy hoa đóng khung.",
+    "Nam: Lấy nét vô người.",
+    "Nam: Hạ sáng xuống.",
+    "Nam: Kết quả nè.",
+    "Nữ: Ảnh gốc.",
+    "Nữ: Bố cục đẹp hơn.",
+    "Nữ: Còn đây là chỉnh màu xong.",
+    "Nam: Muốn AI làm thì gõ câu này nè."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1701,11 +1735,29 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Phòng trọ Việt Nam, giữ cái giường, đổi ba kiểu. Kết quả làm thật.",
+   "boiCanhMoi": "phòng trọ nhỏ, giường sắt, bàn gỗ, tủ vải, đèn tuýp. Nam nữ đứng ngay trong phòng đó. Ba kết quả đều làm thật từ đúng một tấm ảnh phòng.",
    "tomTatCanh": [
-    "Nội dung mẫu: Chụp góc phòng, dặn AI giữ nguyên tường, cửa, rồi đổi kiểu. So nhiều kiểu trước khi tốn tiền."
+    "Cảnh 1: Khung đầu: phòng trọ thật, quét ngang thành phòng đã sửa. Chữ: TRƯỚC, rồi SAU",
+    "Cảnh 2: Nam đứng góc phòng, giơ điện thoại chụp",
+    "Cảnh 3: Màn hình mục Ảnh thật, ảnh phòng và câu lệnh",
+    "Cảnh 4: Năm căn phòng, mỗi kiểu hiện đúng lúc nữ đọc",
+    "Cảnh 5: Nam giơ tay \"khoan đã\". Chữ: THEO DÕI, rồi LƯU LẠI",
+    "Cảnh 6: Màn hình thật, tô vàng chữ \"giữ nguyên cái giường và cái bàn\"",
+    "Cảnh 7: Ba kiểu của cùng căn phòng, giường và bàn vẫn nằm nguyên chỗ",
+    "Cảnh 8: Nữ ngồi trên giường, nhìn ống kính",
+    "Cảnh 9: Hai người trong phòng. Chữ: CÂU LỆNH Ở PHẦN MÔ TẢ"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nữ: AI cho bạn coi trước nhà mình sửa xong ra sao, mà khỏi dời món gì hết.",
+    "Nam: Coi nè, đứng ở góc phòng, chụp một tấm căn phòng muốn sửa.",
+    "Nam: Tải lên trang tạo ảnh, dặn nó giữ y nguyên tường, cửa sổ, cửa ra vô với cách sắp xếp.",
+    "Nữ: Rồi ghi kiểu bạn thích: Japandi, tối giản, công nghiệp, hiện đại, khách sạn sang, hay gì cũng được.",
+    "Nam: Khúc hay tới nè, mà khoan, nhớ theo dõi với lưu video này lại, vì ngày nào tụi tui cũng đăng nội dung về AI.",
+    "Nữ: Món nào muốn giữ, như cái giường hay cái bàn, thì dặn nó đừng đụng, chỉ đổi mấy thứ còn lại.",
+    "Nam: Một lát là so được mấy kiểu của cùng một căn phòng, trước khi tốn đồng nào.",
+    "Nữ: Còn bạn, tính thử mấy kiểu rồi mới mua đồ? Khoe kết quả ở bình luận nha.",
+    "Nam: Câu lệnh tui để ở phần mô tả. Nhớ theo dõi tụi tui nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1728,11 +1780,26 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Nam kênh đi trong khu chung cư. Đọc tên từng cú, kèm chữ gõ cho AI.",
+   "boiCanhMoi": "khu chung cư cũ, sân, cầu thang, lối đi có cây. Nam của kênh là người đi. Nam và nữ thay nhau đọc.",
    "tomTatCanh": [
-    "Nội dung mẫu: Một người đi bộ, bảy đường máy khác nhau, mỗi cú có hình vẽ đường đi. Xem xong muốn lưu lại."
+    "Cảnh 1: Chữ đứng suốt: CHUYỂN ĐỘNG MÁY, số đếm ngược 7 tới 1, hình vẽ đường đi như mẫu",
+    "Cảnh 2: Nam ngồi trên bờ tường, máy tiến tới",
+    "Cảnh 3: Nam đi qua tường cũ, máy đi ngược lại, xoay theo tới khi thấy lưng",
+    "Cảnh 4: Nam đi lối cong, máy ở lầu trên đi thẳng, nhìn xuống",
+    "Cảnh 5: Nam bước ra khỏi cầu thang, rẽ góc, máy lùi trước mặt",
+    "Cảnh 6: Lưng nam nhỏ dần giữa lối cây",
+    "Cảnh 7: Nam đứng yên, máy thấp vòng nửa vòng từ lưng sang nghiêng",
+    "Cảnh 8: Nam đi ngang trước bậc thềm, máy tiến tới, nam ra khỏi khung"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nữ: Số bảy: người ngồi yên, máy tiến thẳng tới.",
+    "Nam: Số sáu: người đi một chiều, máy đi ngược lại, xoay theo người.",
+    "Nữ: Số năm: người đi vòng cung, máy đi thẳng ngược chiều, xoay theo người.",
+    "Nam: Số bốn: máy lùi trước mặt, ôm theo đường cong.",
+    "Nữ: Số ba: người đi xa dần, máy lùi ra.",
+    "Nam: Số hai: người đứng yên, máy vòng quanh sau lưng.",
+    "Nữ: Số một: người đi ngang qua, máy tiến tới."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1755,11 +1822,28 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Ba nghề Việt Nam: thợ hớt tóc, cô giáo, anh giao hàng. Người hư cấu.",
+   "boiCanhMoi": "bàn làm việc trong phòng trọ, máy tính cũ, quạt. Nam cầm tranh biếm hoạ của mình như mẫu, nữ ngồi cạnh.",
    "tomTatCanh": [
-    "Nội dung mẫu: Tải ảnh, gõ một câu, ra tranh biếm hoạ có đủ đồ nghề của mình. Vui, dễ khoe."
+    "Cảnh 1: Khung đầu: nam cầm tranh biếm hoạ của chính mình. Chớp nhanh ba tranh khác: thợ hớt tóc, cô giáo, anh giao hàng",
+    "Cảnh 2: (bỏ)",
+    "Cảnh 3: Màn hình thật, bấm dấu cộng, chọn ảnh tự sướng của nam",
+    "Cảnh 4: Màn hình thật, câu lệnh đã dán, con trỏ vô nút Tạo ảnh",
+    "Cảnh 5: Màn hình đang chạy, tua nhanh",
+    "Cảnh 6: Hai tranh kết quả thật cạnh nhau",
+    "Cảnh 7: Phóng to tấm được chọn, khoanh nút tải về",
+    "Cảnh 8: Nữ nhìn ống kính, chỉ xuống dưới. Chữ: LƯU LẠI NHA",
+    "Cảnh 9: Hai người cười, nam giơ tranh"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Muốn làm tấm hình biếm hoạ như vầy hả? Để tui chỉ cách làm.",
+    "Nam: Đầu tiên, mở mục Ảnh trên trang tạo ảnh, bấm dấu cộng, chọn tấm ảnh mình muốn.",
+    "Nữ: Chép câu lệnh này dán vô, rồi bấm Tạo ảnh.",
+    "Nữ: Chờ nó vẽ.",
+    "Nam: Rồi, hình xong, mình muốn tấm nào thì chọn tấm đó.",
+    "Nam: Tui chọn tấm này, rồi lưu thẳng vô điện thoại luôn.",
+    "Nữ: Thấy có ích thì lưu lại, theo dõi tụi tui nha.",
+    "Nam: Hẹn gặp lại nha!"
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1775,18 +1859,39 @@
    "mauGoc": {
     "stt": 45,
     "link": "https://www.tiktok.com/@shot.by.dave/video/7581026758569233686",
-    "tieuDe": "Quét máy từ gốc lên ngọn cây (số 14 plan 28 video)",
+    "tieuDe": "Quét máy từ ngọn cây xuống (số 14 plan 28 video)",
     "thoiLuongGiay": 20
    },
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Nữ đứng dưới cây trong công viên. Thêm câu lệnh cho AI ra góc nhìn đó.",
+   "boiCanhMoi": "gốc cây cổ thụ trong công viên cũ, trời nhiều mây. Nữ là người được chụp, nam cầm điện thoại, chỉ nghe tiếng. Màn hình chụp ảnh không nhãn hiệu.",
    "tomTatCanh": [
-    "Nội dung mẫu: Người đứng dưới cây cổ thụ, quét máy từ dưới lên ra tấm ảnh cây vút trời. Trước và sau khác hẳn."
+    "Cảnh 1: Khung đầu: tấm ảnh kết quả đã chỉnh màu đầy khung, rồi loá sáng",
+    "Cảnh 2: Nữ đứng trước thân cây, khung cắt mất ngọn, giơ hai ngón tay. Chữ: ĐỪNG CHỤP KIỂU KHÁCH DU LỊCH",
+    "Cảnh 3: Nữ lùi về sát gốc cây. Chữ: VẦY MỚI ĐẸP",
+    "Cảnh 4: Nút chuyển sang toàn cảnh. Chữ: CHẾ ĐỘ TOÀN CẢNH",
+    "Cảnh 5: Bấm nút 1x. Chữ: MỨC 1X",
+    "Cảnh 6: Khung chụp xoay ngang. Chữ: XOAY NGANG ĐIỆN THOẠI",
+    "Cảnh 7: Máy quét từ ngọn xuống gốc. Chữ: QUÉT TỪ NGỌN CÂY",
+    "Cảnh 8: Tấm bị cắt ngọn. Chữ: TRƯỚC",
+    "Cảnh 9: Cây vút lên trời, nữ nhỏ xíu dưới gốc. Chữ: SAU",
+    "Cảnh 10: Tấm đó, màu đậm hơn. Chữ: CHỈNH MÀU XONG",
+    "Cảnh 11: Một dòng ngắn trong ô gõ: *Nhìn từ gốc ngước lên, cây cổ thụ vút thẳng tới ngọn, người đứng nhỏ xíu dưới gốc*, rồi ra tấm AI làm. Chữ: CÂU ĐẦY ĐỦ Ở PHẦN MÔ TẢ"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Đừng chụp kiểu khách du lịch nữa!",
+    "Nữ: Vầy mới đẹp nè.",
+    "Nam: Chuyển qua chế độ toàn cảnh.",
+    "Nam: Để mức một ích.",
+    "Nam: Xoay ngang điện thoại.",
+    "Nam: Quét từ ngọn cây xuống, bắt đầu ở chỗ sáng hơn.",
+    "Nữ: Trước.",
+    "Nữ: Sau.",
+    "Nữ: Chỉnh màu xong.",
+    "Nam: Muốn AI làm thì gõ câu này nè."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1801,17 +1906,17 @@
    "stt": 46,
    "mauGoc": {
     "stt": 46,
-    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7715852200966163734",
-    "tieuDe": "Sửa ảnh mà không bị đổi mặt (số 15 plan 28 video)",
-    "thoiLuongGiay": 51
+    "link": "https://www.tiktok.com/@adamwienckowski_/video/7331824684893277482",
+    "tieuDe": "Loạt ảnh nháy nhanh quanh một món đồ (số 15 plan 28 video, thay bài sửa ảnh không đổi mặt)",
+    "thoiLuongGiay": 40
    },
    "bienThe": 1,
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Dùng nhân vật kênh, đổi nền ba lần. Cho xem cả lần bị sai và lần đúng, đều là kết quả thật.",
+   "boiCanhMoi": "Một món đồ không nhãn đứng yên giữa khung, chỗ phía sau đổi liên tục, làm bằng AI nên khỏi đi chụp nhiều nơi.",
    "tomTatCanh": [
-    "Nội dung mẫu: AI hay đổi luôn khuôn mặt khi sửa ảnh. Thêm một dòng dặn giữ nguyên nét mặt là hết. Đúng nỗi bực của nhiều người."
+    "Nội dung mẫu: Chụp một cái ba lô ở nhiều nơi, ba lô luôn đứng yên giữa khung, rồi cho ảnh nháy liên tục. Nhìn rất cuốn mà dễ làm."
    ],
    "thoaiVi": [],
    "nhac": "",
