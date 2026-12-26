@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T15:00:28+07:00",
+ "capNhat": "2026-12-26T15:05:56+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5037,8 +5037,8 @@
    "nenTang": "YouTube",
    "video": "Video OC-02-1 · Lôi thôi ăn snack, trang điểm biến hình rồi mở cửa gặp cảnh sát",
    "ma": "K8-OC-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/H0korHpP5Kw",
    "views": null,
    "likes": null,
    "comments": null,
@@ -14164,9 +14164,9 @@
    "kenhId": "K11",
    "kenh": "Good Boy Studio",
    "nenTang": "Facebook",
-   "video": "Video XICHDU-01-1 · Đu xích đu rồi chúi đầu (chưa bắt đầu)",
+   "video": "Video XICHDU-01-1 · Đu xích đu rồi chúi đầu",
    "ma": "K11-XICHDU-01-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -14200,6 +14200,23 @@
    "nenTang": "Facebook",
    "video": "Video CP-10-2 · Quán cà phê: cô áo hồng vỗ vai",
    "ma": "K3-CP-10-2",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-04",
+   "gio": "13:50",
+   "gioYT": "",
+   "kenhId": "K11",
+   "kenh": "Good Boy Studio",
+   "nenTang": "YouTube",
+   "video": "Video XICHDU-01-1 · Đu xích đu rồi chúi đầu",
+   "ma": "K11-XICHDU-01-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -20145,7 +20162,7 @@
    "tongFb": 254,
    "soBaiFb": 1,
    "tongBaiFb": 2,
-   "bai7": 3,
+   "bai7": 4,
    "baiCoSo7": 1,
    "views7": 254,
    "tbViews": 254,
@@ -20178,7 +20195,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 1,
+     "bai7": 2,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -20395,14 +20412,12 @@
    "mucTieu": [
     {
      "tu": "2026-12-25",
+     "den": "2026-12-29",
      "so": 1
-    }
-   ],
-   "choDuyet": [
+    },
     {
      "tu": "2026-12-30",
-     "den": "2027-01-10",
-     "so": 1
+     "so": 2
     }
    ]
   },
@@ -21019,7 +21034,7 @@
    },
    "K8": {
     "nguoiTheoDoi": 0,
-    "bai7": 3,
+    "bai7": 4,
     "baiCoSo7": 1,
     "views7": 254,
     "tbViews": 254
