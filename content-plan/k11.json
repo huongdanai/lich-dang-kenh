@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T13:02:14+07:00",
+ "capNhat": "2026-12-26T13:28:10+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -23,14 +23,14 @@
     "Cảnh 3 (8,7-12,2s): chó hạ xuống, quay lại, chạy sát máy cười"
    ],
    "thoaiVi": [],
-   "nhac": "Apple Cider của SeventhSeeker (CC0), một đoạn liền",
+   "nhac": "Apple Cider của Zane Little Music (CC0, opengameart.org/content/apple-cider), một đoạn liền",
    "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-26",
    "gioDang": "13:15",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1951281562905347"
   },
   {
    "id": "K11-M4-01-1",
@@ -697,11 +697,11 @@
     "Cảnh 3: golden qua ghế khác ngồi tỉnh bơ"
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "07:30",
    "linkBaiDang": ""
@@ -895,11 +895,11 @@
     "Công viên khu phố có tuyết. Golden quàng khăn cho người tuyết, người tuyết ôm lại nó. Rút 24 giây còn 14."
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "19:50",
    "linkBaiDang": ""

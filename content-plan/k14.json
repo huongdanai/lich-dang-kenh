@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T12:27:58+07:00",
+ "capNhat": "2026-12-26T13:27:49+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -257,10 +257,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Âm thanh gốc của mẫu (offmator)",
-   "thoiLuongGiay": 27,
-   "model": "",
+   "thoiLuongGiay": 28,
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -287,9 +287,9 @@
    "thoaiVi": [],
    "nhac": "Black Suit Theme, London Music Works",
    "thoiLuongGiay": 15,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "19:10",
    "linkBaiDang": ""
