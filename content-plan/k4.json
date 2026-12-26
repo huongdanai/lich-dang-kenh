@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T03:01:28+07:00",
+ "capNhat": "2026-12-27T03:52:38+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1819,7 +1819,7 @@
     "Nữ: Số năm: người đi vòng cung, máy đi thẳng ngược chiều, xoay theo người.",
     "Nam: Số bốn: máy lùi trước mặt, ôm theo đường cong.",
     "Nữ: Số ba: người đi xa dần, máy lùi ra.",
-    "Nam: Số hai: người đứng yên, máy vòng quanh sau lưng.",
+    "Nam: Số hai: người đứng yên, máy vòng quanh sau lưng, vòng ra bên hông.",
     "Nữ: Số một: người đi ngang qua, máy tiến tới."
    ],
    "nhac": "",
@@ -2213,7 +2213,7 @@
    "boiCanhMoi": "ngôi đình làng và ngôi chùa cổ hư cấu ở miền Nam, trời nhiều mây, không có người.",
    "tomTatCanh": [
     "Cảnh 1: Chữ và số đếm ngược 5 tới 1, hình vẽ như mẫu",
-    "Cảnh 2: Từ cột đình đi vòng, ngước dần lên đầu đao mái ngói",
+    "Cảnh 2: Từ cột hiên đi vòng quanh mặt đình, ngước dần lên đầu đao mái ngói",
     "Cảnh 3: Từ mảng chạm khắc trên cao hạ xuống cửa gỗ",
     "Cảnh 4: Góc mái đình ngước lên trời, máy đi nửa vòng từ trái qua phải",
     "Cảnh 5: Từ tường chùa vòng qua thân cây, ngước lên tháp chuông",
@@ -2224,13 +2224,13 @@
     "Nam: Số bốn: máy đi vòng, vừa lùi vừa hạ xuống.",
     "Nữ: Số ba: máy đi nửa vòng, từ trái qua phải.",
     "Nam: Số hai: vòng qua bên trái, cũng ngước dần lên.",
-    "Nữ: Số một: máy đi nửa vòng, từ phải qua trái."
+    "Nữ: Số một: máy trượt vòng, từ phải qua trái."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 23,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "16:45",
    "linkBaiDang": ""
@@ -2250,7 +2250,7 @@
    "nhanVatMoi": "",
    "boiCanhMoi": "không có người trong hình, như mẫu. Nam và nữ thay nhau đọc. 25 tấm áp phích đều do kênh làm, cả 25 cùng là gánh phở với một chữ PHỞ, để thấy rõ khác nhau là ở phong cách.",
    "tomTatCanh": [
-    "Cảnh 1: Khung đầu: anh bán phở kiểu búp bê đất sét, chữ 25 PHONG CÁCH, rồi 60 GIÂY",
+    "Cảnh 1: Khung đầu: cô bán phở khối 3D, chữ 25 PHONG CÁCH, rồi 60 GIÂY",
     "Cảnh 2: Chồng áp phích xoè ra",
     "Cảnh 3: Năm tấm, mỗi tấm một tên to, dòng nhỏ tiếng Việt: hình phẳng, ảo giác, tối giản, kiểu Nhật, cắt dán",
     "Cảnh 4: Bốn tấm: lượn sóng vui, quảng cáo thập niên 80, bìa tạp chí 90, khối 3D",
@@ -2280,10 +2280,10 @@
     "Nữ: Còn bạn, chọn tấm nào cho tiệm của mình?"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 46,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "20:52",
    "linkBaiDang": ""
