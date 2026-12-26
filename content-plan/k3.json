@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-26T03:01:27+07:00",
+ "capNhat": "2026-12-26T08:12:18+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -1508,6 +1508,69 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "16:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-36-1",
+   "stt": 51,
+   "mauGoc": {
+    "stt": 36,
+    "link": "https://www.tiktok.com/@theloganchitwood/video/7377063826157489450",
+    "tieuDe": "Vấp ngón chân khi ôm hai thùng giấy",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc búi, áo thun cổ tim đen, quần đen, chân trần",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo thun ngắn tay cổ tim đỏ rượu, quần dài xám đậm, chân trần",
+   "boiCanhMoi": "Nhà ống cũ ngày chuyển nhà, bậc cầu thang đá mài",
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): ôm hai thùng giấy đi trong nhà",
+    "Cảnh 2 (2-4,7s): ngón chân va bậc cầu thang, cận mặt đứng sững",
+    "Cảnh 3 (4,7-6,7s): dây thần kinh loé sáng",
+    "Cảnh 4 (6,7-14s): nén đau, làm mặt tỉnh bơ, ôm thùng đi vào bếp",
+    "Đổi so với mẫu: bối cảnh mới (Nhà ống cũ ngày chuyển nhà, bậc cầu thang đá mài); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo thun ngắn tay cổ tim đỏ rượu, quần dài xám đậm, chân trần); 1 chi tiết nhỏ (chậu xương rồng trong thùng giấy)."
+   ],
+   "thoaiVi": [],
+   "nhac": "Không thoại. Nhạc và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn nhạc gốc).",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "11:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K3-CP-37-1",
+   "stt": 52,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.tiktok.com/@therealkellenjay33/video/7543467498021080350",
+    "tieuDe": "Tưởng mình cao nhất, gặp người cao hơn",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nam cơ bắp tóc dài đội mũ, áo ba lỗ đỏ đậm, quần nỉ xám; người khách rất cao áo trắng",
+   "nhanVatMoi": "KOL cơ bắp tóc đỏ (mohawk đỏ, khuyên mũi, da thật có lỗ chân lông), áo ba lỗ lưng chữ Y xanh rêu, quần nỉ túi hộp đen. Người khách: người hư cấu rất cao, gầy, đeo kính, áo ba lỗ vàng mù tạt",
+   "boiCanhMoi": "Cửa hàng cây cảnh mái tôn cao",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): đẩy xe đi, nói một câu ngắn",
+    "Cảnh 2 (4-10s): người khách rất cao đẩy xe tới, anh ngước nhìn",
+    "Cảnh 3 (10-13s): bắt tay, chạm vai, cùng cười",
+    "Đổi so với mẫu: bối cảnh mới (Cửa hàng cây cảnh mái tôn cao); trang phục giữ kiểu dáng mẫu, chỉ đổi màu (áo ba lỗ lưng chữ Y xanh rêu, quần nỉ túi hộp đen. Người khách: người hư cấu rất cao, gầy, đeo kính, áo ba lỗ vàng mù tạt); 1 chi tiết nhỏ (chậu hoa hướng dương trên xe đẩy)."
+   ],
+   "thoaiVi": [
+    "I'm the tallest there is, bro."
+   ],
+   "nhac": "Một câu thoại ngắn và âm hiện trường gốc của video mẫu, trộn thêm âm thanh nền do chính video tạo ra (nhỏ hơn tiếng gốc).",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "13:45",
    "linkBaiDang": ""
   }
  ]
