@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T15:30:29+07:00",
+ "capNhat": "2026-12-26T15:40:51+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -13146,7 +13146,7 @@
    "nenTang": "Facebook",
    "video": "Video 31-01-1 · Cắt tóc hỏng, khách rượt thợ",
    "ma": "K13-31-01-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -13164,6 +13164,23 @@
    "video": "Video T2-04-1 · Ba cỡ cảnh cận (số 4 plan 28 video) (chưa bắt đầu)",
    "ma": "K4-T2-04-1",
    "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "21:00",
+   "gioYT": "",
+   "kenhId": "K13",
+   "kenh": "Paid in Tuna",
+   "nenTang": "YouTube",
+   "video": "Video 31-01-1 · Cắt tóc hỏng, khách rượt thợ",
+   "ma": "K13-31-01-1",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
