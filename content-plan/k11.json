@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T14:32:56+07:00",
+ "capNhat": "2026-12-26T14:51:35+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -1259,11 +1259,11 @@
     "Ngăn tủ bếp thay ổ cắm điện, để không gợi trò nguy hiểm. Chân golden, rồi chân lạp xưởng, rồi chân chăn cừu lần lượt thò ra mò hũ bánh."
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 13,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "07:30",
    "linkBaiDang": ""
@@ -1316,11 +1316,11 @@
     "Cảnh 3: chăn cừu đang chờ tới lượt thì lẳng lặng đi mất"
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 13,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "13:15",
    "linkBaiDang": ""
