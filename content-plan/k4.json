@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T23:42:52+07:00",
+ "capNhat": "2026-12-27T01:27:49+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1823,10 +1823,10 @@
     "Nữ: Số một: người đi ngang qua, máy tiến tới."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 28,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "16:45",
    "linkBaiDang": ""
@@ -1867,10 +1867,10 @@
     "Nam: Hẹn gặp lại nha!"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 24,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -1915,10 +1915,10 @@
     "Nam: Muốn AI làm thì gõ câu này nè."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 26,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "10:45",
    "linkBaiDang": ""
