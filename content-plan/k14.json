@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T19:58:45+07:00",
+ "capNhat": "2026-12-26T20:15:42+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -28,10 +28,10 @@
    "thoiLuongGiay": 16,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-26",
    "gioDang": "20:00",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1235721642115502"
   },
   {
    "id": "K14-11-01-1",
@@ -633,10 +633,10 @@
    ],
    "thoaiVi": [],
    "nhac": "original sound, DjJoeMix Nj",
-   "thoiLuongGiay": 26,
+   "thoiLuongGiay": 21,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "19:10",
    "linkBaiDang": ""

@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T19:59:44+07:00",
+ "capNhat": "2026-12-26T20:29:44+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5445,8 +5445,8 @@
    "nenTang": "Facebook",
    "video": "Video 03-01-1 · Xe phủ lông, vest da báo",
    "ma": "K14-03-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1235721642115502",
    "views": null,
    "likes": null,
    "comments": null,
@@ -5462,8 +5462,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-05-1 · Mẫu số 4: 4 chiêu quay phim điện ảnh: dolly zoom, máy gắn người, whip…",
    "ma": "K4-CP-05-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/8a3yGq5EqU0",
    "views": null,
    "likes": null,
    "comments": null,
@@ -13435,7 +13435,7 @@
    "nenTang": "Facebook",
    "video": "Video 48-01-1 · Đấm gió ngoài công viên, tặng bó hoa",
    "ma": "K14-48-01-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -21203,7 +21203,7 @@
    "tongFb": 488,
    "soBaiFb": 6,
    "tongBaiFb": 9,
-   "bai7": 15,
+   "bai7": 16,
    "baiCoSo7": 10,
    "views7": 4734,
    "tbViews": 473,
@@ -21236,7 +21236,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 12,
      "nguoiTheoDoiLuc": "2026-12-26T06:47:22+07:00",
-     "bai7": 7,
+     "bai7": 8,
      "baiCoSo7": 5,
      "views7": 4332,
      "tbViews": 866,
@@ -21987,8 +21987,8 @@
    "soSanhVoiNgay": null,
    "tongFb": null,
    "soBaiFb": 0,
-   "tongBaiFb": 0,
-   "bai7": 0,
+   "tongBaiFb": 1,
+   "bai7": 1,
    "baiCoSo7": 0,
    "views7": null,
    "tbViews": null,
@@ -21997,10 +21997,10 @@
    "theoNenTang": [
     {
      "nenTang": "Facebook",
-     "tinhTrang": "chưa đăng",
+     "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
      "nguoiTheoDoiLuc": "2026-12-26T11:39:30+07:00",
-     "bai7": 0,
+     "bai7": 1,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -22375,7 +22375,7 @@
    },
    "K4": {
     "nguoiTheoDoi": 4,
-    "bai7": 15,
+    "bai7": 16,
     "baiCoSo7": 10,
     "views7": 4734,
     "tbViews": 473
@@ -22431,7 +22431,7 @@
    },
    "K14": {
     "nguoiTheoDoi": 0,
-    "bai7": 0,
+    "bai7": 1,
     "baiCoSo7": 0,
     "views7": null,
     "tbViews": null
