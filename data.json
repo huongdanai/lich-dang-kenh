@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T00:29:44+07:00",
+ "capNhat": "2026-12-27T00:59:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -11614,9 +11614,9 @@
    "kenhId": "K8",
    "kenh": "Oops Couple",
    "nenTang": "Facebook",
-   "video": "Video OC-22-1 · Kẻ mắt quá tay thành cánh bướm, trang điểm biến hình lên xe hồng (chưa bắt đầu)",
+   "video": "Video OC-22-1 · Kẻ mắt quá tay thành cánh bướm, trang điểm biến hình lên xe hồng",
    "ma": "K8-OC-22-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -11667,6 +11667,23 @@
    "nenTang": "YouTube",
    "video": "Video CP-09-2 · Vắt kiệt áo cardigan xanh dương như thế nào",
    "ma": "K2-CP-09-2",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "11:07",
+   "gioYT": "",
+   "kenhId": "K8",
+   "kenh": "Oops Couple",
+   "nenTang": "YouTube",
+   "video": "Video OC-22-1 · Kẻ mắt quá tay thành cánh bướm, trang điểm biến hình lên xe hồng",
+   "ma": "K8-OC-22-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
