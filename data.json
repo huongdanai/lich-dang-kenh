@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T11:39:13+07:00",
+ "capNhat": "2026-12-26T11:39:39+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -18536,8 +18536,8 @@
   {
    "kenhId": "K14",
    "kenh": "Miss Minto",
-   "nguoiTheoDoi": null,
-   "nguoiTheoDoiLuc": null,
+   "nguoiTheoDoi": 0,
+   "nguoiTheoDoiLuc": "2026-12-26T11:39:30+07:00",
    "tangGiam": null,
    "soSanhVoiNgay": null,
    "tongFb": null,
@@ -18553,8 +18553,8 @@
     {
      "nenTang": "Facebook",
      "tinhTrang": "chưa đăng",
-     "nguoiTheoDoi": null,
-     "nguoiTheoDoiLuc": null,
+     "nguoiTheoDoi": 0,
+     "nguoiTheoDoiLuc": "2026-12-26T11:39:30+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -18599,7 +18599,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": null,
+   "tongTheoDoi": 0,
    "mucTieu": [
     {
      "tu": "2026-12-26",
@@ -18895,7 +18895,7 @@
     "tbViews": null
    },
    "K14": {
-    "nguoiTheoDoi": null,
+    "nguoiTheoDoi": 0,
     "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,
