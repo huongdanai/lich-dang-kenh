@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-26T14:35:33+07:00",
+ "capNhat": "2026-12-26T15:54:33",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -374,8 +374,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-06",
-   "gioDang": "14:35",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -456,6 +456,249 @@
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-18-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.instagram.com/reel/DgBrpqPo2cC/",
+    "tieuDe": "Làm môi quá tay thành môi khổng lồ, bạn trai cười toe",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Bám sát mẫu DgBrpqPo2cC; bảng cảnh ở plans/reports/hisep-DgBrpqPo2cC-261226.md"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "19:22",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-19-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.instagram.com/reel/DgJbDHmo23n/",
+    "tieuDe": "Lên cân hoảng, nổi giận ném cân làm nứt gương",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Bám sát mẫu DgJbDHmo23n; bảng cảnh ở plans/reports/hisep-DgJbDHmo23n-261226.md"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "10:14",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-20-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.instagram.com/reel/DgthguUoUvI/",
+    "tieuDe": "Vẽ son lem rồi tiêm môi, soi gương vứt hết son",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Bám sát mẫu DgthguUoUvI; bảng cảnh ở plans/reports/hisep-DgthguUoUvI-261226.md"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 20,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-21-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.instagram.com/reel/Dgogse3sffX/",
+    "tieuDe": "Mi khổng lồ che mắt vào phòng khám, nối mi soi gương",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Bám sát mẫu Dgogse3sffX; bảng cảnh ở plans/reports/hisep-Dgogse3sffX-261226.md"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 22,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "19:22",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-22-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.instagram.com/reel/DgG1oUrId5k/",
+    "tieuDe": "Kẻ mắt quá tay thành cánh bướm, trang điểm biến hình lên xe hồng",
+    "thoiLuongGiay": 25
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Bám sát mẫu DgG1oUrId5k; bảng cảnh ở plans/reports/hisep-DgG1oUrId5k-261226.md"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 25,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "10:14",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-23-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.instagram.com/reel/DhZFYHng4W5/",
+    "tieuDe": "Mẫu Instagram bị khoá, chờ file từ K3",
+    "thoiLuongGiay": 0
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Chờ file mẫu từ K3"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 0,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "14:35",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-24-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.instagram.com/reel/DhXQdu1g19q/",
+    "tieuDe": "Mẫu Instagram bị khoá, chờ file từ K3",
+    "thoiLuongGiay": 0
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Chờ file mẫu từ K3"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 0,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "19:22",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-25-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.instagram.com/reel/DhJ8ZSxt0--/",
+    "tieuDe": "Mẫu Instagram bị khoá, chờ file từ K3",
+    "thoiLuongGiay": 0
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Chờ file mẫu từ K3"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 0,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "10:14",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K8-OC-26-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.instagram.com/reel/Dgz63D_NRjk/",
+    "tieuDe": "Mẫu Instagram bị khoá, chờ file từ K3",
+    "thoiLuongGiay": 0
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Nhân vật búp bê 3D bóng tone hồng trong video mẫu",
+   "nhanVatMoi": "Nhân vật nữ búp bê 3D phương án 2 (người lớn, tóc đen dài thẳng, mũ nồi da đen không logo, đồ tone hồng kín đáo) và Bin mới (30 tuổi, râu lún phún)",
+   "boiCanhMoi": "Tiệm làm đẹp hồng đá cẩm thạch, không chữ không logo",
+   "tomTatCanh": [
+    "Chờ file mẫu từ K3"
+   ],
+   "thoaiVi": [],
+   "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
+   "thoiLuongGiay": 0,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
    "gioDang": "14:35",
    "linkBaiDang": ""
   }
