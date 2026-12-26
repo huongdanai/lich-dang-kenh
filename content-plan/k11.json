@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-26T13:28:10+07:00",
+ "capNhat": "2026-12-26T13:56:07+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -951,11 +951,11 @@
     "Golden úp khuôn bánh trước hai bạn đang cầm muỗng. Nhấc khuôn lên dĩa trống, bánh dính trên đầu golden."
    ],
    "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 10,
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 9,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "13:15",
    "linkBaiDang": ""
@@ -979,11 +979,11 @@
     "Golden úp mặt vào tô nước uống rồi lăn ra thở. Lạp xưởng nhìn cái tô cạn tới mắt cá. Nằm nghiêng, không ngửa bụng."
    ],
    "thoaiVi": [],
-   "nhac": "",
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
    "thoiLuongGiay": 11,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "19:50",
    "linkBaiDang": ""

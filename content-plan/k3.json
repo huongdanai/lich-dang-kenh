@@ -1,7 +1,7 @@
 {
  "kenhId": "K3",
  "tenKenh": "Đại Ca Mohawk",
- "capNhat": "2026-12-26T11:15:33+07:00",
+ "capNhat": "2026-12-26T13:46:29+07:00",
  "videos": [
   {
    "id": "K3-CP-20-1",
@@ -427,10 +427,10 @@
    "thoiLuongGiay": 11,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-26",
    "gioDang": "13:45",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1165315649472016"
   },
   {
    "id": "K3-CP-10-1",

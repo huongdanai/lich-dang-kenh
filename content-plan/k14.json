@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T13:27:49+07:00",
+ "capNhat": "2026-12-26T13:56:36+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -228,9 +228,9 @@
    "thoaiVi": [],
    "nhac": "Bow Bow Bow, Zeddy Will",
    "thoiLuongGiay": 14,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -316,9 +316,9 @@
    "thoaiVi": [],
    "nhac": "Âm thanh gốc của mẫu (VibeDrop)",
    "thoiLuongGiay": 17,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -345,9 +345,9 @@
    "thoaiVi": [],
    "nhac": "Billie Jean, Michael Jackson",
    "thoiLuongGiay": 18,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "14:10",
    "linkBaiDang": ""
