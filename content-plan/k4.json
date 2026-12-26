@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T02:58:23+07:00",
+ "capNhat": "2026-12-27T03:01:28+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -2141,10 +2141,10 @@
     "Nam: Tấm đầu làm khung đầu, tấm sau làm khung cuối. Khúc giữa để AI lo."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 24,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "20:52",
    "linkBaiDang": ""
