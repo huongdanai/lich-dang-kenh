@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T16:59:45+07:00",
+ "capNhat": "2026-12-26T17:20:51+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5173,8 +5173,8 @@
    "nenTang": "Instagram",
    "video": "Video CP-09-1 · Gym tối: quay lưng khoe cơ lưng",
    "ma": "K3-CP-09-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/daicamohawk/reel/DhaEtjjOTYa",
    "views": null,
    "likes": null,
    "comments": null,
@@ -5207,8 +5207,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-01-3 · Đừng để chân váy xếp ly được phép nghỉ ngơi",
    "ma": "K2-CP-01-3",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/DYpxmpxCt9E",
    "views": null,
    "likes": null,
    "comments": null,
@@ -5224,8 +5224,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-11-1 · Mẫu số 10: Phim nhựa: Portra 400, Fuji 400, Ektachrome, Tri-X, CineSt…",
    "ma": "K4-CP-11-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/OzOG5kdLNh4",
    "views": null,
    "likes": null,
    "comments": null,
@@ -5241,7 +5241,7 @@
    "nenTang": "Facebook",
    "video": "Video 01-01-1 · Giành cán bột, bột nổ trắng mặt",
    "ma": "K13-01-01-1",
-   "trangThai": "Xếp hàng",
+   "trangThai": "Cần kiểm",
    "link": "",
    "views": null,
    "likes": null,
@@ -8940,6 +8940,23 @@
   },
   {
    "ngay": "2026-12-29",
+   "gio": "20:10",
+   "gioYT": "",
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nenTang": "Facebook",
+   "video": "Video 01-1 · Tập 1: Vết son trên miệng chén",
+   "ma": "K15-01-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-29",
    "gio": "20:20",
    "gioYT": "",
    "kenhId": "K11",
@@ -10079,6 +10096,23 @@
   },
   {
    "ngay": "2026-12-30",
+   "gio": "20:10",
+   "gioYT": "",
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nenTang": "Facebook",
+   "video": "Video 02-1 · Tập 2: Thiếu một chiếc chén",
+   "ma": "K15-02-1",
+   "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-30",
    "gio": "20:30",
    "gioYT": "",
    "kenhId": "K13",
@@ -11175,6 +11209,23 @@
    "video": "Video BANH-01-1 · Mua bánh ra dấu rất nghiêm túc",
    "ma": "K11-BANH-01-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2026-12-31",
+   "gio": "20:10",
+   "gioYT": "",
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nenTang": "Facebook",
+   "video": "Video 03-1 · Tập 3: Nửa chiếc vòng (chưa bắt đầu)",
+   "ma": "K15-03-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -12297,6 +12348,23 @@
    "video": "Video CHAN-01-1 · Đắp chăn cho bạn lần nào cũng bị đạp ra",
    "ma": "K11-CHAN-01-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "20:10",
+   "gioYT": "",
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nenTang": "Facebook",
+   "video": "Video 04-1 · Tập 4: Người sau tấm rèm (chưa bắt đầu)",
+   "ma": "K15-04-1",
+   "trangThai": "Đang làm",
    "link": "",
    "views": null,
    "likes": null,
@@ -14319,7 +14387,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-47-1 · Khăn tắm và cú đấm",
    "ma": "K12-CP-47-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -14336,6 +14404,23 @@
    "nenTang": "YouTube",
    "video": "Video 35-01-1 · Giặt đồ sáng thứ Hai",
    "ma": "K13-35-01-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-04",
+   "gio": "08:25",
+   "gioYT": "",
+   "kenhId": "K12",
+   "kenh": "The Bowl Boys",
+   "nenTang": "YouTube",
+   "video": "Video CP-47-1 · Khăn tắm và cú đấm",
+   "ma": "K12-CP-47-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -15101,7 +15186,7 @@
    "nenTang": "Facebook",
    "video": "Video 38-01-1 · Làm đổ nước, bị lấy làm giẻ lau",
    "ma": "K13-38-01-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -15135,6 +15220,23 @@
    "nenTang": "Facebook",
    "video": "Video CP-48-1 · Khoe niềng răng",
    "ma": "K12-CP-48-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-05",
+   "gio": "07:55",
+   "gioYT": "",
+   "kenhId": "K13",
+   "kenh": "Paid in Tuna",
+   "nenTang": "YouTube",
+   "video": "Video 38-01-1 · Làm đổ nước, bị lấy làm giẻ lau",
+   "ma": "K13-38-01-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -20471,6 +20573,13 @@
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
    "ghiChu": "Chưa có tài khoản"
+  },
+  {
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Chưa có tài khoản"
   }
  ],
  "tamDung": [
@@ -20493,7 +20602,8 @@
   "K11": false,
   "K12": false,
   "K13": false,
-  "K14": false
+  "K14": false,
+  "K15": false
  },
  "tongKenh": [
   {
@@ -20587,7 +20697,7 @@
    "tongFb": 4079,
    "soBaiFb": 35,
    "tongBaiFb": 38,
-   "bai7": 21,
+   "bai7": 22,
    "baiCoSo7": 16,
    "views7": 5566,
    "tbViews": 348,
@@ -20620,7 +20730,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-26T06:45:58+07:00",
-     "bai7": 8,
+     "bai7": 9,
      "baiCoSo7": 6,
      "views7": 4837,
      "tbViews": 806,
@@ -20668,7 +20778,7 @@
    "tongFb": 4901,
    "soBaiFb": 33,
    "tongBaiFb": 36,
-   "bai7": 29,
+   "bai7": 30,
    "baiCoSo7": 22,
    "views7": 4974,
    "tbViews": 226,
@@ -20717,7 +20827,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
      "nguoiTheoDoiLuc": "2026-12-25T16:17:31+07:00",
-     "bai7": 11,
+     "bai7": 12,
      "baiCoSo7": 9,
      "views7": 1111,
      "tbViews": 123,
@@ -20753,7 +20863,7 @@
    "tongFb": 488,
    "soBaiFb": 6,
    "tongBaiFb": 8,
-   "bai7": 13,
+   "bai7": 14,
    "baiCoSo7": 10,
    "views7": 4734,
    "tbViews": 473,
@@ -20786,7 +20896,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 12,
      "nguoiTheoDoiLuc": "2026-12-26T06:47:22+07:00",
-     "bai7": 6,
+     "bai7": 7,
      "baiCoSo7": 5,
      "views7": 4332,
      "tbViews": 866,
@@ -21620,6 +21730,87 @@
      "so": 3
     }
    ]
+  },
+  {
+   "kenhId": "K15",
+   "kenh": "Phim Một Chén Trà",
+   "nguoiTheoDoi": 1,
+   "nguoiTheoDoiLuc": "2026-12-26T17:19:45+07:00",
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": 1,
+     "nguoiTheoDoiLuc": "2026-12-26T17:19:45+07:00",
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": 1,
+   "mucTieu": [
+    {
+     "tu": "2026-12-29",
+     "so": 1
+    }
+   ],
+   "choDuyet": [
+    {
+     "tu": "2027-01-02",
+     "so": 1,
+     "chu": "chờ mẫu"
+    }
+   ]
   }
  ],
  "lichSuTong": {
@@ -21830,21 +22021,21 @@
    },
    "K2": {
     "nguoiTheoDoi": 8,
-    "bai7": 21,
+    "bai7": 22,
     "baiCoSo7": 16,
     "views7": 5566,
     "tbViews": 348
    },
    "K3": {
     "nguoiTheoDoi": 0,
-    "bai7": 29,
+    "bai7": 30,
     "baiCoSo7": 22,
     "views7": 4974,
     "tbViews": 226
    },
    "K4": {
     "nguoiTheoDoi": 4,
-    "bai7": 13,
+    "bai7": 14,
     "baiCoSo7": 10,
     "views7": 4734,
     "tbViews": 473
@@ -21900,6 +22091,13 @@
    },
    "K14": {
     "nguoiTheoDoi": 0,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K15": {
+    "nguoiTheoDoi": 1,
     "bai7": 0,
     "baiCoSo7": 0,
     "views7": null,
