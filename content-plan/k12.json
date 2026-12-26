@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-26T09:43:24+07:00",
+ "capNhat": "2026-12-26T10:00:37+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -441,6 +441,353 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "",
    "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-16-1",
+   "stt": 16,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7695843170772438305",
+    "tieuDe": "Làm DJ trước biển người",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Lễ hội mùa hè bên bờ biển đá, nắng chiều, thay cho thành phố của mẫu",
+   "tomTatCanh": [
+    "Một góc máy, nhìn từ sau lưng",
+    "Hai tay giơ cao, đầu lắc theo nhạc trước biển người",
+    "Cuối clip quay lại chỉ thẳng vào máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-17-1",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7695340123872873760",
+    "tieuDe": "Xe tí hon trên cao tốc",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Đường đèo có núi, xe bé màu đen không chữ, thay cho cao tốc và xe hồng",
+   "tomTatCanh": [
+    "Quay từ ghế ô tô nhìn sang",
+    "Người to ngồi chiếc xe bé tí chạy ngay làn bên, mặt nghiêm",
+    "Xe bé vượt dần lên"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 7,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-18-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7694816420684746017",
+    "tieuDe": "Thi nhảy với ông chú",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Phố chợ đêm châu Âu có đèn dây, không biển hiệu",
+   "tomTatCanh": [
+    "Bắt tay một ông chú lạ",
+    "Anh nhảy trước",
+    "Ông chú nhảy đáp lại",
+    "Hai người cùng nhảy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-19-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7705546187188833569",
+    "tieuDe": "Cả hội nhảy giữa nắng",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam cơ bắp tóc úp bát bạch kim mái xéo, ria mảnh, đồ da đỏ rượu; nam cơ bắp tóc úp bát đỏ gạch dài phủ tai, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Sân sau trang trại ở nước ngoài, thay cho sân bóng rổ",
+   "tomTatCanh": [
+    "Máy đặt cao, một cảnh liền",
+    "Ba anh em bước vào giữa nắng",
+    "Nhảy đều, bóng đổ dài trên sân"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-20-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7705173025594871072",
+    "tieuDe": "Ăn bánh mì cực nghiêm túc",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Bếp gỗ nhà quê nước ngoài",
+   "tomTatCanh": [
+    "Cắn bánh mì",
+    "Rắc muối lên cà chua rồi cắn",
+    "Cắn ớt xanh, mặt nghiêm như đang thi đấu"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-21-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7695502228211191072",
+    "tieuDe": "Nhảy một mình giữa đêm",
+    "thoiLuongGiay": 9
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc úp bát bạch kim mái xéo, ria mảnh, đồ da đỏ rượu",
+   "boiCanhMoi": "Tiệm giặt tự động sáng đèn ở nước ngoài, thay cho trạm xăng",
+   "tomTatCanh": [
+    "Một góc máy",
+    "Vung tay, đá chân, xoạc gối dồn dập",
+    "Mặt không đổi"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 9,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-22-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7696150990680067360",
+    "tieuDe": "Thả giày rồi mới xuống xe",
+    "thoiLuongGiay": 25
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Xe hơi nhỏ cũ màu đen, nhà trọ ven đường ở nước ngoài, thay cho xe hồng và khách sạn",
+   "tomTatCanh": [
+    "Xe tới cửa",
+    "Thả đôi giày xuống đất trước",
+    "Bước chân trần vào giày rồi đi vào"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-23-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7697933081163943200",
+    "tieuDe": "Ba người chìa tay vào máy",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam cơ bắp tóc úp bát bạch kim mái xéo, ria mảnh, đồ da đỏ rượu; nam cơ bắp tóc úp bát đỏ gạch dài phủ tai, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Bãi đỗ xe ở điểm ngắm núi, ban ngày, xe cũ không nhãn hiệu",
+   "tomTatCanh": [
+    "Ba người đứng sát máy nhún theo nhịp",
+    "Người giữa cúi xuống chìa hai tay vào máy",
+    "Cả ba đứng dậy nhảy tiếp"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-24-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7695774645940735264",
+    "tieuDe": "Một mình chơi cả dàn nhạc",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc úp bát đỏ gạch dài phủ tai, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Sân vườn sau nhà ở nước ngoài, không hồ bơi",
+   "tomTatCanh": [
+    "Gõ trống thép",
+    "Chạy sang gõ đàn phiến",
+    "Chạy tiếp qua từng nhạc cụ, mặt nghiêm"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-25-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7698067743345626401",
+    "tieuDe": "Từng người lao tới máy",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc; nam cơ bắp tóc úp bát bạch kim mái xéo, ria mảnh, đồ da đỏ rượu; nam cơ bắp tóc úp bát đỏ gạch dài phủ tai, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Nhà kho gỗ sáng đèn, không gương, thay cho phòng tập",
+   "tomTatCanh": [
+    "Cả hội mở cửa ùa vào",
+    "Từng người thay nhau nhảy lao tới sát máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-26-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7696960385210912032",
+    "tieuDe": "Ướp và nướng bít tết",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Bếp gỗ và sân sau có bếp than ở nước ngoài, thay cho nhà hồng",
+   "tomTatCanh": [
+    "Đập thịt xuống thớt, rắc muối",
+    "Nướng trên bếp than",
+    "Nếm rồi ngồi ăn"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "07:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-27-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7694554995290606880",
+    "tieuDe": "Nhảy dọc toa tàu điện",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc đen úp bát, ria đen dày, niềng răng, đồ da đen, xích bạc",
+   "boiCanhMoi": "Toa tàu kiểu cũ ghế gỗ, hành khách hư cấu, không bảng chữ",
+   "tomTatCanh": [
+    "Từ cuối toa nhảy dần tới sát máy",
+    "Hành khách hai bên nhìn rất tỉnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc có giấy phép dùng thương mại, một bản liền",
+   "thoiLuongGiay": 14,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "07:40",
    "linkBaiDang": ""
   }
  ]
