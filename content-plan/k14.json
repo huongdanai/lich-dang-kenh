@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-26T11:38:05+07:00",
+ "capNhat": "2026-12-26T11:46:58+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -34,6 +34,34 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K14-11-01-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@offmator/video/7700412511434181908",
+    "tieuDe": "Tháo kính trước xe và trực thăng",
+    "thoiLuongGiay": 5
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Sân bay nhỏ lúc chiều tối",
+   "tomTatCanh": [
+    "Cảnh 1: Đứng trước xe và trực thăng",
+    "Cảnh 2: Tháo kính, nhìn thẳng vào máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "on may way, AIBON LEM",
+   "thoiLuongGiay": 6,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "09:50",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K14-08-01-1",
    "stt": 8,
    "mauGoc": {
@@ -55,9 +83,9 @@
    "thoaiVi": [],
    "nhac": "MONACO bản chậm, Bad Bunny (allaboutmusic)",
    "thoiLuongGiay": 12,
-   "model": "",
+   "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-27",
    "gioDang": "14:10",
    "linkBaiDang": ""
@@ -150,29 +178,30 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K14-11-01-1",
-   "stt": 11,
+   "id": "K14-12-01-1",
+   "stt": 12,
    "mauGoc": {
-    "stt": 11,
-    "link": "https://www.tiktok.com/@offmator/video/7700412511434181908",
-    "tieuDe": "Tháo kính trước xe và trực thăng",
-    "thoiLuongGiay": 5
+    "stt": 12,
+    "link": "https://www.tiktok.com/@offmator/video/7701515403742203156",
+    "tieuDe": "Xuống máy bay, thảm đỏ, đám đông",
+    "thoiLuongGiay": 11
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
    "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Sân bay nhỏ lúc chiều tối",
+   "boiCanhMoi": "Đường băng sân bay riêng, thảm mint",
    "tomTatCanh": [
-    "Cảnh 1: Đứng trước xe và trực thăng",
-    "Cảnh 2: Tháo kính, nhìn thẳng vào máy"
+    "Cảnh 1: Xuống cầu thang máy bay",
+    "Cảnh 2: Đi trên thảm, vẫy tay",
+    "Cảnh 3: Vào nhà ga"
    ],
    "thoaiVi": [],
-   "nhac": "on may way, AIBON LEM",
-   "thoiLuongGiay": 5,
+   "nhac": "Âm thanh gốc của mẫu (GHXZ)",
+   "thoiLuongGiay": 11,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-28",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -207,27 +236,28 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K14-12-01-1",
-   "stt": 12,
+   "id": "K14-02-01-1",
+   "stt": 2,
    "mauGoc": {
-    "stt": 12,
-    "link": "https://www.tiktok.com/@offmator/video/7701515403742203156",
-    "tieuDe": "Xuống máy bay, thảm đỏ, đám đông",
-    "thoiLuongGiay": 11
+    "stt": 2,
+    "link": "https://www.tiktok.com/@offmator/video/7708484976420982036",
+    "tieuDe": "Ngày làm việc vất vả",
+    "thoiLuongGiay": 27
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
    "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Đường băng sân bay riêng, thảm mint",
+   "boiCanhMoi": "Nhà riêng nước ngoài, phòng tập, phòng khách",
    "tomTatCanh": [
-    "Cảnh 1: Xuống cầu thang máy bay",
-    "Cảnh 2: Đi trên thảm, vẫy tay",
-    "Cảnh 3: Vào nhà ga"
+    "Cảnh 1: 4 giờ chiều dậy bên thùng tiền",
+    "Cảnh 2: Vệ sĩ khiêng tới máy chạy bộ, đứng yên",
+    "Cảnh 3: Ngồi chỉnh chỏm tóc kem",
+    "Cảnh 4: 5 giờ 20 đếm và tung tiền"
    ],
    "thoaiVi": [],
-   "nhac": "Âm thanh gốc của mẫu (GHXZ)",
-   "thoiLuongGiay": 11,
+   "nhac": "Âm thanh gốc của mẫu (offmator)",
+   "thoiLuongGiay": 27,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
@@ -290,36 +320,6 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2026-12-30",
-   "gioDang": "09:50",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K14-02-01-1",
-   "stt": 2,
-   "mauGoc": {
-    "stt": 2,
-    "link": "https://www.tiktok.com/@offmator/video/7708484976420982036",
-    "tieuDe": "Ngày làm việc vất vả",
-    "thoiLuongGiay": 27
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
-   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Nhà riêng nước ngoài, phòng tập, phòng khách",
-   "tomTatCanh": [
-    "Cảnh 1: 4 giờ chiều dậy bên thùng tiền",
-    "Cảnh 2: Vệ sĩ khiêng tới máy chạy bộ, đứng yên",
-    "Cảnh 3: Ngồi chỉnh chỏm tóc kem",
-    "Cảnh 4: 5 giờ 20 đếm và tung tiền"
-   ],
-   "thoaiVi": [],
-   "nhac": "Âm thanh gốc của mẫu (offmator)",
-   "thoiLuongGiay": 27,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
    "gioDang": "14:10",
    "linkBaiDang": ""
   },
@@ -348,8 +348,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2026-12-30",
-   "gioDang": "19:10",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "14:10",
    "linkBaiDang": ""
   }
  ]

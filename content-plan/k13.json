@@ -1,7 +1,7 @@
 {
  "kenhId": "K13",
  "tenKenh": "Paid in Tuna",
- "capNhat": "2026-12-26T11:18:53+07:00",
+ "capNhat": "2026-12-26T11:50:42+07:00",
  "videos": [
   {
    "id": "K13-22-01-2",
@@ -63,6 +63,64 @@
    "linkBaiDang": ""
   },
   {
+   "id": "K13-03-01-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.instagram.com/reel/DgFHbvVyEq8/",
+    "tieuDe": "Trượt tay vịn cầu thang, rơi vào thùng rác",
+    "thoiLuongGiay": 10
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Cầu thang ngoài trời của khu căn hộ, tường gạch",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen trượt gọn gàng",
+    "Cảnh 2: Mèo xám béo leo lên, do dự",
+    "Cảnh 3: Mèo xám bay lố vào thùng rác, hai chân thò lên"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 12,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-24-01-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@wish_ai/video/7717669365121912086",
+    "tieuDe": "Cưỡi chai nước ngọt phun lên trần nhà",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Hai mèo con cam nhạt và vằn đen",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Phòng khách cũ, chai nước ngọt không nhãn hiệu",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám gõ nắp chai, mèo đen ôm sau lưng",
+    "Cảnh 2: Chai phụt bay khắp phòng",
+    "Cảnh 3: Hai mèo ướt nhẹp ngồi nhìn máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K13-02-01-1",
    "stt": 2,
    "mauGoc": {
@@ -92,32 +150,148 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-03-01-1",
-   "stt": 3,
+   "id": "K13-10-01-1",
+   "stt": 10,
    "mauGoc": {
-    "stt": 3,
-    "link": "https://www.instagram.com/reel/DgFHbvVyEq8/",
-    "tieuDe": "Trượt tay vịn cầu thang, rơi vào thùng rác",
-    "thoiLuongGiay": 10
+    "stt": 10,
+    "link": "https://www.instagram.com/reel/Dge3YgcSLCT/",
+    "tieuDe": "Bay xe ba bánh, mải tạo dáng đâm vào cây",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Đường đất trong công viên ngoại ô",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo đen lao dốc bằng xe ba bánh",
+    "Cảnh 2: Bay lên, nhìn máy tạo dáng",
+    "Cảnh 3: Đâm vào cây, trượt xuống"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-11-01-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.instagram.com/reel/DgPam-ly6XB/",
+    "tieuDe": "Đút cho miếng cuối rồi bỏ lại đống chén",
+    "thoiLuongGiay": 11
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Cầu thang ngoài trời của khu căn hộ, tường gạch",
+   "boiCanhMoi": "Bếp căn hộ cũ, bồn rửa đầy chén",
    "tomTatCanh": [
-    "Cảnh 1: Mèo đen trượt gọn gàng",
-    "Cảnh 2: Mèo xám béo leo lên, do dự",
-    "Cảnh 3: Mèo xám bay lố vào thùng rác, hai chân thò lên"
+    "Cảnh 1: Hai mèo dọn chén",
+    "Cảnh 2: Mèo đen đút miếng cuối cho mèo xám",
+    "Cảnh 3: Mèo đen đi mất, mèo xám ôm chồng đĩa"
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": 12,
+   "thoiLuongGiay": 11,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-06-01-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/DhNNptpSA4P/",
+    "tieuDe": "Đeo kính vào mới thấy cá sấu",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Bến gỗ ven hồ, trời âm u",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám bước qua mấy khúc gỗ trên hồ",
+    "Cảnh 2: Mèo đen đưa kính",
+    "Cảnh 3: Mèo xám nhìn lại, khúc gỗ là cá sấu"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 13,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
    "gioDang": "17:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-25-01-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@raycode.ai/video/7636789627948518677",
+    "tieuDe": "Hai mèo phá quầy đồ ăn đêm",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam, mèo xám vằn",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Xe bán đồ ăn đêm kiểu Mỹ, món cuốn cá ngừ",
+   "tomTatCanh": [
+    "Cảnh 1: Lửa bùng trên vỉ, tạt tương vào nhau",
+    "Cảnh 2: Mèo xám ăn cay phun lửa",
+    "Cảnh 3: Gói món cuốn đưa ra"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 15,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-26-01-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@aicat_oliver/video/7495618033713499423",
+    "tieuDe": "Trộm cá ngoài chợ về nấu",
+    "thoiLuongGiay": 23
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam béo",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Chợ cá ven biển kiểu Mỹ, rồi bếp nhà thuê",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám trộm cá ngừ, mèo đen chủ sạp rượt theo",
+    "Cảnh 2: Chở cá về, tắm cá, nấu canh",
+    "Cảnh 3: Hai mèo ngồi ăn chung"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 15,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {
@@ -151,32 +325,61 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-11-01-1",
-   "stt": 11,
+   "id": "K13-12-01-1",
+   "stt": 12,
    "mauGoc": {
-    "stt": 11,
-    "link": "https://www.instagram.com/reel/DgPam-ly6XB/",
-    "tieuDe": "Đút cho miếng cuối rồi bỏ lại đống chén",
-    "thoiLuongGiay": 11
+    "stt": 12,
+    "link": "https://www.instagram.com/reel/Df9ZGuRSmEX/",
+    "tieuDe": "Rình xịt kem bạn, tự xịt vào mặt mình",
+    "thoiLuongGiay": 15
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Bếp căn hộ cũ, bồn rửa đầy chén",
+   "boiCanhMoi": "Vỉa hè góc phố, sau cột bê tông",
    "tomTatCanh": [
-    "Cảnh 1: Hai mèo dọn chén",
-    "Cảnh 2: Mèo đen đút miếng cuối cho mèo xám",
-    "Cảnh 3: Mèo đen đi mất, mèo xám ôm chồng đĩa"
+    "Cảnh 1: Mèo đen nấp chờ mèo xám",
+    "Cảnh 2: Bấm, kem phun vào mặt mình",
+    "Cảnh 3: Thử lại, thành nguyên đầu kem, mèo xám đứng quay"
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": 11,
+   "thoiLuongGiay": 14,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "20:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-08-01-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.instagram.com/reel/DghcMrRSR-f/",
+    "tieuDe": "Vật lộn với đôi đũa ở quán sushi",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Quầy sushi nhỏ ở khu phố, đèn thường",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám gắp trượt nhiều lần",
+    "Cảnh 2: Liếm đầu đũa, liếc xem ai thấy",
+    "Cảnh 3: Mèo đen bên cạnh dùng chân bốc ăn"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {
@@ -209,27 +412,27 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-08-01-1",
-   "stt": 8,
+   "id": "K13-17-01-1",
+   "stt": 17,
    "mauGoc": {
-    "stt": 8,
-    "link": "https://www.instagram.com/reel/DghcMrRSR-f/",
-    "tieuDe": "Vật lộn với đôi đũa ở quán sushi",
-    "thoiLuongGiay": 14
+    "stt": 17,
+    "link": "https://www.instagram.com/reel/DgHsRHaS6af/",
+    "tieuDe": "Đi tàu lượn, hoá ra đang mơ",
+    "thoiLuongGiay": 10
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
+   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Quầy sushi nhỏ ở khu phố, đèn thường",
+   "boiCanhMoi": "Hội chợ thị trấn, rồi phòng ngủ thuê",
    "tomTatCanh": [
-    "Cảnh 1: Mèo xám gắp trượt nhiều lần",
-    "Cảnh 2: Liếm đầu đũa, liếc xem ai thấy",
-    "Cảnh 3: Mèo đen bên cạnh dùng chân bốc ăn"
+    "Cảnh 1: Mèo xám hò hét trên tàu lượn, mèo đen đơ",
+    "Cảnh 2: Cắt sang giường: mèo xám quơ chân",
+    "Cảnh 3: Mèo đen lấy gối đập"
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": 14,
+   "thoiLuongGiay": 11,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
@@ -238,27 +441,56 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-06-01-1",
-   "stt": 6,
+   "id": "K13-13-01-1",
+   "stt": 13,
    "mauGoc": {
-    "stt": 6,
-    "link": "https://www.instagram.com/reel/DhNNptpSA4P/",
-    "tieuDe": "Đeo kính vào mới thấy cá sấu",
-    "thoiLuongGiay": 13
+    "stt": 13,
+    "link": "https://www.instagram.com/reel/DgCipP7SsZ8/",
+    "tieuDe": "Ném chảo nóng cho bạn đang bấm điện thoại",
+    "thoiLuongGiay": 10
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Bến gỗ ven hồ, trời âm u",
+   "boiCanhMoi": "Bếp nhà thuê, bánh kếp thay bánh kim chi",
    "tomTatCanh": [
-    "Cảnh 1: Mèo xám bước qua mấy khúc gỗ trên hồ",
-    "Cảnh 2: Mèo đen đưa kính",
-    "Cảnh 3: Mèo xám nhìn lại, khúc gỗ là cá sấu"
+    "Cảnh 1: Mèo đen hất bánh rất điệu, mèo xám bấm điện thoại",
+    "Cảnh 2: Mèo đen ném chảo sang, hai con chuyền qua lại",
+    "Cảnh 3: Mèo xám dằn chảo xuống, tát mèo đen, mèo đen đứng im hối lỗi"
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": 13,
+   "thoiLuongGiay": 10,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "07:20",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K13-09-01-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.instagram.com/reel/Dg9w6urSRcI/",
+    "tieuDe": "Ăn vụng cả khay tiramisu trong tủ lạnh",
+    "thoiLuongGiay": 30
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Tủ lạnh nhà thuê, nhìn ra bếp tối",
+   "tomTatCanh": [
+    "Cảnh 1: Mèo xám mở tủ, xúc một muỗng",
+    "Cảnh 2: Khay vơi dần",
+    "Cảnh 3: Khay sạch trơn, mèo đen xuất hiện sau lưng"
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": 14,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
@@ -296,27 +528,27 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-24-01-1",
-   "stt": 24,
+   "id": "K13-27-01-1",
+   "stt": 27,
    "mauGoc": {
-    "stt": 24,
-    "link": "https://www.tiktok.com/@wish_ai/video/7717669365121912086",
-    "tieuDe": "Cưỡi chai nước ngọt phun lên trần nhà",
-    "thoiLuongGiay": 14
+    "stt": 27,
+    "link": "https://www.tiktok.com/@raycode.ai/video/7642742781554806036",
+    "tieuDe": "Làm bánh rồi đấu kiếm bằng bánh",
+    "thoiLuongGiay": 26
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Hai mèo con cam nhạt và vằn đen",
+   "nhanVatGoc": "Mèo cam, mèo xám",
    "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Phòng khách cũ, chai nước ngọt không nhãn hiệu",
+   "boiCanhMoi": "Xe bán bánh churro ở phố Mỹ",
    "tomTatCanh": [
-    "Cảnh 1: Mèo xám gõ nắp chai, mèo đen ôm sau lưng",
-    "Cảnh 2: Chai phụt bay khắp phòng",
-    "Cảnh 3: Hai mèo ướt nhẹp ngồi nhìn máy"
+    "Cảnh 1: Hai mèo nhào bột, chiên bánh",
+    "Cảnh 2: Cãi nhau, đấu kiếm bằng bánh",
+    "Cảnh 3: Mèo xám thua, bị nhét bánh vào miệng"
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": 13,
+   "thoiLuongGiay": 15,
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
@@ -354,238 +586,6 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K13-13-01-1",
-   "stt": 13,
-   "mauGoc": {
-    "stt": 13,
-    "link": "https://www.instagram.com/reel/DgCipP7SsZ8/",
-    "tieuDe": "Ném chảo nóng cho bạn đang bấm điện thoại",
-    "thoiLuongGiay": 10
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Bếp nhà thuê, bánh kếp thay bánh kim chi",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo đen hất bánh rất điệu, mèo xám bấm điện thoại",
-    "Cảnh 2: Mèo đen ném chảo sang, hai con chuyền qua lại",
-    "Cảnh 3: Mèo xám dằn chảo xuống, tát mèo đen, mèo đen đứng im hối lỗi"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 10,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "20:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-10-01-1",
-   "stt": 10,
-   "mauGoc": {
-    "stt": 10,
-    "link": "https://www.instagram.com/reel/Dge3YgcSLCT/",
-    "tieuDe": "Bay xe ba bánh, mải tạo dáng đâm vào cây",
-    "thoiLuongGiay": 15
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Đường đất trong công viên ngoại ô",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo đen lao dốc bằng xe ba bánh",
-    "Cảnh 2: Bay lên, nhìn máy tạo dáng",
-    "Cảnh 3: Đâm vào cây, trượt xuống"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 14,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "07:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-25-01-1",
-   "stt": 25,
-   "mauGoc": {
-    "stt": 25,
-    "link": "https://www.tiktok.com/@raycode.ai/video/7636789627948518677",
-    "tieuDe": "Hai mèo phá quầy đồ ăn đêm",
-    "thoiLuongGiay": 14
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam, mèo xám vằn",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Xe bán đồ ăn đêm kiểu Mỹ, món cuốn cá ngừ",
-   "tomTatCanh": [
-    "Cảnh 1: Lửa bùng trên vỉ, tạt tương vào nhau",
-    "Cảnh 2: Mèo xám ăn cay phun lửa",
-    "Cảnh 3: Gói món cuốn đưa ra"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 15,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "17:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-12-01-1",
-   "stt": 12,
-   "mauGoc": {
-    "stt": 12,
-    "link": "https://www.instagram.com/reel/Df9ZGuRSmEX/",
-    "tieuDe": "Rình xịt kem bạn, tự xịt vào mặt mình",
-    "thoiLuongGiay": 15
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Vỉa hè góc phố, sau cột bê tông",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo đen nấp chờ mèo xám",
-    "Cảnh 2: Bấm, kem phun vào mặt mình",
-    "Cảnh 3: Thử lại, thành nguyên đầu kem, mèo xám đứng quay"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 14,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "20:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-26-01-1",
-   "stt": 26,
-   "mauGoc": {
-    "stt": 26,
-    "link": "https://www.tiktok.com/@aicat_oliver/video/7495618033713499423",
-    "tieuDe": "Trộm cá ngoài chợ về nấu",
-    "thoiLuongGiay": 23
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam béo",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Chợ cá ven biển kiểu Mỹ, rồi bếp nhà thuê",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám trộm cá ngừ, mèo đen chủ sạp rượt theo",
-    "Cảnh 2: Chở cá về, tắm cá, nấu canh",
-    "Cảnh 3: Hai mèo ngồi ăn chung"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 15,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "07:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-09-01-1",
-   "stt": 9,
-   "mauGoc": {
-    "stt": 9,
-    "link": "https://www.instagram.com/reel/Dg9w6urSRcI/",
-    "tieuDe": "Ăn vụng cả khay tiramisu trong tủ lạnh",
-    "thoiLuongGiay": 30
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Tủ lạnh nhà thuê, nhìn ra bếp tối",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám mở tủ, xúc một muỗng",
-    "Cảnh 2: Khay vơi dần",
-    "Cảnh 3: Khay sạch trơn, mèo đen xuất hiện sau lưng"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 14,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "17:20",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-17-01-1",
-   "stt": 17,
-   "mauGoc": {
-    "stt": 17,
-    "link": "https://www.instagram.com/reel/DgHsRHaS6af/",
-    "tieuDe": "Đi tàu lượn, hoá ra đang mơ",
-    "thoiLuongGiay": 10
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Hội chợ thị trấn, rồi phòng ngủ thuê",
-   "tomTatCanh": [
-    "Cảnh 1: Mèo xám hò hét trên tàu lượn, mèo đen đơ",
-    "Cảnh 2: Cắt sang giường: mèo xám quơ chân",
-    "Cảnh 3: Mèo đen lấy gối đập"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 11,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "20:30",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K13-27-01-1",
-   "stt": 27,
-   "mauGoc": {
-    "stt": 27,
-    "link": "https://www.tiktok.com/@raycode.ai/video/7642742781554806036",
-    "tieuDe": "Làm bánh rồi đấu kiếm bằng bánh",
-    "thoiLuongGiay": 26
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Mèo cam, mèo xám",
-   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
-   "boiCanhMoi": "Xe bán bánh churro ở phố Mỹ",
-   "tomTatCanh": [
-    "Cảnh 1: Hai mèo nhào bột, chiên bánh",
-    "Cảnh 2: Cãi nhau, đấu kiếm bằng bánh",
-    "Cảnh 3: Mèo xám thua, bị nhét bánh vào miệng"
-   ],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 15,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "07:20",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K13-14-01-1",
    "stt": 14,
    "mauGoc": {
@@ -610,8 +610,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "17:20",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {
@@ -639,8 +639,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "20:30",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "17:20",
    "linkBaiDang": ""
   },
   {
@@ -668,8 +668,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-05",
-   "gioDang": "07:20",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "20:30",
    "linkBaiDang": ""
   },
   {
@@ -697,8 +697,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-05",
-   "gioDang": "17:20",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {
@@ -726,8 +726,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-05",
-   "gioDang": "20:30",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "17:20",
    "linkBaiDang": ""
   },
   {
@@ -755,8 +755,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-06",
-   "gioDang": "07:20",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "20:30",
    "linkBaiDang": ""
   },
   {
@@ -784,8 +784,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-06",
-   "gioDang": "17:20",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   }
  ]

@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T10:46:29+07:00",
+ "capNhat": "2026-12-26T11:57:55+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -368,8 +368,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-27",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "19:46",
    "linkBaiDang": ""
   },
   {
@@ -419,7 +419,7 @@
    "doPhanGiai": "",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-27",
-   "gioDang": "16:45",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -466,8 +466,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -519,7 +519,7 @@
    "doPhanGiai": "",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-28",
-   "gioDang": "16:45",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -570,8 +570,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-29",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -614,8 +614,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-29",
-   "gioDang": "16:45",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -659,7 +659,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-30",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "16:45",
    "linkBaiDang": ""
   },
@@ -704,7 +704,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -753,7 +753,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
+   "ngayDuKien": "2027-01-01",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -795,8 +795,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-30",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -832,8 +832,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "16:45",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -876,8 +876,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -968,8 +968,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "16:45",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -985,9 +985,9 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "",
+   "boiCanhMoi": "Đổi sang khung chat và mục Tạo Video của mình. Đồng hồ, kính có hãng đổi thành đồ không nhãn.",
    "tomTatCanh": [
-    "Nội dung mẫu: Người dẫn chỉ cách viết câu lệnh theo từng mục, minh hoạ bằng cảnh đồng hồ và sản phẩm sang trọng"
+    "Nội dung mẫu: Nhờ AI viết câu lệnh chia thành mục máy quay, ánh sáng, tiếng động, rồi chỉnh từng mục. Kết quả như quảng cáo."
    ],
    "thoaiVi": [],
    "nhac": "",
@@ -995,8 +995,8 @@
    "model": "",
    "doPhanGiai": "",
    "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -1042,7 +1042,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
+   "ngayDuKien": "2026-12-29",
    "gioDang": "10:45",
    "linkBaiDang": ""
   },
@@ -1104,8 +1104,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "16:45",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -1148,7 +1148,7 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "16:45",
    "linkBaiDang": ""
   },
@@ -1187,8 +1187,8 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "10:45",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -1285,9 +1285,9 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "",
+   "boiCanhMoi": "Anh giao hàng mặc áo mưa thành người mặc vest cầm dù. Dùng ảnh làm khung đầu trong Tạo Video.",
    "tomTatCanh": [
-    "Nội dung mẫu: Từ một ảnh áo mưa, đổi thành vest, rồi dùng làm khung đầu cho cảnh mưa"
+    "Nội dung mẫu: Tải ảnh, dán câu lệnh, ảnh đứng dậy thành cảnh phim trong mưa. Khung đầu và kết quả khác nhau rõ."
    ],
    "thoaiVi": [],
    "nhac": "",
@@ -1295,8 +1295,8 @@
    "model": "",
    "doPhanGiai": "",
    "trangThai": "chua-lam",
-   "ngayDuKien": "",
-   "gioDang": "",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   },
   {
@@ -1341,7 +1341,709 @@
    "model": "magic-video",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-01-1",
+   "stt": 33,
+   "mauGoc": {
+    "stt": 33,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7606974753076825377",
+    "tieuDe": "Bông hoa khổng lồ (số 1 plan 28 video)",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ đứng xa, nam cầm hoa. Thêm câu lệnh để AI làm ra tấm y vậy.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Đưa bông cúc sát ống kính, người đứng xa thành ra ôm bông hoa khổng lồ. Kết quả bất ngờ, ai cũng làm theo được."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-02-1",
+   "stt": 34,
+   "mauGoc": {
+    "stt": 34,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7616591744225791252",
+    "tieuDe": "Ảnh Tết cả nhà (số 2 plan 28 video)",
+    "thoiLuongGiay": 32
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đổi lễ Raya thành Tết, đồ truyền thống thành áo dài. Gia đình hư cấu. Làm bằng mục Tạo Ảnh.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Tải ảnh gia đình lên, dán câu lệnh, ra tấm ảnh lễ cả nhà mặc đồ truyền thống. Đúng dịp lễ nên ai cũng muốn làm thử."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-03-1",
+   "stt": 35,
+   "mauGoc": {
+    "stt": 35,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7339894631322160405",
+    "tieuDe": "Bốn kiểu đèn phim (số 3 plan 28 video)",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nam kênh ôm đàn. Bỏ tên phim, gọi bằng kiểu đèn. Thêm câu gõ cho AI ở mỗi kiểu.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Một người ôm đàn, đổi chỗ đèn bốn lần ra bốn không khí khác hẳn. Có hình vẽ vị trí đèn nên nhìn là hiểu."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-04-1",
+   "stt": 36,
+   "mauGoc": {
+    "stt": 36,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7316807785113472258",
+    "tieuDe": "Ba cỡ cảnh cận (số 4 plan 28 video)",
+    "thoiLuongGiay": 7
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ kênh làm mẫu, nam đọc tên từng nấc. Mỗi nấc kèm chữ gõ cho AI.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Một gương mặt, máy vào gần ba nấc: nửa người trên, cả mặt, tới sát con mắt. Mỗi nấc có tên và hình vẽ. Bảy giây là nhớ."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-05-1",
+   "stt": 37,
+   "mauGoc": {
+    "stt": 37,
+    "link": "https://www.tiktok.com/@itsbetterwithai/video/7553397901905431838",
+    "tieuDe": "Ảnh thẻ đi làm từ ảnh tự sướng (số 5 plan 28 video)",
+    "thoiLuongGiay": 25
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Người hư cấu, làm bằng Tạo Ảnh. Bỏ lời mời lấy link.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chụp mặt cho đủ sáng, tải lên, dán câu lệnh, ra ảnh chân dung công sở. Ai cũng cần, bước rất ngắn."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-03",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-06-1",
+   "stt": 38,
+   "mauGoc": {
+    "stt": 38,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7370421770324561173",
+    "tieuDe": "Bảy kiểu bố cục (số 6 plan 28 video)",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Cảnh Việt Nam đời thường, hai người đọc tên từng kiểu, kèm chữ gõ cho AI.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Mỗi kiểu một cảnh thật có vạch vàng chỉ đường nhìn, hiểu ngay không cần giải thích."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-07-1",
+   "stt": 39,
+   "mauGoc": {
+    "stt": 39,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7602986983341804820",
+    "tieuDe": "Ba từ khoá hay quên khi làm video AI (số 7 plan 28 video)",
+    "thoiLuongGiay": 38
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Chú nướng cơm lam đổi thành cô bán bánh tráng nướng. Mẫu hứa năm từ mà chỉ nói ba, K4 nói đúng là ba.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Câu lệnh dài mấy cũng phải có tỉ lệ khung, số khung hình mỗi giây và kiểu quay thật. Nói thẳng lỗi nhiều người mắc."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-08-1",
+   "stt": 40,
+   "mauGoc": {
+    "stt": 40,
+    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7680968615146818838",
+    "tieuDe": "Một món đồ, năm kiểu hình (số 8 plan 28 video)",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đồ nhà mình không nhãn: quạt máy, nồi cơm. Làm bằng Tạo Ảnh, hình là kết quả thật.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Cùng một món mà ra hình tháo rời, chụp X quang, bản vẽ kỹ thuật, giấy ghi chú, chữ viết tay. Đọc nhanh, hình lạ."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-09-1",
+   "stt": 41,
+   "mauGoc": {
+    "stt": 41,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7654201966599392545",
+    "tieuDe": "Lấy hoa làm tiền cảnh (số 9 plan 28 video)",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ đứng đường làng có hoa dại. Thêm chữ gõ cho AI: có hoa mờ ở phía trước.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Cùng một chỗ đứng: ảnh đầu nhạt, hạ máy cho hoa vào khung là đẹp hẳn. Trước và sau rất rõ."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-11-1",
+   "stt": 42,
+   "mauGoc": {
+    "stt": 42,
+    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7692862961391504662",
+    "tieuDe": "Xem trước phòng sửa xong (số 11 plan 28 video)",
+    "thoiLuongGiay": 49
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Phòng trọ Việt Nam, giữ cái giường, đổi ba kiểu. Kết quả làm thật.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chụp góc phòng, dặn AI giữ nguyên tường, cửa, rồi đổi kiểu. So nhiều kiểu trước khi tốn tiền."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-12-1",
+   "stt": 43,
+   "mauGoc": {
+    "stt": 43,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7501249900466818312",
+    "tieuDe": "Bảy cú máy quanh một người (số 12 plan 28 video)",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nam kênh đi trong khu chung cư. Đọc tên từng cú, kèm chữ gõ cho AI.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Một người đi bộ, bảy đường máy khác nhau, mỗi cú có hình vẽ đường đi. Xem xong muốn lưu lại."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-13-1",
+   "stt": 44,
+   "mauGoc": {
+    "stt": 44,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7605628468440648980",
+    "tieuDe": "Tranh biếm hoạ của chính mình (số 13 plan 28 video)",
+    "thoiLuongGiay": 44
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Ba nghề Việt Nam: thợ hớt tóc, cô giáo, anh giao hàng. Người hư cấu.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Tải ảnh, gõ một câu, ra tranh biếm hoạ có đủ đồ nghề của mình. Vui, dễ khoe."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-14-1",
+   "stt": 45,
+   "mauGoc": {
+    "stt": 45,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7581026758569233686",
+    "tieuDe": "Quét máy từ gốc lên ngọn cây (số 14 plan 28 video)",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ đứng dưới cây trong công viên. Thêm câu lệnh cho AI ra góc nhìn đó.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Người đứng dưới cây cổ thụ, quét máy từ dưới lên ra tấm ảnh cây vút trời. Trước và sau khác hẳn."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-15-1",
+   "stt": 46,
+   "mauGoc": {
+    "stt": 46,
+    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7715852200966163734",
+    "tieuDe": "Sửa ảnh mà không bị đổi mặt (số 15 plan 28 video)",
+    "thoiLuongGiay": 51
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Dùng nhân vật kênh, đổi nền ba lần. Cho xem cả lần bị sai và lần đúng, đều là kết quả thật.",
+   "tomTatCanh": [
+    "Nội dung mẫu: AI hay đổi luôn khuôn mặt khi sửa ảnh. Thêm một dòng dặn giữ nguyên nét mặt là hết. Đúng nỗi bực của nhiều người."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-16-1",
+   "stt": 47,
+   "mauGoc": {
+    "stt": 47,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7334659675960380692",
+    "tieuDe": "Đèn đi một vòng quanh mặt (số 16 plan 28 video)",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ kênh ngồi yên, nam đọc tên hướng đèn, kèm chữ gõ cho AI.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Người ngồi yên, đèn đi một vòng, mặt đổi từ hiền sang bí ẩn. Hình vẽ cho biết đèn đang ở đâu."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-17-1",
+   "stt": 48,
+   "mauGoc": {
+    "stt": 48,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7602271388119944468",
+    "tieuDe": "Ba bước để video AI nhìn như thật (số 17 plan 28 video)",
+    "thoiLuongGiay": 35
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Ba công cụ của hãng khác đổi thành khung chat, Tạo Ảnh, Tạo Video. Thợ lau kính đổi thành thợ sơn tường.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Nhờ AI viết câu lệnh, làm ảnh thật nét trước, rồi mới cho ảnh cử động. Thứ tự rõ, làm theo được liền."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-18-1",
+   "stt": 49,
+   "mauGoc": {
+    "stt": 49,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7698655797173161249",
+    "tieuDe": "Người tí hon trên chiếc lá (số 18 plan 28 video)",
+    "thoiLuongGiay": 24
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nam đứng trên lá bàng đỏ. Làm bằng một câu lệnh, khỏi ghép tay.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chụp chiếc lá, chụp người từ trên xuống, ghép lại thành người đứng trên lá. Kết quả ngộ nghĩnh."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-19-1",
+   "stt": 50,
+   "mauGoc": {
+    "stt": 50,
+    "link": "https://www.tiktok.com/@keanu.visuals/video/7572598540082416918",
+    "tieuDe": "Hai tấm ảnh thành một cú bay (số 19 plan 28 video)",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Từ hẻm nhỏ bay lên sân thượng. Dùng ảnh đầu và ảnh cuối trong Tạo Video. Mẫu không có lời, K4 thêm lời ngắn.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Chỉ hai ảnh điện thoại mà ra cú máy lao xuyên từ chỗ này sang chỗ kia. Nhìn tưởng quay rất công phu."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-20-1",
+   "stt": 51,
+   "mauGoc": {
+    "stt": 51,
+    "link": "https://www.tiktok.com/@mohdhamimali/video/7615012612509633812",
+    "tieuDe": "Ảnh Tết một mình (số 20 plan 28 video)",
+    "thoiLuongGiay": 33
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Áo dài, hoa mai, tường gạch cũ. Khác bài 2 ở chỗ một người và cách bày cảnh.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Từ ảnh thường ra ảnh lễ có đèn lồng, đồ truyền thống. Bốn bước, ai cũng làm được."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-21-1",
+   "stt": 52,
+   "mauGoc": {
+    "stt": 52,
+    "link": "https://www.tiktok.com/@samirahmadie/video/7486427553717144840",
+    "tieuDe": "Năm góc quay một công trình cổ (số 21 plan 28 video)",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đình làng, chùa cổ hư cấu. Kèm chữ gõ cho AI từng góc.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Đi quanh một toà nhà cổ, mỗi góc một đường máy, có hình vẽ. Chỗ quen mà nhìn khác hẳn."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-22-1",
+   "stt": 53,
+   "mauGoc": {
+    "stt": 53,
+    "link": "https://www.tiktok.com/@ohneis652/video/7621615626930375969",
+    "tieuDe": "Gõ tên phong cách để làm áp phích (số 22 plan 28 video)",
+    "thoiLuongGiay": 44
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Giữ đủ 25 tên, chủ đề quán cà phê và gánh phở. Chữ trên áp phích dễ sai nên em làm tấm ít chữ.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Đọc 25 tên phong cách trong chưa tới một phút, mỗi tên một tấm áp phích đẹp. Người không học thiết kế cũng biết gọi tên."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-23-1",
+   "stt": 54,
+   "mauGoc": {
+    "stt": 54,
+    "link": "https://www.tiktok.com/@shot.by.dave/video/7652231972382575905",
+    "tieuDe": "Làm cảnh phía sau to ra (số 23 plan 28 video)",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Nữ đứng trước nhà thờ cổ hư cấu. Gần ý bài tiêu cự 30/12 nên để cách mười ngày.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Lùi ra xa rồi phóng máy lại, toà nhà phía sau to hẳn lên. Một thao tác, khác biệt rõ."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-24-1",
+   "stt": 55,
+   "mauGoc": {
+    "stt": 55,
+    "link": "https://www.tiktok.com/@victorcrespovaillo/video/7690260372275711254",
+    "tieuDe": "Chép phong cách tấm ảnh mình thích (số 24 plan 28 video)",
+    "thoiLuongGiay": 58
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Khung chat rồi Tạo Ảnh. Ảnh mẫu do kênh tự làm, không lấy ảnh người khác.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Đưa tấm ảnh mê vào nhờ AI tả màu, sáng, bố cục, rồi lấy đoạn tả đó áp lên ảnh mình. Mẹo lạ, dùng được ngay."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-25-1",
+   "stt": 56,
+   "mauGoc": {
+    "stt": 56,
+    "link": "https://www.tiktok.com/@itsbetterwithai/video/7580934733538807070",
+    "tieuDe": "Đổi một thứ trong video có sẵn (số 25 plan 28 video)",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Bỏ cảnh phim có thật. Dùng video kênh tự làm: con dao thành nải chuối, ông chú thành gấu bông.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Trên là cảnh gốc, dưới là cảnh đã đổi: súng thành súng nước, người thành gấu bông. So liền nên rất vui."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-26-1",
+   "stt": 57,
+   "mauGoc": {
+    "stt": 57,
+    "link": "https://www.tiktok.com/@itsbetterwithai/video/7571196100732931359",
+    "tieuDe": "Một tấm ảnh, đủ mọi góc máy (số 26 plan 28 video)",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Dùng mục Đổi Góc Máy nếu miễn phí, không thì làm bằng Tạo Ảnh. Nhân vật kênh thay diễn viên thật.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Tải một ảnh, xoay trái, phải, nhìn từ trên, từ dưới. Mặt và ánh sáng vẫn giữ."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "10:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-T2-27-1",
+   "stt": 58,
+   "mauGoc": {
+    "stt": 58,
+    "link": "https://www.tiktok.com/@rourke.heath/video/7600452922362596630",
+    "tieuDe": "Cú máy lướt sát, chỉ bằng câu lệnh (số 27 plan 28 video)",
+    "thoiLuongGiay": 42
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Bay qua chợ nổi, bếp quán phở. Khung chat viết câu lệnh, Tạo Video làm cảnh.",
+   "tomTatCanh": [
+    "Nội dung mẫu: Cảnh máy lướt vèo qua bếp, qua rừng, làm hoàn toàn từ chữ. Mở đầu tốc độ cao nên khó lướt qua."
+   ],
+   "thoaiVi": [],
+   "nhac": "",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-10",
    "gioDang": "16:45",
    "linkBaiDang": ""
   }
