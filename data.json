@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T23:59:44+07:00",
+ "capNhat": "2026-12-27T00:29:44+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -31,7 +31,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-26T06:18:39+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-03",
@@ -3241,7 +3241,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-26T06:06:12+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-23",
@@ -3598,7 +3598,7 @@
    "likes": 1,
    "comments": 0,
    "soLuc": "2026-12-26T06:10:28+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-24",
@@ -3887,7 +3887,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-26T06:12:16+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-24",
@@ -4023,7 +4023,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-26T06:13:09+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-25",
@@ -4482,7 +4482,7 @@
    "likes": 0,
    "comments": 0,
    "soLuc": "2026-12-26T06:17:49+07:00",
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-25",
@@ -4669,7 +4669,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-26",
@@ -5196,7 +5196,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-26",
@@ -5434,7 +5434,7 @@
    "likes": null,
    "comments": null,
    "soLuc": null,
-   "kenhCu": false
+   "kenhCu": true
   },
   {
    "ngay": "2026-12-26",
@@ -21087,8 +21087,8 @@
    "kenh": "AI Như Thật",
    "nguoiTheoDoi": 47,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
-   "tangGiam": 4,
-   "soSanhVoiNgay": "2026-12-25",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 96192,
    "soBaiFb": 47,
    "tongBaiFb": 48,
@@ -21169,7 +21169,7 @@
    "nguoiTheoDoi": 8,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 4079,
    "soBaiFb": 35,
    "tongBaiFb": 38,
@@ -21250,7 +21250,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-22T17:12:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 4901,
    "soBaiFb": 33,
    "tongBaiFb": 36,
@@ -21332,18 +21332,18 @@
   {
    "kenhId": "K4",
    "kenh": "AI Phải Ra Tiền",
-   "nguoiTheoDoi": 4,
-   "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
-   "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
-   "tongFb": 488,
-   "soBaiFb": 6,
-   "tongBaiFb": 9,
-   "bai7": 16,
-   "baiCoSo7": 10,
-   "views7": 4734,
-   "tbViews": 473,
-   "trungVi": 138,
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 8,
+   "baiCoSo7": 5,
+   "views7": 4332,
+   "tbViews": 866,
+   "trungVi": 1116,
    "top": {
     "video": "Video CP-02-1 · Mẫu số 1: Màu ánh sáng: ánh trăng, giờ xanh, trời âm u, nắng trưa 560…",
     "nenTang": "YouTube",
@@ -21353,19 +21353,15 @@
    "theoNenTang": [
     {
      "nenTang": "Facebook",
-     "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 4,
-     "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
-     "bai7": 8,
-     "baiCoSo7": 5,
-     "views7": 402,
-     "tbViews": 80,
-     "trungVi": 99,
-     "top": {
-      "video": "Video CP-04-1 · Mẫu số 3: Góc máy: ngang tầm mắt, góc cao, góc thấp, góc nghiêng (Eve…",
-      "link": "https://www.facebook.com/reel/1548339113788476",
-      "views": 142
-     }
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
     },
     {
      "nenTang": "YouTube",
@@ -21408,7 +21404,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 16,
+   "tongTheoDoi": 12,
    "mucTieu": [
     {
      "tu": "2026-12-22",
@@ -21446,7 +21442,7 @@
    "nguoiTheoDoi": 9,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 1773,
    "soBaiFb": 29,
    "tongBaiFb": 30,
@@ -21543,7 +21539,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 274,
    "soBaiFb": 1,
    "tongBaiFb": 4,
@@ -21644,8 +21640,8 @@
    "kenh": "Directed by Cat",
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T10:01:07+07:00",
-   "tangGiam": null,
-   "soSanhVoiNgay": null,
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 1,
@@ -21741,7 +21737,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": 7,
    "soBaiFb": 1,
    "tongBaiFb": 2,
@@ -21829,7 +21825,7 @@
    "nguoiTheoDoi": 8,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 3,
@@ -21927,8 +21923,8 @@
    "kenh": "The Bowl Boys",
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T10:13:07+07:00",
-   "tangGiam": null,
-   "soSanhVoiNgay": null,
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 1,
@@ -22021,7 +22017,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T06:18:39+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-25",
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 3,
@@ -22119,8 +22115,8 @@
    "kenh": "Miss Minto",
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-26T11:39:30+07:00",
-   "tangGiam": null,
-   "soSanhVoiNgay": null,
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 1,
@@ -22212,8 +22208,8 @@
    "kenh": "Phim Một Chén Trà",
    "nguoiTheoDoi": 1,
    "nguoiTheoDoiLuc": "2026-12-26T17:19:45+07:00",
-   "tangGiam": null,
-   "soSanhVoiNgay": null,
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-26",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 0,
@@ -22515,6 +22511,99 @@
     "baiCoSo7": 10,
     "views7": 4734,
     "tbViews": 473
+   },
+   "K7": {
+    "nguoiTheoDoi": 9,
+    "bai7": 36,
+    "baiCoSo7": 32,
+    "views7": 36408,
+    "tbViews": 1138
+   },
+   "K8": {
+    "nguoiTheoDoi": 0,
+    "bai7": 8,
+    "baiCoSo7": 1,
+    "views7": 274,
+    "tbViews": 274
+   },
+   "K9": {
+    "nguoiTheoDoi": 0,
+    "bai7": 2,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K10": {
+    "nguoiTheoDoi": 0,
+    "bai7": 2,
+    "baiCoSo7": 1,
+    "views7": 7,
+    "tbViews": 7
+   },
+   "K11": {
+    "nguoiTheoDoi": 8,
+    "bai7": 6,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K12": {
+    "nguoiTheoDoi": 0,
+    "bai7": 2,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K13": {
+    "nguoiTheoDoi": 0,
+    "bai7": 6,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K14": {
+    "nguoiTheoDoi": 0,
+    "bai7": 1,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   },
+   "K15": {
+    "nguoiTheoDoi": 1,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   }
+  },
+  "2026-12-27": {
+   "K1": {
+    "nguoiTheoDoi": 47,
+    "bai7": 22,
+    "baiCoSo7": 18,
+    "views7": 62185,
+    "tbViews": 3455
+   },
+   "K2": {
+    "nguoiTheoDoi": 8,
+    "bai7": 22,
+    "baiCoSo7": 16,
+    "views7": 5566,
+    "tbViews": 348
+   },
+   "K3": {
+    "nguoiTheoDoi": 0,
+    "bai7": 31,
+    "baiCoSo7": 25,
+    "views7": 5367,
+    "tbViews": 215
+   },
+   "K4": {
+    "nguoiTheoDoi": null,
+    "bai7": 8,
+    "baiCoSo7": 5,
+    "views7": 4332,
+    "tbViews": 866
    },
    "K7": {
     "nguoiTheoDoi": 9,
