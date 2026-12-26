@@ -1,7 +1,7 @@
 {
  "kenhId": "K9",
  "tenKenh": "Directed by Cat",
- "capNhat": "2026-12-26T10:29:27+07:00",
+ "capNhat": "2026-12-26T10:46:04+07:00",
  "videos": [
   {
    "id": "K9-CP-01-1",
@@ -241,7 +241,7 @@
     "Cảnh 3: Mèo ngồi một mình ở quán ăn tối, cây nến trên bàn, dây đèn phía sau tan mờ",
     "Cảnh 4: Mèo đội nón bếp, cúi bày con cá nướng lên đĩa, bếp quán phía sau mờ nhẹ",
     "Cảnh 5: Ban nhạc bốn con mèo khoác vai nhau trong gara cửa cuốn, mèo khăn đỏ đeo đàn, con nào cũng nét",
-    "Cảnh 6: Mèo mặc áo mưa đỏ, mang ủng, đứng trên mỏm đá sát máy, dãy núi và biển mây phía xa đều nét",
+    "Cảnh 6: Mèo mặc áo mưa đỏ, mang ủng, đứng đầu bờ ruộng bậc thang sát máy, từ ủng tới dãy núi phía xa đều nét",
     "Cảnh 7: Trở lại đồi cỏ, mèo gật đầu chậm",
     "Cảnh 8: Mèo lấy hai chân che mắt, rồi dang rộng hai chân ra",
     "Cảnh 9: Mèo khựng lại, nheo mắt",
@@ -254,7 +254,7 @@
     "Mèo: Ép một chấm bốn. Chỉ có mặt tui nét, còn quán ăn mờ nhoè đi. Xài khi khoảnh khắc chỉ xoay quanh một người.",
     "Mèo: Ép hai chấm tám. Tui nét, bếp mờ nhẹ, mà vẫn biết tui đang ở đâu. Xài khi chỗ đó vẫn quan trọng.",
     "Mèo: Ép tám. Giờ cả ban nhạc đều nét. Xài cho cảnh nhóm, mặt ai cũng quan trọng.",
-    "Mèo: Ép mười sáu. Nét từ đôi ủng của tui tới tận dãy núi. Xài khi cảnh vật mới là nhân vật chính.",
+    "Mèo: Ép mười sáu. Nét từ đôi ủng của tui tới tận dãy núi. Xài khi cảnh mới là nhân vật chính.",
     "Chủ: Vậy số càng nhỏ, nền càng mờ hả?",
     "Mèo: Đúng rồi. Số nhỏ giấu thế giới đi. Số lớn khoe hết ra.",
     "Chủ: Vậy cảnh của tui ổn rồi hả?",
@@ -411,7 +411,7 @@
     "Mèo: Lại gần mà coi.",
     "Mèo trắng: Đủ rồi nha! Bỏ tay ra khỏi mặt tui!",
     "Chủ: Trời đất. Tới kiểu nổi quạu cũng giống thiệt.",
-    "Mèo: Ừ. Tui nhắm đúng cái đó.",
+    "Mèo: Ừ. Tui cố ý vậy đó.",
     "Mèo: Y như có người quay thiệt vậy.",
     "Chủ: Rồi, mà làm sao được vậy?",
     "Mèo: Theo dõi đi, bữa sau tui chỉ cho."
@@ -542,55 +542,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K9-CP-18-1",
-   "stt": 11,
-   "mauGoc": {
-    "stt": 15,
-    "link": "https://www.facebook.com/share/v/1G9MCbHiHi/",
-    "tieuDe": "Tiêu cự 24, 70, 135, 200mm làm khung hình thay đổi",
-    "thoiLuongGiay": 33
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
-   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
-   "tomTatCanh": [
-    "Cảnh 1: Ruộng hoa cải vàng, mèo đứng nguyên con nhỏ xíu trên ghế gỗ giữa ruộng",
-    "Cảnh 2: Mèo ngồi ghế, chồm về phía máy",
-    "Cảnh 3: Mèo đi hai chân ngang tiệm tạp hoá, chiếc xe ba gác chạy qua che khung",
-    "Cảnh 4: Mèo đứng nguyên con ở cây xăng nhỏ ven đường, thấy cả cảnh",
-    "Cảnh 5: Cùng chỗ đó, mèo nửa người, bớt nền",
-    "Cảnh 6: Cùng chỗ đó, cận mặt mèo giật mình, nền mờ",
-    "Cảnh 7: Trong tiệm có con chó vàng ngủ gật ở quầy, máy phóng qua cửa kính tới sát mặt mèo ngoài sân",
-    "Cảnh 8: Trở lại ruộng hoa, mèo vểnh tai nghe",
-    "Cảnh 9: Mèo khép hai chân trước lại như thu khung, rồi bước tới, bước lui",
-    "Cảnh 10: Mèo chỉ chân vào máy"
-   ],
-   "thoaiVi": [
-    "Chủ: Sao tui gõ cận mặt mèo, mà AI quay ra nguyên con mèo vậy?",
-    "Mèo: Nói cụ thể nè. Lưu lại đi, tui giảng tiêu cự cho.",
-    "Mèo: Mấy con số này là tiêu cự của ống kính. Đổi số là khung hình đổi theo liền.",
-    "Mèo: Hai mươi bốn ly.",
-    "Mèo: Bảy mươi ly. Bớt nền, tui to hơn.",
-    "Mèo: Một trăm ba lăm ly. Dồn hết vô khuôn mặt với phản ứng.",
-    "Mèo: Còn hai trăm ly, đứng thiệt xa vẫn quay được cận mặt.",
-    "Chủ: À, hiểu rồi. Số nhỏ thì thấy được nhiều hơn hả?",
-    "Mèo: Ừ. Số lớn thì khung hình hẹp lại. Đứng gần hay đứng xa cũng làm nó đổi.",
-    "Mèo: Đủ bốn tiêu cự rồi đó. Lưu lại đi, rồi theo dõi tui."
-   ],
-   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
-   "thoiLuongGiay": 33,
-   "model": "",
-   "doPhanGiai": "1080p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2027-01-02",
-   "gioDang": "18:15",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K9-CP-10-1",
-   "stt": 12,
+   "stt": 11,
    "mauGoc": {
     "stt": 17,
     "link": "https://www.facebook.com/share/r/1DmM1DSjTt/",
@@ -633,7 +586,7 @@
   },
   {
    "id": "K9-CP-08-1",
-   "stt": 13,
+   "stt": 12,
    "mauGoc": {
     "stt": 12,
     "link": "https://www.facebook.com/share/v/1CbF7jNYoW/",
@@ -687,68 +640,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K9-CP-19-1",
-   "stt": 14,
-   "mauGoc": {
-    "stt": 13,
-    "link": "https://www.facebook.com/share/v/1KHwvXFvak/",
-    "tieuDe": "Bảng nhân vật, bảng địa điểm, chỉ đạo ống kính ánh sáng (bản thứ hai)",
-    "thoiLuongGiay": 36
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
-   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
-   "tomTatCanh": [
-    "Cảnh 1: Bãi sông mờ sương sáng sớm, mèo ngồi ghế xếp vải, con chó vàng đội nón lá ngồi cạnh",
-    "Cảnh 2: Mèo cận nửa người, thở dài",
-    "Cảnh 3: Mèo giơ một chân sát ống kính",
-    "Cảnh 4: Mèo cầm tấm bảng nền trắng in con chó vàng đủ dáng lộn xộn",
-    "Cảnh 5: Con chó vàng ngơ ngác nhìn máy",
-    "Cảnh 6: Toàn cảnh, mèo quăng tấm bảng ra sau lưng",
-    "Cảnh 7: Mèo đưa tấm bảng ba khung ra trước",
-    "Cảnh 8: Cận tấm bảng ba khung nền xám của con chó vàng, chân mèo chỉ từng khung",
-    "Cảnh 9: Mèo giơ tấm bảng cạnh con chó vàng, hai bên giống y",
-    "Cảnh 10: Con chó vàng ngửi tấm bảng",
-    "Cảnh 11: Mèo chỉ chân ra bãi sông, rồi giơ tấm bảng chụp bãi sông từ nhiều phía",
-    "Cảnh 12: Mèo nhắm mắt, lắc đầu",
-    "Cảnh 13: Siêu cận mắt mèo, một chân giơ trước ống kính",
-    "Cảnh 14: Mèo liếc máy, tai xoay ngang",
-    "Cảnh 15: Mèo đạo diễn thật: chó vàng làm diễn viên, mèo chỉ ống kính, chỉ tấm hắt sáng, rồi vạch đường máy trên cát",
-    "Cảnh 16: Mèo nhìn máy, nghiêng đầu",
-    "Cảnh 17: Mèo chỉ chân vào máy, con chó vàng gật theo"
-   ],
-   "thoaiVi": [
-    "Chủ: Sao nhân vật AI tui làm nhìn giả trân vậy trời?",
-    "Mèo: Tại sen mắc đúng ba lỗi mà ai cũng mắc.",
-    "Mèo: Nói cụ thể nè.",
-    "Mèo: Một. Sen đưa lên tấm nền trắng, với hai chục dáng lộn xộn.",
-    "Chủ: Nhưng ai cũng xài vậy mà.",
-    "Mèo: Nên nhân vật của ai cũng loạn hết.",
-    "Mèo: Xài cái này nè.",
-    "Mèo: Ba khung. Cận mặt thật lớn, chính diện, sau lưng.",
-    "Mèo: Nền xám nha. Nền trắng phá ánh sáng.",
-    "Mèo: Hai. Đừng ngồi tả địa điểm nữa. Đưa nó một bảng địa điểm.",
-    "Chủ: Xưa giờ tui toàn tả không hà.",
-    "Mèo: Ba. Sen chưa chỉ đạo cảnh quay.",
-    "Chủ: Tui có ghi chuyển động máy điện ảnh đó chớ.",
-    "Mèo: Vậy chưa phải chỉ đạo. Ghi rõ ống kính, ánh sáng, với máy đi đường nào.",
-    "Chủ: Rồi, ba thứ đó tui lấy ở đâu?",
-    "Mèo: Lưu video này lại là đủ ba thứ. Rồi theo dõi tui."
-   ],
-   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
-   "thoiLuongGiay": 36,
-   "model": "",
-   "doPhanGiai": "1080p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "18:15",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K9-CP-13-1",
-   "stt": 15,
+   "stt": 13,
    "mauGoc": {
     "stt": 5,
     "link": "https://www.facebook.com/share/v/1BLvbZzX4V/",
@@ -799,7 +692,7 @@
   },
   {
    "id": "K9-CP-12-1",
-   "stt": 16,
+   "stt": 14,
    "mauGoc": {
     "stt": 11,
     "link": "https://www.facebook.com/share/v/1CQD46htq7/",
@@ -846,7 +739,7 @@
   },
   {
    "id": "K9-CP-14-1",
-   "stt": 17,
+   "stt": 15,
    "mauGoc": {
     "stt": 21,
     "link": "https://www.tiktok.com/@ohneis652/video/7491455965670264086",
@@ -893,7 +786,7 @@
   },
   {
    "id": "K9-CP-15-1",
-   "stt": 18,
+   "stt": 16,
    "mauGoc": {
     "stt": 25,
     "link": "https://www.tiktok.com/@badbaly6/video/7644999276472372512",
@@ -928,55 +821,8 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K9-CP-20-1",
-   "stt": 19,
-   "mauGoc": {
-    "stt": 32,
-    "link": "https://www.facebook.com/share/r/1A6bG5MJsi/",
-    "tieuDe": "3 loại lens: gọi tên chưa đủ, phải tả",
-    "thoiLuongGiay": 58
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
-   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
-   "tomTatCanh": [
-    "Cảnh 1: Tay sen chìa điện thoại có cảnh phẳng lì, mèo ngồi ghế lười cũ trên bờ đê cỏ nhìn vào",
-    "Cảnh 2: Mèo lắc đầu, đẩy điện thoại ra",
-    "Cảnh 3: Mèo nhìn máy, chớp mắt",
-    "Cảnh 4: Mèo đẩy cây bút và cuốn tập về phía máy",
-    "Cảnh 5: Mèo nhỏ xíu giữa sân khu tập thể cũ lát gạch bông, trời rộng; tới chữ \"méo liền\" thì mặt mèo sát ống kính, mũi to đùng",
-    "Cảnh 6: Mèo và một con mèo vàng ngồi dưới gốc ổi, mỗi con ôm một trái, sau lưng thấy sân nhà quê",
-    "Cảnh 7: Cận mặt mèo giữa phố đêm, đèn phía sau tan thành đốm bầu dục",
-    "Cảnh 8: Cùng phố đêm, mèo ngước nhìn máy",
-    "Cảnh 9: Mèo gật một cái, mặt tỉnh bơ",
-    "Cảnh 10: Mèo chỉ chân vào máy"
-   ],
-   "thoaiVi": [
-    "Chủ: Sao video AI của tui vẫn như quay bằng điện thoại vậy? Tui ghi điện ảnh, ghi luôn tên ống kính rồi mà.",
-    "Mèo: Tại sen mới gọi tên ống kính, chớ chưa tả nó quay ra hình làm sao.",
-    "Chủ: Tả là tả làm sao?",
-    "Mèo: Phim điện ảnh hay xài ba loại ống kính này. Lấy giấy bút ra ghi đi.",
-    "Mèo: Hai mươi bốn ly. Góc rộng, thấy cả không gian. Xài khi cần cho thấy bối cảnh. Đừng đưa sát mặt, méo liền.",
-    "Mèo: Năm mươi ly. Gần giống mắt mình nhìn. Mặt rõ, nền phía sau vẫn kể được chuyện. Xài cho cảnh trung, nửa người.",
-    "Mèo: Tám mươi lăm ly. Nền tan thành mấy đốm sáng bầu dục, mặt lên đẹp tự nhiên. Xài cho cảnh cận mặt.",
-    "Chủ: Vậy mỗi cảnh phải chọn ống kính khác nhau hả?",
-    "Mèo: Ừ.",
-    "Mèo: Lưu video này lại là có đủ ba ống kính. Rồi theo dõi tui."
-   ],
-   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
-   "thoiLuongGiay": 46,
-   "model": "",
-   "doPhanGiai": "1080p",
-   "trangThai": "dang-lam",
-   "ngayDuKien": "2027-01-08",
-   "gioDang": "18:15",
-   "linkBaiDang": ""
-  },
-  {
    "id": "K9-CP-11-1",
-   "stt": 20,
+   "stt": 17,
    "mauGoc": {
     "stt": 18,
     "link": "https://www.tiktok.com/@shot.by.dave/video/7421152204247026977",
@@ -1010,6 +856,160 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "12:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-20-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 32,
+    "link": "https://www.facebook.com/share/r/1A6bG5MJsi/",
+    "tieuDe": "3 loại lens: gọi tên chưa đủ, phải tả",
+    "thoiLuongGiay": 58
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Tay sen chìa điện thoại có cảnh phẳng lì, mèo ngồi ghế lười cũ trên bờ đê cỏ nhìn vào",
+    "Cảnh 2: Mèo lắc đầu, đẩy điện thoại ra",
+    "Cảnh 3: Mèo nhìn máy, chớp mắt",
+    "Cảnh 4: Mèo đẩy cây bút và cuốn tập về phía máy",
+    "Cảnh 5: Mèo nhỏ xíu giữa sân khu tập thể cũ lát gạch bông, trời rộng; tới chữ \"méo liền\" thì mặt mèo sát ống kính, mũi to đùng",
+    "Cảnh 6: Mèo và một con mèo vàng ngồi dưới gốc ổi, mỗi con ôm một trái, sau lưng thấy sân nhà quê",
+    "Cảnh 7: Cận mặt mèo giữa phố đêm, đèn phía sau tan thành đốm bầu dục",
+    "Cảnh 8: Cùng phố đêm, mèo ngước nhìn máy",
+    "Cảnh 9: Mèo gật một cái, mặt tỉnh bơ",
+    "Cảnh 10: Mèo chỉ chân vào máy"
+   ],
+   "thoaiVi": [
+    "Chủ: Sao video AI của tui vẫn như quay bằng điện thoại vậy? Tui ghi chữ điện ảnh, ghi luôn tên ống kính rồi mà.",
+    "Mèo: Tại sen mới gọi tên ống kính, chớ chưa tả nó quay ra hình làm sao.",
+    "Chủ: Tả là tả làm sao?",
+    "Mèo: Phim điện ảnh hay xài ba loại ống kính này. Lấy giấy bút ra ghi đi.",
+    "Mèo: Hai mươi bốn ly. Góc rộng, thấy cả không gian. Xài khi cần cho thấy bối cảnh. Đừng đưa sát mặt, méo liền.",
+    "Mèo: Năm mươi ly. Gần giống mắt mình nhìn. Mặt rõ, nền phía sau vẫn kể được chuyện. Xài cho cảnh trung, nửa người.",
+    "Mèo: Tám mươi lăm ly. Nền tan thành mấy đốm sáng bầu dục, mặt lên đẹp tự nhiên. Xài cho cảnh cận mặt.",
+    "Chủ: Vậy mỗi cảnh phải chọn ống kính khác nhau hả?",
+    "Mèo: Ừ.",
+    "Mèo: Lưu video này lại là có đủ ba ống kính. Rồi theo dõi tui."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 46,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "18:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-18-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.facebook.com/share/v/1G9MCbHiHi/",
+    "tieuDe": "Tiêu cự 24, 70, 135, 200mm làm khung hình thay đổi",
+    "thoiLuongGiay": 33
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Ruộng hoa cải vàng, mèo đứng nguyên con nhỏ xíu trên ghế gỗ giữa ruộng",
+    "Cảnh 2: Mèo ngồi ghế, chồm về phía máy",
+    "Cảnh 3: Mèo đi hai chân ngang tiệm tạp hoá, chiếc xe ba gác chạy qua che khung",
+    "Cảnh 4: Mèo đứng nguyên con ở cây xăng nhỏ ven đường, thấy cả cảnh",
+    "Cảnh 5: Cùng chỗ đó, mèo nửa người, bớt nền",
+    "Cảnh 6: Cùng chỗ đó, cận mặt mèo giật mình, nền mờ",
+    "Cảnh 7: Trong tiệm có con chó vàng ngủ gật ở quầy, máy phóng qua cửa kính tới sát mặt mèo ngoài sân",
+    "Cảnh 8: Trở lại ruộng hoa, mèo vểnh tai nghe",
+    "Cảnh 9: Mèo khép hai chân trước lại như thu khung, rồi bước tới, bước lui",
+    "Cảnh 10: Mèo chỉ chân vào máy"
+   ],
+   "thoaiVi": [
+    "Chủ: Sao tui gõ cận mặt mèo, mà AI quay ra nguyên con mèo vậy?",
+    "Mèo: Nói cụ thể nè. Lưu lại đi, tui giảng tiêu cự cho.",
+    "Mèo: Mấy con số này là tiêu cự của ống kính. Đổi số là khung hình đổi theo liền.",
+    "Mèo: Hai mươi bốn ly.",
+    "Mèo: Bảy mươi ly. Bớt nền, tui to hơn.",
+    "Mèo: Một trăm ba lăm ly. Dồn hết vô cái mặt, giật mình là thấy liền.",
+    "Mèo: Còn hai trăm ly, đứng thiệt xa vẫn quay được cận mặt.",
+    "Chủ: À, hiểu rồi. Số nhỏ thì thấy được nhiều hơn hả?",
+    "Mèo: Ừ. Số lớn thì khung hình hẹp lại. Đứng gần hay đứng xa cũng làm nó đổi.",
+    "Mèo: Đủ bốn tiêu cự rồi đó. Lưu lại đi, rồi theo dõi tui."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 33,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-13",
+   "gioDang": "18:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K9-CP-19-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.facebook.com/share/v/1KHwvXFvak/",
+    "tieuDe": "Bảng nhân vật, bảng địa điểm, chỉ đạo ống kính ánh sáng (bản thứ hai)",
+    "thoiLuongGiay": 36
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Mèo mướp nâu mắt xanh, khăn đỏ thắt ở cổ, đứng hai chân; chủ nhà chỉ nghe tiếng",
+   "boiCanhMoi": "Nhà và phố Việt Nam đời thường",
+   "tomTatCanh": [
+    "Cảnh 1: Bãi sông mờ sương sáng sớm, mèo ngồi ghế xếp vải, con chó vàng đội nón lá ngồi cạnh",
+    "Cảnh 2: Mèo cận nửa người, thở dài",
+    "Cảnh 3: Mèo giơ một chân sát ống kính",
+    "Cảnh 4: Mèo cầm tấm bảng nền trắng in con chó vàng đủ dáng lộn xộn",
+    "Cảnh 5: Con chó vàng ngơ ngác nhìn máy",
+    "Cảnh 6: Toàn cảnh, mèo quăng tấm bảng ra sau lưng",
+    "Cảnh 7: Mèo đưa tấm bảng ba khung ra trước",
+    "Cảnh 8: Cận tấm bảng ba khung nền xám của con chó vàng, chân mèo chỉ từng khung",
+    "Cảnh 9: Mèo giơ tấm bảng cạnh con chó vàng, hai bên giống y",
+    "Cảnh 10: Con chó vàng ngửi tấm bảng",
+    "Cảnh 11: Mèo chỉ chân ra bãi sông, rồi giơ tấm bảng chụp bãi sông từ nhiều phía",
+    "Cảnh 12: Mèo nhắm mắt, lắc đầu",
+    "Cảnh 13: Siêu cận mắt mèo, một chân giơ trước ống kính",
+    "Cảnh 14: Mèo liếc máy, tai xoay ngang",
+    "Cảnh 15: Mèo đạo diễn thật: chó vàng làm diễn viên, mèo chỉ ống kính, chỉ tấm hắt sáng, rồi vạch đường máy trên cát",
+    "Cảnh 16: Mèo nhìn máy, nghiêng đầu",
+    "Cảnh 17: Mèo chỉ chân vào máy, con chó vàng gật theo"
+   ],
+   "thoaiVi": [
+    "Chủ: Sao nhân vật AI của tui giả trân vậy?",
+    "Mèo: Tại sen mắc đúng ba lỗi mà ai cũng mắc.",
+    "Mèo: Nói cụ thể nè.",
+    "Mèo: Một. Sen đưa lên tấm hình nền trắng, hai chục dáng lộn xộn.",
+    "Chủ: Nhưng ai cũng xài vậy mà.",
+    "Mèo: Nên nhân vật của ai cũng loạn hết.",
+    "Mèo: Xài cái này nè.",
+    "Mèo: Ba khung. Cận mặt thật lớn, phía trước, phía sau.",
+    "Mèo: Nền xám nha. Nền trắng phá ánh sáng.",
+    "Mèo: Hai. Đừng ngồi tả địa điểm nữa. Đưa AI một tấm bảng địa điểm.",
+    "Chủ: Xưa giờ tui toàn tả không hà.",
+    "Mèo: Ba. Sen chưa chỉ đạo cảnh quay.",
+    "Chủ: Tui có ghi chuyển động máy điện ảnh đó chớ.",
+    "Mèo: Vậy chưa phải chỉ đạo. Ghi rõ ống kính, ánh sáng, với máy đi đường nào.",
+    "Chủ: Rồi, ba thứ đó tui lấy ở đâu?",
+    "Mèo: Sen tự làm được hết. Coi lại bài bảng nhân vật của tui, rồi theo dõi tui."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong phòng",
+   "thoiLuongGiay": 36,
+   "model": "",
+   "doPhanGiai": "1080p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-15",
+   "gioDang": "18:15",
    "linkBaiDang": ""
   }
  ]
