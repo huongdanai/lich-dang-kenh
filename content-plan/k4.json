@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T16:29:42+07:00",
+ "capNhat": "2026-12-26T16:51:53+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -320,10 +320,10 @@
    "thoiLuongGiay": 48,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-26",
    "gioDang": "16:45",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1719712162857934"
   },
   {
    "id": "K4-CP-05-1",
@@ -1285,11 +1285,33 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Anh giao hàng mặc áo mưa thành người mặc vest cầm dù. Dùng ảnh làm khung đầu trong Tạo Video.",
+   "boiCanhMoi": "trạm xe buýt cũ đang mưa, xe máy dựng cạnh. Nam của kênh mặc áo mưa xanh ngồi trú mưa. Cảnh phim: nam mặc vest đen cầm dù đi giữa phố mưa đêm.",
    "tomTatCanh": [
-    "Nội dung mẫu: Tải ảnh, dán câu lệnh, ảnh đứng dậy thành cảnh phim trong mưa. Khung đầu và kết quả khác nhau rõ."
+    "Cảnh 1: Khung đầu: nam mặc áo mưa ngồi trạm xe buýt, mưa rơi, nói ngay",
+    "Cảnh 2: Tấm hình nam mặc vest cầm dù, rồi nó cử động",
+    "Cảnh 3: Nam ở trạm xe",
+    "Cảnh 4: Nữ che dù chạy tới, đứng cạnh nam",
+    "Cảnh 5: Màn hình thật, trang chính",
+    "Cảnh 6: Màn hình thật, bấm mục Video",
+    "Cảnh 7: Màn hình thật, chọn khung đầu",
+    "Cảnh 8: Màn hình thật, tải tấm hình cầm dù",
+    "Cảnh 9: Màn hình thật, câu lệnh đã dán",
+    "Cảnh 10: Con trỏ vô nút tạo, rồi cảnh phim đầy khung: nam mặc vest cầm dù bước tới, mưa rơi, xe chạy phía sau",
+    "Cảnh 11: Nam mặc vest cầm dù, ngay trong cảnh phim vừa làm ra, nói câu này. Chữ: THEO DÕI NHA"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Muốn làm video AI mà không rành dựng phim hả?",
+    "Nam: Chỉ một tấm hình như vầy, là thành cảnh phim như thật luôn.",
+    "Nam: Để tui chỉ cách làm cho.",
+    "Nữ: Trước đó nhớ lưu với chia sẻ video này nha, để nhiều người cùng làm được.",
+    "Nữ: Mở trang tạo ảnh lên,",
+    "Nữ: bấm vô mục Video.",
+    "Nam: Chọn kiểu lấy hình làm khung đầu.",
+    "Nam: Tải tấm hình muốn cho cử động lên.",
+    "Nam: Dán câu lệnh mình đã nhờ khung chat viết.",
+    "Nam: Bấm tạo, và đây, kết quả nè.",
+    "Nam: Muốn học làm video AI cho giỏi thì theo dõi tụi tui nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -1375,10 +1397,10 @@
     "Nữ: Giờ ra ngoài chụp thử đi, chơi cho vui nha!"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 19,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -2043,8 +2065,8 @@
    "model": "",
    "doPhanGiai": "",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-07",
-   "gioDang": "10:45",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "16:45",
    "linkBaiDang": ""
   },
   {
@@ -2219,11 +2241,37 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Giữ đủ 25 tên, chủ đề quán cà phê và gánh phở. Chữ trên áp phích dễ sai nên em làm tấm ít chữ.",
+   "boiCanhMoi": "không có người trong hình, như mẫu. Nam và nữ thay nhau đọc. 25 tấm áp phích đều do kênh làm, cả 25 cùng là gánh phở với một chữ PHỞ, để thấy rõ khác nhau là ở phong cách.",
    "tomTatCanh": [
-    "Nội dung mẫu: Đọc 25 tên phong cách trong chưa tới một phút, mỗi tên một tấm áp phích đẹp. Người không học thiết kế cũng biết gọi tên."
+    "Cảnh 1: Khung đầu: anh bán phở kiểu búp bê đất sét, chữ 25 PHONG CÁCH, rồi 60 GIÂY",
+    "Cảnh 2: Chồng áp phích xoè ra",
+    "Cảnh 3: Năm tấm, mỗi tấm một tên to, dòng nhỏ tiếng Việt: hình phẳng, ảo giác, tối giản, kiểu Nhật, cắt dán",
+    "Cảnh 4: Bốn tấm: lượn sóng vui, quảng cáo thập niên 80, bìa tạp chí 90, khối 3D",
+    "Cảnh 5: Bốn tấm: màu nổ, đầu những năm 2000, chất lỏng bóng, chữ kim loại",
+    "Cảnh 6: Hai tấm: trộn kiểu chữ, vẽ tay nguệch ngoạc",
+    "Cảnh 7: Năm tấm: khối thô viền đen, hoạt hình tay chân dây thun, cổ tích lãng mạn, hình ô vuông, tranh cổ điển",
+    "Cảnh 8: Năm tấm: hoa văn hình học, đồng quê, máy tính cũ, chữ thô nặng, hình khối cơ bản",
+    "Cảnh 9: Ô câu lệnh đứng yên đủ đọc: *Áp phích gánh phở, phong cách [TÊN], chữ duy nhất: PHỞ*",
+    "Cảnh 10: Màn hình thật, dán câu lệnh, chọn Qimi 3",
+    "Cảnh 11: Một tấm áp phích hiện ra",
+    "Cảnh 12: Chữ: THEO DÕI NHA",
+    "Cảnh 13: Áp phích xoè ra lại"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Đây là hai mươi lăm phong cách thiết kế, trong chưa tới sáu mươi giây,",
+    "Nam: với cách làm lại từng cái.",
+    "Nữ: Flat, psychedelic, minimalism, Japanese, poster collage,",
+    "Nam: indie groovy, vintage tám mươi, editorial chín mươi, neo ba D,",
+    "Nữ: popping colors, Y2K, liquid retro, metallic typography,",
+    "Nam: font mixing, hand-drawn doodles,",
+    "Nữ: neubrutalism, rubberhose, romantasy, pixel art, neoclassical,",
+    "Nam: Memphis, cottagecore, cybercore, brutalism, Bauhaus.",
+    "Nữ: Làm lại sao? Câu lệnh nằm ngay trong video nè.",
+    "Nam: Lưu bài này, chép câu lệnh, dán vô mục Ảnh trên trang tạo ảnh, chọn Qimi 3,",
+    "Nam: là làm lại được kiểu bạn thích.",
+    "Nữ: Theo dõi tụi tui để có thêm mẹo làm thương hiệu nha.",
+    "Nữ: Còn bạn, chọn tấm nào cho tiệm của mình?"
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -2246,11 +2294,28 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Nữ đứng trước nhà thờ cổ hư cấu. Gần ý bài tiêu cự 30/12 nên để cách mười ngày.",
+   "boiCanhMoi": "sân gạch rộng trước một nhà thờ gạch cổ hư cấu. Nữ là người được chụp, nam cầm điện thoại, chỉ nghe tiếng. Màn hình chụp ảnh không nhãn hiệu.",
    "tomTatCanh": [
-    "Nội dung mẫu: Lùi ra xa rồi phóng máy lại, toà nhà phía sau to hẳn lên. Một thao tác, khác biệt rõ."
+    "Cảnh 1: Khung đầu: tấm ảnh nhà thờ khổng lồ sau lưng nữ, rồi loá sáng",
+    "Cảnh 2: Nữ đứng gần, nhà thờ phía sau bé xíu. Chữ: LÀM CẢNH PHÍA SAU TO RA",
+    "Cảnh 3: Máy lùi vèo ra xa, nữ nhỏ dần. Chữ: LÙI RA XA",
+    "Cảnh 4: Bấm nút phóng, nhà thờ to vọt lên sau lưng nữ",
+    "Cảnh 5: Nữ quay lưng ngó nhà thờ. Chữ: COI KẾT QUẢ",
+    "Cảnh 6: Tấm chụp gần. Chữ: TỪ TẤM NÀY",
+    "Cảnh 7: Nhà thờ chiếm gần hết khung sau lưng nữ. Chữ: THÀNH TẤM NÀY",
+    "Cảnh 8: Một dòng ngắn trong ô gõ: *Ống kính phóng xa 10x, đứng lùi thật xa, nhà thờ cổ khổng lồ ngay sau lưng người*, rồi ra tấm AI làm. Chữ: AI LÀM NÈ / CÂU ĐẦY ĐỦ Ở PHẦN MÔ TẢ",
+    "Cảnh 9: Nữ quay lại cười. Chữ: LƯU LẠI, rồi CHIA SẺ NHA"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Cách làm cảnh phía sau to ra nè.",
+    "Nam: Lùi ra xa.",
+    "Nam: Phóng lên ba lần, năm lần, hoặc mười lần.",
+    "Nam: Coi kết quả nè.",
+    "Nữ: Từ tấm này,",
+    "Nữ: thành tấm này, mà đứng y một chỗ.",
+    "Nam: Muốn AI làm thì gõ câu này nè.",
+    "Nữ: Lưu lại, rồi chia sẻ nha!"
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -2273,18 +2338,43 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Khung chat rồi Tạo Ảnh. Ảnh mẫu do kênh tự làm, không lấy ảnh người khác.",
+   "boiCanhMoi": "tiệm net cũ vắng khách, ghế nhựa, dãy máy tính, quạt trần. Màn hình là trang thật của trang tạo ảnh. Tấm ảnh mẫu do kênh tự làm, không lấy ảnh người khác.",
    "tomTatCanh": [
-    "Nội dung mẫu: Đưa tấm ảnh mê vào nhờ AI tả màu, sáng, bố cục, rồi lấy đoạn tả đó áp lên ảnh mình. Mẹo lạ, dùng được ngay."
+    "Cảnh 1: Khung đầu: ảnh tự sướng của nam, rồi thành ảnh kiểu bìa đĩa nhạc. Chữ: TRƯỚC, rồi SAU",
+    "Cảnh 2: Kết quả thứ hai",
+    "Cảnh 3: Tay lướt lưới ảnh, đều là ảnh kênh tự làm",
+    "Cảnh 4: Dừng ở một tấm: cô gái áo mưa vàng, nền xanh đậm",
+    "Cảnh 5: Màn hình khung chat thật, tải ảnh",
+    "Cảnh 6: Màn hình thật, đang gõ câu đó",
+    "Cảnh 7: Nữ chỉ vô màn hình",
+    "Cảnh 8: Khối mã thật, tô vàng từng mục đúng lúc nữ đọc",
+    "Cảnh 9: Nam giơ tay \"khoan đã\". Chữ: THEO DÕI, rồi LƯU LẠI",
+    "Cảnh 10: Màn hình mục Ảnh thật",
+    "Cảnh 11: Kết quả thật, đặt cạnh tấm mẫu và tấm gốc",
+    "Cảnh 12: Nữ nhìn ống kính",
+    "Cảnh 13: (bỏ)"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: AI có một mẹo này bá đạo lắm.",
+    "Nam: Lấy được phong cách của bất kỳ tấm ảnh nào, áp vô ảnh của mình.",
+    "Nữ: Coi nè, tìm một tấm ảnh trên mạng,",
+    "Nữ: tấm nào có màu, có ánh sáng, hay hiệu ứng làm bạn mê.",
+    "Nam: Lưu lại, rồi mở khung chat của trang tạo ảnh, tải tấm đó lên.",
+    "Nam: Rồi gõ vầy: cho tui JSON đầy đủ của tấm ảnh này.",
+    "Nữ: Chỗ này mới quan trọng nè.",
+    "Nữ: Nó cho ra một đoạn mã nhìn lạ hoắc, mà đó coi như là ADN hình ảnh của tấm này: màu, ánh sáng, chất liệu, bố cục, đủ hết.",
+    "Nam: Giờ chép nó lại. Mà khoan, nhớ theo dõi với lưu video này đã, vì ngày nào tụi tui cũng đăng mẹo AI.",
+    "Nam: Giờ qua mục Ảnh, tải tấm của mình lên, dán đúng đoạn mã đó, rồi bấm Tạo ảnh.",
+    "Nữ: Vậy là từ tấm ảnh bình thường, thành tấm ảnh như bìa tạp chí.",
+    "Nữ: Còn bạn, chọn kiểu nào? Để trước với sau ở bình luận cho mọi người coi nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
    "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-09",
-   "gioDang": "16:45",
+   "ngayDuKien": "2027-01-07",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -2300,11 +2390,18 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Bỏ cảnh phim có thật. Dùng video kênh tự làm: con dao thành nải chuối, ông chú thành gấu bông.",
+   "boiCanhMoi": "ba đoạn phim ngắn kênh tự quay bằng AI, mỗi đoạn hai khung trên dưới.",
    "tomTatCanh": [
-    "Nội dung mẫu: Trên là cảnh gốc, dưới là cảnh đã đổi: súng thành súng nước, người thành gấu bông. So liền nên rất vui."
+    "Cảnh 1: Chữ đứng suốt: PHIM GAY CẤN THÀNH PHIM CON NÍT, dòng nhỏ: CÁCH LÀM Ở PHẦN MÔ TẢ",
+    "Cảnh 2: Trên: ông chú mặt ngầu cầm con dao phay trong bếp quán. Dưới: y cảnh đó, dao thành nải chuối",
+    "Cảnh 3: Trên: gã giang hồ vác cây gậy bước ra khỏi hẻm tối. Dưới: gấu bông mặc y bộ đồ, cũng vác gậy",
+    "Cảnh 4: Trên: hai gã mặc vest đen gằm mặt trong quán nhậu. Dưới: hai con rối tay, gật gù theo"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nữ: Biến phim gay cấn thành phim con nít coi được, bằng AI.",
+    "Nam: Căng quá nha!",
+    "Nam: Thôi, bén quá rồi đó."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -2327,11 +2424,26 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Dùng mục Đổi Góc Máy nếu miễn phí, không thì làm bằng Tạo Ảnh. Nhân vật kênh thay diễn viên thật.",
+   "boiCanhMoi": "góc phòng trọ như bài 5, lần này buổi tối, đèn tuýp. Ảnh ví dụ đều do kênh làm.",
    "tomTatCanh": [
-    "Nội dung mẫu: Tải một ảnh, xoay trái, phải, nhìn từ trên, từ dưới. Mặt và ánh sáng vẫn giữ."
+    "Cảnh 1: Khung đầu: nữ của kênh nhìn thẳng, xoay qua góc nghiêng",
+    "Cảnh 2: (bỏ)",
+    "Cảnh 3: Nam nói. Chữ: ĐỔI GÓC MÁY",
+    "Cảnh 4: Màn hình thật",
+    "Cảnh 5: Màn hình thật, tải ảnh",
+    "Cảnh 6: Kéo thanh, góc đổi theo đúng lúc đọc",
+    "Cảnh 7: Chú mèo mướp, cô múa nón lá, tô phở, mỗi thứ hai góc",
+    "Cảnh 8: Hai người. Chữ: LƯU LẠI NHA"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: AI này làm ra vô số góc máy, chỉ từ một tấm ảnh.",
+    "Nam: Nó tên là Đổi Góc Máy, có sẵn trên trang tạo ảnh.",
+    "Nữ: Muốn xài thì mở mục này ra,",
+    "Nữ: tải ảnh lên,",
+    "Nữ: là xoay được qua trái, qua phải, lên, xuống.",
+    "Nam: Tức là một tấm ảnh, giờ cho bạn đủ mọi góc mà bạn nghĩ ra.",
+    "Nam: Muốn thử thì lưu lại, theo dõi tụi tui nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",
@@ -2354,11 +2466,29 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Bay qua chợ nổi, bếp quán phở. Khung chat viết câu lệnh, Tạo Video làm cảnh.",
+   "boiCanhMoi": "ban công chung cư cũ buổi chiều nhiều mây. Cảnh lướt hiện đầy khung, xen với hai người nói.",
    "tomTatCanh": [
-    "Nội dung mẫu: Cảnh máy lướt vèo qua bếp, qua rừng, làm hoàn toàn từ chữ. Mở đầu tốc độ cao nên khó lướt qua."
+    "Cảnh 1: Khung đầu: lướt sát mặt bếp quán phở, xuyên qua hơi nước. Tiếng nam chạy từ khung đầu. Chữ đứng tới giây 15: TỪ CHỮ RA VIDEO",
+    "Cảnh 2: Lướt giữa hai hàng ghế, sát tay người thái thịt",
+    "Cảnh 3: Lướt sát mặt nước chợ nổi, chui dưới mui ghe",
+    "Cảnh 4: Lướt giữa rừng tràm",
+    "Cảnh 5: Màn hình khung chat thật",
+    "Cảnh 6: Màn hình thật, đang gõ: *Góc nhìn thứ nhất, bay sát mặt nước chợ nổi, chui dưới mui ghe, vọt lên cao*",
+    "Cảnh 7: Màn hình thật, khối JSON hiện ra",
+    "Cảnh 8: Màn hình mục Video thật, rồi lưới sáu cảnh lướt",
+    "Cảnh 9: Hai người ở ban công. Chữ: CÂU LỆNH Ở PHẦN MÔ TẢ"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Không tin nổi là tui chỉ luôn cách này cho bạn.",
+    "Nam: Cách này tụi tui mới mò ra, chỉnh tới chỉnh lui dữ lắm,",
+    "Nữ: mà ra được mấy cú máy sống động nhất bạn từng coi.",
+    "Nữ: Để tui chỉ đúng cách làm ra y vậy.",
+    "Nam: Mở khung chat của trang tạo ảnh lên, cuối video tui đưa luôn câu lệnh cho.",
+    "Nam: Bước một, ghi ra chuyện bạn muốn xảy ra trong video.",
+    "Nữ: Bước hai, dặn nó viết câu đó thành câu lệnh JSON, rồi bấm gửi.",
+    "Nam: Bước ba, dán qua mục Video, bấm tạo, là ra mấy cú máy này.",
+    "Nữ: Câu lệnh tui để ở phần mô tả. Theo dõi tụi tui nha."
+   ],
    "nhac": "",
    "thoiLuongGiay": null,
    "model": "",

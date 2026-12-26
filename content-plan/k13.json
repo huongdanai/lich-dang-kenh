@@ -1,7 +1,7 @@
 {
  "kenhId": "K13",
  "tenKenh": "Paid in Tuna",
- "capNhat": "2026-12-26T16:22:30+07:00",
+ "capNhat": "2026-12-26T16:55:46+07:00",
  "videos": [
   {
    "id": "K13-22-01-2",
@@ -780,10 +780,10 @@
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 13,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "20:30",
    "linkBaiDang": ""
@@ -809,10 +809,10 @@
    ],
    "thoaiVi": [],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 12,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "07:20",
    "linkBaiDang": ""
