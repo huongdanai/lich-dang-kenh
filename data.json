@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T21:29:44+07:00",
+ "capNhat": "2026-12-26T21:59:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5547,8 +5547,8 @@
    "nenTang": "YouTube",
    "video": "Video OC-05-1 · Trang điểm tại quầy hộ chiếu sân bay",
    "ma": "K8-OC-05-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/vW2r4VDNWFA",
    "views": null,
    "likes": null,
    "comments": null,
@@ -12415,7 +12415,7 @@
    "nenTang": "Facebook",
    "video": "Video 04-1 · Tập 4: Người sau tấm rèm",
    "ma": "K15-04-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -21428,7 +21428,7 @@
    "tongFb": 274,
    "soBaiFb": 1,
    "tongBaiFb": 4,
-   "bai7": 7,
+   "bai7": 8,
    "baiCoSo7": 1,
    "views7": 274,
    "tbViews": 274,
@@ -21461,7 +21461,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 3,
+     "bai7": 4,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -22406,7 +22406,7 @@
    },
    "K8": {
     "nguoiTheoDoi": 0,
-    "bai7": 7,
+    "bai7": 8,
     "baiCoSo7": 1,
     "views7": 274,
     "tbViews": 274
