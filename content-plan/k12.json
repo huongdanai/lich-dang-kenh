@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-26T17:01:18+07:00",
+ "capNhat": "2026-12-26T17:56:12+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -945,7 +945,7 @@
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "15:12",
    "linkBaiDang": ""
@@ -1242,10 +1242,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Nhạc của video mẫu, một bản liền",
-   "thoiLuongGiay": 9,
+   "thoiLuongGiay": 8,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "18:30",
    "linkBaiDang": ""
@@ -1272,7 +1272,7 @@
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "18:30",
    "linkBaiDang": ""
