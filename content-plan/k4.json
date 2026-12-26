@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T03:52:38+07:00",
+ "capNhat": "2026-12-27T04:06:05+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -2314,7 +2314,7 @@
     "Cảnh 9: Nữ quay lại cười. Chữ: LƯU LẠI, rồi CHIA SẺ NHA"
    ],
    "thoaiVi": [
-    "Nam: Cách làm cảnh phía sau to ra nè.",
+    "Nam: Đây là cách làm cho cảnh phía sau to ra nè.",
     "Nam: Lùi ra xa.",
     "Nam: Phóng lên ba lần, năm lần, hoặc mười lần.",
     "Nam: Coi kết quả nè.",
@@ -2324,10 +2324,10 @@
     "Nữ: Lưu lại, rồi chia sẻ nha!"
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 20,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "10:45",
    "linkBaiDang": ""

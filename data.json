@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T03:59:45+07:00",
+ "capNhat": "2026-12-27T04:29:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -18856,9 +18856,9 @@
    "kenhId": "K4",
    "kenh": "AI Phải Ra Tiền",
    "nenTang": "Facebook",
-   "video": "Video T2-23-1 · Làm cảnh phía sau to ra (số 23 plan 28 video) (chưa bắt đầu)",
+   "video": "Video T2-23-1 · Làm cảnh phía sau to ra (số 23 plan 28 video)",
    "ma": "K4-T2-23-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -18893,6 +18893,23 @@
    "video": "Video CP-38-1 · Thách đấu máy đấm bốc",
    "ma": "K3-CP-38-1",
    "trangThai": "Đang làm",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false
+  },
+  {
+   "ngay": "2027-01-09",
+   "gio": "11:30",
+   "gioYT": "",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "YouTube",
+   "video": "Video T2-23-1 · Làm cảnh phía sau to ra (số 23 plan 28 video)",
+   "ma": "K4-T2-23-1",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
