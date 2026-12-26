@@ -1,0 +1,356 @@
+{
+ "kenhId": "K14",
+ "tenKenh": "Miss Minto",
+ "capNhat": "2026-12-26T11:38:05+07:00",
+ "videos": [
+  {
+   "id": "K14-03-01-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.tiktok.com/@offmator/video/7701067082250718485",
+    "tieuDe": "Xe phủ lông, vest da báo",
+    "thoiLuongGiay": 16
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Trước trung tâm mua sắm ở thành phố Nam Âu, trưa nhiều mây",
+   "tomTatCanh": [
+    "Cảnh 1: Cửa xe phủ lông mở, bàn tay đặt đôi bốt xuống",
+    "Cảnh 2: Đôi bốt đứng một mình, bàn chân trần thò ra",
+    "Cảnh 3: Đứng cạnh xe, đóng cửa",
+    "Cảnh 4: Đi ngang khu ghế ngồi, có người quay phim"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (oi.ha.na)",
+   "thoiLuongGiay": 16,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-26",
+   "gioDang": "20:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-08-01-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@offmator/video/7702665855158488372",
+    "tieuDe": "Đếm tiền một mình giữa đêm",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Bếp căn hộ ban đêm",
+   "tomTatCanh": [
+    "Cảnh 1: Đếm từng xấp giấy bạc mint",
+    "Cảnh 2: Xếp chồng lên",
+    "Cảnh 3: Chống cằm suy nghĩ"
+   ],
+   "thoaiVi": [],
+   "nhac": "MONACO bản chậm, Bad Bunny (allaboutmusic)",
+   "thoiLuongGiay": 12,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "14:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-01-01-1",
+   "stt": 1,
+   "mauGoc": {
+    "stt": 1,
+    "link": "https://www.tiktok.com/@offmator/video/7696660051670502676",
+    "tieuDe": "Thả giày cong xuống rồi mới xuống xe",
+    "thoiLuongGiay": 20
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Sảnh khách sạn nước ngoài, xe bạc nội thất mint",
+   "tomTatCanh": [
+    "Cảnh 1: Thả giày mũi cong xuống đất",
+    "Cảnh 2: Xỏ giày, đưa chìa khoá cho nhân viên",
+    "Cảnh 3: Lấy áo khoác ở ghế sau",
+    "Cảnh 4: Khoác áo lên vai, đi vào sảnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (VibeDrop)",
+   "thoiLuongGiay": 20,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-27",
+   "gioDang": "19:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-05-01-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.tiktok.com/@offmator/video/7701816855123479860",
+    "tieuDe": "Xịt nước hoa rồi nhảy bên cửa sổ",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Căn hộ sáng, cửa sổ lớn",
+   "tomTatCanh": [
+    "Cảnh 1: Xịt nước hoa sát máy",
+    "Cảnh 2: Lùi lại, nhảy bên cửa sổ"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (offmator)",
+   "thoiLuongGiay": 15,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "09:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-04-01-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@offmator/video/7705303752772832533",
+    "tieuDe": "Xe lông da báo, giày tiệp màu xe",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Trước rạp hát",
+   "tomTatCanh": [
+    "Cảnh 1: Xe lông da báo mint, giày rơi ra",
+    "Cảnh 2: Xỏ chân, đóng cửa",
+    "Cảnh 3: Đi thẳng"
+   ],
+   "thoaiVi": [],
+   "nhac": "Bow Bow Bow, Zeddy Will",
+   "thoiLuongGiay": 13,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "14:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-11-01-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@offmator/video/7700412511434181908",
+    "tieuDe": "Tháo kính trước xe và trực thăng",
+    "thoiLuongGiay": 5
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Sân bay nhỏ lúc chiều tối",
+   "tomTatCanh": [
+    "Cảnh 1: Đứng trước xe và trực thăng",
+    "Cảnh 2: Tháo kính, nhìn thẳng vào máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "on may way, AIBON LEM",
+   "thoiLuongGiay": 5,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2026-12-28",
+   "gioDang": "19:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-07-01-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.tiktok.com/@offmator/video/7698590104641637652",
+    "tieuDe": "Hai người cùng thả giày",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Xe mui trần kiểu cổ, sảnh khách sạn",
+   "tomTatCanh": [
+    "Cảnh 1: Hai người lần lượt thả giày",
+    "Cảnh 2: Cùng bước xuống, đưa chìa khoá",
+    "Cảnh 3: Sánh đôi vào sảnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Bow Bow Bow, Zeddy Will",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "09:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-12-01-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.tiktok.com/@offmator/video/7701515403742203156",
+    "tieuDe": "Xuống máy bay, thảm đỏ, đám đông",
+    "thoiLuongGiay": 11
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Đường băng sân bay riêng, thảm mint",
+   "tomTatCanh": [
+    "Cảnh 1: Xuống cầu thang máy bay",
+    "Cảnh 2: Đi trên thảm, vẫy tay",
+    "Cảnh 3: Vào nhà ga"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (GHXZ)",
+   "thoiLuongGiay": 11,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "14:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-09-01-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.tiktok.com/@offmator/video/7703324729947458836",
+    "tieuDe": "Bộ đồ siêu nhân ánh kim",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Xe mui trần màu kem, sảnh kính",
+   "tomTatCanh": [
+    "Cảnh 1: Bước khỏi xe mui trần",
+    "Cảnh 2: Chống hông tạo dáng",
+    "Cảnh 3: Mở cốp rồi vào sảnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Black Suit Theme, London Music Works",
+   "thoiLuongGiay": 15,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "19:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-10-01-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.tiktok.com/@offmator/video/7696990148101197077",
+    "tieuDe": "Cởi giày cong để lên xe",
+    "thoiLuongGiay": 17
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Phố nước ngoài, xe thể thao mint",
+   "tomTatCanh": [
+    "Cảnh 1: Đi ra xe, cởi giày cong",
+    "Cảnh 2: Cất giày, ngồi vào",
+    "Cảnh 3: Xe chạy đi"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (VibeDrop)",
+   "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "09:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-02-01-1",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.tiktok.com/@offmator/video/7708484976420982036",
+    "tieuDe": "Ngày làm việc vất vả",
+    "thoiLuongGiay": 27
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Nhà riêng nước ngoài, phòng tập, phòng khách",
+   "tomTatCanh": [
+    "Cảnh 1: 4 giờ chiều dậy bên thùng tiền",
+    "Cảnh 2: Vệ sĩ khiêng tới máy chạy bộ, đứng yên",
+    "Cảnh 3: Ngồi chỉnh chỏm tóc kem",
+    "Cảnh 4: 5 giờ 20 đếm và tung tiền"
+   ],
+   "thoaiVi": [],
+   "nhac": "Âm thanh gốc của mẫu (offmator)",
+   "thoiLuongGiay": 27,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "14:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-06-01-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.tiktok.com/@offmator/video/7699971040390499605",
+    "tieuDe": "Áo sequin, xách túi đồ vào sảnh",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Sảnh khách sạn, xe trắng",
+   "tomTatCanh": [
+    "Cảnh 1: Xỏ giày bước khỏi xe",
+    "Cảnh 2: Lấy túi lớn ở ghế sau",
+    "Cảnh 3: Đổi túi với nhân viên, đi vào sảnh"
+   ],
+   "thoaiVi": [],
+   "nhac": "Billie Jean, Michael Jackson",
+   "thoiLuongGiay": 18,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "19:10",
+   "linkBaiDang": ""
+  }
+ ]
+}
