@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-26T01:13:30+07:00",
+ "capNhat": "2026-12-26T07:14:53+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1322,7 +1322,7 @@
     "Cảnh 6: Hai người ngồi bậc thềm chợ ăn ổi, nửa người, phía sau còn nhìn ra cô bán hàng và sạp trái cây.",
     "Cảnh 7: Cận mặt nữ trên cầu lúc chập tối, đèn xe phía sau tan thành đốm bầu dục.",
     "Cảnh 8: Hai người ở bến phà, nam gật đầu.",
-    "Cảnh 9: Hai người ở bến phà, nam nhìn ống kính."
+    "Cảnh 9: Ba khung cạnh nhau: 24mm bối cảnh, 50mm nửa người, 85mm cận mặt. Rồi hai người ở bến phà, nam nhìn ống kính."
    ],
    "thoaiVi": [
     "Nữ: Sao video AI của tui nhìn vẫn như quay bằng điện thoại vậy? Tui ghi cinematic, ghi luôn cả tên lens rồi mà.",
@@ -1337,10 +1337,10 @@
     "Nam: Lưu video này lại là có đủ ba lens nè. Theo dõi phần kế nha."
    ],
    "nhac": "Nhạc miễn phí bản quyền, một bài chạy liền, nhỏ hơn giọng",
-   "thoiLuongGiay": 38,
+   "thoiLuongGiay": 44,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "10:45",
    "linkBaiDang": ""
