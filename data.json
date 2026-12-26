@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-26T13:59:53+07:00",
+ "capNhat": "2026-12-26T14:00:40+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -4969,7 +4969,7 @@
    "nenTang": "YouTube",
    "video": "Video CP-19-1 · Những outfit đơn giản mà vẫn có gu",
    "ma": "K2-CP-19-1",
-   "trangThai": "Xếp hàng",
+   "trangThai": "Cần kiểm",
    "link": "",
    "views": null,
    "likes": null,
@@ -19323,17 +19323,14 @@
     {
      "tu": "2026-12-30",
      "den": "2026-12-30",
-     "so": 1
+     "so": 1,
+     "chu": "chờ mẫu của Sếp"
     },
     {
      "tu": "2026-12-31",
-     "den": "2027-01-06",
-     "so": 3
-    },
-    {
-     "tu": "2027-01-07",
-     "den": "2027-01-07",
-     "so": 2
+     "den": "2027-01-10",
+     "so": 3,
+     "chu": "chờ mẫu của Sếp"
     }
    ]
   },
