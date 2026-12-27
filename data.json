@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T08:29:45+07:00",
+ "capNhat": "2026-12-27T08:59:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5666,8 +5666,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-06-1 · Bế người trên đồng cỏ rồi thành mèo",
    "ma": "K1-CP-06-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1730236775305118",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21363,8 +21363,8 @@
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 97452,
    "soBaiFb": 48,
-   "tongBaiFb": 48,
-   "bai7": 22,
+   "tongBaiFb": 49,
+   "bai7": 23,
    "baiCoSo7": 22,
    "views7": 67795,
    "tbViews": 3082,
@@ -21381,7 +21381,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 13,
+     "bai7": 14,
      "baiCoSo7": 13,
      "views7": 57848,
      "tbViews": 4450,
@@ -22916,7 +22916,7 @@
   "2026-12-27": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 22,
+    "bai7": 23,
     "baiCoSo7": 22,
     "views7": 67795,
     "tbViews": 3082
