@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-27T09:23:42+07:00",
+ "capNhat": "2026-12-27T09:57:48+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -56,10 +56,10 @@
    "thoiLuongGiay": 6,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-27",
    "gioDang": "09:50",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1195568696295025"
   },
   {
    "id": "K14-08-01-1",
@@ -318,7 +318,7 @@
    "thoiLuongGiay": 14,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -382,30 +382,30 @@
    "linkBaiDang": ""
   },
   {
-   "id": "K14-16-01-1",
-   "stt": 16,
+   "id": "K14-42-01-1",
+   "stt": 42,
    "mauGoc": {
-    "stt": 16,
-    "link": "https://www.tiktok.com/@mrjackdoro/video/7706597753052237089",
-    "tieuDe": "Chấm thỏi vàng vào tách cà phê khổng lồ",
-    "thoiLuongGiay": 12
+    "stt": 42,
+    "link": "https://www.tiktok.com/@mrjackdoro/video/7715036696974282023",
+    "tieuDe": "Tiền tiêu vặt tới bằng trực thăng",
+    "thoiLuongGiay": 20
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
    "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Quán ăn sáng ven đường",
+   "boiCanhMoi": "Sân bóng trường làng",
    "tomTatCanh": [
-    "Cảnh 1: Nhúng bánh sừng bò vào tách sô cô la bạc hà khổng lồ",
-    "Cảnh 2: Nhấc lên thành thỏi kẹo mint",
-    "Cảnh 3: Đưa cho cô phục vụ"
+    "Cảnh 1: Giơ một ngón tay",
+    "Cảnh 2: Trực thăng thả cây kem ốc quế khổng lồ",
+    "Cảnh 3: Gõ thử rồi gật đầu"
    ],
    "thoaiVi": [],
-   "nhac": "sonido original, victor puro♥️ sentimiento",
+   "nhac": "Mercy, Kanye West",
    "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -459,10 +459,10 @@
    ],
    "thoaiVi": [],
    "nhac": "DIGIDI DIGIDI, DJ.ILHAM",
-   "thoiLuongGiay": 20,
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -488,10 +488,10 @@
    ],
    "thoaiVi": [],
    "nhac": "Another Love, Tom Odell",
-   "thoiLuongGiay": 12,
+   "thoiLuongGiay": 10,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "09:50",
    "linkBaiDang": ""
@@ -546,10 +546,10 @@
    ],
    "thoaiVi": [],
    "nhac": "AURA, Ogryzek",
-   "thoiLuongGiay": 18,
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "19:10",
    "linkBaiDang": ""
@@ -691,39 +691,39 @@
    ],
    "thoaiVi": [],
    "nhac": "Paper Moon Static, Marnie Cusk",
-   "thoiLuongGiay": 23,
+   "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "14:10",
    "linkBaiDang": ""
   },
   {
-   "id": "K14-42-01-1",
-   "stt": 42,
+   "id": "K14-16-01-1",
+   "stt": 16,
    "mauGoc": {
-    "stt": 42,
-    "link": "https://www.tiktok.com/@mrjackdoro/video/7715036696974282023",
-    "tieuDe": "Tiền tiêu vặt tới bằng trực thăng",
-    "thoiLuongGiay": 20
+    "stt": 16,
+    "link": "https://www.tiktok.com/@mrjackdoro/video/7706597753052237089",
+    "tieuDe": "Chấm thỏi vàng vào tách cà phê khổng lồ",
+    "thoiLuongGiay": 12
    },
    "bienThe": 1,
    "loaiBienThe": "thay-boi-canh",
    "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
    "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Sân bóng trường làng",
+   "boiCanhMoi": "Quán ăn sáng ven đường",
    "tomTatCanh": [
-    "Cảnh 1: Giơ một ngón tay",
-    "Cảnh 2: Trực thăng thả cây kem ốc quế khổng lồ",
-    "Cảnh 3: Gõ thử rồi gật đầu"
+    "Cảnh 1: Nhúng bánh sừng bò vào tách sô cô la bạc hà khổng lồ",
+    "Cảnh 2: Nhấc lên thành thỏi kẹo mint",
+    "Cảnh 3: Đưa cho cô phục vụ"
    ],
    "thoaiVi": [],
-   "nhac": "Mercy, Kanye West",
-   "thoiLuongGiay": 20,
+   "nhac": "sonido original, victor puro♥️ sentimiento",
+   "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "19:10",
    "linkBaiDang": ""
