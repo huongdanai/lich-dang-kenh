@@ -694,10 +694,10 @@
    ],
    "thoaiVi": [],
    "nhac": "âm thanh/nhạc theo mẫu, không chữ chèn",
-   "thoiLuongGiay": 0,
+   "thoiLuongGiay": 22,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "14:35",
    "linkBaiDang": ""
