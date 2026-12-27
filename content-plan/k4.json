@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T04:06:05+07:00",
+ "capNhat": "2026-12-27T11:16:01+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -875,10 +875,10 @@
    "thoiLuongGiay": 29,
    "model": "magic-video",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-27",
    "gioDang": "11:15",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1235598202757171"
   },
   {
    "id": "K4-T1-01-1",
