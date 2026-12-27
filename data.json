@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T16:29:45+07:00",
+ "capNhat": "2026-12-27T16:59:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -3070,7 +3070,7 @@
    "views": 31,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -3172,7 +3172,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -3716,7 +3716,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -4158,7 +4158,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -4838,7 +4838,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -5076,7 +5076,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-27T06:40:56+07:00",
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -5974,10 +5974,10 @@
    "ma": "K7-CP-01-3",
    "trangThai": "Đã đăng",
    "link": "https://www.facebook.com/reel/1032595949314352",
-   "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -6244,12 +6244,12 @@
    "nenTang": "Facebook",
    "video": "Video CP-15-1 · Đồ trượt tuyết hồng: bụi tuyết nổ sau lưng",
    "ma": "K7-CP-15-1",
-   "trangThai": "Cần kiểm",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/30644883665112400",
    "views": null,
-   "likes": null,
-   "comments": null,
-   "soLuc": null,
+   "likes": 0,
+   "comments": 0,
+   "soLuc": "2026-12-27T16:49:35+07:00",
    "kenhCu": false
   },
   {
@@ -6346,8 +6346,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-11-1 · Cả tuần mặc có một chiếc váy mà không ai hay",
    "ma": "K2-CP-11-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1735392918238190",
    "views": null,
    "likes": null,
    "comments": null,
@@ -6363,8 +6363,8 @@
    "nenTang": "Instagram",
    "video": "Video CP-24-1 · Nhấc khối sắt lục giác lên vai",
    "ma": "K3-CP-24-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.instagram.com/daicamohawk/reel/Dhco0yau89u",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21444,8 +21444,8 @@
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 4584,
    "soBaiFb": 38,
-   "tongBaiFb": 40,
-   "bai7": 26,
+   "tongBaiFb": 41,
+   "bai7": 27,
    "baiCoSo7": 22,
    "views7": 8993,
    "tbViews": 409,
@@ -21462,7 +21462,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 8,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 15,
+     "bai7": 16,
      "baiCoSo7": 13,
      "views7": 1231,
      "tbViews": 95,
@@ -21526,7 +21526,7 @@
    "tongFb": 9563,
    "soBaiFb": 36,
    "tongBaiFb": 39,
-   "bai7": 38,
+   "bai7": 39,
    "baiCoSo7": 31,
    "views7": 13944,
    "tbViews": 450,
@@ -21575,7 +21575,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
      "nguoiTheoDoiLuc": "2026-12-25T16:17:31+07:00",
-     "bai7": 14,
+     "bai7": 15,
      "baiCoSo7": 12,
      "views7": 1505,
      "tbViews": 125,
@@ -21716,13 +21716,13 @@
    "tangGiam": 0,
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 2022,
-   "soBaiFb": 30,
-   "tongBaiFb": 32,
-   "bai7": 44,
-   "baiCoSo7": 36,
+   "soBaiFb": 31,
+   "tongBaiFb": 33,
+   "bai7": 45,
+   "baiCoSo7": 37,
    "views7": 39361,
-   "tbViews": 1093,
-   "trungVi": 56,
+   "tbViews": 1064,
+   "trungVi": 52,
    "top": {
     "video": "Video CP-01-1 · Hậu trường chụp ảnh: ném cánh hoa",
     "nenTang": "YouTube",
@@ -21735,11 +21735,11 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 9,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 15,
-     "baiCoSo7": 13,
+     "bai7": 16,
+     "baiCoSo7": 14,
      "views7": 715,
-     "tbViews": 55,
-     "trungVi": 31,
+     "tbViews": 51,
+     "trungVi": 19,
      "top": {
       "video": "Video CP-12-1 · Cặp đôi trước gương: dùng nhầm đồ trang điểm",
       "link": "https://www.facebook.com/reel/1205149165280625",
@@ -22923,14 +22923,14 @@
    },
    "K2": {
     "nguoiTheoDoi": 8,
-    "bai7": 26,
+    "bai7": 27,
     "baiCoSo7": 22,
     "views7": 8993,
     "tbViews": 409
    },
    "K3": {
     "nguoiTheoDoi": 0,
-    "bai7": 38,
+    "bai7": 39,
     "baiCoSo7": 31,
     "views7": 13944,
     "tbViews": 450
@@ -22944,10 +22944,10 @@
    },
    "K7": {
     "nguoiTheoDoi": 9,
-    "bai7": 44,
-    "baiCoSo7": 36,
+    "bai7": 45,
+    "baiCoSo7": 37,
     "views7": 39361,
-    "tbViews": 1093
+    "tbViews": 1064
    },
    "K8": {
     "nguoiTheoDoi": 0,
