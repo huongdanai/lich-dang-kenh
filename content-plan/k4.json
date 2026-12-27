@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T20:53:20+07:00",
+ "capNhat": "2026-12-27T21:44:10+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -2435,19 +2435,19 @@
    "tomTatCanh": [
     "Cảnh 1: Khung đầu: nữ của kênh nhìn thẳng, xoay qua góc nghiêng",
     "Cảnh 2: (bỏ)",
-    "Cảnh 3: Nam nói. Chữ: ĐỔI GÓC MÁY",
+    "Cảnh 3: Nam nói. Chữ: MỤC ẢNH",
     "Cảnh 4: Màn hình thật",
     "Cảnh 5: Màn hình thật, tải ảnh",
-    "Cảnh 6: Kéo thanh, góc đổi theo đúng lúc đọc",
+    "Cảnh 6: Màn hình thật đang gõ tên góc, bốn góc chú mèo hiện đúng lúc đọc",
     "Cảnh 7: Chú mèo mướp, cô múa nón lá, tô phở, mỗi thứ hai góc",
     "Cảnh 8: Hai người. Chữ: LƯU LẠI NHA"
    ],
    "thoaiVi": [
     "Nam: AI này làm ra vô số góc máy, chỉ từ một tấm ảnh.",
-    "Nam: Nó tên là Đổi Góc Máy, có sẵn trên trang tạo ảnh.",
-    "Nữ: Muốn xài thì mở mục này ra,",
+    "Nam: Cái này làm ngay trên trang tạo ảnh, trong mục Ảnh.",
+    "Nữ: Muốn xài thì mở mục Ảnh ra,",
     "Nữ: tải ảnh lên,",
-    "Nữ: là xoay được qua trái, qua phải, lên, xuống.",
+    "Nữ: rồi gõ góc mình muốn: bên trái, bên phải, từ trên, từ dưới.",
     "Nam: Tức là một tấm ảnh, giờ cho bạn đủ mọi góc mà bạn nghĩ ra.",
     "Nam: Muốn thử thì lưu lại, theo dõi tụi tui nha."
    ],
