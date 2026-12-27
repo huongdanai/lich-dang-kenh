@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T22:21:07+07:00",
+ "capNhat": "2026-12-27T22:38:43+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -985,16 +985,40 @@
    "loaiBienThe": "thay-nguoi",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
-   "boiCanhMoi": "Đổi sang khung chat và mục Tạo Video của mình. Đồng hồ, kính có hãng đổi thành đồ không nhãn.",
+   "boiCanhMoi": "bàn ăn trong nhà ống, ly cà phê đá, dây sạc, tường ố. Hình minh hoạ và màn hình thật hiện đầy khung, xen với hai người nói.",
    "tomTatCanh": [
-    "Nội dung mẫu: Nhờ AI viết câu lệnh chia thành mục máy quay, ánh sáng, tiếng động, rồi chỉnh từng mục. Kết quả như quảng cáo."
+    "Cảnh 1: Khung đầu: máy hút bụi không nhãn, máy quay lao vô bên trong, thấy cánh quạt gió quay, chữ JSON chạy phía trên. Tiếng nam chạy từ khung đầu",
+    "Cảnh 2: Hộp trắng không nhãn mở ra, cặp kính thực tế ảo không nhãn bay lên",
+    "Cảnh 3: Cặp kính tách rời từng mảnh giữa không trung",
+    "Cảnh 4: Đồng hồ vàng không nhãn tách rời rồi ráp lại",
+    "Cảnh 5: Màn hình khung chat thật, đang gõ, tô vàng chữ câu lệnh JSON",
+    "Cảnh 6: Gõ tiếp: hạt cà phê với sữa bay giữa không trung rồi thành ly cà phê",
+    "Cảnh 7: Khối JSON thật hiện ra",
+    "Cảnh 8: Phóng to, tô vàng từng mục đúng lúc nữ đọc",
+    "Cảnh 9: Màn hình mục Video thật, dán câu lệnh, ô công cụ hiện Magic",
+    "Cảnh 10: Bấm ô khung hình, đổi 9:16 sang 16:9",
+    "Cảnh 11: Ti vi trong phòng khách chiếu đoạn hạt cà phê bay thành ly cà phê, là kết quả thật",
+    "Cảnh 12: Hai người ở bàn ăn. Chữ: CÂU LỆNH Ở PHẦN MÔ TẢ"
    ],
-   "thoaiVi": [],
+   "thoaiVi": [
+    "Nam: Tui ngồi vọc miết một cách làm video AI mới, gọi là viết câu lệnh JSON,",
+    "Nam: mà ra được mấy đoạn quảng cáo như vầy nè.",
+    "Nữ: Để tụi tui chỉ cách xài nó làm mấy video AI đỉnh nhất bạn từng coi.",
+    "Nữ: Hay nhất là bạn cũng làm được cho thương hiệu, cho chuyện buôn bán của mình.",
+    "Nam: Cách làm nè: mở khung chat, nhờ nó viết cho một câu lệnh JSON.",
+    "Nam: Rồi ghi vô chuyện bạn muốn xảy ra trong video,",
+    "Nam: nó trả cho bạn một khối mã dài ngoằng, siêu chi tiết.",
+    "Nữ: Trong đó có đủ: máy quay, chuyển động, khung hình, ánh sáng, tiếng động, muốn chỉnh cái nào cũng được.",
+    "Nam: Rồi qua mục Video, dán nó vô ô câu lệnh, chọn Magic.",
+    "Nam: Nhớ bấm vô đây, chọn khung ngang cho vừa ti vi.",
+    "Nữ: Chọn xong là có đoạn quảng cáo, đem lên ti vi cũng được.",
+    "Nam: Câu lệnh tui để ở phần mô tả. Theo dõi tụi tui nha."
+   ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 48,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -2061,10 +2085,10 @@
     "Nam: Muốn học làm như vầy thì theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 37,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-09",
    "gioDang": "16:45",
    "linkBaiDang": ""
@@ -2433,12 +2457,12 @@
    "nhanVatMoi": "",
    "boiCanhMoi": "góc phòng trọ như bài 5, lần này buổi tối, đèn tuýp. Ảnh ví dụ đều do kênh làm.",
    "tomTatCanh": [
-    "Cảnh 1: Khung đầu: nữ của kênh nhìn thẳng, xoay qua góc nghiêng",
+    "Cảnh 1: Khung đầu: nữ của kênh nhìn thẳng, rồi góc nghiêng, từ trên, từ dưới",
     "Cảnh 2: (bỏ)",
     "Cảnh 3: Nam nói. Chữ: MỤC ẢNH",
-    "Cảnh 4: Màn hình thật",
+    "Cảnh 4: Màn hình thật, từ khung chat bấm qua mục Ảnh",
     "Cảnh 5: Màn hình thật, tải ảnh",
-    "Cảnh 6: Màn hình thật đang gõ tên góc, bốn góc chú mèo hiện đúng lúc đọc",
+    "Cảnh 6: Câu gõ thật ở dưới, bốn góc chú mèo hiện đúng lúc đọc",
     "Cảnh 7: Chú mèo mướp, cô múa nón lá, tô phở, mỗi thứ hai góc",
     "Cảnh 8: Hai người. Chữ: LƯU LẠI NHA"
    ],
@@ -2452,10 +2476,10 @@
     "Nam: Muốn thử thì lưu lại, theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 21,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "10:45",
    "linkBaiDang": ""
