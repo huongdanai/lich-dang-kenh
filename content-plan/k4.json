@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-27T21:44:10+07:00",
+ "capNhat": "2026-12-27T22:21:07+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1313,10 +1313,10 @@
     "Nam: Muốn học làm video AI cho giỏi thì theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 30,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "20:52",
    "linkBaiDang": ""
@@ -2365,9 +2365,9 @@
     "Nam: AI có một mẹo này bá đạo lắm.",
     "Nam: Lấy được phong cách của bất kỳ tấm ảnh nào, áp vô ảnh của mình.",
     "Nữ: Coi nè, tìm một tấm ảnh trên mạng,",
-    "Nữ: tấm nào có màu, có ánh sáng, hay hiệu ứng làm bạn mê.",
-    "Nam: Lưu lại, rồi mở khung chat của trang tạo ảnh, tải tấm đó lên.",
-    "Nam: Rồi gõ vầy: cho tui JSON đầy đủ của tấm ảnh này.",
+    "Nữ: có màu, có ánh sáng, hay hiệu ứng làm bạn mê.",
+    "Nam: Lưu lại, rồi mở khung chat trên trang tạo ảnh, tải tấm hình đó lên.",
+    "Nam: Rồi gõ như vầy: cho tui JSON đầy đủ của tấm ảnh này.",
     "Nữ: Chỗ này mới quan trọng nè.",
     "Nữ: Nó cho ra một đoạn mã nhìn lạ hoắc, mà đó coi như là ADN hình ảnh của tấm này: màu, ánh sáng, chất liệu, bố cục, đủ hết.",
     "Nam: Giờ chép nó lại. Mà khoan, nhớ theo dõi với lưu video này đã, vì ngày nào tụi tui cũng đăng mẹo AI.",
@@ -2376,10 +2376,10 @@
     "Nữ: Còn bạn, chọn kiểu nào? Để trước với sau ở bình luận cho mọi người coi nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 49,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "10:45",
    "linkBaiDang": ""
@@ -2497,10 +2497,10 @@
     "Nữ: Câu lệnh tui để ở phần mô tả. Theo dõi tụi tui nha."
    ],
    "nhac": "",
-   "thoiLuongGiay": null,
+   "thoiLuongGiay": 40,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "16:45",
    "linkBaiDang": ""
