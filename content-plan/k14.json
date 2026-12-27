@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-27T14:11:20+07:00",
+ "capNhat": "2026-12-27T19:10:33+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -115,10 +115,10 @@
    "thoiLuongGiay": 19,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-27",
    "gioDang": "19:10",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1204773165334902"
   },
   {
    "id": "K14-05-01-1",
