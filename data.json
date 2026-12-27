@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T15:29:45+07:00",
+ "capNhat": "2026-12-27T15:59:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -6244,7 +6244,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-15-1 · Đồ trượt tuyết hồng: bụi tuyết nổ sau lưng",
    "ma": "K7-CP-15-1",
-   "trangThai": "Đã hẹn",
+   "trangThai": "Cần kiểm",
    "link": "",
    "views": null,
    "likes": null,
@@ -6261,8 +6261,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-08-1 · Cắt dần ống hút của bạn",
    "ma": "K12-CP-08-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/G9zUXTLEV2Q",
    "views": null,
    "likes": null,
    "comments": null,
@@ -6278,8 +6278,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-10-1 · Hẻm đêm: bồ câu, xe sang, ghế đẩu",
    "ma": "K1-CP-10-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/d3hl_aOj3Jg",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21364,7 +21364,7 @@
    "tongFb": 97452,
    "soBaiFb": 48,
    "tongBaiFb": 51,
-   "bai7": 27,
+   "bai7": 28,
    "baiCoSo7": 22,
    "views7": 67795,
    "tbViews": 3082,
@@ -21397,7 +21397,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 39,
      "nguoiTheoDoiLuc": "2026-12-27T07:06:15+07:00",
-     "bai7": 11,
+     "bai7": 12,
      "baiCoSo7": 9,
      "views7": 9947,
      "tbViews": 1105,
@@ -22230,7 +22230,7 @@
    "tongFb": 369,
    "soBaiFb": 2,
    "tongBaiFb": 3,
-   "bai7": 5,
+   "bai7": 6,
    "baiCoSo7": 3,
    "views7": 475,
    "tbViews": 158,
@@ -22263,7 +22263,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 2,
+     "bai7": 3,
      "baiCoSo7": 1,
      "views7": 106,
      "tbViews": 106,
@@ -22916,7 +22916,7 @@
   "2026-12-27": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 27,
+    "bai7": 28,
     "baiCoSo7": 22,
     "views7": 67795,
     "tbViews": 3082
@@ -22979,7 +22979,7 @@
    },
    "K12": {
     "nguoiTheoDoi": 0,
-    "bai7": 5,
+    "bai7": 6,
     "baiCoSo7": 3,
     "views7": 475,
     "tbViews": 158
