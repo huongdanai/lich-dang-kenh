@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T11:59:45+07:00",
+ "capNhat": "2026-12-27T12:29:45+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5921,8 +5921,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-22-1 · Mọi thứ quanh tôi đều do AI tạo ra",
    "ma": "K1-CP-22-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1003949679175292",
    "views": null,
    "likes": null,
    "comments": null,
@@ -5938,8 +5938,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-02-1 · Hướng ánh sáng: chính diện, sáng ngược, bên hông, đỉnh đầu",
    "ma": "K9-CP-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1157681003821608",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21363,8 +21363,8 @@
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 97452,
    "soBaiFb": 48,
-   "tongBaiFb": 49,
-   "bai7": 24,
+   "tongBaiFb": 50,
+   "bai7": 25,
    "baiCoSo7": 22,
    "views7": 67795,
    "tbViews": 3082,
@@ -21381,7 +21381,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 14,
+     "bai7": 15,
      "baiCoSo7": 13,
      "views7": 57848,
      "tbViews": 4450,
@@ -21920,8 +21920,8 @@
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 221,
    "soBaiFb": 1,
-   "tongBaiFb": 1,
-   "bai7": 2,
+   "tongBaiFb": 2,
+   "bai7": 3,
    "baiCoSo7": 2,
    "views7": 1353,
    "tbViews": 676,
@@ -21938,7 +21938,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 1,
+     "bai7": 2,
      "baiCoSo7": 1,
      "views7": 221,
      "tbViews": 221,
@@ -22916,7 +22916,7 @@
   "2026-12-27": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 24,
+    "bai7": 25,
     "baiCoSo7": 22,
     "views7": 67795,
     "tbViews": 3082
@@ -22958,7 +22958,7 @@
    },
    "K9": {
     "nguoiTheoDoi": 0,
-    "bai7": 2,
+    "bai7": 3,
     "baiCoSo7": 2,
     "views7": 1353,
     "tbViews": 676
