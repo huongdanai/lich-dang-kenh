@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-27T19:29:45+07:00",
+ "capNhat": "2026-12-27T19:59:46+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -6601,8 +6601,8 @@
    "nenTang": "Facebook",
    "video": "Video NHAY-01-1 · Đang ngủ thì bạn bật loa nhảy một mình",
    "ma": "K11-NHAY-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1894778841706303",
    "views": null,
    "likes": null,
    "comments": null,
@@ -22117,8 +22117,8 @@
    "soSanhVoiNgay": "2026-12-26",
    "tongFb": 1862,
    "soBaiFb": 3,
-   "tongBaiFb": 5,
-   "bai7": 10,
+   "tongBaiFb": 6,
+   "bai7": 11,
    "baiCoSo7": 6,
    "views7": 1925,
    "tbViews": 321,
@@ -22135,7 +22135,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 9,
      "nguoiTheoDoiLuc": "2026-12-27T06:26:15+07:00",
-     "bai7": 5,
+     "bai7": 6,
      "baiCoSo7": 3,
      "views7": 1862,
      "tbViews": 621,
@@ -22972,7 +22972,7 @@
    },
    "K11": {
     "nguoiTheoDoi": 9,
-    "bai7": 10,
+    "bai7": 11,
     "baiCoSo7": 6,
     "views7": 1925,
     "tbViews": 321
