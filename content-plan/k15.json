@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T21:27:18+07:00",
+ "capNhat": "2026-12-28T21:58:53+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -728,7 +728,7 @@
     "Tường: Hai chục năm nay cô giấu trong bóp hả?",
     "Cô Nhàn: Người ta nói chụp ba người, ai đứng giữa là đi trước. Tui sợ.",
     "Tường (chỉ nghe tiếng): Bàn tay này đâu có ôm. Nó đang đẩy em cô vô giữa.",
-    "Cô Nhàn: Đáng lẽ tui đứng chỗ đó. Út ơi, hai xin lỗi em. Hai sợ quá nên đẩy em.",
+    "Cô Nhàn: Đáng lẽ tui đứng chỗ đó. Út ơi, Hai xin lỗi em. Hai sợ quá nên đẩy em.",
     "Tường: Cô coi kìa. Bàn tay mất rồi… cổ cười kìa cô.",
     "Cô Nhàn (chỉ nghe tiếng): Út về nghe em."
    ],
@@ -736,7 +736,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "20:10",
    "linkBaiDang": ""
