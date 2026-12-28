@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T23:59:47+07:00",
+ "capNhat": "2026-12-29T00:29:48+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -14370,7 +14370,7 @@
    "nenTang": "Facebook",
    "video": "Video 20-1 · Người Mua Tóc, tập 2: Nó lấy nốt",
    "ma": "K15-20-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -15371,7 +15371,7 @@
    "kenhId": "K15",
    "kenh": "Phim Một Chén Trà",
    "nenTang": "Facebook",
-   "video": "Video 23-1 · Ba Về Thăm, tập 1: Người đứng sau cửa tủ (chưa bắt đầu)",
+   "video": "Video 23-1 · Ba Về Thăm, tập 1: Người đứng sau cửa tủ",
    "ma": "K15-23-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -15609,7 +15609,7 @@
    "kenhId": "K15",
    "kenh": "Phim Một Chén Trà",
    "nenTang": "Facebook",
-   "video": "Video 24-1 · Ba Về Thăm, tập 2: Chén cơm thứ hai (chưa bắt đầu)",
+   "video": "Video 24-1 · Ba Về Thăm, tập 2: Chén cơm thứ hai",
    "ma": "K15-24-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -22795,20 +22795,20 @@
    "nguoiTheoDoi": 49,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 99022,
    "soBaiFb": 53,
    "tongBaiFb": 54,
-   "bai7": 34,
-   "baiCoSo7": 30,
-   "views7": 72738,
-   "tbViews": 2425,
-   "trungVi": 1198,
+   "bai7": 31,
+   "baiCoSo7": 27,
+   "views7": 50549,
+   "tbViews": 1872,
+   "trungVi": 1179,
    "top": {
-    "video": "Video CP-16-1 · Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
+    "video": "Video CP-12-3 · Ông cụ gãi lưng, ngồi ghế, ăn snack: AI hay thật?",
     "nenTang": "Facebook",
-    "link": "https://www.facebook.com/reel/2008734750097633",
-    "views": 8233
+    "link": "https://www.facebook.com/reel/2540363136454958",
+    "views": 6879
    },
    "theoNenTang": [
     {
@@ -22816,15 +22816,15 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 19,
-     "baiCoSo7": 18,
-     "views7": 59262,
-     "tbViews": 3292,
-     "trungVi": 1225,
+     "bai7": 16,
+     "baiCoSo7": 15,
+     "views7": 37073,
+     "tbViews": 2472,
+     "trungVi": 349,
      "top": {
-      "video": "Video CP-16-1 · Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
-      "link": "https://www.facebook.com/reel/2008734750097633",
-      "views": 8233
+      "video": "Video CP-12-3 · Ông cụ gãi lưng, ngồi ghế, ăn snack: AI hay thật?",
+      "link": "https://www.facebook.com/reel/2540363136454958",
+      "views": 6879
      }
     },
     {
@@ -22917,16 +22917,16 @@
    "kenh": "1 Ảnh Ra Video",
    "nguoiTheoDoi": 9,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-   "tangGiam": 1,
-   "soSanhVoiNgay": "2026-12-27",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 5103,
    "soBaiFb": 41,
    "tongBaiFb": 44,
-   "bai7": 34,
-   "baiCoSo7": 28,
-   "views7": 11762,
-   "tbViews": 420,
-   "trungVi": 208,
+   "bai7": 31,
+   "baiCoSo7": 25,
+   "views7": 11419,
+   "tbViews": 457,
+   "trungVi": 267,
    "top": {
     "video": "Video CP-04-1 · Gile len lông thỏ đen phối thế nào",
     "nenTang": "YouTube",
@@ -22939,11 +22939,11 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 9,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 19,
-     "baiCoSo7": 16,
-     "views7": 1750,
-     "tbViews": 109,
-     "trungVi": 72,
+     "bai7": 16,
+     "baiCoSo7": 13,
+     "views7": 1407,
+     "tbViews": 108,
+     "trungVi": 64,
      "top": {
       "video": "Video CP-06-2 · Có nàng nào cũng mê chân váy dài không",
       "link": "https://www.facebook.com/reel/1203528099281155",
@@ -23041,15 +23041,15 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-22T17:12:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 10986,
    "soBaiFb": 39,
    "tongBaiFb": 42,
-   "bai7": 49,
-   "baiCoSo7": 43,
-   "views7": 17504,
-   "tbViews": 407,
-   "trungVi": 152,
+   "bai7": 44,
+   "baiCoSo7": 38,
+   "views7": 16660,
+   "tbViews": 438,
+   "trungVi": 150,
    "top": {
     "video": "Video CP-08-1 · Quảng trường vàng: chống một tay",
     "nenTang": "Facebook",
@@ -23062,11 +23062,11 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
      "nguoiTheoDoiLuc": "2026-12-22T17:12:18+07:00",
-     "bai7": 19,
-     "baiCoSo7": 16,
-     "views7": 9054,
-     "tbViews": 566,
-     "trungVi": 279,
+     "bai7": 16,
+     "baiCoSo7": 13,
+     "views7": 8495,
+     "tbViews": 653,
+     "trungVi": 294,
      "top": {
       "video": "Video CP-08-1 · Quảng trường vàng: chống một tay",
       "link": "https://www.facebook.com/reel/1165315649472016",
@@ -23094,14 +23094,14 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-28T07:33:23+07:00",
-     "bai7": 18,
-     "baiCoSo7": 18,
-     "views7": 2195,
-     "tbViews": 122,
+     "bai7": 16,
+     "baiCoSo7": 16,
+     "views7": 1910,
+     "tbViews": 119,
      "trungVi": 127,
      "top": {
-      "video": "Video CP-20-1 · Quán mì: cúi ăn mì cay, mặt gồng",
-      "link": "https://www.instagram.com/daicamohawk/reel/DhPOfHvOZV6",
+      "video": "Video CP-06-1 · Rừng: đu xà đơn, lộn người",
+      "link": "https://www.instagram.com/daicamohawk/reel/DhSUMoXuZl9",
       "views": 164
      }
     },
@@ -23152,8 +23152,8 @@
    "kenh": "AI Phải Ra Tiền",
    "nguoiTheoDoi": 66,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-   "tangGiam": 1,
-   "soSanhVoiNgay": "2026-12-27",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 334,
    "soBaiFb": 3,
    "tongBaiFb": 6,
@@ -23251,7 +23251,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-10",
      "so": 3
     }
@@ -23266,16 +23266,16 @@
    "kenh": "Lyra Voss",
    "nguoiTheoDoi": 11,
    "nguoiTheoDoiLuc": "2026-12-28T17:38:07+07:00",
-   "tangGiam": 2,
-   "soSanhVoiNgay": "2026-12-27",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 2389,
    "soBaiFb": 29,
    "tongBaiFb": 36,
-   "bai7": 53,
-   "baiCoSo7": 46,
-   "views7": 80107,
-   "tbViews": 1741,
-   "trungVi": 121,
+   "bai7": 47,
+   "baiCoSo7": 40,
+   "views7": 79989,
+   "tbViews": 2000,
+   "trungVi": 133,
    "top": {
     "video": "Video CP-01-1 · Hậu trường chụp ảnh: ném cánh hoa",
     "nenTang": "YouTube",
@@ -23288,11 +23288,11 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 11,
      "nguoiTheoDoiLuc": "2026-12-28T17:38:07+07:00",
-     "bai7": 19,
-     "baiCoSo7": 15,
-     "views7": 1083,
-     "tbViews": 72,
-     "trungVi": 31,
+     "bai7": 16,
+     "baiCoSo7": 12,
+     "views7": 970,
+     "tbViews": 81,
+     "trungVi": 6,
      "top": {
       "video": "Video CP-10-2 · Cặp đôi ngượng trên phố đêm",
       "link": "https://www.facebook.com/reel/1721633619374632",
@@ -23320,11 +23320,11 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-28T07:35:07+07:00",
-     "bai7": 19,
-     "baiCoSo7": 19,
-     "views7": 2248,
-     "tbViews": 118,
-     "trungVi": 131,
+     "bai7": 16,
+     "baiCoSo7": 16,
+     "views7": 2243,
+     "tbViews": 140,
+     "trungVi": 134,
      "top": {
       "video": "Video CP-06-1 · Cô gái vẫn tạo dáng khi treo ngoài cánh máy bay",
       "link": "https://www.instagram.com/lyravoss9/reel/DhXaqbhhGcZ",
@@ -23369,7 +23369,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-01",
      "so": 3
     }
@@ -23385,7 +23385,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 1276,
    "soBaiFb": 7,
    "tongBaiFb": 8,
@@ -23478,7 +23478,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-01",
      "so": 3
     }
@@ -23494,7 +23494,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 552,
    "soBaiFb": 3,
    "tongBaiFb": 3,
@@ -23576,7 +23576,7 @@
     },
     {
      "tu": "2026-12-27",
-     "den": "2026-12-27",
+     "den": "2026-12-28",
      "so": 2
     },
     {
@@ -23602,7 +23602,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-02",
      "so": 2
     },
@@ -23628,7 +23628,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 15,
    "soBaiFb": 3,
    "tongBaiFb": 3,
@@ -23727,7 +23727,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2026-12-29",
      "so": 1
     },
@@ -23747,8 +23747,8 @@
    "kenh": "Good Boy Studio",
    "nguoiTheoDoi": 16,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-   "tangGiam": 7,
-   "soSanhVoiNgay": "2026-12-27",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 24038,
    "soBaiFb": 6,
    "tongBaiFb": 7,
@@ -23830,11 +23830,11 @@
     },
     {
      "tu": "2026-12-27",
-     "den": "2026-12-27",
+     "den": "2026-12-28",
      "so": 3
     },
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2026-12-31",
      "so": 1
     },
@@ -23851,7 +23851,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-10",
      "so": 3
     }
@@ -23866,8 +23866,8 @@
    "kenh": "The Bowl Boys",
    "nguoiTheoDoi": 2,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-   "tangGiam": 2,
-   "soSanhVoiNgay": "2026-12-27",
+   "tangGiam": 0,
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 2513,
    "soBaiFb": 4,
    "tongBaiFb": 6,
@@ -23955,7 +23955,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-10",
      "so": 3
     }
@@ -23971,7 +23971,7 @@
    "nguoiTheoDoi": 1,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 1871,
    "soBaiFb": 6,
    "tongBaiFb": 9,
@@ -24059,7 +24059,7 @@
    ],
    "keHoach": [
     {
-     "tu": "2026-12-28",
+     "tu": "2026-12-29",
      "den": "2027-01-05",
      "so": 3
     }
@@ -24075,7 +24075,7 @@
    "nguoiTheoDoi": 0,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": 160,
    "soBaiFb": 4,
    "tongBaiFb": 6,
@@ -24184,7 +24184,7 @@
    "nguoiTheoDoi": 1,
    "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
    "tangGiam": 0,
-   "soSanhVoiNgay": "2026-12-27",
+   "soSanhVoiNgay": "2026-12-28",
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 3,
@@ -24254,7 +24254,7 @@
     {
      "tu": "2027-01-03",
      "den": "2027-01-03",
-     "so": 1
+     "so": 2
     }
    ],
    "keHoach": [],
@@ -24683,6 +24683,99 @@
     "baiCoSo7": 46,
     "views7": 80107,
     "tbViews": 1741
+   },
+   "K8": {
+    "nguoiTheoDoi": 0,
+    "bai7": 18,
+    "baiCoSo7": 14,
+    "views7": 1484,
+    "tbViews": 106
+   },
+   "K9": {
+    "nguoiTheoDoi": 0,
+    "bai7": 8,
+    "baiCoSo7": 6,
+    "views7": 2845,
+    "tbViews": 474
+   },
+   "K10": {
+    "nguoiTheoDoi": 0,
+    "bai7": 3,
+    "baiCoSo7": 3,
+    "views7": 15,
+    "tbViews": 5
+   },
+   "K11": {
+    "nguoiTheoDoi": 16,
+    "bai7": 16,
+    "baiCoSo7": 12,
+    "views7": 24189,
+    "tbViews": 2016
+   },
+   "K12": {
+    "nguoiTheoDoi": 2,
+    "bai7": 13,
+    "baiCoSo7": 8,
+    "views7": 7676,
+    "tbViews": 960
+   },
+   "K13": {
+    "nguoiTheoDoi": 1,
+    "bai7": 18,
+    "baiCoSo7": 12,
+    "views7": 2579,
+    "tbViews": 215
+   },
+   "K14": {
+    "nguoiTheoDoi": 0,
+    "bai7": 6,
+    "baiCoSo7": 4,
+    "views7": 160,
+    "tbViews": 40
+   },
+   "K15": {
+    "nguoiTheoDoi": 1,
+    "bai7": 3,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
+   }
+  },
+  "2026-12-29": {
+   "K1": {
+    "nguoiTheoDoi": 49,
+    "bai7": 31,
+    "baiCoSo7": 27,
+    "views7": 50549,
+    "tbViews": 1872
+   },
+   "K2": {
+    "nguoiTheoDoi": 9,
+    "bai7": 31,
+    "baiCoSo7": 25,
+    "views7": 11419,
+    "tbViews": 457
+   },
+   "K3": {
+    "nguoiTheoDoi": 0,
+    "bai7": 44,
+    "baiCoSo7": 38,
+    "views7": 16660,
+    "tbViews": 438
+   },
+   "K4": {
+    "nguoiTheoDoi": 66,
+    "bai7": 20,
+    "baiCoSo7": 14,
+    "views7": 10835,
+    "tbViews": 774
+   },
+   "K7": {
+    "nguoiTheoDoi": 11,
+    "bai7": 47,
+    "baiCoSo7": 40,
+    "views7": 79989,
+    "tbViews": 2000
    },
    "K8": {
     "nguoiTheoDoi": 0,
