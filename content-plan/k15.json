@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T13:21:39+07:00",
+ "capNhat": "2026-12-28T15:21:47+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -246,6 +246,129 @@
    "doPhanGiai": "",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-07-1",
+   "stt": 7,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.tiktok.com/@jittripp/video/7700479829216480525",
+    "tieuDe": "Chén Trà Không Gợn, tập 1: Ba chén trà",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Ông Bảy đóng sầm cửa bếp, cài then, quay lại nhìn thẳng. Trên bàn có ba chén trà đang bốc khói",
+    "Cảnh 2: Cận ông Bảy, mặt ngang đèn sạc, nói đều đều",
+    "Cảnh 3: Cận Hân, hai tay ôm chén trà sát ngực, liếc sang hai người kia",
+    "Cảnh 4: Đặc tả hai chén trà trên tay hai người, đặt cạnh nhau trong khung. Chén bên trái của Hân gợn liên tục. Chén bên phải của Dũng phẳng như gương",
+    "Cảnh 5: Cận Dũng, vai cứng đờ, mắt nhìn từ người này sang người kia",
+    "Cảnh 6: Cận Hân, mắt rời Dũng, dừng ở tay ông Bảy, giọng chậm hẳn lại",
+    "Cảnh 7: Cận ông Bảy nhìn thẳng vào máy quay, mỉm cười đều đều, hai tay ôm chén trà đầy, mặt nước phẳng như gương"
+   ],
+   "thoaiVi": [
+    "Ông Bảy: Ngồi xuống! Uống trà!",
+    "Ông Bảy: Thứ đó vô nhà rồi. Nó giống y như người.",
+    "Hân: Giống y như người? Vậy… làm sao bác biết ai là ai?",
+    "Ông Bảy (chỉ nghe tiếng): Người thì biết sợ. Tay run, nước trà cũng run.",
+    "Dũng: Nhìn tui làm gì? Tui… tui không sợ thôi mà!",
+    "Hân: Còn chén của bác… sao cũng đứng im re?",
+    "Ông Bảy: Con nhìn kỹ quá rồi đó."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-08-1",
+   "stt": 8,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@jittripp/video/7700479829216480525",
+    "tieuDe": "Chén Trà Không Gợn, tập 2: Người gõ cửa",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cửa bếp rung vì ba tiếng gõ. Hân đứng bật dậy, nhìn ra cửa",
+    "Cảnh 2: Cận ông Bảy vẫn ngồi yên, miệng cười, mắt không cười",
+    "Cảnh 3: Cận Dũng, hai tay đang gồng cứng quanh chén từ từ thả lỏng, run thấy rõ",
+    "Cảnh 4: Đặc tả tay Dũng cầm chén, nước gợn mạnh, sánh ra ngoài. Cạnh đó, chén trong tay ông Bảy phẳng như gương",
+    "Cảnh 5: Cận ông Bảy từ từ nghiêng đầu, nụ cười giữ nguyên quá lâu",
+    "Cảnh 6: Cửa bật mở. Một ông Bảy khác, ướt mưa, xách đèn bão, thở gấp ngoài hiên",
+    "Cảnh 7: Đặc tả chiếc ghế trống, trên bàn còn chén trà phẳng lặng. Rồi mặt nước bắt đầu gợn"
+   ],
+   "thoaiVi": [
+    "Hân: Ai gõ cửa vậy?",
+    "Ông Bảy: Đừng mở. Nó gạt con đó.",
+    "Dũng: Tui run nãy giờ, chỉ gồng tay giấu thôi. Cô tin tui đi!",
+    "Hân (chỉ nghe tiếng): Anh là người. Vậy chỉ còn một chén không run.",
+    "Ông Bảy: Con tinh mắt lắm. Vậy con đoán coi, bác thiệt đang ở đâu?",
+    "Ông Bảy thật: Ra khỏi nhà mau! Bác ở ngoài này nè!",
+    "Hân (chỉ nghe tiếng): Nó… biết run rồi."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-09-1",
+   "stt": 9,
+   "mauGoc": {
+    "stt": 9,
+    "link": "https://www.tiktok.com/@trinh_nguyenstc/video/7657899684056288520",
+    "tieuDe": "Ba Ổ Khoá, tập 1: Phòng cuối nhà",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Hành lang tối. Thảo cầm đèn pin, đứng trước cánh cửa gỗ xanh, dưới khe cửa có ánh đèn. Khung hình chưa cho thấy chỗ đáng ra có ổ khoá",
+    "Cảnh 2: Cận bà Năm ngồi trên giường, kéo chăn lên ngực, lắc đầu",
+    "Cảnh 3: Cận Thảo quay lại, nhíu mày, cười nhẹ",
+    "Cảnh 4: Đặc tả khe dưới cánh cửa. Ánh đèn vàng hắt ra, giữa vệt sáng có hai bóng bàn chân đứng im",
+    "Cảnh 5: Cận bà Năm quay mặt đi, tay vuốt mép chăn, giọng thương",
+    "Cảnh 6: Thảo rọi đèn khắp cánh cửa. Mặt cửa phía ngoài trơn, không có ổ khoá nào",
+    "Cảnh 7: Đặc tả khe cửa. Hai bóng chân lùi lại, đèn trong phòng tắt"
+   ],
+   "thoaiVi": [
+    "Thảo: Có ai trong đó?",
+    "Bà Năm: Đừng con. Cửa đó đêm nào cũng khoá.",
+    "Thảo: Phòng bỏ không mà bà? Con chăm bà bấy lâu, có thấy ai đâu.",
+    "Thảo (chỉ nghe tiếng): Vậy hai bàn chân đứng sau cửa… là của ai?",
+    "Bà Năm: Người ta sợ con đó. Con đừng gõ nữa, tội nghiệp người ta.",
+    "Thảo: Khoan… bên ngoài đâu có ổ khoá nào.",
+    "Thảo (chỉ nghe tiếng): Khoá từ bên trong!"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
    "gioDang": "20:10",
    "linkBaiDang": ""
   }
