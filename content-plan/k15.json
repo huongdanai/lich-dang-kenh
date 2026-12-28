@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T12:11:00+07:00",
+ "capNhat": "2026-12-28T12:43:25+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -165,6 +165,47 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-05-1",
+   "stt": 5,
+   "mauGoc": {
+    "stt": 5,
+    "link": "https://www.tiktok.com/@ma.ai.studio/video/7599275594882272520",
+    "tieuDe": "Ly Trà Thứ Hai, tập 1: Khách ngồi sau xe",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Hai ly trà đá đặt xuống bàn nhựa. Khải ngồi một mình, ngước lên, cười. Bên cạnh anh là một chiếc ghế trống",
+    "Cảnh 2: Cận cô Sáu lau tay vào khăn, hất cằm về phía chiếc ghế trống",
+    "Cảnh 3: Cận Khải nhìn chiếc ghế, rồi nhìn lại cô Sáu, cười gượng",
+    "Cảnh 4: Đặc tả yên sau xe máy ướt sũng, nước nhỏ từng giọt xuống nền xi măng khô. Máy lia theo hàng dấu chân nước đi từ xe tới chiếc ghế trống",
+    "Cảnh 5: Cận Khải từ từ quay lại, mắt mở to, hạ giọng",
+    "Cảnh 6: Cận cô Sáu, không nhìn Khải mà nhìn ngay bên cạnh anh, nói thật khẽ",
+    "Cảnh 7: Máy dừng bên cạnh Khải: cô khách ngồi trên chiếc ghế trống, tóc ướt, mặt trắng bệch, mắt sâu, cười rộng, nghiêng đầu nhìn thẳng vào máy quay. Khải ngồi cạnh, nhìn đi chỗ khác, không biết"
+   ],
+   "thoaiVi": [
+    "Khải: Sao hai ly?",
+    "Cô Sáu: Thì chú chở cô kia tới. Hai người, hai ly.",
+    "Khải: Cô nào? Tui chạy một mình từ đầu hôm tới giờ mà.",
+    "Cô Sáu (chỉ nghe tiếng): Trời khô queo, sao yên sau của chú ướt nhẹp vậy?",
+    "Khải: Hồi nãy… qua cầu, tui nghe ai xin quá giang. Tui tưởng gió.",
+    "Cô Sáu: Chú đừng quay qua. Cổ đang uống trà.",
+    "không lời: (bỏ câu \"Ly đó… cạn rồi\", hình tự kể)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "16:40",
    "linkBaiDang": ""
   }
  ]
