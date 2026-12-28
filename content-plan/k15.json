@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T12:43:25+07:00",
+ "capNhat": "2026-12-28T13:21:39+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -206,6 +206,47 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-29",
    "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-06-1",
+   "stt": 6,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.tiktok.com/@ma.ai.studio/video/7599275594882272520",
+    "tieuDe": "Ly Trà Thứ Hai, tập 2: Dấu tay trên thắng xe",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Khải bật dậy, chụp nón bảo hiểm, tay nắm tay lái xe máy",
+    "Cảnh 2: Cận cô Sáu đưa tay cản, mắt nhìn khoảng trống trước đầu xe",
+    "Cảnh 3: Cận Khải nói vào khoảng không trước đầu xe, giọng run mà vẫn lễ phép",
+    "Cảnh 4: Đặc tả tay thắng có năm dấu ngón tay ướt. Máy lia xuống sợi dây thắng tưa gần hết, chỉ còn vài sợi",
+    "Cảnh 5: Cận Khải ngồi thụp cạnh xe, tay cầm sợi dây thắng, thở ra, mắt đỏ",
+    "Cảnh 6: Khải đặt một ly trà mới trước chiếc ghế trống, cúi đầu, cười",
+    "Cảnh 7: Cô khách vẫn ngồi trên chiếc ghế cạnh Khải, tóc đã khô một nửa, nhìn Khải với nụ cười buồn, gật đầu cảm ơn và nâng ly như mời lại"
+   ],
+   "thoaiVi": [
+    "Khải: Tui về đây!",
+    "Cô Sáu: Khoan! Cổ đứng chắn trước đầu xe kìa.",
+    "Khải: Cô ơi, tui có làm gì cô đâu. Sao cô theo tui hoài?",
+    "Cô Sáu (chỉ nghe tiếng): Dấu tay nằm ngay cái thắng. Dây thắng… sắp đứt rồi kìa!",
+    "Khải: Trời… lát nữa tui đổ dốc cầu. Cổ theo… là để giữ tui lại.",
+    "Khải: Cô ngồi đi. Đêm nay tui mời.",
+    "Cô Sáu (chỉ nghe tiếng): Cổ cười kìa."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-29",
+   "gioDang": "20:10",
    "linkBaiDang": ""
   }
  ]
