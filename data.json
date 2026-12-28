@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T19:59:46+07:00",
+ "capNhat": "2026-12-28T20:29:47+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -7774,8 +7774,8 @@
    "nenTang": "YouTube",
    "video": "Video OC-15-1 · Cô chống nạng vào phòng khám",
    "ma": "K8-OC-15-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/aeUiOcIIrHs",
    "views": null,
    "likes": null,
    "comments": null,
@@ -7791,8 +7791,8 @@
    "nenTang": "Facebook",
    "video": "Video 03-1 · Tập 3: Nửa chiếc vòng",
    "ma": "K15-03-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/4554763701445038",
    "views": null,
    "likes": null,
    "comments": null,
@@ -7808,8 +7808,8 @@
    "nenTang": "YouTube",
    "video": "Video GO-01-1 · Bị gõ đầu, quay lại không biết đứa nào",
    "ma": "K11-GO-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/KYfcdjPuyTI",
    "views": null,
    "likes": null,
    "comments": null,
@@ -12670,7 +12670,7 @@
    "nenTang": "Facebook",
    "video": "Video 15-1 · Tiếng Gọi Trong Kho, tập 2: Nó học xong rồi",
    "ma": "K15-15-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -13161,7 +13161,7 @@
    "kenhId": "K15",
    "kenh": "Phim Một Chén Trà",
    "nenTang": "Facebook",
-   "video": "Video 16-1 · Tấm Hình Ba Người, tập 1: Bàn tay thứ bảy (chưa bắt đầu)",
+   "video": "Video 16-1 · Tấm Hình Ba Người, tập 1: Bàn tay thứ bảy",
    "ma": "K15-16-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -23293,7 +23293,7 @@
    "tongFb": 1276,
    "soBaiFb": 7,
    "tongBaiFb": 8,
-   "bai7": 17,
+   "bai7": 18,
    "baiCoSo7": 14,
    "views7": 1484,
    "tbViews": 106,
@@ -23326,7 +23326,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 9,
+     "bai7": 10,
      "baiCoSo7": 7,
      "views7": 208,
      "tbViews": 30,
@@ -23646,7 +23646,7 @@
    "tongFb": 24038,
    "soBaiFb": 6,
    "tongBaiFb": 7,
-   "bai7": 15,
+   "bai7": 16,
    "baiCoSo7": 12,
    "views7": 24189,
    "tbViews": 2016,
@@ -23679,7 +23679,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 8,
+     "bai7": 9,
      "baiCoSo7": 6,
      "views7": 151,
      "tbViews": 25,
@@ -24086,8 +24086,8 @@
    "soSanhVoiNgay": "2026-12-27",
    "tongFb": null,
    "soBaiFb": 0,
-   "tongBaiFb": 2,
-   "bai7": 2,
+   "tongBaiFb": 3,
+   "bai7": 3,
    "baiCoSo7": 0,
    "views7": null,
    "tbViews": null,
@@ -24099,7 +24099,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 2,
+     "bai7": 3,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -24147,13 +24147,8 @@
    "mucTieu": [
     {
      "tu": "2026-12-28",
-     "den": "2026-12-31",
-     "so": 3
-    },
-    {
-     "tu": "2027-01-01",
      "den": "2027-01-01",
-     "so": 2
+     "so": 3
     }
    ],
    "keHoach": [],
@@ -24585,7 +24580,7 @@
    },
    "K8": {
     "nguoiTheoDoi": 0,
-    "bai7": 17,
+    "bai7": 18,
     "baiCoSo7": 14,
     "views7": 1484,
     "tbViews": 106
@@ -24606,7 +24601,7 @@
    },
    "K11": {
     "nguoiTheoDoi": 16,
-    "bai7": 15,
+    "bai7": 16,
     "baiCoSo7": 12,
     "views7": 24189,
     "tbViews": 2016
@@ -24634,7 +24629,7 @@
    },
    "K15": {
     "nguoiTheoDoi": 1,
-    "bai7": 2,
+    "bai7": 3,
     "baiCoSo7": 0,
     "views7": null,
     "tbViews": null
