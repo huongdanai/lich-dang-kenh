@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T07:59:46+07:00",
+ "capNhat": "2026-12-28T08:29:46+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -3070,7 +3070,7 @@
    "views": 31,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -3172,7 +3172,7 @@
    "views": 33,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -3716,7 +3716,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -4158,7 +4158,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -4838,7 +4838,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:11+07:00",
    "kenhCu": false
   },
   {
@@ -5076,7 +5076,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -5977,7 +5977,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:51:56+07:00",
+   "soLuc": "2026-12-28T08:10:25+07:00",
    "kenhCu": false
   },
   {
@@ -6249,7 +6249,7 @@
    "views": null,
    "likes": 0,
    "comments": 0,
-   "soLuc": "2026-12-28T06:30:25+07:00",
+   "soLuc": "2026-12-28T08:10:11+07:00",
    "kenhCu": false
   },
   {
@@ -6788,8 +6788,8 @@
    "nenTang": "YouTube",
    "video": "Video GIO-01-1 · Gió lớn, chó lớn đứng hưởng gió, bạn chạy phía sau",
    "ma": "K11-GIO-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/htMnRDyx_Bk",
    "views": null,
    "likes": null,
    "comments": null,
@@ -6805,8 +6805,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-02-1 · Đánh gôn một mình rồi nhún nhảy mặt nghiêm",
    "ma": "K12-CP-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/zMJ03MeF380",
    "views": null,
    "likes": null,
    "comments": null,
@@ -22224,7 +22224,7 @@
    "tongFb": 24038,
    "soBaiFb": 6,
    "tongBaiFb": 7,
-   "bai7": 13,
+   "bai7": 14,
    "baiCoSo7": 12,
    "views7": 24189,
    "tbViews": 2016,
@@ -22257,7 +22257,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 6,
+     "bai7": 7,
      "baiCoSo7": 6,
      "views7": 151,
      "tbViews": 25,
@@ -22336,7 +22336,7 @@
    "tongFb": 2513,
    "soBaiFb": 4,
    "tongBaiFb": 5,
-   "bai7": 9,
+   "bai7": 10,
    "baiCoSo7": 8,
    "views7": 7676,
    "tbViews": 960,
@@ -22369,7 +22369,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 3,
      "nguoiTheoDoiLuc": "2026-12-28T07:36:30+07:00",
-     "bai7": 4,
+     "bai7": 5,
      "baiCoSo7": 4,
      "views7": 5163,
      "tbViews": 1291,
@@ -23171,14 +23171,14 @@
    },
    "K11": {
     "nguoiTheoDoi": 16,
-    "bai7": 13,
+    "bai7": 14,
     "baiCoSo7": 12,
     "views7": 24189,
     "tbViews": 2016
    },
    "K12": {
     "nguoiTheoDoi": 2,
-    "bai7": 9,
+    "bai7": 10,
     "baiCoSo7": 8,
     "views7": 7676,
     "tbViews": 960
