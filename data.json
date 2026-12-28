@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T08:29:46+07:00",
+ "capNhat": "2026-12-28T08:59:46+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -6822,8 +6822,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-23-1 · Chèn mình vào các tình huống nổi tiếng",
    "ma": "K1-CP-23-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2263314044599839",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21465,8 +21465,8 @@
    "soSanhVoiNgay": "2026-12-27",
    "tongFb": 98504,
    "soBaiFb": 51,
-   "tongBaiFb": 51,
-   "bai7": 28,
+   "tongBaiFb": 52,
+   "bai7": 29,
    "baiCoSo7": 28,
    "views7": 72220,
    "tbViews": 2579,
@@ -21483,7 +21483,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 16,
+     "bai7": 17,
      "baiCoSo7": 16,
      "views7": 58744,
      "tbViews": 3672,
@@ -23115,7 +23115,7 @@
   "2026-12-28": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 28,
+    "bai7": 29,
     "baiCoSo7": 28,
     "views7": 72220,
     "tbViews": 2579
