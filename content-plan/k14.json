@@ -1,7 +1,7 @@
 {
  "kenhId": "K14",
  "tenKenh": "Miss Minto",
- "capNhat": "2026-12-28T19:26:52+07:00",
+ "capNhat": "2026-12-28T19:50:52+07:00",
  "videos": [
   {
    "id": "K14-03-01-1",
@@ -145,37 +145,8 @@
    "doPhanGiai": "720p",
    "trangThai": "da-dang",
    "ngayDuKien": "2026-12-28",
-   "gioDang": "09:50",
+   "gioDang": "18:15",
    "linkBaiDang": "https://www.facebook.com/reel/1813004053100243"
-  },
-  {
-   "id": "K14-04-01-1",
-   "stt": 4,
-   "mauGoc": {
-    "stt": 4,
-    "link": "https://www.tiktok.com/@offmator/video/7705303752772832533",
-    "tieuDe": "Xe lông da báo, giày tiệp màu xe",
-    "thoiLuongGiay": 13
-   },
-   "bienThe": 1,
-   "loaiBienThe": "thay-boi-canh",
-   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
-   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
-   "boiCanhMoi": "Trước rạp hát",
-   "tomTatCanh": [
-    "Cảnh 1: Xe lông da báo mint, giày rơi ra",
-    "Cảnh 2: Xỏ chân, đóng cửa",
-    "Cảnh 3: Đi thẳng"
-   ],
-   "thoaiVi": [],
-   "nhac": "Bow Bow Bow, Zeddy Will",
-   "thoiLuongGiay": 12,
-   "model": "magic-video",
-   "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-28",
-   "gioDang": "14:10",
-   "linkBaiDang": ""
   },
   {
    "id": "K14-12-01-1",
@@ -201,10 +172,10 @@
    "thoiLuongGiay": 10,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-28",
-   "gioDang": "19:10",
-   "linkBaiDang": ""
+   "gioDang": "19:50",
+   "linkBaiDang": "https://www.facebook.com/reel/1718731089805767"
   },
   {
    "id": "K14-07-01-1",
@@ -1333,6 +1304,35 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "19:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K14-04-01-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@offmator/video/7705303752772832533",
+    "tieuDe": "Xe lông da báo, giày tiệp màu xe",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Người đàn ông mặc đồ hồng của kênh mẫu",
+   "nhanVatMoi": "Miss Minto: cô gái tóc kem hồng, đá dưới mắt, đồ xanh mint",
+   "boiCanhMoi": "Trước rạp hát",
+   "tomTatCanh": [
+    "Cảnh 1: Xe lông da báo mint, giày rơi ra",
+    "Cảnh 2: Xỏ chân, đóng cửa",
+    "Cảnh 3: Đi thẳng"
+   ],
+   "thoaiVi": [],
+   "nhac": "Bow Bow Bow, Zeddy Will",
+   "thoiLuongGiay": 12,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-11",
+   "gioDang": "09:50",
    "linkBaiDang": ""
   }
  ]
