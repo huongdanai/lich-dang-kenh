@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-27T17:50:32+07:00",
+ "capNhat": "2026-12-28T10:22:43+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -671,21 +671,28 @@
    "mauGoc": {
     "stt": 18,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7593810195902483734",
-    "tieuDe": "Chân dung cận mặt, máy đẩy chậm",
-    "thoiLuongGiay": 8
+    "tieuDe": "Chân dung cận mặt: đây là AI, kèm câu lệnh",
+    "thoiLuongGiay": 7
    },
    "bienThe": 1,
    "loaiBienThe": "",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4,2s): chân dung cận mặt cô gái tóc buộc thấp, máy đẩy chậm vào, chớp mắt, chữ 'Đây là AI.'",
+    "Cảnh 2 (4,2-5,1s): màn ba bước làm",
+    "Cảnh 3 (5,1-7s): màn câu lệnh tạo ảnh, dừng video để đọc",
+    "Cảnh 4 (7-7,9s): màn mời xem bio"
+   ],
+   "thoaiVi": [
+    "Không lời, chỉ có nhạc"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
    "thoiLuongGiay": 8,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "21:15",
    "linkBaiDang": ""
@@ -696,7 +703,7 @@
    "mauGoc": {
     "stt": 17,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7594566160188738838",
-    "tieuDe": "Cô gái tự quay trên bãi biển, có hậu trường",
+    "tieuDe": "Đi biển mà chưa từng tới biển",
     "thoiLuongGiay": 14
    },
    "bienThe": 1,
@@ -704,13 +711,29 @@
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô gái nằm trên khăn tắm ở bãi biển, selfie cận, nói mình là người thật, rồi 'Bị lừa rồi nha'",
+    "Cảnh 2 (3-4,6s): quỳ trên cát, đồi cỏ và trời xanh phía sau",
+    "Cảnh 3 (4,6-6,6s): ảnh cô gái ở biển xếp chồng trên nền giấy",
+    "Cảnh 4 (6,6-8,1s): màn hình ứng dụng cuộn lưới ảnh nhân vật",
+    "Cảnh 5 (8,1-10,5s): selfie, đưa tay về phía máy",
+    "Cảnh 6 (10,5-11,9s): màn chữ hai bước làm tiếp theo",
+    "Cảnh 7 (11,9-14s): selfie, mời bình luận BIỂN"
+   ],
+   "thoaiVi": [
+    "[0,3-1,7s] Cô gái: Chắc bạn đang tưởng mình là người thật",
+    "[2,2-3,0s] Cô gái: Bị lừa rồi nha",
+    "[3,5-4,5s] Cô gái: Mình đang ở biển nè",
+    "[4,9-6,3s] Cô gái: mà thật ra chưa từng tới đây",
+    "[8,4-9,9s] Cô gái: Tất cả làm bằng một công cụ",
+    "[10,8-11,6s] Cô gái: Muốn lấy câu lệnh không?",
+    "[12,1-13,1s] Cô gái: Bình luận \"BIỂN\" nha"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
    "thoiLuongGiay": 14,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "21:15",
    "linkBaiDang": ""
@@ -721,7 +744,7 @@
    "mauGoc": {
     "stt": 33,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7567376988990639382",
-    "tieuDe": "Cô gái nằm giường tự quay, vẫy tay",
+    "tieuDe": "Cô gái nằm giường: bạn nghĩ mình là người thật?",
     "thoiLuongGiay": 7
    },
    "bienThe": 1,
@@ -729,13 +752,21 @@
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3,8s): selfie giơ cao, cô gái nằm trên giường gối trắng, vẫy tay rồi nháy mắt",
+    "Cảnh 2 (3,8-7,1s): cận hơn, đặt tay lên ngực rồi chỉ tay về máy, cười"
+   ],
+   "thoaiVi": [
+    "[0,4-1,8s] Cô gái: Bạn nghĩ mình là người thật hả?",
+    "[2,3-3,7s] Cô gái: Mình được AI tạo ra đó,",
+    "[4,0-4,8s] Cô gái: muốn biết cách không?",
+    "[5,7-6,6s] Cô gái: Bình luận CÁCH nha!"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
    "thoiLuongGiay": 7,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "21:15",
    "linkBaiDang": ""
@@ -771,7 +802,7 @@
    "mauGoc": {
     "stt": 13,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7597877205443693846",
-    "tieuDe": "Cô gái cầm trái dừa trên ghế bãi biển",
+    "tieuDe": "Cô gái ngồi ghế bố cầm trái dừa: camera tiến vào mặt, đây là AI",
     "thoiLuongGiay": 7
    },
    "bienThe": 1,
@@ -779,13 +810,20 @@
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 7,
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): cô gái ngồi ghế bố trên bãi biển, cầm trái dừa có ống hút, máy đẩy chậm từ toàn thân vào cận mặt, chữ 'Đây là AI.'",
+    "Cảnh 2 (4-5,4s): màn ba bước làm",
+    "Cảnh 3 (5,4-7s): màn câu lệnh tạo video, dừng video để đọc",
+    "Cảnh 4 (7-8s): màn mời xem bio"
+   ],
+   "thoaiVi": [
+    "Không lời, chỉ có nhạc"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 8,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "17:50",
    "linkBaiDang": ""
