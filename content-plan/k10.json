@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-28T10:55:34+07:00",
+ "capNhat": "2026-12-28T11:23:38+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -1013,6 +1013,157 @@
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
+   "gioDang": "21:15",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-24-1",
+   "stt": 28,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@ainsteinsora/video/7564919767279127839",
+    "tieuDe": "Chuông cửa: ông cụ hỏi con đà điểu cần giúp gì",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-14s): camera chuông cửa ban ngày, con đà điểu đứng ngoài hiên, ông cụ ló ra sau cánh cửa, hai bên nhìn nhau"
+   ],
+   "thoaiVi": [
+    "[3,4-4,0s] Ông cụ: Ờ,",
+    "[5,2-6,7s] Ông cụ: cần tui giúp gì hông?",
+    "[11,2-12,1s] Ông cụ: Ừ, rồi."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 14,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-10",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-23-2",
+   "stt": 29,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.facebook.com/share/r/1CrBx3S1TF/",
+    "tieuDe": "Chèn mình vào các tình huống nổi tiếng",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): chàng trai áo hoodie đi trên phố cổ Hà Nội, phố chuyển thành tranh Đông Hồ",
+    "Cảnh 2 (4-7s): đàn gà và đàn lợn nét tranh Đông Hồ chạy qua",
+    "Cảnh 3 (7-9s): anh quay lại, ngơ ngác",
+    "Cảnh 4 (9-12s): anh đứng giữa đám cưới chuột nét tranh Đông Hồ",
+    "Cảnh 5 (12-15s): anh đứng trước tranh Đông Hồ, bước ra khỏi khung tranh",
+    "Cảnh 6 (15-18s): cận mặt, nhìn thẳng máy, mời bình luận CÁCH"
+   ],
+   "thoaiVi": [
+    "[0,9-3,3s] Chàng trai: Ủa, sao phố xưa biến thành tranh vậy trời?",
+    "[6,5-7,7s] Chàng trai: Hả? Cái gì vậy?",
+    "[9,5-11,4s] Chàng trai: Trời ơi, tui lạc vô đám cưới chuột rồi!",
+    "[12,5-13,6s] Chàng trai: Hổng thể tin nổi luôn!",
+    "[14,6-15,4s] Chàng trai: AI hết trơn á!",
+    "[15,7-17,3s] Chàng trai: Muốn biết cách làm, bình luận CÁCH nha!"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 18,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-09",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-14-1",
+   "stt": 30,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.facebook.com/share/r/1AHFE5TF1C/",
+    "tieuDe": "Cùng căn phòng, 5 người đổi liên tục",
+    "thoiLuongGiay": 18
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): cô gái tựa cằm lên tay trong phòng tối ánh đèn LED hồng tím",
+    "Cảnh 2 (3-7s): đổi sang cô gái thứ hai, cận mặt",
+    "Cảnh 3 (7-11s): đổi sang người thứ ba",
+    "Cảnh 4 (11-14s): đổi sang người thứ tư, xua tay",
+    "Cảnh 5 (14-17s): đổi sang người thứ năm, chỉ tay vào máy"
+   ],
+   "thoaiVi": [
+    "[0,4-2,2s] Cô gái 1: Và đây là phần điên nhất nè.",
+    "[3,5-6,4s] Cô gái 2: Video AI giờ thiệt hơn và rẻ hơn nhiều á.",
+    "[7,0-10,2s] Người 3: Mai mốt mạng xã hội ngập video kiểu này luôn nha.",
+    "[11,0-13,2s] Người 4: Tới lúc đó bạn phân biệt hổng nổi đâu.",
+    "[14,2-16,2s] Người 5: Gửi cho ai còn nghĩ AI nhìn giả lắm nha."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 17,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-16",
+   "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-08-2",
+   "stt": 31,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.facebook.com/share/r/1ZHAQ6Np3d/",
+    "tieuDe": "Đoán thật hay AI: ngồi quán phở khuya",
+    "thoiLuongGiay": 22
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-3s): chàng trai ngồi tiệm phở khuya, bàn inox, đèn tuýp, nhìn thẳng máy",
+    "Cảnh 2 (3-6s): uống ly trà đá",
+    "Cảnh 3 (6-9s): gắp tô phở tái nạm",
+    "Cảnh 4 (9-12s): ăn sát máy, cận biểu cảm",
+    "Cảnh 5 (12-14s): ngồi lại, nhìn máy",
+    "Cảnh 6 (14-17s): dang tay",
+    "Cảnh 7 (17-19s): giơ ba ngón rồi hạ dần",
+    "Cảnh 8 (19-22s): máy lùi ra, cả quán là cảnh dựng bằng AI, anh vẫy tay"
+   ],
+   "thoaiVi": [
+    "[0,4-1,1s] Chàng trai: Đoán thử nha:",
+    "[1,1-2,2s] Chàng trai: tui là người thiệt hay AI?",
+    "[2,6-3,9s] Chàng trai: Giờ làm ngụm trà đá cho mát.",
+    "[5,9-7,0s] Chàng trai: Tô phở nóng hổi nè.",
+    "[7,2-8,2s] Chàng trai: Tui húp thử nha.",
+    "[10,6-11,4s] Chàng trai: Thấy mặt tui chưa?",
+    "[14,3-16,5s] Chàng trai: Quán này, tô phở này, tui nữa, cái nào thiệt?",
+    "[16,5-19,0s] Chàng trai: Chuẩn bị nha: ba, hai, một.",
+    "[19,4-21,2s] Chàng trai: AI hết trơn á. Bạn đoán trúng hông?"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 22,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-10",
    "gioDang": "21:15",
    "linkBaiDang": ""
   }
