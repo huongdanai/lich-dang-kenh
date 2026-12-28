@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T16:20:32+07:00",
+ "capNhat": "2026-12-28T16:47:02+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -80,10 +80,10 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-28",
    "gioDang": "16:40",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1163260346482952"
   },
   {
    "id": "K15-03-1",
@@ -408,9 +408,50 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-11-1",
+   "stt": 11,
+   "mauGoc": {
+    "stt": 11,
+    "link": "https://www.tiktok.com/@trinh_nguyenstc/video/7657899684056288520",
+    "tieuDe": "Ba Ổ Khoá, tập 3: Tấm chăn",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Thảo đứng ở cửa phòng bà Năm, mắt ướt",
+    "Cảnh 2: Cận bà Năm ngồi trên giường, cười hiền, vỗ nhẹ xuống mép giường",
+    "Cảnh 3: Cận Thảo ngồi xuống mép giường, giọng nghẹn",
+    "Cảnh 4: Cảnh rộng căn phòng nhìn từ cửa. Bà Năm nằm một mình. Tấm chăn tự kéo lên, đắp ngang vai bà, không có ai bên cạnh",
+    "Cảnh 5: Cận bà Năm, mắt ướt, cười",
+    "Cảnh 6: Cận Thảo cười, nước mắt chảy, tay vuốt phẳng mép chăn",
+    "Cảnh 7: Sáng sớm. Cánh cửa xanh mở toang, ba ổ khoá mở, nắng nhạt vào hành lang"
+   ],
+   "thoaiVi": [
+    "Thảo: Bà ơi… con…",
+    "Bà Năm: Ngồi đi con. Bà chờ con nãy giờ.",
+    "Thảo: Sao bà không nói con biết? Con cứ tưởng con còn chăm bà.",
+    "Bà Năm (chỉ nghe tiếng): Con vẫn chăm mà. Đêm nào bà cũng được đắp chăn.",
+    "Bà Năm: Bà khoẻ rồi, có con Vy lo cho bà. Con về nghỉ đi.",
+    "Thảo: Dạ. Vậy con đắp chăn cho bà lần cuối.",
+    "Vy (chỉ nghe tiếng): Đêm qua, không ai gõ cửa nữa."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "16:40",
    "linkBaiDang": ""
   }
  ]
