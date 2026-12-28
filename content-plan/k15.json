@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T17:35:54+07:00",
+ "capNhat": "2026-12-28T18:42:40+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -534,6 +534,580 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-01",
    "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-14-1",
+   "stt": 14,
+   "mauGoc": {
+    "stt": 14,
+    "link": "https://www.tiktok.com/@beyond.the.truth_/video/7678383400029375774",
+    "tieuDe": "Tiếng Gọi Trong Kho, tập 1: Ai trả lời vậy?",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Hạnh đứng ở cửa kho tối, gọi vào",
+    "Cảnh 2: Dãy kệ hàng chạy sâu vào bóng tối, không thấy ai",
+    "Cảnh 3: Cận Hạnh, tay vịn khung cửa, nhíu mày",
+    "Cảnh 4: Ánh đèn điện thoại rọi tới cuối kho: một người đứng quay lưng, mặc đúng áo ca rô đỏ, tóc dài, mặt úp vô tường",
+    "Cảnh 5: Cận Hạnh, chân khựng lại, cười gượng",
+    "Cảnh 6: Mai thật đứng ngay cửa tiệm sáng đèn sau lưng Hạnh, tay xách bịch đá",
+    "Cảnh 7: Cuối kho: người áo ca rô từ từ quay đầu lại, mặt chìm trong tối"
+   ],
+   "thoaiVi": [
+    "Hạnh: Mai ơi, xong chưa?",
+    "Mai (chỉ nghe tiếng): Em đây nè. Chị vô phụ em một tay.",
+    "Hạnh: Có thùng nước mắm mà kiếm cả tiếng. Bật đèn lên đi chứ!",
+    "Mai (chỉ nghe tiếng): Em không thích đèn. Chị vô đây đi, vô gần chút nữa.",
+    "Hạnh: Sao em đứng quay mặt vô tường vậy? Mai… em quay lại chị coi.",
+    "Mai: Chị Hai nói chuyện với ai vậy? Em mới đi mua đá về mà.",
+    "Mai (chỉ nghe tiếng): Em đây nè."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-15-1",
+   "stt": 15,
+   "mauGoc": {
+    "stt": 15,
+    "link": "https://www.tiktok.com/@beyond.the.truth_/video/7678383400029375774",
+    "tieuDe": "Tiếng Gọi Trong Kho, tập 2: Nó học xong rồi",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Hạnh sập cánh cửa kho, tay kéo chốt",
+    "Cảnh 2: Cận Mai dựa lưng vô cửa, thở gấp",
+    "Cảnh 3: Cận Hạnh kéo chốt thứ ba, thì thầm",
+    "Cảnh 4: Đặc tả khe cửa: một bàn tay nhợt từ bên trong thò ra, gỡ từng chốt",
+    "Cảnh 5: Cận Mai lùi lại, mắt mở lớn",
+    "Cảnh 6: Hai chị em ôm nhau trước tiệm, dưới đèn đường",
+    "Cảnh 7: Nhìn từ ngoài vô kho tối: hai bóng người giống hệt hai chị em cũng đang ôm nhau, rồi cùng giơ tay vẫy"
+   ],
+   "thoaiVi": [
+    "Hạnh: Khoá lại! Lẹ lên!",
+    "Mai: Nó giống giọng em y chang luôn chị.",
+    "Hạnh: Ba chốt rồi, nó không ra được đâu. Em đừng lên tiếng nữa.",
+    "Hạnh (chỉ nghe tiếng) (giọng từ trong kho): Ba chốt rồi… nó không ra được đâu.",
+    "Mai: Chị Hai… đó là giọng của chị mà. Nó nghe mình nói là nó học được.",
+    "Hạnh: Đi ra ngoài. Từ giờ đừng nói gì hết.",
+    "Hạnh và Mai (chỉ nghe tiếng): Từ giờ đừng nói gì hết."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-16-1",
+   "stt": 16,
+   "mauGoc": {
+    "stt": 16,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7722738776966991110",
+    "tieuDe": "Tấm Hình Ba Người, tập 1: Bàn tay thứ bảy",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cô Nhàn đặt tấm hình cũ xuống bàn",
+    "Cảnh 2: Cận Tường cầm kính lúp, cúi coi hình",
+    "Cảnh 3: Cận cô Nhàn nhìn tấm hình, giọng chùng xuống",
+    "Cảnh 4: Đặc tả tấm hình: ba cô gái đều chắp hai tay phía trước, trên vai người đứng giữa có thêm một bàn tay ướt",
+    "Cảnh 5: Cận cô Nhàn, mặt tái đi",
+    "Cảnh 6: Cận Tường nhìn xuống mặt bàn, tay rụt lại",
+    "Cảnh 7: Đặc tả: nước từ mép tấm hình nhỏ giọt xuống mặt bàn khô"
+   ],
+   "thoaiVi": [
+    "Cô Nhàn: Sửa giùm tui tấm này.",
+    "Tường: Hình cũ dữ ha cô. Ba người đứng ngoài bến sông.",
+    "Cô Nhàn: Đứa đứng giữa là em tui. Chụp xong bữa đó, nó đi hoài chưa về.",
+    "Tường (chỉ nghe tiếng): Ba người, sáu bàn tay, tui đếm đủ hết. Vậy bàn tay này của ai?",
+    "Cô Nhàn: Hồi đó đâu có bàn tay này. Tui coi tấm hình này hai chục năm rồi mà.",
+    "Tường: Cô ơi, trời đâu có mưa… sao hình ướt vậy?",
+    "Cô Nhàn (chỉ nghe tiếng): Út… em hả?"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-17-1",
+   "stt": 17,
+   "mauGoc": {
+    "stt": 17,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7722738776966991110",
+    "tieuDe": "Tấm Hình Ba Người, tập 2: Cánh tay dài ra",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Tường kéo ngăn tủ, tấm hình nằm trong bọc kiếng",
+    "Cảnh 2: Cận cô Nhàn, tay siết quai giỏ",
+    "Cảnh 3: Cận Tường, mắt thâm vì thức đêm",
+    "Cảnh 4: Đặc tả tấm hình: bàn tay nay thành cả cánh tay choàng qua cổ người đứng giữa",
+    "Cảnh 5: Cận cô Nhàn quay mặt đi, giọng run",
+    "Cảnh 6: Cận Tường, tay chặn trước mặt cô Nhàn, mắt không rời tấm hình",
+    "Cảnh 7: Đặc tả: nửa khuôn mặt tóc ướt sát mép hình, hai con mắt từ từ liếc sang"
+   ],
+   "thoaiVi": [
+    "Tường: Cô coi lại đi!",
+    "Cô Nhàn: Tui mới gửi chú có một đêm thôi mà.",
+    "Tường: Một đêm thôi mà nó khác rồi. Tui không dám đụng vô, tui thề với cô.",
+    "Tường (chỉ nghe tiếng): Hôm qua chỉ có bàn tay. Bữa nay… ra tới cả cánh tay.",
+    "Cô Nhàn: Chú đừng hỏi nữa. Hồi đó… tui có cắt bớt một mảnh.",
+    "Tường: Khoan cô, đừng dòm. Nó hiện thêm nửa khuôn mặt nữa.",
+    "Cô Nhàn (chỉ nghe tiếng): Mặt đó… là tui mà."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-18-1",
+   "stt": 18,
+   "mauGoc": {
+    "stt": 18,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7722738776966991110",
+    "tieuDe": "Tấm Hình Ba Người, tập 3: Mảnh bị cắt",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cô Nhàn rút trong bóp ra một mảnh hình hẹp",
+    "Cảnh 2: Cận Tường sững người",
+    "Cảnh 3: Cận cô Nhàn, mắt ướt",
+    "Cảnh 4: Đặc tả mảnh hình ghép khít vào: cô Nhàn hồi trẻ, cánh tay duỗi thẳng đẩy vai em vô đứng giữa",
+    "Cảnh 5: Cận cô Nhàn khóc, nói với tấm hình",
+    "Cảnh 6: Cận Tường nhìn hình, thở ra",
+    "Cảnh 7: Hàng dấu chân nước trên sàn gạch đi ra phía cửa mở, ngoài trời hửng sáng"
+   ],
+   "thoaiVi": [
+    "Cô Nhàn: Mảnh đó đây nè.",
+    "Tường: Hai chục năm nay cô giấu trong bóp hả?",
+    "Cô Nhàn: Người ta nói chụp ba người, ai đứng giữa là đi trước. Tui sợ.",
+    "Tường (chỉ nghe tiếng): Bàn tay này đâu có ôm. Nó đang đẩy em cô vô giữa.",
+    "Cô Nhàn: Đáng lẽ tui đứng chỗ đó. Út ơi, hai xin lỗi em. Hai sợ quá nên đẩy em.",
+    "Tường: Cô coi kìa. Bàn tay mất rồi… cổ cười kìa cô.",
+    "Cô Nhàn (chỉ nghe tiếng): Út về nghe em."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-02",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-19-1",
+   "stt": 19,
+   "mauGoc": {
+    "stt": 19,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7707892012900453652",
+    "tieuDe": "Người Mua Tóc, tập 1: Tóc rối bán không?",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Người mua tóc dắt xe đạp dừng trước cổng, nón lá che mặt",
+    "Cảnh 2: Cận Thu cầm búi tóc rụng, cười",
+    "Cảnh 3: Người mua đưa búi tóc lên sát khăn che mặt, hít một hơi",
+    "Cảnh 4: Đặc tả ghi đông xe: treo đầy bó tóc, bó ngoài cùng buộc sợi thun đỏ. Cạnh khung là cổ tay Thu đeo đúng sợi thun đỏ đó",
+    "Cảnh 5: Cận nón lá hơi ngẩng, mặt vẫn khuất, nhìn qua vai Thu vô nhà",
+    "Cảnh 6: Đêm, Thu ngồi bật dậy trên giường, nhìn ra cửa sổ",
+    "Cảnh 7: Ngoài song cửa sổ: chiếc nón lá đứng im trong tối"
+   ],
+   "thoaiVi": [
+    "Người mua tóc: Tóc dài, tóc rối bán không?",
+    "Thu: Có búi tóc rụng, chị mua không chị?",
+    "Người mua tóc: Tóc này còn thơm. Của cô hả? Để tui trả cô giá cao.",
+    "Thu (chỉ nghe tiếng): Ủa… bó tóc đó buộc thun đỏ, giống sợi thun của tui vậy?",
+    "Người mua tóc: Cô bán rồi thì nhớ nghe. Còn bao nhiêu trên đầu, tui quay lại lấy nốt.",
+    "Thu: Má ơi… ai đứng ngoài cửa sổ mình vậy?",
+    "Người mua tóc (chỉ nghe tiếng): Tóc dài…"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-20-1",
+   "stt": 20,
+   "mauGoc": {
+    "stt": 20,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7707892012900453652",
+    "tieuDe": "Người Mua Tóc, tập 2: Nó lấy nốt",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Thu ôm đầu, ngồi co trên giường",
+    "Cảnh 2: Cận má Thu cầm lọn tóc nhặt trên gối",
+    "Cảnh 3: Cận Thu, mặt tái",
+    "Cảnh 4: Một bàn tay xám luồn qua song cửa, gỡ từng lọn tóc của Thu trên gối, Thu nằm ngủ không biết",
+    "Cảnh 5: Trưa, má Thu tóc cắt ngắn, đứng ở cổng giơ bó tóc dài",
+    "Cảnh 6: Cận Thu ôm búi tóc rối, mắt đỏ, nhìn mái tóc ngắn của má",
+    "Cảnh 7: Chóp nón lá từ từ nhô lên sau hàng rào nhà bên cạnh"
+   ],
+   "thoaiVi": [
+    "Thu: Má ơi, tóc con!",
+    "Má Thu: Con bán tóc cho ai? Nói má nghe!",
+    "Thu: Bà đi xe đạp đội nón lá. Con bán có một búi tóc rụng thôi mà.",
+    "Người mua tóc (chỉ nghe tiếng): Đã bán là phải giao cho đủ. Nằm im… tui gỡ nhẹ thôi.",
+    "Má Thu: Tóc này của tui, dài hơn, dày hơn. Bà trả búi tóc lại cho con tui.",
+    "Thu: Má cắt hết tóc rồi… Nó đi chưa má?",
+    "Người mua tóc (chỉ nghe tiếng): Tóc dài, tóc rối bán không?"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-21-1",
+   "stt": 21,
+   "mauGoc": {
+    "stt": 21,
+    "link": "https://www.tiktok.com/@ductung.official/video/7654539741320252693",
+    "tieuDe": "Giường Trống, tập 1: Đừng để trống",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Phúc nằm lên giường xe đêm, quay sang giường trống kế bên",
+    "Cảnh 2: Cận cô Tám cầm đèn pin, mặt không cười",
+    "Cảnh 3: Cận Phúc gối đầu lên tay, cười",
+    "Cảnh 4: Đặc tả giường trống: cái mền từ từ phồng lên, xẹp xuống, đều như người đang thở",
+    "Cảnh 5: Cận Phúc kéo mền tới cằm, gọi thật nhỏ",
+    "Cảnh 6: Phúc chống tay ngồi dậy, bật đèn điện thoại, mắt mở lớn",
+    "Cảnh 7: Dọc lối đi giữa hai dãy giường: một hàng người đứng im, áo quần thường ngày, tất cả nhìn vào chiếc giường trống"
+   ],
+   "thoaiVi": [
+    "Phúc: Giường kế bên trống hả cô?",
+    "Cô Tám: Trống. Mà để ba lô lên đó đi, đừng bỏ không.",
+    "Phúc: Có mỗi cái giường mà cô kỹ dữ. Để không cho mát chứ có sao đâu.",
+    "Phúc (chỉ nghe tiếng): Mền giường bên… sao nó phồng lên xẹp xuống như có người thở vậy?",
+    "Phúc: Cô Tám ơi… giường này có ai nằm hả cô? Cô Tám!",
+    "Phúc: Ủa… sao mấy người không ngủ mà đứng hết vậy?",
+    "Cô Tám (chỉ nghe tiếng): Họ chờ giường đó."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-22-1",
+   "stt": 22,
+   "mauGoc": {
+    "stt": 22,
+    "link": "https://www.tiktok.com/@ductung.official/video/7654539741320252693",
+    "tieuDe": "Giường Trống, tập 2: Ai cũng cần chỗ",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Phúc quăng ba lô lên giường trống",
+    "Cảnh 2: Cận Phúc trùm mền, nhắm chặt mắt",
+    "Cảnh 3: Cận cô Tám ngồi ghế đầu xe, nhìn thẳng ra đường tối",
+    "Cảnh 4: Nhìn từ trên xuống lối đi: cả hàng người đã nằm xuống, vai kề vai kín sàn xe, mắt mở",
+    "Cảnh 5: Sáng, nắng nhạt qua cửa kính, Phúc ngồi trên giường, vẫy tay gọi",
+    "Cảnh 6: Cận cô Tám đặt túi đồ lên ngay giường Phúc, không nhìn thấy Phúc",
+    "Cảnh 7: Đặc tả tấm gương tròn trên xe: trong gương chỉ có chiếc giường với túi đồ, không có ai"
+   ],
+   "thoaiVi": [
+    "Phúc: Có người rồi nha!",
+    "Phúc: Hết chỗ rồi. Đi chỗ khác giùm tui đi.",
+    "Cô Tám: Để đồ lên là họ thôi. Xe này đêm nào cũng dư khách.",
+    "Phúc (chỉ nghe tiếng): Họ nằm hết xuống sàn rồi. Chật kín… không còn chỗ để chân.",
+    "Phúc: Cô Tám, sáng rồi, cho tui xuống bến trước nha. Cô nghe tui nói không?",
+    "Cô Tám: Giường này trống từ đầu mà. Để đồ lên cho chắc.",
+    "Phúc (chỉ nghe tiếng): Cô ơi… tui ngồi đây nè."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-23-1",
+   "stt": 23,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.tiktok.com/@ductung.official/video/7701699859782389013",
+    "tieuDe": "Ba Về Thăm, tập 1: Người đứng sau cửa tủ",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Bếp nhỏ ban đêm, Ngân mở tủ lạnh, tai kẹp điện thoại",
+    "Cảnh 2: Cận Ngân lục tủ, cười mệt",
+    "Cảnh 3: Cận Ngân sau cánh cửa tủ đang mở, cửa tủ che nửa khung hình",
+    "Cảnh 4: Cánh cửa tủ khép lại, lộ ra một người đàn ông lớn tuổi đứng ngay sau lưng Ngân. Ngân không biết",
+    "Cảnh 5: Cận Ngân bên máy tính, giật mình nhìn về phía bếp",
+    "Cảnh 6: Ngân đứng trước bếp ga đã tắt, nồi nước còn bốc khói",
+    "Cảnh 7: Người đàn ông đứng cạnh vách, cười hiền. Trên vách ngay bên ông là tấm hình của chính ông"
+   ],
+   "thoaiVi": [
+    "Ngân: Dạ, em làm liền anh.",
+    "Ngân: Mười một giờ rồi, em chưa ăn gì hết trơn á.",
+    "Ngân: Có một mình em ở nhà thôi. Dạ, cửa em khoá kỹ rồi anh.",
+    "Ngân: Ủa, sao tự nhiên lạnh quá ta. Chắc em quên đóng cửa sổ.",
+    "Ngân: Trời, em bắc nồi nước nãy giờ mà quên. Chết rồi, khét!",
+    "Ngân: Ai tắt bếp rồi? Nhà có mình em mà.",
+    "Ba (chỉ nghe tiếng): Út hậu đậu quá."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-24-1",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@ductung.official/video/7701699859782389013",
+    "tieuDe": "Ba Về Thăm, tập 2: Chén cơm thứ hai",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Ngân đặt chén cơm thứ hai trước chiếc ghế trống",
+    "Cảnh 2: Cận Ngân ngồi xuống, nhìn chiếc ghế trống",
+    "Cảnh 3: Cận Ngân gắp cá bỏ vô chén bên kia, cười nhẹ",
+    "Cảnh 4: Máy quay vòng qua: ba đang ngồi trên chiếc ghế trống, cười mà mắt đỏ",
+    "Cảnh 5: Cận Ngân vừa cười vừa lau nước mắt",
+    "Cảnh 6: Ngân ngủ gục trên bàn, ba ngồi cạnh cầm quạt nan quạt cho con",
+    "Cảnh 7: Sáng: Ngân còn ngủ, trên vai có thêm chiếc áo sơ mi trắng cũ, cạnh tay là cây quạt nan. Ghế bên cạnh trống"
+   ],
+   "thoaiVi": [
+    "Ngân: Cơm chín rồi nè ba.",
+    "Ngân: Bữa nay giỗ ba. Con nấu cá kho, hơi mặn.",
+    "Ngân: Hôm qua bếp tự tắt. Con nghĩ hoài… chắc ba chứ ai.",
+    "Ba: Mặn thiệt. Mà ba ăn hết, ba ăn hết nghe con.",
+    "Ngân: Con làm được rồi ba. Con tự lo được rồi. Ba đừng lo cho con nữa.",
+    "Ba: Lâu lâu ba mới được về. Cho ba ngồi thêm chút.",
+    "Ngân (chỉ nghe tiếng): Ba mới về hả ba?"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-25-1",
+   "stt": 25,
+   "mauGoc": {
+    "stt": 25,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7707161951377575220",
+    "tieuDe": "Căn Phòng Rẻ, tập 1: Đừng quay mặt ra cửa",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cô Liễu chìa chùm chìa khoá trước cửa phòng",
+    "Cảnh 2: Cận cô Liễu, giọng nhỏ lại",
+    "Cảnh 3: Cận Duy thả ba lô xuống giường, cười",
+    "Cảnh 4: Đêm. Ngưỡng cửa: bà cụ tóc bạc đứng lom khom, một tay vịn khung cửa, nhìn vào",
+    "Cảnh 5: Sáng, cận Duy rửa mặt, tự cười mình",
+    "Cảnh 6: Đêm hai, cận Duy nằm nghiêng quay ra cửa, mắt mở lớn",
+    "Cảnh 7: Cuối giường: bà cụ đứng đó, hai tay bám thành giường"
+   ],
+   "thoaiVi": [
+    "Cô Liễu: Phòng này rẻ nhất xóm.",
+    "Cô Liễu: Ngủ thì đừng nằm quay mặt ra cửa. Nhớ nghe.",
+    "Duy: Dạ, con nằm đâu ngủ đó à. Rẻ vầy là con mừng rồi.",
+    "Duy (chỉ nghe tiếng): Không nhúc nhích được… Bà ơi, bà kiếm ai vậy bà?",
+    "Duy: Chắc chạy đơn cả ngày, mệt quá nên bóng đè. Tối nay mình quay vô tường.",
+    "Duy: Rõ ràng mình quay vô tường mà…",
+    "Bà cụ: Con về chưa?"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-26-1",
+   "stt": 26,
+   "mauGoc": {
+    "stt": 26,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7707161951377575220",
+    "tieuDe": "Căn Phòng Rẻ, tập 2: Mỗi đêm một đoạn",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Duy chạy xuống cầu thang, tóc rối",
+    "Cảnh 2: Cận cô Liễu lặt rau, không ngạc nhiên",
+    "Cảnh 3: Cận Duy đứng sững",
+    "Cảnh 4: Đêm ba. Nệm lún xuống: bà cụ ngồi ở mép giường, quay lưng lại, sát bên Duy",
+    "Cảnh 5: Sáng, cận Duy trước gương, tay chạm mảng tóc bạc trắng",
+    "Cảnh 6: Trong gương: Duy ở gần, phía sau bà cụ đang nằm trên giường của Duy",
+    "Cảnh 7: Cô Liễu đứng ngoài cửa phòng, bưng chén cháo, nhìn vào"
+   ],
+   "thoaiVi": [
+    "Duy: Cô ơi, phòng có người!",
+    "Cô Liễu: Tối qua bà đứng tới đâu rồi?",
+    "Duy: Đêm đầu ngoài cửa. Đêm qua tới cuối giường rồi. Bà là ai vậy cô?",
+    "Bà cụ (chỉ nghe tiếng): Con về chưa… Má chờ con hoài, con về chưa…",
+    "Duy: Tóc mình… sao bạc hết một mảng vầy nè? Mình mới hai mươi sáu tuổi.",
+    "Duy: Đừng… chỗ đó là giường của tui mà.",
+    "Cô Liễu: Giường của bà đó con."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-27-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 27,
+    "link": "https://www.tiktok.com/@hlkinhdi/video/7707161951377575220",
+    "tieuDe": "Căn Phòng Rẻ, tập 3: Giường của bà",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cô Liễu bưng chén cháo bước lên cầu thang",
+    "Cảnh 2: Cận cô Liễu ngồi mép giường, thổi muỗng cháo",
+    "Cảnh 3: Cận cô Liễu, mắt đỏ",
+    "Cảnh 4: Máy quay chuyển sang người trên giường: là Duy, tóc đã bạc hết, nằm nghiêng, mắt hoảng",
+    "Cảnh 5: Cận cô Liễu cười mà khóc, vuốt tóc người trên giường",
+    "Cảnh 6: Cận Duy, mắt sợ mà miệng từ từ mỉm cười, nói bằng giọng bà cụ",
+    "Cảnh 7: Trưa hôm sau: bàn tay cô Liễu chìa chùm chìa khoá về phía máy quay, sau lưng là căn phòng trống sáng nắng"
+   ],
+   "thoaiVi": [
+    "Cô Liễu: Má ơi, con lên nè.",
+    "Cô Liễu: Cháo còn nóng. Má ăn đi má.",
+    "Cô Liễu: Hồi đó con ở ngay dưới nhà, mà ít khi lên thăm má.",
+    "Duy (chỉ nghe tiếng) (nói trong đầu): Không phải… Tui là Duy, tui là người thuê phòng mà cô!",
+    "Cô Liễu: Đêm nào má cũng quay mặt ra cửa chờ con. Giờ con lên với má rồi.",
+    "Duy, giọng bà cụ: Con về rồi đó hả?",
+    "Cô Liễu (chỉ nghe tiếng): Phòng này rẻ nhất xóm."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "chua-lam",
+   "ngayDuKien": "2027-01-05",
+   "gioDang": "20:10",
    "linkBaiDang": ""
   }
  ]
