@@ -1,7 +1,7 @@
 {
  "kenhId": "K10",
  "tenKenh": "Wait, It's AI",
- "capNhat": "2026-12-28T10:22:43+07:00",
+ "capNhat": "2026-12-28T10:55:34+07:00",
  "videos": [
   {
    "id": "K10-29",
@@ -777,7 +777,7 @@
    "mauGoc": {
     "stt": 16,
     "link": "https://www.facebook.com/share/r/1PN2k9FjuT/",
-    "tieuDe": "Chàng trai, bồ câu, mèo và xe máy giữa đồng đêm",
+    "tieuDe": "Chàng trai, bồ câu, chó con và xe máy giữa sân xưởng đêm",
     "thoiLuongGiay": 30
    },
    "bienThe": 1,
@@ -785,13 +785,37 @@
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): chàng thợ đứng giữa sân sau xưởng sửa xe ban đêm, bồ câu đậu trên tay",
+    "Cảnh 2 (8-11s): bồ câu biến thành cục đá, tay trống",
+    "Cảnh 3 (11-14s): bế chú chó con lông vàng",
+    "Cảnh 4 (14-18s): chó nhảy xuống, tảng đá thành ghế gấp",
+    "Cảnh 5 (18-24s): xe máy khung sườn thành ghế đẩu nhựa",
+    "Cảnh 6 (24-26s): trời tối",
+    "Cảnh 7 (26-30s): cắt sang sân xưởng ban ngày, chỉ tay vào máy rồi cúi sát máy"
+   ],
+   "thoaiVi": [
+    "[0,3-1,0s] Chàng trai: Anh em thợ ơi,",
+    "[1,3-4,0s] Chàng trai: giờ video AI thiệt tới mức khó phân biệt luôn.",
+    "[4,3-5,7s] Chàng trai: Cái gì cũng phải coi kỹ nha.",
+    "[6,0-7,1s] Chàng trai: Tui cầm con bồ câu nè.",
+    "[7,4-8,7s] Chàng trai: Ủa, cục đá!",
+    "[9,1-10,2s] Chàng trai: Tay tui trống trơn.",
+    "[13,1-14,4s] Chàng trai: Chú chó con này thì thiệt.",
+    "[15,5-16,7s] Chàng trai: Mà nó đâu có nằm trên đá.",
+    "[17,1-18,4s] Chàng trai: Tảng đá là cái ghế gấp.",
+    "[19,3-21,1s] Chàng trai: Cái xe khung sườn tui đang sửa nè.",
+    "[21,9-23,5s] Chàng trai: Ghế đẩu nhựa chớ xe gì.",
+    "[23,8-24,9s] Chàng trai: Có tối đâu mà.",
+    "[25,4-27,0s] Chàng trai: Nắng chiếu vô xưởng nè.",
+    "[27,4-28,2s] Chàng trai: Tui ở nhà.",
+    "[28,8-29,7s] Chàng trai: Chia sẻ nha."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
    "thoiLuongGiay": 30,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-06",
    "gioDang": "17:50",
    "linkBaiDang": ""
@@ -834,21 +858,37 @@
    "mauGoc": {
     "stt": 20,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7591960045789777174",
-    "tieuDe": "Cô gái trùm chăn, có hậu trường",
-    "thoiLuongGiay": 15
+    "tieuDe": "Cô gái trùm khăn trên giường: tạo nhân vật AI là một kỹ năng",
+    "thoiLuongGiay": 14
    },
    "bienThe": 1,
    "loaiBienThe": "",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-1,3s): cô gái nằm sấp trên giường, hai tay ôm má, bất ngờ",
+    "Cảnh 2 (1,3-8,2s): cô gái trùm khăn tắm, máy đẩy dần vào cận mặt, nói chuyện",
+    "Cảnh 3 (8,2-9,6s): ảnh cô gái đặt trên nền giấy xám",
+    "Cảnh 4 (9,6-11s): màn chữ mình làm bằng KOL Creator",
+    "Cảnh 5 (11-12,6s): màn hình ứng dụng cuộn ảnh nhân vật",
+    "Cảnh 6 (12,6-14,8s): cô gái áp hai tay lên má, cười, mời xem link ở bio"
+   ],
+   "thoaiVi": [
+    "[0,4-0,9s] Cô gái: Trời ơi,",
+    "[1,4-3,6s] Cô gái: tạo nhân vật AI giờ không chỉ là trend đâu,",
+    "[4,0-5,2s] Cô gái: mà là một kỹ năng đáng học,",
+    "[5,4-6,4s] Cô gái: bạn không nhận ra đúng không?",
+    "[7,1-7,9s] Cô gái: Mình là AI đó,",
+    "[8,2-8,8s] Cô gái: cô gái này,",
+    "[9,1-10,5s] Cô gái: mình làm bằng KOL Creator,",
+    "[10,8-12,6s] Cô gái: một gương mặt, nhiều bối cảnh."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
    "thoiLuongGiay": 15,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-07",
    "gioDang": "21:15",
    "linkBaiDang": ""
@@ -859,48 +899,35 @@
    "mauGoc": {
     "stt": 19,
     "link": "https://www.tiktok.com/@ineffable.ai22/video/7593434523505822998",
-    "tieuDe": "Chàng trai ở phòng gym, có hậu trường",
-    "thoiLuongGiay": 9
+    "tieuDe": "Chàng trai trong phòng gym: bạn nghĩ anh ấy là người thật?",
+    "thoiLuongGiay": 8
    },
    "bienThe": 1,
    "loaiBienThe": "",
    "nhanVatGoc": "",
    "nhanVatMoi": "",
    "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 9,
+   "tomTatCanh": [
+    "Cảnh 1 (0-2s): chàng trai trong phòng gym, tai nghe có dây, nói chuyện",
+    "Cảnh 2 (2-5s): hai khung hình của anh ấy xếp trên nền giấy, chữ trông như một người bình thường đi tập gym, rồi mẹo nằm ở đó",
+    "Cảnh 3 (5-8s): màn hình ứng dụng thoáng qua, rồi quay lại cận mặt, anh ấy nói mình là AI",
+    "Cảnh 4 (8-12s): hai màn chữ năm bước làm",
+    "Cảnh 5 (12-13,5s): màn mời xem link ở bio"
+   ],
+   "thoaiVi": [
+    "[0,4-1,4s] Chàng trai: Bạn nghĩ mình là người thật?",
+    "[2,1-3,5s] Chàng trai: Trông như một người bình thường đi tập gym",
+    "[4,2-4,8s] Chàng trai: Mẹo nằm ở đó,",
+    "[5,3-6,0s] Chàng trai: mình là AI",
+    "[6,5-7,5s] Chàng trai: Và đây là cách làm"
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 13,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-08",
    "gioDang": "17:50",
-   "linkBaiDang": ""
-  },
-  {
-   "id": "K10-16",
-   "stt": 25,
-   "mauGoc": {
-    "stt": 16,
-    "link": "https://www.tiktok.com/@ineffable.ai22/video/7595277394097868054",
-    "tieuDe": "Chân dung mặt mộc, máy đẩy sát",
-    "thoiLuongGiay": 7
-   },
-   "bienThe": 1,
-   "loaiBienThe": "",
-   "nhanVatGoc": "",
-   "nhanVatMoi": "",
-   "boiCanhMoi": "",
-   "tomTatCanh": [],
-   "thoaiVi": [],
-   "nhac": "",
-   "thoiLuongGiay": 7,
-   "model": "",
-   "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
-   "ngayDuKien": "2027-01-08",
-   "gioDang": "21:15",
    "linkBaiDang": ""
   },
   {
@@ -945,8 +972,48 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-09",
+   "ngayDuKien": "2027-01-17",
    "gioDang": "17:50",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K10-07-1",
+   "stt": 27,
+   "mauGoc": {
+    "stt": 7,
+    "link": "https://www.facebook.com/share/r/1KXNyRNXQN/",
+    "tieuDe": "Phố đông, ly cà phê giả, thật ra là con trai",
+    "thoiLuongGiay": 15
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): cô gái đứng giữa phố đi bộ đông người, nắng gắt, cầm ly cà phê sữa đá",
+    "Cảnh 2 (5-7s): dang tay, đám đông đi lại phía sau",
+    "Cảnh 3 (7-9s): nhìn lên trời nắng",
+    "Cảnh 4 (9-11s): cắt sang cùng con phố ban đêm",
+    "Cảnh 5 (11-13s): vén tóc, chuyển mờ",
+    "Cảnh 6 (13-15s): một chàng trai sơ mi trắng, đeo túi chéo, trên cùng phố đêm"
+   ],
+   "thoaiVi": [
+    "[0,4-1,6s] Cô gái: Đừng tin gì hết nha.",
+    "[1,7-3,6s] Cô gái: Ly cà phê này nè, giả đó.",
+    "[4,9-6,6s] Cô gái: Người đông phía sau cũng giả luôn.",
+    "[7,1-8,9s] Cô gái: Trời nắng cũng giả nha.",
+    "[9,6-11,3s] Cô gái: Còn đây là đồ thiệt của tui.",
+    "[11,4-13,2s] Cô gái: Thôi nào… tui là con trai á. (giọng nam)",
+    "[13,2-14,9s] Chàng trai: Đừng tin gì hết, chia sẻ nha."
+   ],
+   "nhac": "Không nhạc nền, chỉ tiếng nói và âm thanh trong cảnh",
+   "thoiLuongGiay": 15,
+   "model": "",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-08",
+   "gioDang": "21:15",
    "linkBaiDang": ""
   }
  ]
