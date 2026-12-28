@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-29T01:46:51+07:00",
+ "capNhat": "2026-12-29T02:19:35+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -929,9 +929,9 @@
     "Cảnh 7: Người đàn ông đứng cạnh vách, cười hiền. Trên vách ngay bên ông là tấm hình của chính ông"
    ],
    "thoaiVi": [
-    "Ngân: Dạ, em làm liền anh.",
+    "Ngân: Có một mình em ở nhà thôi.",
     "Ngân: Mười một giờ rồi, em chưa ăn gì hết trơn á.",
-    "Ngân: Có một mình em ở nhà thôi. Dạ, cửa em khoá kỹ rồi anh.",
+    "Ngân: Dạ, em làm liền anh. Dạ, cửa em khoá kỹ rồi anh.",
     "Ngân: Ủa, sao tự nhiên lạnh quá ta. Chắc em quên đóng cửa sổ.",
     "Ngân: Trời, em bắc nồi nước nãy giờ mà quên. Chết rồi, khét!",
     "Ngân: Ai tắt bếp rồi? Nhà có mình em mà.",
@@ -941,7 +941,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "16:40",
    "linkBaiDang": ""
@@ -982,7 +982,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "20:10",
    "linkBaiDang": ""
@@ -1023,7 +1023,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "dang-lam",
+   "trangThai": "da-gen",
    "ngayDuKien": "2027-01-05",
    "gioDang": "12:10",
    "linkBaiDang": ""
@@ -1064,7 +1064,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-05",
    "gioDang": "16:40",
    "linkBaiDang": ""
@@ -1105,7 +1105,7 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "chua-lam",
+   "trangThai": "dang-lam",
    "ngayDuKien": "2027-01-05",
    "gioDang": "20:10",
    "linkBaiDang": ""

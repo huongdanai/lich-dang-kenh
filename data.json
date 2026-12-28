@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T01:59:47+07:00",
+ "capNhat": "2026-12-29T02:29:47+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -15373,7 +15373,7 @@
    "nenTang": "Facebook",
    "video": "Video 23-1 · Ba Về Thăm, tập 1: Người đứng sau cửa tủ",
    "ma": "K15-23-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -15611,7 +15611,7 @@
    "nenTang": "Facebook",
    "video": "Video 24-1 · Ba Về Thăm, tập 2: Chén cơm thứ hai",
    "ma": "K15-24-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -16374,7 +16374,7 @@
    "kenhId": "K15",
    "kenh": "Phim Một Chén Trà",
    "nenTang": "Facebook",
-   "video": "Video 26-1 · Căn Phòng Rẻ, tập 2: Mỗi đêm một đoạn (chưa bắt đầu)",
+   "video": "Video 26-1 · Căn Phòng Rẻ, tập 2: Mỗi đêm một đoạn",
    "ma": "K15-26-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -16612,7 +16612,7 @@
    "kenhId": "K15",
    "kenh": "Phim Một Chén Trà",
    "nenTang": "Facebook",
-   "video": "Video 27-1 · Căn Phòng Rẻ, tập 3: Giường của bà (chưa bắt đầu)",
+   "video": "Video 27-1 · Căn Phòng Rẻ, tập 3: Giường của bà",
    "ma": "K15-27-1",
    "trangThai": "Đang làm",
    "link": "",
@@ -24248,13 +24248,8 @@
    "mucTieu": [
     {
      "tu": "2026-12-28",
-     "den": "2027-01-03",
-     "so": 3
-    },
-    {
-     "tu": "2027-01-04",
      "den": "2027-01-04",
-     "so": 1
+     "so": 3
     }
    ],
    "keHoach": [],
