@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T02:29:47+07:00",
+ "capNhat": "2026-12-29T02:59:47+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -16036,7 +16036,7 @@
    "nenTang": "Facebook",
    "video": "Video 25-1 · Căn Phòng Rẻ, tập 1: Đừng quay mặt ra cửa",
    "ma": "K15-25-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -24250,6 +24250,11 @@
      "tu": "2026-12-28",
      "den": "2027-01-04",
      "so": 3
+    },
+    {
+     "tu": "2027-01-05",
+     "den": "2027-01-05",
+     "so": 1
     }
    ],
    "keHoach": [],
