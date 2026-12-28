@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T07:29:46+07:00",
+ "capNhat": "2026-12-28T07:59:46+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -5737,8 +5737,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/Dhb7C-Juvg0",
    "views": 131,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -5890,8 +5890,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/daicamohawk/reel/DhcHEmWudQA",
    "views": 46,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -6009,8 +6009,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DhcPpdZNdSu",
    "views": 127,
-   "likes": null,
-   "comments": null,
+   "likes": 2,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -6145,8 +6145,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/daicamohawk/reel/DhcYkgWOlbW",
    "views": 107,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -6298,8 +6298,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/lyravoss9/reel/DhckP4NOuNv",
    "views": 127,
-   "likes": null,
-   "comments": null,
+   "likes": 2,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -6366,8 +6366,8 @@
    "trangThai": "Đã đăng",
    "link": "https://www.instagram.com/daicamohawk/reel/Dhco0yau89u",
    "views": 126,
-   "likes": null,
-   "comments": null,
+   "likes": 0,
+   "comments": 0,
    "soLuc": "2026-12-28T06:34:11+07:00",
    "kenhCu": false
   },
@@ -6737,8 +6737,8 @@
    "nenTang": "Facebook",
    "video": "Video GIO-01-1 · Gió lớn, chó lớn đứng hưởng gió, bạn chạy phía sau",
    "ma": "K11-GIO-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2411451082934209",
    "views": null,
    "likes": null,
    "comments": null,
@@ -6754,8 +6754,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-02-1 · Đánh gôn một mình rồi nhún nhảy mặt nghiêm",
    "ma": "K12-CP-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1214482981130979",
    "views": null,
    "likes": null,
    "comments": null,
@@ -6771,8 +6771,8 @@
    "nenTang": "YouTube",
    "video": "Video 11-01-1 · Đút cho miếng cuối rồi bỏ lại đống chén",
    "ma": "K13-11-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/68UHFaZSgDk",
    "views": null,
    "likes": null,
    "comments": null,
@@ -21497,8 +21497,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 39,
-     "nguoiTheoDoiLuc": "2026-12-27T07:06:15+07:00",
+     "nguoiTheoDoi": 54,
+     "nguoiTheoDoiLuc": "2026-12-28T07:31:19+07:00",
      "bai7": 12,
      "baiCoSo7": 12,
      "views7": 13476,
@@ -21514,7 +21514,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "tạm dừng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-27T07:06:36+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:31:40+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -21526,7 +21526,7 @@
      "nenTang": "TikTok",
      "tinhTrang": "tạm dừng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-27T07:06:56+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:32:00+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -21535,7 +21535,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 88
+   "tongTheoDoi": 103
   },
   {
    "kenhId": "K2",
@@ -21578,8 +21578,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 4,
-     "nguoiTheoDoiLuc": "2026-12-27T07:07:17+07:00",
+     "nguoiTheoDoi": 6,
+     "nguoiTheoDoiLuc": "2026-12-28T07:32:21+07:00",
      "bai7": 12,
      "baiCoSo7": 12,
      "views7": 10012,
@@ -21595,7 +21595,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-25T16:16:42+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:32:42+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -21616,7 +21616,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 13
+   "tongTheoDoi": 15
   },
   {
    "kenhId": "K3",
@@ -21659,8 +21659,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 11,
-     "nguoiTheoDoiLuc": "2026-12-27T07:07:59+07:00",
+     "nguoiTheoDoi": 14,
+     "nguoiTheoDoiLuc": "2026-12-28T07:33:03+07:00",
      "bai7": 9,
      "baiCoSo7": 9,
      "views7": 6255,
@@ -21675,8 +21675,8 @@
     {
      "nenTang": "Instagram",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-25T16:17:31+07:00",
+     "nguoiTheoDoi": 1,
+     "nguoiTheoDoiLuc": "2026-12-28T07:33:23+07:00",
      "bai7": 15,
      "baiCoSo7": 15,
      "views7": 1784,
@@ -21701,7 +21701,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 11
+   "tongTheoDoi": 15
   },
   {
    "kenhId": "K4",
@@ -21744,8 +21744,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 21,
-     "nguoiTheoDoiLuc": "2026-12-27T07:08:40+07:00",
+     "nguoiTheoDoi": 26,
+     "nguoiTheoDoiLuc": "2026-12-28T07:33:44+07:00",
      "bai7": 11,
      "baiCoSo7": 11,
      "views7": 10501,
@@ -21761,7 +21761,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-27T07:09:01+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:34:05+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -21773,7 +21773,7 @@
      "nenTang": "TikTok",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-27T07:09:21+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:34:26+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -21782,7 +21782,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 87,
+   "tongTheoDoi": 92,
    "mucTieu": [
     {
      "tu": "2026-12-22",
@@ -21855,8 +21855,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 15,
-     "nguoiTheoDoiLuc": "2026-12-27T07:09:43+07:00",
+     "nguoiTheoDoi": 33,
+     "nguoiTheoDoiLuc": "2026-12-28T07:34:47+07:00",
      "bai7": 12,
      "baiCoSo7": 12,
      "views7": 76776,
@@ -21872,7 +21872,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
-     "nguoiTheoDoiLuc": "2026-12-27T07:10:04+07:00",
+     "nguoiTheoDoiLuc": "2026-12-28T07:35:07+07:00",
      "bai7": 16,
      "baiCoSo7": 16,
      "views7": 1745,
@@ -21897,7 +21897,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 26,
+   "tongTheoDoi": 44,
    "choDuyet": [
     {
      "tu": "2027-01-02",
@@ -22058,8 +22058,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 3,
-     "nguoiTheoDoiLuc": "2026-12-27T07:10:45+07:00",
+     "nguoiTheoDoi": 6,
+     "nguoiTheoDoiLuc": "2026-12-28T07:35:49+07:00",
      "bai7": 3,
      "baiCoSo7": 3,
      "views7": 2293,
@@ -22096,7 +22096,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 3,
+   "tongTheoDoi": 6,
    "mucTieu": [
     {
      "tu": "2026-12-26",
@@ -22223,8 +22223,8 @@
    "soSanhVoiNgay": "2026-12-27",
    "tongFb": 24038,
    "soBaiFb": 6,
-   "tongBaiFb": 6,
-   "bai7": 12,
+   "tongBaiFb": 7,
+   "bai7": 13,
    "baiCoSo7": 12,
    "views7": 24189,
    "tbViews": 2016,
@@ -22241,7 +22241,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 16,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 6,
+     "bai7": 7,
      "baiCoSo7": 6,
      "views7": 24038,
      "tbViews": 4006,
@@ -22335,8 +22335,8 @@
    "soSanhVoiNgay": "2026-12-27",
    "tongFb": 2513,
    "soBaiFb": 4,
-   "tongBaiFb": 4,
-   "bai7": 8,
+   "tongBaiFb": 5,
+   "bai7": 9,
    "baiCoSo7": 8,
    "views7": 7676,
    "tbViews": 960,
@@ -22353,7 +22353,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 2,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 4,
+     "bai7": 5,
      "baiCoSo7": 4,
      "views7": 2513,
      "tbViews": 628,
@@ -22367,8 +22367,8 @@
     {
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": null,
-     "nguoiTheoDoiLuc": null,
+     "nguoiTheoDoi": 3,
+     "nguoiTheoDoiLuc": "2026-12-28T07:36:30+07:00",
      "bai7": 4,
      "baiCoSo7": 4,
      "views7": 5163,
@@ -22405,7 +22405,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 2,
+   "tongTheoDoi": 5,
    "mucTieu": [
     {
      "tu": "2026-12-26",
@@ -22442,7 +22442,7 @@
    "tongFb": 1871,
    "soBaiFb": 6,
    "tongBaiFb": 7,
-   "bai7": 13,
+   "bai7": 14,
    "baiCoSo7": 12,
    "views7": 2579,
    "tbViews": 215,
@@ -22474,8 +22474,8 @@
      "nenTang": "YouTube",
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
-     "nguoiTheoDoiLuc": "2026-12-27T07:11:47+07:00",
-     "bai7": 6,
+     "nguoiTheoDoiLuc": "2026-12-28T07:36:51+07:00",
+     "bai7": 7,
      "baiCoSo7": 6,
      "views7": 708,
      "tbViews": 118,
@@ -23171,21 +23171,21 @@
    },
    "K11": {
     "nguoiTheoDoi": 16,
-    "bai7": 12,
+    "bai7": 13,
     "baiCoSo7": 12,
     "views7": 24189,
     "tbViews": 2016
    },
    "K12": {
     "nguoiTheoDoi": 2,
-    "bai7": 8,
+    "bai7": 9,
     "baiCoSo7": 8,
     "views7": 7676,
     "tbViews": 960
    },
    "K13": {
     "nguoiTheoDoi": 1,
-    "bai7": 13,
+    "bai7": 14,
     "baiCoSo7": 12,
     "views7": 2579,
     "tbViews": 215
@@ -23207,14 +23207,14 @@
   }
  },
  "soLieuDung": [],
- "soLieuCapNhat": "2026-12-28T07:25:06+07:00",
+ "soLieuCapNhat": "2026-12-28T07:30:58+07:00",
  "nenTangLuc": {
   "Instagram": "2026-12-28T06:35:01+07:00",
   "YouTube": "2026-12-28T07:25:06+07:00",
   "Facebook": "2026-12-28T06:34:11+07:00",
-  "TikTok": "2026-12-27T07:05:54+07:00"
+  "TikTok": "2026-12-28T07:30:58+07:00"
  },
  "soLieuLoi": {
-  "Instagram (thích, bình luận)": "2026-12-28T06:42:18+07:00 3 trang bài liền nhau không có số liệu"
+  "Người theo dõi": "2026-12-28T07:36:51+07:00 không thấy số: K8 YouTube, K11 YouTube"
  }
 }
