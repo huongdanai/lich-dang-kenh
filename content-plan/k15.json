@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T16:47:02+07:00",
+ "capNhat": "2026-12-28T17:25:42+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -452,6 +452,88 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-31",
    "gioDang": "16:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-12-1",
+   "stt": 12,
+   "mauGoc": {
+    "stt": 12,
+    "link": "https://www.tiktok.com/@dubox20/video/7718172090947341582",
+    "tieuDe": "Hai Lần Chớp Đèn, tập 1: Tầng năm",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Lâm đứng ở cửa sổ chòi, giơ đèn pin chớp hai cái về toà nhà tối bên kia sân",
+    "Cảnh 2: Cận Lâm cầm bộ đàm, cười",
+    "Cảnh 3: Lâm quay lưng về máy, nhìn ra toà nhà năm tầng tối om",
+    "Cảnh 4: Toàn cảnh toà nhà tối. Một cửa sổ tầng năm chớp sáng hai cái, đúng nhịp Lâm vừa chớp",
+    "Cảnh 5: Qua vai Lâm, thấy lưng anh. Ánh đèn bên kia hiện ở tầng ba, tắt, rồi hiện ở tầng một",
+    "Cảnh 6: Cận Lâm quay phắt lại, một vệt sáng quét ngang mặt anh",
+    "Cảnh 7: Đặc tả khe dưới cửa chòi. Ánh đèn bên ngoài chớp hai cái"
+   ],
+   "thoaiVi": [
+    "Lâm: Có ai không?",
+    "Lâm: Chớp chơi thôi. Toà đó bỏ trống mà.",
+    "Chị Diệu (qua bộ đàm): Đừng giỡn, anh Lâm. Tầng năm khoá mười năm nay rồi.",
+    "Lâm (chỉ nghe tiếng): Hai cái… y như tui vừa chớp.",
+    "Lâm (quay lưng): Chị Diệu, nó xuống tầng ba rồi. Giờ… tầng một!",
+    "Lâm: Nó… ở ngay ngoài cửa.",
+    "Chị Diệu (qua bộ đàm): Anh Lâm! Đừng mở!"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-13-1",
+   "stt": 13,
+   "mauGoc": {
+    "stt": 13,
+    "link": "https://www.tiktok.com/@dubox20/video/7718172090947341582",
+    "tieuDe": "Hai Lần Chớp Đèn, tập 2: Người bên kia sân",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Lâm giật mạnh cửa chòi. Bên ngoài không có ai",
+    "Cảnh 2: Cận Lâm cúi soi đèn, một hàng dấu giày bụi xi măng đi về phía toà nhà",
+    "Cảnh 3: Lâm bước vào căn phòng trống tầng năm, tường bong, cửa sổ vỡ kính",
+    "Cảnh 4: Từ cửa sổ tầng năm nhìn xuống. Chòi bảo vệ sáng đèn, bên trong có một bảo vệ cùng áo, giơ đèn pin chớp hai cái",
+    "Cảnh 5: Cận Lâm bên cửa sổ vỡ, ánh đèn chớp trên mặt, tay bấm đèn hai cái đáp lại",
+    "Cảnh 6: Lâm đứng trước cửa chòi mở toang, thở dốc. Bên trong chỉ có chiếc ghế trống còn xoay",
+    "Cảnh 7: Toàn cảnh toà nhà tối. Cửa sổ tầng năm lại chớp hai cái"
+   ],
+   "thoaiVi": [
+    "Lâm: Ai đó?",
+    "Lâm: Dấu giày… đi qua toà nhà bên kia.",
+    "Lâm: Tầng năm rồi. Có ai ở đây không?",
+    "Lâm (chỉ nghe tiếng): Chòi của tui… ai đang đứng trong đó?",
+    "Lâm: Áo đó, đèn đó… là tui! Đừng có qua đây!",
+    "Lâm: Cửa mở rồi… mà trong này không có ai.",
+    "Chị Diệu (qua bộ đàm): Anh Lâm, tầng năm lại chớp đèn kìa."
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "12:10",
    "linkBaiDang": ""
   }
  ]
