@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-28T15:21:47+07:00",
+ "capNhat": "2026-12-28T16:20:32+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -370,6 +370,47 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "20:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K15-10-1",
+   "stt": 10,
+   "mauGoc": {
+    "stt": 10,
+    "link": "https://www.tiktok.com/@trinh_nguyenstc/video/7657899684056288520",
+    "tieuDe": "Ba Ổ Khoá, tập 2: Người trong phòng",
+    "thoiLuongGiay": 28
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "",
+   "boiCanhMoi": "Đời thường, ban đêm, ánh sáng thường.",
+   "tomTatCanh": [
+    "Cảnh 1: Cửa hé một gang, sợi xích căng ngang. Vy nhìn ra, mặt tái",
+    "Cảnh 2: Cận Thảo, ngạc nhiên, giọng vẫn hiền",
+    "Cảnh 3: Cận Vy qua khe cửa. Mắt Vy nhìn lệch sang bên, không nhìn đúng chỗ Thảo đứng",
+    "Cảnh 4: Tấm gương cũ ở hành lang. Trong gương có bức tường, ngọn đèn, cánh cửa hé, nhưng không có Thảo. Ở mép khung thấy vai áo Thảo đang đứng ngay trước gương",
+    "Cảnh 5: Cận Vy, mắt rưng, nói vào khoảng tối",
+    "Cảnh 6: Cận Thảo nhìn xuống bàn tay mình, rồi ngước lên",
+    "Cảnh 7: Đặc tả mặt trong cánh cửa. Tay Vy khép cửa, cài lần lượt ba ổ khoá"
+   ],
+   "thoaiVi": [
+    "Vy: Đừng vô đây!",
+    "Thảo: Chị là ai? Sao ở trong nhà bà Năm?",
+    "Vy: Ai đó? Tui chăm bà Năm hai năm nay, có hẹn ai đâu.",
+    "Thảo (chỉ nghe tiếng): Cái gương này… sao không có tui ở trong?",
+    "Vy: Đêm nào cũng có bước chân tới đây. Rồi có ai gõ ba tiếng.",
+    "Thảo: Vậy… người đêm nào cũng gõ cửa… là tui?",
+    "Vy (chỉ nghe tiếng): Bà ơi, cổ lại tới!"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-gen",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "12:10",
    "linkBaiDang": ""
   }
  ]
