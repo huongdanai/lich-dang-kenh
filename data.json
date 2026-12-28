@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T02:59:47+07:00",
+ "capNhat": "2026-12-29T03:59:47+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -16376,7 +16376,7 @@
    "nenTang": "Facebook",
    "video": "Video 26-1 · Căn Phòng Rẻ, tập 2: Mỗi đêm một đoạn",
    "ma": "K15-26-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -16614,7 +16614,7 @@
    "nenTang": "Facebook",
    "video": "Video 27-1 · Căn Phòng Rẻ, tập 3: Giường của bà",
    "ma": "K15-27-1",
-   "trangThai": "Đang làm",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -24248,13 +24248,8 @@
    "mucTieu": [
     {
      "tu": "2026-12-28",
-     "den": "2027-01-04",
-     "so": 3
-    },
-    {
-     "tu": "2027-01-05",
      "den": "2027-01-05",
-     "so": 1
+     "so": 3
     }
    ],
    "keHoach": [],
