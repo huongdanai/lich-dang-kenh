@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-28T10:55:16+07:00",
+ "capNhat": "2026-12-28T11:56:10+07:00",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -1019,8 +1019,8 @@
    "model": "",
    "doPhanGiai": "",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "20:52",
+   "ngayDuKien": "2027-01-11",
+   "gioDang": "10:45",
    "linkBaiDang": ""
   },
   {
@@ -2527,6 +2527,47 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-10",
    "gioDang": "16:45",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-SG-01-1",
+   "stt": 59,
+   "mauGoc": {
+    "stt": 59,
+    "link": "https://www.instagram.com/reel/DhDclSjttjN/",
+    "tieuDe": "Năm từ khoá quay phim cho video AI bớt nhựa (mẫu gửi 28/12)",
+    "thoiLuongGiay": 59
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một người dẫn đội nón, cầm mic nói vào máy",
+   "nhanVatMoi": "Nam và nữ chính K4 thay nhau dẫn, cầm mic, trang phục đã chốt. Người trong cảnh minh hoạ là người Việt hư cấu.",
+   "boiCanhMoi": "phòng làm việc nhỏ, tường kem, rèm cửa sổ, kệ sắt; nửa trên là cảnh minh hoạ, nửa dưới là người dẫn",
+   "tomTatCanh": [
+    "Mở bài: chó tha dép chạy trong hẻm, chú lái ghe quay bằng phim cũ. Chữ: 5 TỪ KHOÁ CỦA DÂN QUAY PHIM",
+    "Handheld: chú rượt theo con chó, chị bán cá chạy qua chợ",
+    "Rack focus: nét chuyển từ ly cà phê phin qua chú vá xe, có so chưa gõ và có gõ",
+    "Natural light: bà cụ lặt rau bên cửa sổ, xe bánh mì dưới đèn đường",
+    "35mm film grain: chú lái ghe, có so chưa gõ và có gõ",
+    "POV: hai tay giở nắp nồi bánh chưng, hơi nước ùa lên rồi hiện ra bánh",
+    "Kết: bảng năm từ khoá, chép câu lệnh ở phần mô tả"
+   ],
+   "thoaiVi": [
+    "Nam: Dân quay phim có năm từ khoá, gõ vô là video AI nhìn không ra AI.",
+    "Nữ: Đầu tiên là handheld, tức là máy cầm tay. Hình rung nhẹ tự nhiên, y như có người cầm điện thoại quay. Chớ không mượt quá mức như AI hồi giờ.",
+    "Nam: Thứ hai là rack focus, hay gọi là kéo nét. Đang nét ở món đồ gần, nó chuyển qua chỗ xa. Giống mấy anh quay phim xoay ống kính vậy đó.",
+    "Nữ: Thứ ba là natural light, ánh sáng tự nhiên. Không phải kiểu canh đèn như trong studio. Đèn đường cũng được, nắng ngoài cửa cũng được. Vậy là video AI nhìn y ngoài đời.",
+    "Nam: Thứ tư là ba lăm li film grain, tức là hạt phim. Hình có hạt, có xước chút xíu. Nên da với đồ vật đỡ bị láng kiểu nhựa của AI.",
+    "Nữ: Cuối cùng là POV, góc nhìn thứ nhất. Máy quay lúc này là đôi mắt của nhân vật luôn. Thấy hai bàn tay giở nắp nồi, là mình thấy như đang đứng đó.",
+    "Nam: Câu lệnh của cả năm từ, tụi tui để sẵn ở phần mô tả. Ai cần thì chép về xài, rồi theo dõi tụi tui nha."
+   ],
+   "nhac": "Island Beat, Arulo, nhạc miễn phí bản quyền",
+   "thoiLuongGiay": 57,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-04",
+   "gioDang": "20:52",
    "linkBaiDang": ""
   }
  ]
