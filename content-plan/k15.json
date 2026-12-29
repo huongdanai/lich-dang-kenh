@@ -1,7 +1,7 @@
 {
  "kenhId": "K15",
  "tenKenh": "Phim Một Chén Trà",
- "capNhat": "2026-12-29T03:50:00+07:00",
+ "capNhat": "2026-12-29T12:11:30+07:00",
  "videos": [
   {
    "id": "K15-01-1",
@@ -162,10 +162,10 @@
    "thoiLuongGiay": null,
    "model": "",
    "doPhanGiai": "",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-29",
    "gioDang": "12:10",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1531369628878233"
   },
   {
    "id": "K15-05-1",
