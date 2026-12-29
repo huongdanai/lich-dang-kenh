@@ -76,7 +76,7 @@ function late(r){return r.trangThai=="Cần kiểm"&&Date.now()-new Date(r.ngay+
 function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Không lên"&&r.trangThai!="Đang làm"&&r.trangThai!="Trang tạm mất"&&(r.trangThai!="Tạm dừng"||r.ngay>TODAY)&&!late(r)}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
-function unread(r){if(r.kenhCu)return"kênh cũ";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
+function unread(r){if(r.kenhCu)return"kênh cũ";if(r.trangMat)return"Trang cũ đã mất";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
  return l&&(n>TODAY||n==TODAY&&new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Ho_Chi_Minh"})<"08:00")&&r.ngay+"T"+r.gio>l.slice(0,16)?"có số lúc 08:00 "+dmy(n).slice(0,5):"chưa đọc được số"}
 function matrix(){
  var fb=D.rows.filter(function(r){return r.nenTang=="Facebook"});
