@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T08:29:47+07:00",
+ "capNhat": "2026-12-29T08:59:47+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -8385,8 +8385,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-02-1 · Bế người rồi biến thành mèo (phố)",
    "ma": "K1-CP-02-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1456950403177343",
    "views": null,
    "likes": null,
    "comments": null,
@@ -24140,8 +24140,8 @@
    "soSanhVoiNgay": "2026-12-28",
    "tongFb": 99460,
    "soBaiFb": 54,
-   "tongBaiFb": 54,
-   "bai7": 31,
+   "tongBaiFb": 55,
+   "bai7": 32,
    "baiCoSo7": 31,
    "views7": 52824,
    "tbViews": 1704,
@@ -24158,7 +24158,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-29T07:00:55+07:00",
-     "bai7": 16,
+     "bai7": 17,
      "baiCoSo7": 16,
      "views7": 37496,
      "tbViews": 2344,
@@ -26090,7 +26090,7 @@
   "2026-12-29": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 31,
+    "bai7": 32,
     "baiCoSo7": 31,
     "views7": 52824,
     "tbViews": 1704
