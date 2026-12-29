@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T17:29:48+07:00",
+ "capNhat": "2026-12-29T17:31:36+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -9141,6 +9141,24 @@
    "nenTang": "YouTube",
    "video": "Video CP-22-1 · Leo giữa hai vách cao rồi lộn xuống",
    "ma": "K3-CP-22-1",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/1gExaCtMS_c",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2026-12-29",
+   "gio": "17:42",
+   "gioYT": "",
+   "kenhId": "K16",
+   "kenh": "AI quá dễ",
+   "nenTang": "Facebook",
+   "video": "Video 01-1 · Tập 1: Căn phòng không có việc (mẫu @baubang.vn, Nhật Bản không sa th…",
+   "ma": "K16-01-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -9250,6 +9268,24 @@
    "video": "Video 09-01-1 · Bộ đồ siêu nhân ánh kim",
    "ma": "K14-09-01-1",
    "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2026-12-29",
+   "gio": "19:30",
+   "gioYT": "",
+   "kenhId": "K16",
+   "kenh": "AI quá dễ",
+   "nenTang": "YouTube",
+   "video": "Video 01-1 · Tập 1: Căn phòng không có việc (mẫu @baubang.vn, Nhật Bản không sa th…",
+   "ma": "K16-01-1",
+   "trangThai": "Tạm dừng",
    "link": "",
    "views": null,
    "likes": null,
@@ -25575,6 +25611,13 @@
    "nenTang": "TikTok",
    "trangThai": "Chưa lên lịch",
    "ghiChu": "Chưa có tài khoản"
+  },
+  {
+   "kenhId": "K16",
+   "kenh": "AI quá dễ",
+   "nenTang": "TikTok",
+   "trangThai": "Chưa lên lịch",
+   "ghiChu": "Chưa có tài khoản"
   }
  ],
  "tamDung": [
@@ -25610,7 +25653,8 @@
   "K12": false,
   "K13": false,
   "K14": false,
-  "K15": false
+  "K15": false,
+  "K16": false
  },
  "tongKenh": [
   {
@@ -25854,7 +25898,7 @@
    "tongFb": 11998,
    "soBaiFb": 42,
    "tongBaiFb": 45,
-   "bai7": 52,
+   "bai7": 53,
    "baiCoSo7": 44,
    "views7": 20379,
    "tbViews": 463,
@@ -25887,7 +25931,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 16,
      "nguoiTheoDoiLuc": "2026-12-29T07:57:05+07:00",
-     "bai7": 14,
+     "bai7": 15,
      "baiCoSo7": 12,
      "views7": 8961,
      "tbViews": 747,
@@ -27065,6 +27109,86 @@
     "tu": "2027-01-06",
     "chu": "Chưa có plan"
    }
+  },
+  {
+   "kenhId": "K16",
+   "kenh": "AI quá dễ",
+   "nguoiTheoDoi": null,
+   "nguoiTheoDoiLuc": null,
+   "tangGiam": null,
+   "soSanhVoiNgay": null,
+   "tongFb": null,
+   "soBaiFb": 0,
+   "tongBaiFb": 0,
+   "bai7": 0,
+   "baiCoSo7": 0,
+   "views7": null,
+   "tbViews": null,
+   "trungVi": null,
+   "top": null,
+   "theoNenTang": [
+    {
+     "nenTang": "Facebook",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "YouTube",
+     "tinhTrang": "chưa đăng",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "Instagram",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    },
+    {
+     "nenTang": "TikTok",
+     "tinhTrang": "chưa có kênh",
+     "nguoiTheoDoi": null,
+     "nguoiTheoDoiLuc": null,
+     "bai7": 0,
+     "baiCoSo7": 0,
+     "views7": null,
+     "tbViews": null,
+     "trungVi": null,
+     "top": null
+    }
+   ],
+   "tongTheoDoi": null,
+   "mucTieu": [
+    {
+     "tu": "2026-12-29",
+     "den": "2026-12-29",
+     "so": 1
+    }
+   ],
+   "keHoach": [],
+   "hetPlan": {
+    "tu": "2026-12-30",
+    "chu": "Chưa có plan"
+   }
   }
  ],
  "lichSuTong": {
@@ -27561,7 +27685,7 @@
    },
    "K3": {
     "nguoiTheoDoi": 0,
-    "bai7": 52,
+    "bai7": 53,
     "baiCoSo7": 44,
     "views7": 20379,
     "tbViews": 463
@@ -27635,6 +27759,13 @@
     "baiCoSo7": 3,
     "views7": 685,
     "tbViews": 228
+   },
+   "K16": {
+    "nguoiTheoDoi": null,
+    "bai7": 0,
+    "baiCoSo7": 0,
+    "views7": null,
+    "tbViews": null
    }
   }
  },
