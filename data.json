@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-29T19:29:48+07:00",
+ "capNhat": "2026-12-29T19:59:48+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -9285,8 +9285,8 @@
    "nenTang": "YouTube",
    "video": "Video 01-1 · Tập 1: Căn phòng không có việc (mẫu @baubang.vn, Nhật Bản không sa th…",
    "ma": "K16-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/ZPiQ1akMRDo",
    "views": null,
    "likes": null,
    "comments": null,
@@ -27126,7 +27126,7 @@
    "tongFb": null,
    "soBaiFb": 0,
    "tongBaiFb": 1,
-   "bai7": 1,
+   "bai7": 2,
    "baiCoSo7": 0,
    "views7": null,
    "tbViews": null,
@@ -27147,10 +27147,10 @@
     },
     {
      "nenTang": "YouTube",
-     "tinhTrang": "chưa đăng",
+     "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 0,
+     "bai7": 1,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -27768,7 +27768,7 @@
    },
    "K16": {
     "nguoiTheoDoi": null,
-    "bai7": 1,
+    "bai7": 2,
     "baiCoSo7": 0,
     "views7": null,
     "tbViews": null
