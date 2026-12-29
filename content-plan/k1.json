@@ -1,7 +1,7 @@
 {
  "kenhId": "K1",
  "tenKenh": "AI Như Thật",
- "capNhat": "2026-12-29T15:21:28+07:00",
+ "capNhat": "2026-12-29T17:14:12+07:00",
  "videos": [
   {
    "id": "K1-CP-12-1",
@@ -994,36 +994,40 @@
    "linkBaiDang": "https://www.facebook.com/reel/2300462570890106"
   },
   {
-   "id": "K1-CP-30-1",
+   "id": "K1-CP-46-1",
    "stt": 23,
    "mauGoc": {
-    "stt": 30,
-    "link": "https://www.tiktok.com/@callejerodigital/video/7515652496799386885",
-    "tieuDe": "Phóng viên nói đường an toàn, sau lưng ai cũng sụp ổ gà",
-    "thoiLuongGiay": 21
+    "stt": 46,
+    "link": "https://www.youtube.com/watch?v=K3PT9y4YwqQ",
+    "tieuDe": "Vy xuyên không về Thăng Long năm 1010",
+    "thoiLuongGiay": 31
    },
    "bienThe": 1,
-   "loaiBienThe": "thay-nguoi",
-   "nhanVatGoc": "Phóng viên mặc vest cạnh ổ gà ngập nước, xe bắp, người đạp xe, người đi bộ lần lượt sụp xuống",
-   "nhanVatMoi": "Minh (phóng viên); Chú Tám; Việt; Đạt",
-   "boiCanhMoi": "Đường phố Việt Nam ngày mưa, ổ gà ngập nước",
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái xuyên không quay vlog, được dẫn tham quan cung điện cổ",
+   "nhanVatMoi": "Vy; Quan nhà Lý (hư cấu); Lính gác (hư cấu)",
+   "boiCanhMoi": "Sân điện và hành lang Thăng Long thời Lý, rồi hoàng hôn sông Hồng",
    "tomTatCanh": [
-    "Cảnh 1 (0-8s): xe bắp sụp ổ gà",
-    "Cảnh 2 (8-15s): người đạp xe lao xuống",
-    "Cảnh 3 (15-21s): người đi bộ sụp xuống"
+    "Cảnh 1 (0-9s): Vy quay vlog ở sân điện, quan ra đón",
+    "Cảnh 2 (9-17s): lính ghé mặt vào gậy tự chụp, quan nhắc giữ phép",
+    "Cảnh 3 (17-26s): quan kể tên Thăng Long và Chiếu dời đô",
+    "Cảnh 4 (26-31s): Vy đứng bên sông Hồng lúc hoàng hôn"
    ],
    "thoaiVi": [
-    "[0-5s] Minh: Con đường này hoàn toàn an toàn cho bà con nha.",
-    "[5-8s] Minh: Trời ơi, đi luôn xe bắp rồi!",
-    "[8-12s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
-    "[12-15s] Minh: Trời ơi, đi luôn anh xe đạp rồi!",
-    "[15-20s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
-    "Chữ trên hình: không có tiêu đề, không phụ đề (mẫu không có)"
+    "[0-9s] Vy: Ê, tui đang ở Thăng Long, hơn ngàn năm trước nè!",
+    "[0-9s] Quan: Vy ơi, cô tới rồi hả? Tin báo từ sáng, ai cũng chờ đó!",
+    "[0-9s] Vy: Hả? Biết tên tui luôn hả?",
+    "[9-17s] Vy: Quan nói gì với ảnh vậy?",
+    "[9-17s] Quan: Ta nhắc ảnh: đây là kinh đô của nhà vua, giữ phép đó!",
+    "[17-20s] Quan: Tên mới là Thăng Long, nghĩa là rồng bay lên.",
+    "[20-26s] Quan: Chiếu dời đô nói chỗ này có thế rồng cuộn hổ ngồi đó.",
+    "[20-26s] Vy: Nghe sang dữ ha.",
+    "[26-31s] Vy: Ai dè chỗ này giờ là Hà Nội mình nè!"
    ],
-   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
-   "thoiLuongGiay": 21,
+   "nhac": "Không nhạc nền; tiếng nói, tiếng môi trường và vài tiếng động",
+   "thoiLuongGiay": 31,
    "model": "magic-video",
-   "doPhanGiai": "720p",
+   "doPhanGiai": "1080p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2026-12-30",
    "gioDang": "12:00",
@@ -2952,6 +2956,42 @@
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-02-15",
+   "gioDang": "12:00",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K1-CP-30-1",
+   "stt": 71,
+   "mauGoc": {
+    "stt": 30,
+    "link": "https://www.tiktok.com/@callejerodigital/video/7515652496799386885",
+    "tieuDe": "Phóng viên nói đường an toàn, sau lưng ai cũng sụp ổ gà",
+    "thoiLuongGiay": 21
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Phóng viên mặc vest cạnh ổ gà ngập nước, xe bắp, người đạp xe, người đi bộ lần lượt sụp xuống",
+   "nhanVatMoi": "Minh (phóng viên); Chú Tám; Việt; Đạt",
+   "boiCanhMoi": "Đường phố Việt Nam ngày mưa, ổ gà ngập nước",
+   "tomTatCanh": [
+    "Cảnh 1 (0-8s): xe bắp sụp ổ gà",
+    "Cảnh 2 (8-15s): người đạp xe lao xuống",
+    "Cảnh 3 (15-21s): người đi bộ sụp xuống"
+   ],
+   "thoaiVi": [
+    "[0-5s] Minh: Con đường này hoàn toàn an toàn cho bà con nha.",
+    "[5-8s] Minh: Trời ơi, đi luôn xe bắp rồi!",
+    "[8-12s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
+    "[12-15s] Minh: Trời ơi, đi luôn anh xe đạp rồi!",
+    "[15-20s] Minh: Tuy ổ gà sâu, nhưng không gây nguy hiểm cho người đi bộ.",
+    "Chữ trên hình: không có tiêu đề, không phụ đề (mẫu không có)"
+   ],
+   "nhac": "Không nhạc nền; chỉ tiếng nói và âm thanh môi trường đi kèm video",
+   "thoiLuongGiay": 21,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-02-16",
    "gioDang": "12:00",
    "linkBaiDang": ""
   }
