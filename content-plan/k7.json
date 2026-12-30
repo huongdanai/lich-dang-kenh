@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-30T12:34:22+07:00",
+ "capNhat": "2026-12-30T15:27:05+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1847,6 +1847,37 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-08",
    "gioDang": "15:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K7-CP-23-1",
+   "stt": 62,
+   "mauGoc": {
+    "stt": 23,
+    "link": "https://www.instagram.com/reel/DhCItOGTxak/",
+    "tieuDe": "Nhà và chỗ làm: dạo này sống sao rồi?",
+    "thoiLuongGiay": 14
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Cô gái tóc đen dài chạy từ cửa nhà sang cửa chỗ làm rồi lê về, ba ngày liền",
+   "nhanVatMoi": "Nữ chính tóc nâu ngang vai; ngày một vest xanh cobalt, ngày hai blouse kem và chân váy nâu, ngày ba sơ mi satin đỏ rượu và quần đen",
+   "boiCanhMoi": "Hành lang có hai cửa mở cạnh nhau: căn hộ nhỏ tường gạch đỏ ở New York và văn phòng đèn trắng",
+   "tomTatCanh": [
+    "Cảnh 1 (0-4s): ngày một, nhảy lò cò xỏ giày rồi lao vào chỗ làm; ra về đờ đẫn, đổ sấp xuống giường. Chữ như mẫu: 'How's life going?', 'me:', 'home', 'work'",
+    "Cảnh 2 (4-8s): ngày hai, vừa dụi mắt vừa dặm phấn đi làm; ra về nghe điện thoại, vai xuôi",
+    "Cảnh 3 (8-14s): ngày ba, búi vội tóc rồi đi làm; xách túi đồ ăn lê từng bước về tới cửa nhà"
+   ],
+   "thoaiVi": [
+    "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
+   ],
+   "nhac": "Nhạc nền theo mẫu #23 trộn với âm thanh hiện trường",
+   "thoiLuongGiay": null,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "dang-lam",
+   "ngayDuKien": "2027-01-03",
+   "gioDang": "12:30",
    "linkBaiDang": ""
   }
  ]
