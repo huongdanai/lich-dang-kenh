@@ -11,7 +11,7 @@ button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
 #dayPick{display:inline-flex;align-items:center;gap:6px;padding:0 9px;border:1px solid #c5cad0;border-radius:6px;background:#fff;cursor:pointer}#dayPick input{border:0;background:none;color:inherit;font:inherit;padding:5px 0;min-width:112px;outline:0}#dayPick:focus-within{outline:2px solid #8fb0ff;outline-offset:1px}
 #dayPick.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8;color-scheme:dark}
 .s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
-.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Chờ-đăng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Đang-làm{background:#fff3c4;color:#6b5200}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn,.s-Không-lên,.s-Tạm-dừng,.s-Trang-tạm-mất{background:#e6e8eb;color:#444}
+.s-Đã-đăng{background:#d6f3dc;color:#14532d}.s-Chưa-có-link{background:#e9defa;color:#4c2a85}.s-Đã-hẹn{background:#dbe8ff;color:#1e3a8a}.s-Chờ-đăng{background:#d9f0f5;color:#0b4a5a}.s-Chờ-bản-sạch{background:#eadff2;color:#5a2a78}.s-Đang-làm{background:#fff3c4;color:#6b5200}.s-Cần-kiểm{background:#ffe9b8;color:#7a4b00}.s-Dừng\,-chờ-Sếp-duyệt{background:#e6e8eb;color:#444}.s-Trống{background:#fbd5d5;color:#8a1c1c}.s-Tạm-hoãn,.s-Không-lên,.s-Tạm-dừng,.s-Trang-tạm-mất{background:#e6e8eb;color:#444}
 .wrap{overflow-x:auto;background:#fff;border:1px solid #dcdfe3;border-radius:8px}
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:6px 9px;text-align:left;white-space:nowrap}th{background:#fafbfc;font-size:12px;position:sticky;top:0}
 td.v{white-space:normal;min-width:150px}tr.today td:first-child{border-left:4px solid #1d4ed8}tr.day td{background:#eef2f6;font-weight:600}
@@ -53,7 +53,7 @@ details{background:#fff;border:1px solid #dcdfe3;border-radius:8px;padding:8px 1
 </main>
 <script>
 var D=null,day="from",showEmpty=false,wk=null,shownW=null,today=function(){return new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Ho_Chi_Minh"})},TODAY=today();
-var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Chờ đăng","Đã duyệt, có giờ, tới giờ máy tự đăng (tính là đủ)"],["Đã hẹn","Đã hẹn sẵn trên Facebook hoặc YouTube, tới giờ tự lên"],["Đang làm","Video đang làm, chưa duyệt (chưa tính là đủ)"],["Cần kiểm","Đã tới giờ đăng, đang chờ xác nhận bài lên; chờ quá lâu thì báo đỏ"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trang tạm mất","Trang Facebook của kênh đang không dùng được, bài chưa đăng"],["Tạm dừng","Lịch đăng của kênh đang tắt, bài chưa đăng"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
+var ST=[["Đã đăng","Đã lên, có link"],["Chưa có link","Đã đăng nhưng thiếu link"],["Chờ đăng","Đã duyệt, có giờ, tới giờ máy tự đăng (tính là đủ)"],["Đã hẹn","Đã hẹn sẵn trên Facebook hoặc YouTube, tới giờ tự lên"],["Đang làm","Video đang làm, chưa duyệt (chưa tính là đủ)"],["Dừng, chờ Sếp duyệt","Video chưa xong, đã dừng làm, chờ Sếp duyệt kế hoạch (chưa tính là đủ)"],["Cần kiểm","Đã tới giờ đăng, đang chờ xác nhận bài lên; chờ quá lâu thì báo đỏ"],["Chờ bản sạch","Instagram: chờ bản không chữ, chưa được đăng"],["Không lên","Đã hẹn nhưng bài không lên Trang"],["Trang tạm mất","Trang Facebook của kênh đang không dùng được, bài chưa đăng"],["Tạm dừng","Lịch đăng của kênh đang tắt, bài chưa đăng"],["Trống","Chưa có video"],["Tạm hoãn","Nền tảng tạm dừng"]];
 var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function isDate(d){return/^\d/.test(d)}
@@ -71,9 +71,10 @@ function info(k){return(D.tongKenh||[]).filter(function(t){return t.kenhId==k})[
 function at(m,d){return(m||[]).reduce(function(s,x){return d>=x.tu&&(!x.den||d<=x.den)?x.so:s},0)}
 function quota(d,k){return at(info(k).keHoach,d)||at(info(k).mucTieu,d)}
 function wip(rs){return rs.filter(function(r){return r.trangThai=="Đang làm"}).length}
+function hold(rs){return rs.filter(function(r){return r.trangThai=="Dừng, chờ Sếp duyệt"}).length}
 // Past its time and still not confirmed. Posts scheduled on the platform itself (K1, K2, K7 until 27/12) get their link in two rounds a day, so they wait longer.
 function late(r){return r.trangThai=="Cần kiểm"&&Date.now()-new Date(r.ngay+"T"+(r.gio||"23:59")+":00+07:00")>(r.ngay<="2026-12-27"&&/^K[127]$/.test(r.kenhId)?240:90)*6e4}
-function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Không lên"&&r.trangThai!="Đang làm"&&r.trangThai!="Trang tạm mất"&&(r.trangThai!="Tạm dừng"||r.ngay>TODAY)&&!late(r)}
+function isSet(r){return r.video&&r.trangThai!="Trống"&&r.trangThai!="Tạm hoãn"&&r.trangThai!="Không lên"&&r.trangThai!="Đang làm"&&r.trangThai!="Dừng, chờ Sếp duyệt"&&r.trangThai!="Trang tạm mất"&&(r.trangThai!="Tạm dừng"||r.ngay>TODAY)&&!late(r)}
 function kname(r){return r.kenhId+" "+r.kenh}
 function fmt(n){return n.toLocaleString("vi-VN")}
 function unread(r){if(r.kenhCu)return"kênh cũ";if(r.trangMat)return"Trang cũ đã mất";if((D.soLieuDung||[]).indexOf(r.nenTang)>=0)return"chưa đọc";var l=(D.nenTangLuc||{})[r.nenTang],n=r.gio<"06:00"?r.ngay:addDay(r.ngay,1);
@@ -97,12 +98,12 @@ function matrix(){
   var nodata=stale&&d>last;if(nodata)gray++;
   h+="<tr"+(d==TODAY?" class=td":"")+"><td>"+wd(d)+" "+dmy(d)+(d==TODAY?" <b>(hôm nay)</b>":"")+"</td>"+ks.map(function(k){
   var rs=rd(d,k),n=rs.filter(isSet).length,g=quota(d,k,rs.length),lc=rs.filter(late).length,ck=rs.filter(function(r){return r.trangThai=="Cần kiểm"}).length-lc;
-  var mu=function(x,t){return"<td class=mute"+(t?" title='"+esc(t)+"'":"")+"><span class=full>"+esc(x)+"</span><span class=short>–</span></td>"},f=info(k),p=wip(rs),pz=ps(d,k),het=f.hetPlan;
+  var mu=function(x,t){return"<td class=mute"+(t?" title='"+esc(t)+"'":"")+"><span class=full>"+esc(x)+"</span><span class=short>–</span></td>"},f=info(k),p=wip(rs),hd=hold(rs),pt=[p?p+" đang làm":"",hd?hd+" dừng, chờ duyệt":""].filter(Boolean).join(", "),pz=ps(d,k),het=f.hetPlan;
   if(nodata)return mu("chưa có dữ liệu");
-  if(d>TODAY&&het&&d>=het.tu)return mu((n?n+" bài · ":pz&&rs.length>p?(pz.chu||"Tạm dừng")+" · ":"")+het.chu);
+  if(d>TODAY&&het&&d>=het.tu)return mu((n?n+" bài · ":pz&&rs.length>p+hd?(pz.chu||"Tạm dừng")+" · ":"")+het.chu);
   if(pz){var up=rs.filter(function(r){return r.trangThai=="Đã đăng"}).length;return mu((up?up+" bài đã đăng · ":"")+(pz.chu||"Tạm dừng"),pz.lyDo)}
-  if(d>TODAY){if(!n&&!g)return mu(p?p+" đang làm":"Chưa có plan");var m=g-n;
-   return"<td class=fut>"+(at(f.keHoach,d)?n+"/"+g+"<small> · "+(m>0?[m>p?"thiếu "+(m-p):"",p?p+" đang làm":""].filter(Boolean).join(", "):m<0?"dư "+-m:"đủ")+"</small>":n+" bài"+(p?"<small> · "+p+" đang làm</small>":""))+"</td>"}
+  if(d>TODAY){if(!n&&!g)return mu(pt||"Chưa có plan");var m=g-n;
+   return"<td class=fut>"+(at(f.keHoach,d)?n+"/"+g+"<small> · "+(m>0?[m>p?"thiếu "+(m-p):"",pt].filter(Boolean).join(", "):m<0?"dư "+-m:"đủ")+"</small>":n+" bài"+(pt?"<small> · "+pt+"</small>":""))+"</td>"}
   if(!g)return mu(!(f.mucTieu||[])[0]||d<f.mucTieu[0].tu?"chưa chạy":d>=TODAY?"Chưa có plan":(function(y){return"0 bài Facebook"+(y?", "+y+" bài YouTube":"")})(D.rows.filter(function(r){return r.ngay==d&&r.kenhId==k&&r.nenTang=="YouTube"&&r.trangThai=="Đã đăng"}).length));
   if(!rs.length&&d<TODAY)return"<td class=mute><span class=full>chưa ghi nhận</span><span class=short>–</span></td>";
   need[k]+=g;tot[k]+=Math.min(n,g);

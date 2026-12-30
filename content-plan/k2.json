@@ -2,6 +2,7 @@
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
  "capNhat": "2026-12-29T16:31:30+07:00",
+ "dungLam": true,
  "videos": [
   {
    "id": "K2-CP-01-1",

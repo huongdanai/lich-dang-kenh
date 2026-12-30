@@ -1,7 +1,7 @@
 {
  "kenhId": "K16",
  "tenKenh": "AI quá dễ",
- "capNhat": "2026-12-29T17:51:49+07:00",
+ "capNhat": "2026-12-30T09:20:00+07:00",
  "videos": [
   {
    "id": "K16-01-1",
@@ -46,6 +46,138 @@
    "ngayDuKien": "2026-12-29",
    "gioDang": "17:42",
    "linkBaiDang": "https://www.facebook.com/reel/1759697879053444"
+  },
+  {
+   "id": "K16-02-1",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7722128334330662164",
+    "tieuDe": "Đập Hòa Bình phần 1: chặn sông Đà để đắp đập (mẫu @baubang.vn)",
+    "thoiLuongGiay": 158
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Công trình kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Đắp đập giữa dòng sông đang chảy",
+    "Đuổi sông ra khỏi lòng cũ",
+    "Xe ben đổ khối bê tông lấp sông",
+    "Sông rẽ sang kênh",
+    "Mùa lũ nước dâng sát mép đê, câu treo"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K16-02-2",
+   "stt": 2,
+   "mauGoc": {
+    "stt": 2,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7722128334330662164",
+    "tieuDe": "Đập Hòa Bình phần 2: giữ đê, chặn nốt kênh (mẫu @baubang.vn)",
+    "thoiLuongGiay": 158
+   },
+   "bienThe": 2,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Công trình kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Rút công nhân khỏi hố, kéo xe đắp đê",
+    "Chặn nốt con kênh",
+    "Nước đi đâu",
+    "Chốt như mẫu"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "12:40",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K16-03-1",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7721786384662449429",
+    "tieuDe": "Cầu Thăng Long phần 1: chín trụ và bản vẽ cũ (mẫu @baubang.vn)",
+    "thoiLuongGiay": 144
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Công trình kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Chín trụ dừng giữa sông",
+    "Giếng bê tông chìm sâu",
+    "Đinh tán sang bu lông",
+    "Hai tầng cầu thấp xuống",
+    "Lắp hẫng nhịp 112 m, câu treo hai cánh tay thép"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:10",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K16-03-2",
+   "stt": 3,
+   "mauGoc": {
+    "stt": 3,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7721786384662449429",
+    "tieuDe": "Cầu Thăng Long phần 2: lắp hẫng, hai cánh tay thép chạm nhau (mẫu @baubang.vn)",
+    "thoiLuongGiay": 144
+   },
+   "bienThe": 2,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Công trình kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Hai cánh tay thép còn một khoảng hở",
+    "Cân bằng hai bên trụ",
+    "Thợ đo, siết bu lông",
+    "Hai cánh tay chạm nhau",
+    "Khởi công 1974, thông xe 1985",
+    "Nhìn xuống chân trụ"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-30",
+   "gioDang": "16:40",
+   "linkBaiDang": ""
   }
  ]
 }
