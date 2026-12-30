@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-30T16:23:49+07:00",
+ "capNhat": "2026-12-30T16:47:18+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1275,13 +1275,13 @@
     "Cảnh 4 (15-17s): cô với tay tắt máy quay"
    ],
    "thoaiVi": [
-    "Người tung (đếm to, đầu video): Ba, hai, một!"
+    "Người tung (đếm to, đầu video): Three, two, one!"
    ],
    "nhac": "Nhạc nền theo mẫu #1 trộn với âm thanh hiện trường",
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "dang-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-02",
    "gioDang": "12:30",
    "linkBaiDang": ""
