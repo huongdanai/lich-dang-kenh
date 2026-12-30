@@ -1,7 +1,7 @@
 {
  "kenhId": "K2",
  "tenKenh": "1 Ảnh Ra Video",
- "capNhat": "2026-12-30T13:49:38+07:00",
+ "capNhat": "2026-12-30T16:31:35+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1241,7 +1241,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2027-01-28",
    "gioDang": "16:30",
    "linkBaiDang": ""
   },
@@ -1875,10 +1875,10 @@
    "thoiLuongGiay": 23,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2026-12-30",
    "gioDang": "16:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/4514273365553691"
   },
   {
    "id": "K2-CP-03-3",
@@ -3426,6 +3426,37 @@
    "doPhanGiai": "720p",
    "trangThai": "chua-lam",
    "ngayDuKien": "2027-01-24",
+   "gioDang": "16:30",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K2-TD-01-1",
+   "stt": 92,
+   "mauGoc": {
+    "stt": 0,
+    "link": "https://www.instagram.com/reel/DgQfkwrptJ2/",
+    "tieuDe": "Đổi đồ xoay trước tủ gỗ",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-do-ai",
+   "nhanVatGoc": "Cô gái mặc đồ ngủ đứng trước tủ gỗ, mỗi vòng xoay đổi một bộ",
+   "nhanVatMoi": "Nhân vật Sofia, tóc dài vàng nhạt",
+   "boiCanhMoi": "Phòng trắng trần kính, tủ gỗ, như mẫu",
+   "tomTatCanh": [
+    "Phần trên 30%: video mẫu, nhân vật, trang phục",
+    "Phần dưới 70%: video kết quả, 5 chiếc váy, bước vào tủ rồi bước ra là đổi bộ"
+   ],
+   "thoaiVi": [
+    "Không thoại",
+    "Nhãn: 'Video mẫu', 'Nhân vật', 'Trang phục', 'Kết quả'"
+   ],
+   "nhac": "Tiếng của video mẫu",
+   "thoiLuongGiay": 10,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
    "gioDang": "16:30",
    "linkBaiDang": ""
   }

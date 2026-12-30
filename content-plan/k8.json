@@ -1,7 +1,7 @@
 {
  "kenhId": "K8",
  "tenKenh": "Oops Couple",
- "capNhat": "2026-12-28T10:15:28+07:00",
+ "capNhat": "2026-12-30T16:06:00+07:00",
  "videos": [
   {
    "id": "K8-OC-01-1",
@@ -292,9 +292,9 @@
    "thoiLuongGiay": 17,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "14:26",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -481,9 +481,9 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-03",
-   "gioDang": "19:20",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -508,9 +508,9 @@
    "thoiLuongGiay": 13,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "14:26",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -535,9 +535,9 @@
    "thoiLuongGiay": 20,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-04",
-   "gioDang": "19:20",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -562,7 +562,7 @@
    "thoiLuongGiay": 22,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "bo",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
@@ -589,9 +589,9 @@
    "thoiLuongGiay": 25,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-05",
-   "gioDang": "19:20",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {
@@ -616,7 +616,7 @@
    "thoiLuongGiay": 33,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "bo",
    "ngayDuKien": "",
    "gioDang": "",
    "linkBaiDang": ""
@@ -670,9 +670,9 @@
    "thoiLuongGiay": 25,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-07",
-   "gioDang": "14:26",
+   "trangThai": "bo",
+   "ngayDuKien": "",
+   "gioDang": "",
    "linkBaiDang": ""
   },
   {

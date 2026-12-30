@@ -16,8 +16,8 @@ main{padding:14px 20px;max-width:1500px}
 table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #eceff1;padding:7px 9px;text-align:left;vertical-align:top}th{background:#fafbfc;font-size:12px;color:#444;white-space:nowrap}
 tr.row{cursor:pointer}tr.row:hover{background:#f7faff}tr.det td{background:#fafcff;padding:12px 18px}
 .s{display:inline-block;padding:2px 9px;border-radius:10px;font-size:12px;white-space:nowrap}
-.s-chua-lam{background:#e6e8eb;color:#444}.s-dang-lam{background:#ffe9b8;color:#7a4b00}.s-da-gen{background:#e9defa;color:#4c2a85}.s-da-duyet{background:#dbe8ff;color:#1e3a8a}.s-da-dang{background:#d6f3dc;color:#14532d}
-.b-chua-lam{background:#c5cad0}.b-dang-lam{background:#f0b429}.b-da-gen{background:#9b72e0}.b-da-duyet{background:#4f83f1}.b-da-dang{background:#3fb55d}
+.s-chua-lam{background:#e6e8eb;color:#444}.s-dang-lam{background:#ffe9b8;color:#7a4b00}.s-da-gen{background:#e9defa;color:#4c2a85}.s-da-duyet{background:#dbe8ff;color:#1e3a8a}.s-da-dang{background:#d6f3dc;color:#14532d}.s-bo{background:#eeeeee;color:#777}
+.b-chua-lam{background:#c5cad0}.b-dang-lam{background:#f0b429}.b-da-gen{background:#9b72e0}.b-da-duyet{background:#4f83f1}.b-da-dang{background:#3fb55d}.b-bo{background:#bdbdbd}
 .mdl{display:inline-block;padding:1px 8px;border-radius:6px;background:#e8f5ec;color:#14532d;font-size:12px;white-space:nowrap}.mdl.rc{background:#e6f0ff;color:#1e3a8a}
 .arrow{color:#9aa1a9}.mut{color:#9aa1a9}.g{display:grid;grid-template-columns:1fr 1fr;gap:14px}.g h4{margin:0 0 4px;font-size:12px;color:#5f6670;text-transform:uppercase}.g ul{margin:0;padding-left:18px}
 a{color:#1d4ed8}.note{font-size:12px;color:#5f6670;margin-top:8px}
@@ -38,9 +38,9 @@ button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.sub2{color:#5f6670
 </main>
 <script>
 var KS=[["K1","AI Như Thật"],["K2","1 Ảnh Ra Video"],["K3","Đại Ca Mohawk"],["K7","Lyra Voss"],["K4","AI Phải Ra Tiền"],["K8","Oops Couple"],["K9","Directed by Cat"],["K10","Wait, It's AI"],["K11","Good Boy Studio"],["K12","The Bowl Boys"],["K13","Paid in Tuna"],["K14","Miss Minto"],["K15","Phim Một Chén Trà"],["K16","AI quá dễ"]];
-var ST=[["chua-lam","Chưa làm"],["dang-lam","Đang làm"],["da-gen","Đã gen"],["da-duyet","Đã duyệt"],["da-dang","Đã đăng"]];
+var ST=[["chua-lam","Chưa làm"],["dang-lam","Đang làm"],["da-gen","Đã gen"],["da-duyet","Đã duyệt"],["da-dang","Đã đăng"],["bo","Đã bỏ (Sếp bỏ)"]];
 var MD={"magic-video":"Magic","magic-recast-flash":"KageBunshin Flash (thay nhân vật)","seedance-2-5":"Seedance 2.5","seedance-2-5-flash":"Seedance 2.5 Flash","seedance-2-0":"Seedance 2.0","seedance-2-0-fast":"Seedance 2.0 Fast"};
-var LB={"thay-nguoi":"Thay người","thay-boi-canh":"Thay bối cảnh"};
+var LB={"thay-nguoi":"Thay người","thay-boi-canh":"Thay bối cảnh","thay-do-ai":"Thay đồ AI"};
 var $=function(i){return document.getElementById(i)},hide=false,grp=true,open={},P={},cur="K1",D=null,V=[],G={},gk=[];
 function esc(x){return String(x==null?"":x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function dmy(d){if(!d)return"";var p=d.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
@@ -58,7 +58,7 @@ function pick(k){cur=k;D=P[k]||null;tabs();V=D?D.videos:[];G={};V.forEach(functi
  $("up").textContent="Cập nhật lần cuối: "+fmtUp(D.capNhat)+" (giờ Việt Nam) · kiểm thay đổi 30 phút một lần";
  var cnt={};ST.forEach(function(s){cnt[s[0]]=V.filter(function(v){return v.trangThai==s[0]}).length});
  $("sum").innerHTML="<div class=card><small>Tổng video (biến thể)</small><b>"+V.length+"</b></div>"+ST.map(function(s){return"<div class=card><small>"+s[1]+"</small><b>"+cnt[s[0]]+"</b></div>"}).join("");
- var gs={xong:0,dang:0,chua:0};gk.forEach(function(k){var a=G[k];gs[a.every(function(v){return v.trangThai=="da-dang"})?"xong":a.every(function(v){return v.trangThai=="chua-lam"})?"chua":"dang"]++});
+ var gs={xong:0,dang:0,chua:0};gk.forEach(function(k){var a=G[k].filter(function(v){return v.trangThai!="bo"});if(!a.length)return;gs[a.every(function(v){return v.trangThai=="da-dang"})?"xong":a.every(function(v){return v.trangThai=="chua-lam"})?"chua":"dang"]++});
  $("sum2").innerHTML="<div class=card><small>Mẫu gốc</small><b>"+gk.length+"</b><span class=sub2>"+V.length+" video, trung bình "+(V.length/gk.length).toFixed(1)+" biến thể/mẫu</span></div><div class=card><small>Mẫu gốc chưa bắt đầu</small><b>"+gs.chua+"</b></div><div class=card><small>Mẫu gốc chưa đăng hết</small><b>"+gs.dang+"</b></div><div class=card><small>Mẫu gốc xong (mọi biến thể đã đăng)</small><b>"+gs.xong+"</b></div><div class=card><small>Thay người / thay bối cảnh</small><b>"+V.filter(function(v){return v.loaiBienThe=="thay-nguoi"}).length+" / "+V.filter(function(v){return v.loaiBienThe=="thay-boi-canh"}).length+"</b></div>";
  $("prog").innerHTML=ST.map(function(s){return"<i class='b-"+s[0]+"' style='width:"+(cnt[s[0]]*100/V.length)+"%' title='"+s[1]+"'></i>"}).join("");
  $("info").innerHTML="Bản tiếng Việt, mỗi mẫu gốc nhiều biến thể (thay người hoặc thay bối cảnh), video 720p. <b>Nguồn tham khảo:</b> video của chủ kênh khác, được làm lại bằng nhân vật hư cấu. Đã có kế hoạch chi tiết: "+V.filter(function(v){return v.model}).length+"/"+V.length+" video.";
