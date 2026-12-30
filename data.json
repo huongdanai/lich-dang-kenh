@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-30T21:59:38+07:00",
+ "capNhat": "2026-12-30T22:29:38+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -10777,8 +10777,8 @@
    "kenhId": "K12",
    "kenh": "The Bowl Boys",
    "nenTang": "Facebook",
-   "video": "Video CP-07-1 · Cưỡi ngựa cùng kiểu tóc với mình",
-   "ma": "K12-CP-07-1",
+   "video": "Video CP-24-2 · Một mình chơi cả dàn nhạc",
+   "ma": "K12-CP-24-2",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -10831,8 +10831,8 @@
    "kenhId": "K12",
    "kenh": "The Bowl Boys",
    "nenTang": "YouTube",
-   "video": "Video CP-07-1 · Cưỡi ngựa cùng kiểu tóc với mình",
-   "ma": "K12-CP-07-1",
+   "video": "Video CP-24-2 · Một mình chơi cả dàn nhạc",
+   "ma": "K12-CP-24-2",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -14955,7 +14955,7 @@
    "nenTang": "Facebook",
    "video": "Video CP-23-1 · Nhà và chỗ làm: dạo này sống sao rồi?",
    "ma": "K7-CP-23-1",
-   "trangThai": "Dừng, chờ Sếp duyệt",
+   "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
    "likes": null,
@@ -14991,6 +14991,42 @@
    "nenTang": "YouTube",
    "video": "Video CP-14-1 · Ảnh AI nhìn giả vì quá sạch: thêm góc lạ và lỗi nhẹ",
    "ma": "K9-CP-14-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "13:00",
+   "gioYT": "",
+   "kenhId": "K7",
+   "kenh": "Lyra Voss",
+   "nenTang": "Instagram",
+   "video": "Video CP-23-1 · Nhà và chỗ làm: dạo này sống sao rồi?",
+   "ma": "K7-CP-23-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "13:00",
+   "gioYT": "",
+   "kenhId": "K7",
+   "kenh": "Lyra Voss",
+   "nenTang": "YouTube",
+   "video": "Video CP-23-1 · Nhà và chỗ làm: dạo này sống sao rồi?",
+   "ma": "K7-CP-23-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,
@@ -22274,6 +22310,42 @@
   },
   {
    "ngay": "2027-01-11",
+   "gio": "07:40",
+   "gioYT": "",
+   "kenhId": "K12",
+   "kenh": "The Bowl Boys",
+   "nenTang": "Facebook",
+   "video": "Video CP-07-1 · Cưỡi ngựa cùng kiểu tóc với mình",
+   "ma": "K12-CP-07-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-11",
+   "gio": "08:25",
+   "gioYT": "",
+   "kenhId": "K12",
+   "kenh": "The Bowl Boys",
+   "nenTang": "YouTube",
+   "video": "Video CP-07-1 · Cưỡi ngựa cùng kiểu tóc với mình",
+   "ma": "K12-CP-07-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-11",
    "gio": "09:10",
    "gioYT": "",
    "kenhId": "K1",
@@ -26036,6 +26108,11 @@
     },
     {
      "tu": "2027-01-03",
+     "den": "2027-01-03",
+     "so": 2
+    },
+    {
+     "tu": "2027-01-04",
      "den": "2027-01-04",
      "so": 1
     }
@@ -26609,6 +26686,11 @@
      "tu": "2026-12-27",
      "den": "2027-01-10",
      "so": 3
+    },
+    {
+     "tu": "2027-01-11",
+     "den": "2027-01-11",
+     "so": 1
     }
    ],
    "keHoach": [

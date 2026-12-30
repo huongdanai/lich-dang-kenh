@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2026-12-30T18:30:34+07:00",
+ "capNhat": "2026-12-30T22:12:14+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -178,7 +178,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2026-12-31",
+   "ngayDuKien": "2027-01-11",
    "gioDang": "07:40",
    "linkBaiDang": ""
   },
@@ -674,6 +674,35 @@
    "trangThai": "chua-lam",
    "ngayDuKien": "",
    "gioDang": "",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K12-CP-24-2",
+   "stt": 24,
+   "mauGoc": {
+    "stt": 24,
+    "link": "https://www.tiktok.com/@barboy.tv/video/7695774645940735264",
+    "tieuDe": "Một mình chơi cả dàn nhạc",
+    "thoiLuongGiay": 12
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Nam cơ bắp tóc hồng, ria hồng, áo ba lỗ trắng",
+   "nhanVatMoi": "Nam cơ bắp tóc úp bát đỏ gạch dài phủ tai, râu cằm, đồ da xanh cô ban",
+   "boiCanhMoi": "Sân xưởng sửa xe cũ ở nước ngoài, nắng trưa",
+   "tomTatCanh": [
+    "Hai cờ lê gõ thùng phuy đỏ",
+    "Chạy sang hàng ống thép, chồng lốp xe, bình gas, hàng thanh sắt, thùng phuy xanh",
+    "Kết ở dàn ống thép lớn, mặt nghiêm"
+   ],
+   "thoaiVi": [],
+   "nhac": "Nhạc của video mẫu, một bản liền",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "07:40",
    "linkBaiDang": ""
   },
   {

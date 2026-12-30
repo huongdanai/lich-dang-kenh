@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-30T21:40:52+07:00",
+ "capNhat": "2026-12-30T22:00:00+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1871,11 +1871,11 @@
    "thoaiVi": [
     "Không lời (mẫu gốc không có thoại); chỉ biểu cảm và động tác theo mẫu"
    ],
-   "nhac": "Nhạc nền theo mẫu #23 trộn với âm thanh hiện trường",
+   "nhac": "Nhạc của mẫu: The Adult I Dreamed Of, MEOMURU",
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-gen",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-03",
    "gioDang": "12:30",
    "linkBaiDang": ""
