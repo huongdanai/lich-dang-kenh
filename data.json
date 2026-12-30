@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-30T20:59:39+07:00",
+ "capNhat": "2026-12-30T21:29:38+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -10707,8 +10707,8 @@
    "nenTang": "YouTube",
    "video": "Video 17-01-1 · Đi tàu lượn, hoá ra đang mơ",
    "ma": "K13-17-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/FipNZwrFJe8",
    "views": null,
    "likes": null,
    "comments": null,
@@ -26597,7 +26597,7 @@
    "tongFb": 93642,
    "soBaiFb": 12,
    "tongBaiFb": 15,
-   "bai7": 29,
+   "bai7": 30,
    "baiCoSo7": 24,
    "views7": 95665,
    "tbViews": 3986,
@@ -26630,7 +26630,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 2,
      "nguoiTheoDoiLuc": "2026-12-30T07:11:52+07:00",
-     "bai7": 14,
+     "bai7": 15,
      "baiCoSo7": 12,
      "views7": 2023,
      "tbViews": 169,
@@ -27638,7 +27638,7 @@
    },
    "K13": {
     "nguoiTheoDoi": 1,
-    "bai7": 29,
+    "bai7": 30,
     "baiCoSo7": 24,
     "views7": 95665,
     "tbViews": 3986
