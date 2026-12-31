@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T06:29:40+07:00",
+ "capNhat": "2027-01-01T06:59:40+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -25997,7 +25997,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "tạm dừng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-31T16:54:27+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T06:32:59+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -26009,7 +26009,7 @@
      "nenTang": "TikTok",
      "tinhTrang": "tạm dừng",
      "nguoiTheoDoi": 2,
-     "nguoiTheoDoiLuc": "2026-12-31T16:54:48+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T06:33:20+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -26105,7 +26105,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-31T16:55:09+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T06:33:41+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -26227,8 +26227,8 @@
     {
      "nenTang": "Instagram",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 2,
-     "nguoiTheoDoiLuc": "2026-12-31T16:55:30+07:00",
+     "nguoiTheoDoi": 3,
+     "nguoiTheoDoiLuc": "2027-01-01T06:34:02+07:00",
      "bai7": 18,
      "baiCoSo7": 18,
      "views7": 3892,
@@ -26253,7 +26253,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 42,
+   "tongTheoDoi": 43,
    "mucTieu": [
     {
      "tu": "2026-12-01",
@@ -26340,7 +26340,7 @@
      "nenTang": "Instagram",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-31T16:55:51+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T06:34:23+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -26352,7 +26352,7 @@
      "nenTang": "TikTok",
      "tinhTrang": "chưa đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-31T16:56:12+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T06:34:43+07:00",
      "bai7": 0,
      "baiCoSo7": 0,
      "views7": null,
@@ -26453,8 +26453,8 @@
     {
      "nenTang": "Instagram",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 1,
-     "nguoiTheoDoiLuc": "2026-12-31T16:56:33+07:00",
+     "nguoiTheoDoi": 2,
+     "nguoiTheoDoiLuc": "2027-01-01T06:35:04+07:00",
      "bai7": 18,
      "baiCoSo7": 18,
      "views7": 2690,
@@ -26479,7 +26479,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 109,
+   "tongTheoDoi": 110,
    "mucTieu": [
     {
      "tu": "2026-12-01",
@@ -28357,16 +28357,16 @@
  "soLieuDung": [
   "YouTube"
  ],
- "soLieuCapNhat": "2027-01-01T06:10:57+07:00",
+ "soLieuCapNhat": "2027-01-01T06:32:38+07:00",
  "nenTangLuc": {
   "Instagram": "2026-12-31T22:30:39+07:00",
   "YouTube": "2026-12-30T07:00:08+07:00",
   "Facebook": "2027-01-01T06:10:57+07:00",
-  "TikTok": "2026-12-31T16:54:06+07:00"
+  "TikTok": "2027-01-01T06:32:38+07:00"
  },
  "soLieuLoi": {
   "YouTube": "2026-12-31T16:56:41+07:00 CAPTCHA: YouTube đòi xác minh",
-  "Instagram": "2027-01-01T06:11:48+07:00 K3: Instagram bắt đăng nhập mới cho xem; K7: Instagram bắt đăng nhập mới cho xem",
-  "Facebook (theo dõi)": "2027-01-01T06:18:34+07:00 Facebook không hiện danh sách Reel / số theo dõi: K11, K9"
+  "Facebook (theo dõi)": "2027-01-01T06:18:34+07:00 Facebook không hiện danh sách Reel / số theo dõi: K11, K9",
+  "Instagram": "2027-01-01T06:42:16+07:00 K3: Instagram bắt đăng nhập mới cho xem; K7: Instagram bắt đăng nhập mới cho xem"
  }
 }
