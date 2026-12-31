@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-31T22:59:40+07:00",
+ "capNhat": "2026-12-31T23:29:39+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -12626,6 +12626,24 @@
   },
   {
    "ngay": "2027-01-01",
+   "gio": "14:20",
+   "gioYT": "14:50",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "Facebook",
+   "video": "Video KIEU-01-1 · Một clip, N kiểu: một người ngồi ghế đẩu đổi 24 kiểu ánh sáng",
+   "ma": "K4-KIEU-01-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-01",
    "gio": "14:40",
    "gioYT": "",
    "kenhId": "K14",
@@ -12633,6 +12651,24 @@
    "nenTang": "YouTube",
    "video": "Video 31-01-1 · Tấm thảm riêng cho đôi giày",
    "ma": "K14-31-01-1",
+   "trangThai": "Xếp hàng",
+   "link": "",
+   "views": null,
+   "likes": null,
+   "comments": null,
+   "soLuc": null,
+   "kenhCu": false,
+   "trangMat": false
+  },
+  {
+   "ngay": "2027-01-01",
+   "gio": "14:50",
+   "gioYT": "",
+   "kenhId": "K4",
+   "kenh": "AI Phải Ra Tiền",
+   "nenTang": "YouTube",
+   "video": "Video KIEU-01-1 · Một clip, N kiểu: một người ngồi ghế đẩu đổi 24 kiểu ánh sáng",
+   "ma": "K4-KIEU-01-1",
    "trangThai": "Xếp hàng",
    "link": "",
    "views": null,

@@ -1,7 +1,7 @@
 {
  "kenhId": "K4",
  "tenKenh": "AI Phải Ra Tiền",
- "capNhat": "2026-12-31T20:53:29+07:00",
+ "capNhat": "2026-12-31",
  "videos": [
   {
    "id": "K4-CP-01-1",
@@ -2568,6 +2568,47 @@
    "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "20:52",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K4-KIEU-01-1",
+   "stt": 60,
+   "mauGoc": {
+    "stt": 60,
+    "link": "https://www.instagram.com/reel/DfnG_2XBur2/",
+    "tieuDe": "Một clip, N kiểu: một người ngồi ghế đẩu đổi 24 kiểu ánh sáng",
+    "thoiLuongGiay": null
+   },
+   "bienThe": 1,
+   "loaiBienThe": "thay-nguoi",
+   "nhanVatGoc": "Một người ngồi ghế đẩu nhìn thẳng máy, đổi kiểu ánh sáng",
+   "nhanVatMoi": "Cô gái nhân vật nữ K4 đã chốt, ngồi ghế đẩu",
+   "boiCanhMoi": "Phòng sáng có cây, ghế đẩu gỗ, 12 kiểu ánh sáng đổi mỗi 2 giây",
+   "tomTatCanh": [
+    "Ánh cửa sổ",
+    "Hoàng hôn",
+    "Đèn nê ông",
+    "Sáng sớm lạnh",
+    "Ánh nến",
+    "Ngược sáng",
+    "Đèn rọi trên đầu",
+    "Đèn huỳnh quang",
+    "Nắng gắt",
+    "Cam và xanh ngọc",
+    "Ánh màn hình",
+    "Sân khấu đỏ",
+    "Kết: cách làm ở bình luận ghim"
+   ],
+   "thoaiVi": [
+    "Giọng nữ tổng hợp VieNeu đọc tên từng kiểu và lời kết"
+   ],
+   "nhac": "Không nhạc",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "14:20",
    "linkBaiDang": ""
   }
  ]
