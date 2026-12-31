@@ -1,7 +1,7 @@
 {
  "kenhId": "K13",
  "tenKenh": "Paid in Tuna",
- "capNhat": "2026-12-31T07:20:32+07:00",
+ "capNhat": "2026-12-31T15:51:34+07:00",
  "videos": [
   {
    "id": "K13-22-01-2",
@@ -235,6 +235,35 @@
    "ngayDuKien": "2026-12-28",
    "gioDang": "17:20",
    "linkBaiDang": "https://www.facebook.com/reel/1668856588258272"
+  },
+  {
+   "id": "K13-06-02-1",
+   "stt": 40,
+   "mauGoc": {
+    "stt": 6,
+    "link": "https://www.instagram.com/reel/DhNNptpSA4P/",
+    "tieuDe": "Đeo kính vào mới thấy cá sấu",
+    "thoiLuongGiay": 13
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Mèo cam tai cụp, mèo trắng lông dài",
+   "nhanVatMoi": "Mèo đen tuyền gầy cao mắt vàng; mèo xám xanh lông ngắn béo lùn",
+   "boiCanhMoi": "Bến gỗ bên suối cạn trong công viên Mỹ, trời âm u",
+   "tomTatCanh": [
+    "Cảnh 1 (0-6s): mèo xám nhảy qua dãy tảng đá giữa suối, mèo đen ngồi quay lưng cầm kính",
+    "Cảnh 2 (6-8,5s): mèo đen đeo kính cho mèo xám",
+    "Cảnh 3 (8,5-13s): cắt sang dãy hà mã nằm im thay cho tảng đá, mèo xám đứng hình rồi nhìn thẳng máy"
+   ],
+   "thoaiVi": [],
+   "nhac": "Tiếng tự nhiên, không nhạc",
+   "thoiLuongGiay": 13,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "17:20",
+   "linkBaiDang": ""
   },
   {
    "id": "K13-25-01-1",
@@ -581,8 +610,8 @@
    "model": "",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
-   "gioDang": "17:20",
+   "ngayDuKien": "2027-01-06",
+   "gioDang": "07:20",
    "linkBaiDang": ""
   },
   {

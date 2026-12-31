@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2026-12-30T19:53:22+07:00",
+ "capNhat": "2026-12-31T15:51:34+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -242,6 +242,36 @@
    "linkBaiDang": "https://www.facebook.com/reel/1964676828023982"
   },
   {
+   "id": "K11-BAY-02-1",
+   "stt": 49,
+   "mauGoc": {
+    "stt": 8,
+    "link": "https://www.tiktok.com/@life.of.petpawsandkoppy7/video/7626406176829295879",
+    "tieuDe": "Giả vờ ngủ bên đĩa thịt, ai lấy trộm thì bị bắt",
+    "thoiLuongGiay": 19
+   },
+   "bienThe": 2,
+   "loaiBienThe": "thay-boi-canh",
+   "nhanVatGoc": "Chó rottweiler, chihuahua, bully, pug",
+   "nhanVatMoi": "Chó golden vàng kem, mặt tròn, khăn vuông xanh rêu; chó lạp xưởng lông dài màu sô cô la, khăn len vàng; chó chăn cừu Anh lông xù xám trắng",
+   "boiCanhMoi": "Sân sau nhà kiểu Mỹ ban ngày, khay bánh quy trên tấm trải dã ngoại thay cho thịt viên",
+   "tomTatCanh": [
+    "Cảnh 1 (0-5s): chăn cừu giả ngủ bên khay bánh quy, dachshund lấy trộm một cái trót lọt",
+    "Cảnh 2 (5-10s): golden rón rén tới khay",
+    "Cảnh 3 (11s): chăn cừu mở một mắt, golden đứng hình",
+    "Cảnh 4 (12-15s): chăn cừu kéo tấm trải trùm lên golden, đứng cạnh mãn nguyện"
+   ],
+   "thoaiVi": [],
+   "nhac": "Tiếng tự nhiên của cảnh, không nhạc",
+   "thoiLuongGiay": 15,
+   "model": "magic-video",
+   "doPhanGiai": "720p",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2027-01-01",
+   "gioDang": "19:50",
+   "linkBaiDang": ""
+  },
+  {
    "id": "K11-NGAY-01-1",
    "stt": 9,
    "mauGoc": {
@@ -326,7 +356,7 @@
    "model": "magic-video",
    "doPhanGiai": "720p",
    "trangThai": "da-duyet",
-   "ngayDuKien": "2027-01-01",
+   "ngayDuKien": "2027-01-13",
    "gioDang": "19:50",
    "linkBaiDang": ""
   },

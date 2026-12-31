@@ -1,7 +1,7 @@
 {
  "kenhId": "K16",
  "tenKenh": "AI quá dễ",
- "capNhat": "2026-12-30T17:47:43+07:00",
+ "capNhat": "2026-12-31T16:00:00+07:00",
  "videos": [
   {
    "id": "K16-01-1",
@@ -178,6 +178,108 @@
    "ngayDuKien": "2026-12-30",
    "gioDang": "17:10",
    "linkBaiDang": "https://www.facebook.com/reel/1868170591111214"
+  },
+  {
+   "id": "K16-04-1",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7723643720289045781",
+    "tieuDe": "Đèo Mã Pí Lèng phần 1: treo mình giữa vách đá, châm mìn, leo ngược sợi dây (mẫu @baubang.vn)",
+    "thoiLuongGiay": 169
+   },
+   "bienThe": 1,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Vách đèo kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Treo mình giữa vách đá",
+    "Khoét chỗ đứng, đục lỗ mìn",
+    "Châm ngòi, leo ngược dây",
+    "Mười một tháng treo mình",
+    "Xếp đá mở đường cho ô tô",
+    "Nhìn xuống chỗ đứng chỉ vừa một bàn chân"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "17:55",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K16-04-2",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7723643720289045781",
+    "tieuDe": "Đèo Mã Pí Lèng phần 2: mười một tháng treo mình, kè đá, đoàn xe đầu tiên (mẫu @baubang.vn)",
+    "thoiLuongGiay": 169
+   },
+   "bienThe": 2,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Vách đèo kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Treo mình giữa vách đá",
+    "Khoét chỗ đứng, đục lỗ mìn",
+    "Châm ngòi, leo ngược dây",
+    "Mười một tháng treo mình",
+    "Xếp đá mở đường cho ô tô",
+    "Nhìn xuống chỗ đứng chỉ vừa một bàn chân"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "18:55",
+   "linkBaiDang": ""
+  },
+  {
+   "id": "K16-04-F",
+   "stt": 4,
+   "mauGoc": {
+    "stt": 4,
+    "link": "https://www.tiktok.com/@baubang.vn/video/7723643720289045781",
+    "tieuDe": "Đèo Mã Pí Lèng trọn tập (ghép phần 1 và phần 2)",
+    "thoiLuongGiay": 169
+   },
+   "bienThe": 3,
+   "loaiBienThe": "",
+   "nhanVatGoc": "",
+   "nhanVatMoi": "Bộ C: cô búi tóc cao áo blazer đỏ cam, sếp béo tròn vest xám, gã mũ len tím kính đen",
+   "boiCanhMoi": "Vách đèo kể bằng hoạt hình 2D phẳng, ban ngày; nửa dưới quay màn hình thật lúc tạo từng cảnh.",
+   "tomTatCanh": [
+    "Treo mình giữa vách đá",
+    "Khoét chỗ đứng, đục lỗ mìn",
+    "Châm ngòi, leo ngược dây",
+    "Mười một tháng treo mình",
+    "Xếp đá mở đường cho ô tô",
+    "Nhìn xuống chỗ đứng chỉ vừa một bàn chân"
+   ],
+   "thoaiVi": [
+    "Giọng kể (Qimi 3.6, nam)"
+   ],
+   "nhac": "Silent Descent, Eugenio Mininni (Mixkit, miễn phí)",
+   "thoiLuongGiay": null,
+   "model": "",
+   "doPhanGiai": "",
+   "trangThai": "da-duyet",
+   "ngayDuKien": "2026-12-31",
+   "gioDang": "21:35",
+   "linkBaiDang": ""
   }
  ]
 }
