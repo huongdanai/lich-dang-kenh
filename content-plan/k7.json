@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2026-12-31T15:38:29+07:00",
+ "capNhat": "2026-12-31T16:05:32+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1938,7 +1938,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-04",
    "gioDang": "15:30",
    "linkBaiDang": ""
@@ -2155,7 +2155,7 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "chua-lam",
+   "trangThai": "da-duyet",
    "ngayDuKien": "2027-01-05",
    "gioDang": "15:30",
    "linkBaiDang": ""
