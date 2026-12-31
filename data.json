@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-31T11:59:39+07:00",
+ "capNhat": "2026-12-31T12:29:39+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -11067,8 +11067,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-25-1 · Cô gái trong xe: tui đâu có tồn tại",
    "ma": "K1-CP-25-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1687041886250491",
    "views": null,
    "likes": null,
    "comments": null,
@@ -11085,8 +11085,8 @@
    "nenTang": "Facebook",
    "video": "Video 10-1 · Ba Ổ Khoá, tập 2: Người trong phòng",
    "ma": "K15-10-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/29414447851571237",
    "views": null,
    "likes": null,
    "comments": null,
@@ -25558,8 +25558,8 @@
    "soSanhVoiNgay": "2026-12-30",
    "tongFb": 100543,
    "soBaiFb": 58,
-   "tongBaiFb": 58,
-   "bai7": 35,
+   "tongBaiFb": 59,
+   "bai7": 36,
    "baiCoSo7": 32,
    "views7": 28817,
    "tbViews": 901,
@@ -25576,7 +25576,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 49,
      "nguoiTheoDoiLuc": "2026-12-31T06:05:37+07:00",
-     "bai7": 16,
+     "bai7": 17,
      "baiCoSo7": 16,
      "views7": 12281,
      "tbViews": 768,
@@ -26932,8 +26932,8 @@
    "soSanhVoiNgay": "2026-12-30",
    "tongFb": 2287,
    "soBaiFb": 9,
-   "tongBaiFb": 9,
-   "bai7": 10,
+   "tongBaiFb": 10,
+   "bai7": 11,
    "baiCoSo7": 9,
    "views7": 2287,
    "tbViews": 254,
@@ -26950,7 +26950,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 1,
      "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-     "bai7": 9,
+     "bai7": 10,
      "baiCoSo7": 9,
      "views7": 2287,
      "tbViews": 254,
@@ -27791,7 +27791,7 @@
   "2026-12-31": {
    "K1": {
     "nguoiTheoDoi": 49,
-    "bai7": 35,
+    "bai7": 36,
     "baiCoSo7": 32,
     "views7": 28817,
     "tbViews": 901
@@ -27875,7 +27875,7 @@
    },
    "K15": {
     "nguoiTheoDoi": 1,
-    "bai7": 10,
+    "bai7": 11,
     "baiCoSo7": 9,
     "views7": 2287,
     "tbViews": 254
