@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-31T19:29:39+07:00",
+ "capNhat": "2026-12-31T19:59:39+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -11787,8 +11787,8 @@
    "nenTang": "YouTube",
    "video": "Video 40-01-1 · Nhảy giữa đám đông cầm điện thoại",
    "ma": "K14-40-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/EyaGDiUlfpw",
    "views": null,
    "likes": null,
    "comments": null,
@@ -27158,7 +27158,7 @@
    "tongFb": 1204,
    "soBaiFb": 14,
    "tongBaiFb": 15,
-   "bai7": 16,
+   "bai7": 17,
    "baiCoSo7": 14,
    "views7": 1204,
    "tbViews": 86,
@@ -27191,7 +27191,7 @@
      "tinhTrang": "chưa có kênh",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 1,
+     "bai7": 2,
      "baiCoSo7": 0,
      "views7": null,
      "tbViews": null,
@@ -28212,7 +28212,7 @@
    },
    "K14": {
     "nguoiTheoDoi": 0,
-    "bai7": 16,
+    "bai7": 17,
     "baiCoSo7": 14,
     "views7": 1204,
     "tbViews": 86
