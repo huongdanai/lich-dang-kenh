@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T07:59:40+07:00",
+ "capNhat": "2027-01-01T08:29:40+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -12057,8 +12057,8 @@
    "nenTang": "YouTube",
    "video": "Video TA-01-1 · Lắp tạ kỹ, tập một cái rồi ưỡn ngực đi khoe",
    "ma": "K11-TA-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/tR85saUSXP4",
    "views": null,
    "likes": null,
    "comments": null,
@@ -12075,8 +12075,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-20-1 · Ăn bánh mì cực nghiêm túc",
    "ma": "K12-CP-20-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/NllJX7dfT24",
    "views": null,
    "likes": null,
    "comments": null,
@@ -26622,7 +26622,7 @@
    "kenhId": "K9",
    "kenh": "Directed by Cat",
    "nguoiTheoDoi": 0,
-   "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
+   "nguoiTheoDoiLuc": "2027-01-01T08:17:06+07:00",
    "tangGiam": 0,
    "soSanhVoiNgay": "2026-12-31",
    "tongFb": 1084,
@@ -26644,7 +26644,7 @@
      "nenTang": "Facebook",
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 0,
-     "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
+     "nguoiTheoDoiLuc": "2027-01-01T08:17:06+07:00",
      "bai7": 6,
      "baiCoSo7": 6,
      "views7": 1084,
@@ -26850,14 +26850,14 @@
   {
    "kenhId": "K11",
    "kenh": "Good Boy Studio",
-   "nguoiTheoDoi": 16,
-   "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
-   "tangGiam": 0,
+   "nguoiTheoDoi": 4,
+   "nguoiTheoDoiLuc": "2027-01-01T08:17:06+07:00",
+   "tangGiam": -12,
    "soSanhVoiNgay": "2026-12-31",
    "tongFb": 24465,
    "soBaiFb": 9,
    "tongBaiFb": 11,
-   "bai7": 29,
+   "bai7": 30,
    "baiCoSo7": 22,
    "views7": 24839,
    "tbViews": 1129,
@@ -26872,8 +26872,8 @@
     {
      "nenTang": "Facebook",
      "tinhTrang": "đang đăng",
-     "nguoiTheoDoi": 16,
-     "nguoiTheoDoiLuc": "2026-12-28T06:42:18+07:00",
+     "nguoiTheoDoi": 4,
+     "nguoiTheoDoiLuc": "2027-01-01T08:17:06+07:00",
      "bai7": 11,
      "baiCoSo7": 9,
      "views7": 24465,
@@ -26890,7 +26890,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": null,
      "nguoiTheoDoiLuc": null,
-     "bai7": 18,
+     "bai7": 19,
      "baiCoSo7": 13,
      "views7": 374,
      "tbViews": 29,
@@ -26926,7 +26926,7 @@
      "top": null
     }
    ],
-   "tongTheoDoi": 16,
+   "tongTheoDoi": 4,
    "mucTieu": [
     {
      "tu": "2026-12-26",
@@ -26961,7 +26961,7 @@
    "tongFb": 14309,
    "soBaiFb": 15,
    "tongBaiFb": 16,
-   "bai7": 32,
+   "bai7": 33,
    "baiCoSo7": 26,
    "views7": 1207377,
    "tbViews": 46438,
@@ -26994,7 +26994,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 169,
      "nguoiTheoDoiLuc": "2026-12-30T07:11:31+07:00",
-     "bai7": 16,
+     "bai7": 17,
      "baiCoSo7": 11,
      "views7": 1193068,
      "tbViews": 108461,
@@ -28311,15 +28311,15 @@
     "tbViews": 2
    },
    "K11": {
-    "nguoiTheoDoi": 16,
-    "bai7": 29,
+    "nguoiTheoDoi": 4,
+    "bai7": 30,
     "baiCoSo7": 22,
     "views7": 24839,
     "tbViews": 1129
    },
    "K12": {
     "nguoiTheoDoi": 5,
-    "bai7": 32,
+    "bai7": 33,
     "baiCoSo7": 26,
     "views7": 1207377,
     "tbViews": 46438
