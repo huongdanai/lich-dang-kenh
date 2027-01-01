@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T14:59:41+07:00",
+ "capNhat": "2027-01-01T15:29:41+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -12687,8 +12687,8 @@
    "nenTang": "Facebook",
    "video": "Video CP-28-1 · Múa gậy gôn ban đêm",
    "ma": "K12-CP-28-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/1983207149324241",
    "views": null,
    "likes": null,
    "comments": null,
@@ -26960,8 +26960,8 @@
    "soSanhVoiNgay": "2026-12-31",
    "tongFb": 14309,
    "soBaiFb": 15,
-   "tongBaiFb": 16,
-   "bai7": 33,
+   "tongBaiFb": 17,
+   "bai7": 34,
    "baiCoSo7": 26,
    "views7": 1207377,
    "tbViews": 46438,
@@ -26978,7 +26978,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 5,
      "nguoiTheoDoiLuc": "2027-01-01T06:11:48+07:00",
-     "bai7": 16,
+     "bai7": 17,
      "baiCoSo7": 15,
      "views7": 14309,
      "tbViews": 954,
@@ -28319,7 +28319,7 @@
    },
    "K12": {
     "nguoiTheoDoi": 5,
-    "bai7": 33,
+    "bai7": 34,
     "baiCoSo7": 26,
     "views7": 1207377,
     "tbViews": 46438
