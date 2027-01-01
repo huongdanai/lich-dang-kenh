@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T08:29:40+07:00",
+ "capNhat": "2027-01-01T09:29:40+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -12093,8 +12093,8 @@
    "nenTang": "YouTube",
    "video": "Video CP-13-2 · Cảnh báo: năm tới AI sẽ làm nhiều người choáng",
    "ma": "K1-CP-13-2",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.youtube.com/shorts/BOQLaQfJw8Q",
    "views": null,
    "likes": null,
    "comments": null,
@@ -25949,7 +25949,7 @@
    "tongFb": 107601,
    "soBaiFb": 59,
    "tongBaiFb": 59,
-   "bai7": 32,
+   "bai7": 33,
    "baiCoSo7": 27,
    "views7": 25011,
    "tbViews": 926,
@@ -25982,7 +25982,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 69,
      "nguoiTheoDoiLuc": "2026-12-30T07:06:21+07:00",
-     "bai7": 18,
+     "bai7": 19,
      "baiCoSo7": 13,
      "views7": 12791,
      "tbViews": 984,
@@ -28256,7 +28256,7 @@
   "2027-01-01": {
    "K1": {
     "nguoiTheoDoi": 55,
-    "bai7": 32,
+    "bai7": 33,
     "baiCoSo7": 27,
     "views7": 25011,
     "tbViews": 926
