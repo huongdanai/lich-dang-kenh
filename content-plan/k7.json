@@ -1,7 +1,7 @@
 {
  "kenhId": "K7",
  "tenKenh": "Lyra Voss",
- "capNhat": "2027-01-01T12:38:23+07:00",
+ "capNhat": "2027-01-01T15:31:22+07:00",
  "dungLam": true,
  "videos": [
   {
@@ -1217,10 +1217,10 @@
    "thoiLuongGiay": null,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2027-01-01",
    "gioDang": "15:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1489574619432611"
   },
   {
    "id": "K7-CP-09-3",
