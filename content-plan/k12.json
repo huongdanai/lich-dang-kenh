@@ -1,7 +1,7 @@
 {
  "kenhId": "K12",
  "tenKenh": "The Bowl Boys",
- "capNhat": "2027-01-01T15:12:33+07:00",
+ "capNhat": "2027-01-01T18:32:39+07:00",
  "videos": [
   {
    "id": "K12-CP-01-1",
@@ -642,10 +642,10 @@
    "thoiLuongGiay": 12,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2027-01-01",
    "gioDang": "18:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1954518985511325"
   },
   {
    "id": "K12-CP-24-1",
