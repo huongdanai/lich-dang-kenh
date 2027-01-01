@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T06:59:40+07:00",
+ "capNhat": "2027-01-01T07:29:40+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -11985,8 +11985,8 @@
    "nenTang": "Facebook",
    "video": "Video 27-01-1 · Làm bánh rồi đấu kiếm bằng bánh",
    "ma": "K13-27-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2632850333880205",
    "views": null,
    "likes": null,
    "comments": null,
@@ -27069,8 +27069,8 @@
    "soSanhVoiNgay": "2026-12-31",
    "tongFb": 114710,
    "soBaiFb": 18,
-   "tongBaiFb": 18,
-   "bai7": 36,
+   "tongBaiFb": 19,
+   "bai7": 37,
    "baiCoSo7": 31,
    "views7": 116737,
    "tbViews": 3766,
@@ -27087,7 +27087,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 34,
      "nguoiTheoDoiLuc": "2027-01-01T06:11:48+07:00",
-     "bai7": 18,
+     "bai7": 19,
      "baiCoSo7": 18,
      "views7": 114710,
      "tbViews": 6373,
@@ -28326,7 +28326,7 @@
    },
    "K13": {
     "nguoiTheoDoi": 34,
-    "bai7": 36,
+    "bai7": 37,
     "baiCoSo7": 31,
     "views7": 116737,
     "tbViews": 3766

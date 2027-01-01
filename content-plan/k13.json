@@ -1,7 +1,7 @@
 {
  "kenhId": "K13",
  "tenKenh": "Paid in Tuna",
- "capNhat": "2026-12-31T20:31:28+07:00",
+ "capNhat": "2027-01-01T07:20:33+07:00",
  "videos": [
   {
    "id": "K13-22-01-2",
@@ -580,10 +580,10 @@
    "thoiLuongGiay": 15,
    "model": "",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2027-01-01",
    "gioDang": "07:20",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/2632850333880205"
   },
   {
    "id": "K13-07-01-1",
