@@ -1,7 +1,7 @@
 {
  "kenhId": "K9",
  "tenKenh": "Directed by Cat",
- "capNhat": "2026-12-31T18:16:20+07:00",
+ "capNhat": "2027-01-01T12:19:34+07:00",
  "videos": [
   {
    "id": "K9-CP-01-1",
@@ -379,10 +379,10 @@
    "thoiLuongGiay": 45,
    "model": "",
    "doPhanGiai": "1080p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2027-01-01",
    "gioDang": "12:15",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1061858256197161"
   },
   {
    "id": "K9-CP-05-1",
