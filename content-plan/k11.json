@@ -1,7 +1,7 @@
 {
  "kenhId": "K11",
  "tenKenh": "Good Boy Studio",
- "capNhat": "2027-01-01T19:51:29+07:00",
+ "capNhat": "2027-01-02T07:30:32+07:00",
  "videos": [
   {
    "id": "K11-LOVE-01-1",
@@ -118,10 +118,10 @@
    "thoiLuongGiay": 15,
    "model": "magic-video",
    "doPhanGiai": "720p",
-   "trangThai": "da-duyet",
+   "trangThai": "da-dang",
    "ngayDuKien": "2027-01-02",
    "gioDang": "07:30",
-   "linkBaiDang": ""
+   "linkBaiDang": "https://www.facebook.com/reel/1592492262929741"
   },
   {
    "id": "K11-BALE-01-1",
