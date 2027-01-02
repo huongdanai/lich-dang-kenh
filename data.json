@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-02T06:59:42+07:00",
+ "capNhat": "2027-01-02T07:29:42+07:00",
  "rows": [
   {
    "ngay": "2026-12-02",
@@ -13335,8 +13335,8 @@
    "nenTang": "Facebook",
    "video": "Video 29-01-1 · Rửa chén, ném đĩa trúng bạn",
    "ma": "K13-29-01-1",
-   "trangThai": "Xếp hàng",
-   "link": "",
+   "trangThai": "Đã đăng",
+   "link": "https://www.facebook.com/reel/2082077092462813",
    "views": null,
    "likes": null,
    "comments": null,
@@ -27057,8 +27057,8 @@
    "soSanhVoiNgay": "2027-01-01",
    "tongFb": 124951,
    "soBaiFb": 21,
-   "tongBaiFb": 21,
-   "bai7": 36,
+   "tongBaiFb": 22,
+   "bai7": 37,
    "baiCoSo7": 28,
    "views7": 125484,
    "tbViews": 4482,
@@ -27075,7 +27075,7 @@
      "tinhTrang": "đang đăng",
      "nguoiTheoDoi": 38,
      "nguoiTheoDoiLuc": "2027-01-02T06:28:40+07:00",
-     "bai7": 18,
+     "bai7": 19,
      "baiCoSo7": 18,
      "views7": 123798,
      "tbViews": 6878,
@@ -28414,7 +28414,7 @@
    },
    "K13": {
     "nguoiTheoDoi": 38,
-    "bai7": 36,
+    "bai7": 37,
     "baiCoSo7": 28,
     "views7": 125484,
     "tbViews": 4482
